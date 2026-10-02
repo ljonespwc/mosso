@@ -17,13 +17,14 @@ def prepare_assets(source, cache_dir, scale=2):
  C=json.load(open(R/'piece.json'));PARTS=C['parts'];N_PARTS=len(PARTS)
  S=scale;W,H=1920,1080;WW,HH=round(W*S),round(H*S)
  TOP,BOTTOM=183,992;LANE=(BOTTOM-TOP)/N_PARTS;CY=[TOP+LANE*(p+.5) for p in range(N_PARTS)]
- K=min(.88,LANE/166);LEFT,RIGHT,NOW=390,1862,737;SPEED=240.;PAD=180;LEAD=.8
+ K=min(.88,LANE/166);LEFT,RIGHT,NOW=390,1862,737;SPEED=240.;PAD=180;LEAD=C.get('lead_in',.8)
  COLORS=[p['color'] for p in PARTS];RGB=[tuple(bytes.fromhex(c[1:])) for c in COLORS]
  NS='http://www.w3.org/2000/svg';N={'s':NS};E.register_namespace('',NS);E.register_namespace('xlink','http://www.w3.org/1999/xlink')
  root=E.parse(R/'continuous.svg').getroot();mei=E.parse(R/'continuous.mei').getroot()
  ids={el.get('{http://www.w3.org/XML/1998/namespace}id'):el for el in mei.iter()}
  es=json.load(open(R/'timed-notes.json'));rests=json.load(open(R/'rests.json'));anchors=json.load(open(R/'alignment.json'))
- bb=np.array([a['beat'] for a in anchors]);tt=np.array([a['time'] for a in anchors]);FINISH=float(tt[-1]);DURATION=FINISH+LEAD+.7
+ bb=np.array([a['beat'] for a in anchors]);tt=np.array([a['time'] for a in anchors]);FINISH=float(tt[-1]);DURATION=C.get('audio_duration',FINISH+LEAD+.7)
+ assert bb[0]<=0 and bb[-1]>=C['bars']*C['beats_per_bar'],'Alignment does not cover the score'
  SW=math.ceil(PAD+SPEED*FINISH+400);TW=1920
  byid={e['id']:e for e in es};note_groups={g.get('id'):g for g in root.findall('.//s:g[@class="note"]',N)}
  def xyof(use):return tuple(map(float,re.search(r'translate\(([-\d.]+), ([-\d.]+)\)',use.get('transform')).groups()))
@@ -32,7 +33,8 @@ def prepare_assets(source, cache_dir, scale=2):
  for e in es:
   g=note_groups[e['id']];x,y=xyof(g.find('s:g[@class="notehead"]/s:use',N));e['oldx']=x+113;e['oldy']=y;e['worldx']=target(e['start']);e['dx']=e['worldx']-e['oldx']
  shifts={}
- for e in es:shifts.setdefault(e['oldx'],[]).append(e['dx'])
+ for e in es:
+  if not e.get('grace'):shifts.setdefault(e['oldx'],[]).append(e['dx'])
  xa=np.array(sorted(shifts));dxa=np.array([np.mean(shifts[x]) for x in xa])
  knots=[];deltas=[]
  for i,x in enumerate(xa):
@@ -42,6 +44,9 @@ def prepare_assets(source, cache_dir, scale=2):
  def near_shift(x):
   right=min(len(xa)-1,int(np.searchsorted(xa,x)));left=max(0,right-1)
   return float(dxa[left if abs(xa[left]-x)<=abs(xa[right]-x) else right])
+ # Grace notes keep their engraved spacing; there is no fabricated audio attack.
+ for e in es:
+  if e.get('grace'):e['dx']=near_shift(e['oldx'])
  num=r'[-+]?(?:\d*\.\d+|\d+)(?:[eE][-+]?\d+)?'
  def warped_path(s):
   parts=re.findall('[A-Za-z]|'+num,s);count=0;out=[]
@@ -116,12 +121,21 @@ def prepare_assets(source, cache_dir, scale=2):
     if match:p=int(match.group(1))-1
    assert p>=0,(cl,g.attrib)
    ng=copy.deepcopy(g)
-   if cl in ['slur','tie']:ng=transform_geom(ng);ng.set('fill','#a9b5b8');ng.set('color','#a9b5b8')
+   if cl in ['slur','tie','hairpin']:ng=transform_geom(ng);ng.set('fill','#a9b5b8');ng.set('color','#a9b5b8')
    elif cl=='dynam':
-    u=ng.find('s:use',N);ax,ay=xyof(u)
+    u=ng.find('s:use',N);txt=ng.find('.//s:text',N)
+    if u is not None:ax,ay=xyof(u)
+    elif txt is not None:ax=float(txt.get('x'));ay=float(txt.get('y'))
+    else:raise ValueError('Missing dynamic position')
     # MEI tstamp uses half-note beats in cut time; infer position from engraving instead.
     tx=warp(ax)
     ng.set('transform',f'translate({tx},{(centers[p]+64)*10}) scale(.62) translate({-ax},{-ay})');ng.set('fill','#899da3');ng.set('color','#899da3')
+   elif cl in ['dir','trill','turn']:
+    use=ng.find('.//s:use',N);txt=ng.find('.//s:text',N)
+    if use is not None:ax,ay=xyof(use)
+    elif txt is not None:ax=float(txt.get('x'));ay=float(txt.get('y'))
+    else:raise ValueError('Missing annotation position '+cl)
+    ng.set('transform',f'translate({warp(ax)-ax},0)');ng.set('fill','#899da3');ng.set('color','#899da3')
    else:raise ValueError('Unexpected annotation '+cl)
    lanes[p].append(ng)
  for x in barx+[PAD+SPEED*FINISH-18]:
@@ -177,7 +191,7 @@ def prepare_assets(source, cache_dir, scale=2):
   letters(d,(NOW-12,TOP-32),'NOW',bold(9),'#b1eafa',1.5)
   line(d,(55,1007,1862,1007),'#283b46')
   text(d,(55,1025),C['performer'],sans(14),'#94a4ab')
-  text(d,(55,1047),'Recording: CC BY 3.0  ·  Score: Alexander Klein / Mutopia, CC BY-SA 4.0  ·  Adapted excerpt',sans(10),'#6a818e')
+  text(d,(55,1047),C.get('credit_line','Recording: CC BY 3.0  ·  Score: Alexander Klein / Mutopia, CC BY-SA 4.0  ·  Adapted excerpt'),sans(10),'#6a818e')
   rr,inn2=svg_container(W,H)
   for p,st in enumerate(first.findall('s:g[@class="staff"]',N)):
    # Remove the first system's engraving offset; fixed clef and signature stay left.
@@ -189,9 +203,9 @@ def prepare_assets(source, cache_dir, scale=2):
   return im
  back=backdrop();portraits=[]
  for p in PARTS:
-  im=Image.open(R/(p['portrait']+'.png')).convert('RGBA');im=im.crop(im.getbbox());im.thumbnail((round(58*S),round(LANE*.89*S)),Image.Resampling.LANCZOS)
+  im=Image.open(R/C.get('portrait_directory','.')/(p['portrait']+'.png')).convert('RGBA');im=im.crop(im.getbbox());im.thumbnail((round(58*S),round(LANE*.89*S)),Image.Resampling.LANCZOS)
   portraits.append([ImageEnhance.Brightness(im).enhance(.59+.53*j/16) for j in range(17)])
 
- return dict(S=S,C=C,es=es,glyph=glyph,portraits=portraits,back=back,gettile=gettile,anchors=anchors,
+ return dict(S=S,C=C,es=[e for e in es if not e.get('grace')],glyph=glyph,portraits=portraits,back=back,gettile=gettile,anchors=anchors,
   W=W,H=H,TOP=TOP,BOTTOM=BOTTOM,LANE=LANE,CY=CY,K=K,LEFT=LEFT,RIGHT=RIGHT,NOW=NOW,SPEED=SPEED,
   PAD=PAD,LEAD=LEAD,FINISH=FINISH,DURATION=DURATION,SW=SW,TW=TW,SCORETOP=TOP-28,CW=round((RIGHT-LEFT)*S),CH=round((BOTTOM-TOP+28)*S))

@@ -46,9 +46,9 @@ Decorative tails use the shorter interval to the previous or next real attack in
 
 Entrance emphasis rises from 45% after a two-quarter-note rest to full strength after eight quarter-note beats; first entries receive full strength. Size, brightness and particle spread follow that emphasis. The existing musical qualification and priority rules are unchanged.
 
-The larger bloom requires an increase in simultaneous participation, over the recent four-quarter-beat mean, of at least 40% of all parts. It has a separate four-bar cooldown (at least eight quarter-note beats). This adds emphasis to existing arrivals without inventing onsets or claiming a musical climax. The excerpt has two larger blooms, at playback 0:16.40 and 0:20.02.
+The larger bloom requires an increase in simultaneous participation, over the recent four-quarter-beat mean, of at least 40% of all parts. It has a separate four-bar cooldown (at least eight quarter-note beats). This adds emphasis to existing arrivals without inventing onsets or claiming a musical climax. The full finale produces 42 larger blooms from these unchanged rules. The accepted excerpt had two; its example timestamps included an extra 0.8-second lead-in.
 
-Seventeen confirmed repeat releases qualify for curved fans. Grouped examples occur at 0:23.88, 0:27.28, and around 0:41–0:42. Release strength grows from eight through 32 attacks, then stays capped. An ensemble arrival takes priority at a shared onset, as before.
+In the full finale, 89 confirmed repeat releases qualify for curved fans. Release strength grows from eight through 32 attacks, then stays capped. An ensemble arrival takes priority at a shared onset, as before.
 
 Enhanced accents replace their ordinary fragments with eight curved filaments per ensemble row or six per repeat release, each drawn with nine tapered segments. Bloom tails last 0.60–0.68 seconds; enhanced repeat tails last 0.36–0.52 seconds. These decorative tails do not indicate how long the note sounds. Shapes are deterministic and scale to available lane space; particle counts and the lookup window remain bounded.
 
@@ -56,9 +56,9 @@ Focus filters all five effects, suppresses the shared ensemble bloom/pulse, and 
 
 ## Sources and verification
 
-All 1,426 note events, eight tied continuations, original score tiles, Blender portraits, and audio bytes remain unchanged from V8/V7/V6/V5. Recording: Amadeus Chamber Orchestra of Polish Radio, CC BY 3.0. Score: Alexander Klein / Mutopia Project, CC BY-SA 4.0. Attribution and source links remain under **About this performance**. The adaptation remains CC BY-SA 4.0 with recording attribution retained. Existing estimated score-to-recording alignment is preserved.
+The active assets cover the complete 429-bar finale: 10,866 animated notes plus 44 grace notes retained as notation, 48 score tiles, 11 deduplicated sprite atlases, and the full 376.63-second recording. Original portrait artwork and accepted effect rules are retained. Recording: Amadeus Chamber Orchestra of Polish Radio, CC BY 3.0. Score: Alexander Klein / Mutopia Project, CC BY-SA 4.0. Attribution and source links remain under **About this performance**. The adaptation remains CC BY-SA 4.0 with recording attribution retained. The complete timing map follows the human performance; it remains estimated ensemble alignment, not isolated tracking of each instrument.
 
-This excerpt contains 18 entrance cues after priority, 34 repeated-note runs with 30 confirmed releases, nine ensemble arrivals, 64 directional runs with 252 directional attack cues after priority, and 141 held-note cues. The four remaining repeated runs are cut off at the excerpt boundary. Visual cues do not add musical notes.
+The full finale contains 236 entrance cues after priority, 259 repeated-note runs with 251 confirmed releases, 109 ensemble arrivals, 680 directional runs with 2,966 directional attack cues after priority, and 1,527 held-note cues. Visual cues do not add musical notes.
 
 The included checks cover pattern interpretation, active-note lookup, cache limits, playback, seeking, focus, accessibility controls, and rendering fidelity. Run the dependency-free JavaScript checks with:
 
@@ -66,7 +66,7 @@ The included checks cover pattern interpretation, active-note lookup, cache limi
     node verify_runtime.mjs
     node verify_dynamics.mjs
 
-`Verification.json`, `browser-checks.json`, `runtime-checks.json`, `pattern-checks.json`, `performance-checks.json`, and `export-checks.json` retain the earlier V9 evidence, including six exact-time frame samples matching V8 inside a corrected one-pixel canvas border. Those frame comparisons predate dynamics, note-effect refinements, and the portrait activity update. Current checks also cover short-gap bridging, mid-bar entrances, true rests, ties/overlaps, arbitrary seeking, and activity across 1/8/12/15/16 parts. The sidebar update changes only the backdrop's stripe pixels among the prepared assets; original portrait atlases, note data, notation tiles, energy data and recording are unchanged.
+`Verification.json`, `browser-checks.json`, `runtime-checks.json`, `pattern-checks.json`, `performance-checks.json`, and `export-checks.json` retain the earlier V9 evidence, including six exact-time frame samples matching V8 inside a corrected one-pixel canvas border. Those frame comparisons predate dynamics, note-effect refinements, and the portrait activity update. Current checks also cover short-gap bridging, mid-bar entrances, true rests, ties/overlaps, arbitrary seeking, and activity across 1/8/12/15/16 parts. Those historical reports also predate the full-finale asset replacement. Current complete-score evidence is in `../source/mendelssohn-octet/finale/`; the excerpt baseline remains in Git commit `a67f5a7`.
 
 The larger performance fixtures contain 12 parts / 29,610 notes / 10.3 minutes and 15 parts / 71,712 notes / 19.9 minutes. Local Chrome frame intervals remained about 16.7 ms, including the 15-part Retina case. They use synthetic expanded event lists and recycled artwork; they are not new performances. The review report includes matched V8/V9 CPU timings, outliers, and remaining limits. These are measurements on this machine, not guarantees for every browser or device.
 
@@ -87,7 +87,7 @@ The offline exporter accepts an already engraved, aligned source folder. It requ
 
     python tools/export_assets.py PREPARED_SCORE_FOLDER OUTPUT_FOLDER [PREPARED_AUDIO]
 
-The exporter writes its intermediate cache under OUTPUT_FOLDER/.build, never into the source folder. It processes note images one at a time. A complete export reproduced all 12 accepted assets byte-for-byte. The Mendelssohn importer and performance alignment remain piece-specific, preserved in the earlier source; arbitrary score ingestion is not implemented here.
+The exporter writes its intermediate cache under OUTPUT_FOLDER/.build, never into the source folder. It processes note images one at a time. The earlier excerpt export reproduced all 12 then-accepted assets byte-for-byte. Complete-finale import, alignment, and export are now a repeatable command described in `../docs/adding-a-piece.md`. The alignment and timing-audit tools accept prepared events and a recording; the LilyPond adapter is specific to this edition. Arbitrary score ingestion remains unimplemented.
 
 The browser runtime requires no build tools or external packages. Local serving uses Python's standard library. Historical scene fixtures are archived. A local inspection hook is available only with `?inspect=1`; the ordinary player URL exposes no hook.
 

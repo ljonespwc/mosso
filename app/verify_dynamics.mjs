@@ -1,12 +1,14 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
+import path from "node:path";
 import { createHash } from "node:crypto";
 import { energyAt, validEnergy } from "./dynamics.mjs";
 
-const energy = JSON.parse(fs.readFileSync(new URL("./assets/energy.json", import.meta.url)));
+const asset = name => process.argv[2] ? path.join(process.argv[2], name) : new URL(`./assets/${name}`, import.meta.url);
+const energy = JSON.parse(fs.readFileSync(asset("energy.json")));
 assert(validEnergy(energy));
 assert.equal(energy.audioSha256, createHash("sha256")
-  .update(fs.readFileSync(new URL("./assets/performance.m4a", import.meta.url))).digest("hex"));
+  .update(fs.readFileSync(asset("performance.m4a"))).digest("hex"));
 for (const invalid of [null, {}, { step: 0, values: [0, 1] },
   { step: Infinity, values: [0, 1] }, { step: 1, values: [0, NaN] },
   { step: 1, values: [0, 2] }, { step: 1, values: "01" }])

@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "recordingHashMatches": true,
+  "invalidDataRejected": true,
+  "missingDataSilent": true,
+  "boundsSafe": true,
+  "interpolationCorrect": true,
+  "seekingDeterministic": true
+}

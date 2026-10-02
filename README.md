@@ -2,7 +2,7 @@
 
 A browser-based music visualization built around a real performance and its score. Instrument lanes scroll continuously, notes illuminate as they sound, and five score-derived effects reveal patterns in the music. Selecting an instrument focuses its visuals while the full ensemble recording continues.
 
-The current piece is an excerpt from the finale of Mendelssohn's Octet. The accepted direction is **V9 plus dynamics**: five note effects with a broad glow following the recording's overall energy. Lance reviewed the four-layer experiment and chose dynamics alone. **Start with [HANDOFF.md](HANDOFF.md)** when opening a new Codex chat.
+The current piece is the complete finale of Mendelssohn's Octet: **429 bars and 6:17 of the human performance**. It retains the accepted **V9 plus dynamics** presentation: five note effects with a broad glow following the recording's overall energy. Lance requested the full finale before further visual work, with reusable preparation for a future library of 20 pieces. **Start with [HANDOFF.md](HANDOFF.md)** when opening a new Codex chat.
 
 ## Run locally
 
@@ -39,6 +39,7 @@ The saved measurements are evidence from the original local Chrome checks, not a
 | `app/` | Active V9 player with dynamics, prepared assets, verification scripts, and local server. |
 | `app/tools/` | Offline browser asset preparation and export. |
 | `source/mendelssohn-octet/` | Original LilyPond and MusicXML, timed events and alignment, human recording, engraving assets, Blender source and portraits, and original production scripts. |
+| `source/mendelssohn-octet/finale/` | Complete-finale MusicXML, engraving, timed events, alignment and review evidence. The original excerpt assets remain separate regression fixtures. |
 | `docs/` | Approved principles, next-session plan, code review, source credits, and migration evidence. |
 | `archive/original-chat/` | Previous source versions and deliverables, including the video experiments. Local history; excluded from Git and future deployment. |
 | `scratch/` | Local generated work; excluded from Git. |
@@ -47,21 +48,21 @@ The original chat folder is untouched. `archive/v9-before-scene/app/` is an inde
 
 ## Prepare browser assets
 
-The accepted assets are already in `app/assets/`. Do not regenerate them just to run the player. To verify the independent exporter, generate into a separate directory:
+The prepared complete-finale assets are already in `app/assets/`, ready for listening review. Do not regenerate them just to run the player. To verify the independent exporter, generate into a separate directory:
 
-    python3 app/tools/export_assets.py source/mendelssohn-octet scratch/export app/assets/performance.m4a
+    python3 app/tools/export_assets.py source/mendelssohn-octet/finale scratch/export app/assets/performance.m4a
 
-This offline command needs NumPy, Pillow, and CairoSVG and currently uses macOS fonts. Source-stage requirements are recorded in `source/mendelssohn-octet/requirements.txt`. Preparing a new recording can additionally require FFmpeg. Score import and performance alignment remain piece-specific; this is not an arbitrary-score importer.
+This offline command needs NumPy, Pillow, CairoSVG, and FFmpeg, and currently uses macOS fonts. Source-stage requirements are recorded in `source/mendelssohn-octet/requirements.txt`. The complete source-to-browser command and library workflow are in [adding a piece](docs/adding-a-piece.md). Alignment and export are reusable; the LilyPond importer remains a checked adapter for this edition, not an arbitrary-score importer.
 
 ## Git and future hosting
 
-The accepted player is saved as the first local baseline commit on `main`, including the application, prepared playback assets, original score source, and documentation. Local archives, scratch files, caches, and the Python environment are intentionally ignored. No remote is configured, and nothing has been pushed or deployed.
+The accepted excerpt player is saved in baseline commit `a67f5a7` on `main`, including the application, prepared playback assets, original score source, and documentation. The complete-finale implementation is saved in the following milestone commit. Local archives, scratch files, caches, and the Python environment are intentionally ignored. No remote is configured, and nothing has been pushed or deployed.
 
 The browser is static HTML, CSS, JavaScript modules, images, JSON, and audio. `app/` is the intended site directory for eventual Vercel hosting. The Python server is only a local preview tool. No Vercel project has been linked or configured; deployment is separate work.
 
 ## Continue next session
 
-Read [the next-conversation notes](docs/next-steps.md) and [dynamics documentation](docs/dynamics.md). Lance chose to retain dynamics and remove the other three scene layers and their review controls. Discuss what comes next before building further features.
+Read [the next-conversation notes](docs/next-steps.md), [preparation workflow](docs/adding-a-piece.md), and [dynamics documentation](docs/dynamics.md). Review the complete finale before more visual work. Dynamics remains the only retained scene addition. Discuss the next score and future library navigation before building them.
 
 Dynamics preparation is offline and leaves the score and recording unchanged:
 

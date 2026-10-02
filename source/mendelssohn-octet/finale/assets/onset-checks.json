@@ -1,0 +1,4665 @@
+{
+  "method": "46ms log-spectral flux; strongest onset within 120ms of attacks in at least 75% of parts. Heuristic correspondence, not ground truth.",
+  "audioSha256": "e6c3c3680a6822d970f12c1990b44502e97d29b884047434d1c45bc4b84ceb0c",
+  "timedEventsSha256": "d442be28893e94a8d99ec2bf52196d6e1ff2e1382ed4ef625c7b4d40162ae7ec",
+  "matched": {
+    "count": 654,
+    "medianAbsoluteMs": 24.25,
+    "p90AbsoluteMs": 101.5
+  },
+  "isolated": {
+    "count": 152,
+    "medianAbsoluteMs": 21.5,
+    "p90AbsoluteMs": 61.21000000000001
+  },
+  "unmatched": [
+    {
+      "beat": 408.0,
+      "time": 88.38000000000001
+    },
+    {
+      "beat": 412.0,
+      "time": 89.34
+    },
+    {
+      "beat": 470.0,
+      "time": 102.08
+    },
+    {
+      "beat": 476.0,
+      "time": 103.52000000000001
+    },
+    {
+      "beat": 527.0,
+      "time": 114.80000000000001
+    },
+    {
+      "beat": 576.0,
+      "time": 125.7
+    },
+    {
+      "beat": 599.0,
+      "time": 130.72
+    },
+    {
+      "beat": 605.0,
+      "time": 132.04
+    },
+    {
+      "beat": 609.0,
+      "time": 132.88
+    },
+    {
+      "beat": 613.0,
+      "time": 133.76000000000002
+    },
+    {
+      "beat": 652.0,
+      "time": 142.6
+    },
+    {
+      "beat": 656.0,
+      "time": 143.52
+    },
+    {
+      "beat": 1163.0,
+      "time": 254.14000000000001
+    },
+    {
+      "beat": 1554.0,
+      "time": 339.62
+    },
+    {
+      "beat": 1556.0,
+      "time": 340.1
+    },
+    {
+      "beat": 1558.0,
+      "time": 340.56
+    },
+    {
+      "beat": 1572.0,
+      "time": 343.66
+    }
+  ],
+  "checks": [
+    {
+      "beat": 73.0,
+      "time": 15.62,
+      "audioOnset": 15.644,
+      "differenceMs": 24.4,
+      "isolated": false
+    },
+    {
+      "beat": 74.0,
+      "time": 15.84,
+      "audioOnset": 15.839,
+      "differenceMs": -1.0,
+      "isolated": false
+    },
+    {
+      "beat": 77.0,
+      "time": 16.48,
+      "audioOnset": 16.498,
+      "differenceMs": 17.5,
+      "isolated": false
+    },
+    {
+      "beat": 78.0,
+      "time": 16.7,
+      "audioOnset": 16.682,
+      "differenceMs": -17.9,
+      "isolated": false
+    },
+    {
+      "beat": 81.0,
+      "time": 17.36,
+      "audioOnset": 17.351,
+      "differenceMs": -9.4,
+      "isolated": false
+    },
+    {
+      "beat": 82.0,
+      "time": 17.58,
+      "audioOnset": 17.56,
+      "differenceMs": -19.9,
+      "isolated": false
+    },
+    {
+      "beat": 83.0,
+      "time": 17.78,
+      "audioOnset": 17.76,
+      "differenceMs": -20.4,
+      "isolated": false
+    },
+    {
+      "beat": 84.0,
+      "time": 17.98,
+      "audioOnset": 17.974,
+      "differenceMs": -5.9,
+      "isolated": false
+    },
+    {
+      "beat": 85.0,
+      "time": 18.18,
+      "audioOnset": 18.219,
+      "differenceMs": 38.6,
+      "isolated": false
+    },
+    {
+      "beat": 86.0,
+      "time": 18.4,
+      "audioOnset": 18.423,
+      "differenceMs": 23.1,
+      "isolated": false
+    },
+    {
+      "beat": 87.0,
+      "time": 18.64,
+      "audioOnset": 18.613,
+      "differenceMs": -27.3,
+      "isolated": false
+    },
+    {
+      "beat": 88.0,
+      "time": 18.84,
+      "audioOnset": 18.857,
+      "differenceMs": 17.1,
+      "isolated": false
+    },
+    {
+      "beat": 90.0,
+      "time": 19.2,
+      "audioOnset": 19.261,
+      "differenceMs": 61.2,
+      "isolated": false
+    },
+    {
+      "beat": 92.0,
+      "time": 19.64,
+      "audioOnset": 19.7,
+      "differenceMs": 60.2,
+      "isolated": false
+    },
+    {
+      "beat": 94.0,
+      "time": 20.08,
+      "audioOnset": 20.114,
+      "differenceMs": 34.3,
+      "isolated": false
+    },
+    {
+      "beat": 96.0,
+      "time": 20.5,
+      "audioOnset": 20.573,
+      "differenceMs": 73.2,
+      "isolated": false
+    },
+    {
+      "beat": 96.5,
+      "time": 20.64,
+      "audioOnset": 20.573,
+      "differenceMs": -66.8,
+      "isolated": false
+    },
+    {
+      "beat": 97.0,
+      "time": 20.78,
+      "audioOnset": 20.793,
+      "differenceMs": 12.7,
+      "isolated": false
+    },
+    {
+      "beat": 97.5,
+      "time": 20.88,
+      "audioOnset": 20.982,
+      "differenceMs": 102.3,
+      "isolated": false
+    },
+    {
+      "beat": 98.0,
+      "time": 20.98,
+      "audioOnset": 20.982,
+      "differenceMs": 2.3,
+      "isolated": false
+    },
+    {
+      "beat": 98.5,
+      "time": 21.1,
+      "audioOnset": 20.982,
+      "differenceMs": -117.7,
+      "isolated": false
+    },
+    {
+      "beat": 99.0,
+      "time": 21.2,
+      "audioOnset": 21.217,
+      "differenceMs": 16.8,
+      "isolated": false
+    },
+    {
+      "beat": 99.5,
+      "time": 21.32,
+      "audioOnset": 21.217,
+      "differenceMs": -103.2,
+      "isolated": false
+    },
+    {
+      "beat": 100.0,
+      "time": 21.42,
+      "audioOnset": 21.441,
+      "differenceMs": 21.3,
+      "isolated": false
+    },
+    {
+      "beat": 100.5,
+      "time": 21.52,
+      "audioOnset": 21.441,
+      "differenceMs": -78.7,
+      "isolated": false
+    },
+    {
+      "beat": 101.0,
+      "time": 21.64,
+      "audioOnset": 21.646,
+      "differenceMs": 5.8,
+      "isolated": false
+    },
+    {
+      "beat": 101.5,
+      "time": 21.74,
+      "audioOnset": 21.646,
+      "differenceMs": -94.2,
+      "isolated": false
+    },
+    {
+      "beat": 102.0,
+      "time": 21.86,
+      "audioOnset": 21.88,
+      "differenceMs": 20.3,
+      "isolated": false
+    },
+    {
+      "beat": 102.5,
+      "time": 21.98,
+      "audioOnset": 21.88,
+      "differenceMs": -99.7,
+      "isolated": false
+    },
+    {
+      "beat": 103.0,
+      "time": 22.08,
+      "audioOnset": 21.97,
+      "differenceMs": -109.9,
+      "isolated": false
+    },
+    {
+      "beat": 103.5,
+      "time": 22.2,
+      "audioOnset": 22.2,
+      "differenceMs": -0.5,
+      "isolated": false
+    },
+    {
+      "beat": 104.0,
+      "time": 22.3,
+      "audioOnset": 22.324,
+      "differenceMs": 24.3,
+      "isolated": false
+    },
+    {
+      "beat": 104.5,
+      "time": 22.42,
+      "audioOnset": 22.324,
+      "differenceMs": -95.7,
+      "isolated": false
+    },
+    {
+      "beat": 105.0,
+      "time": 22.52,
+      "audioOnset": 22.614,
+      "differenceMs": 93.6,
+      "isolated": false
+    },
+    {
+      "beat": 105.5,
+      "time": 22.62,
+      "audioOnset": 22.733,
+      "differenceMs": 113.3,
+      "isolated": false
+    },
+    {
+      "beat": 106.0,
+      "time": 22.74,
+      "audioOnset": 22.733,
+      "differenceMs": -6.7,
+      "isolated": false
+    },
+    {
+      "beat": 106.5,
+      "time": 22.84,
+      "audioOnset": 22.733,
+      "differenceMs": -106.7,
+      "isolated": false
+    },
+    {
+      "beat": 107.0,
+      "time": 22.96,
+      "audioOnset": 23.043,
+      "differenceMs": 82.6,
+      "isolated": false
+    },
+    {
+      "beat": 107.5,
+      "time": 23.08,
+      "audioOnset": 23.177,
+      "differenceMs": 97.3,
+      "isolated": false
+    },
+    {
+      "beat": 108.0,
+      "time": 23.18,
+      "audioOnset": 23.177,
+      "differenceMs": -2.7,
+      "isolated": false
+    },
+    {
+      "beat": 109.0,
+      "time": 23.36,
+      "audioOnset": 23.382,
+      "differenceMs": 21.9,
+      "isolated": false
+    },
+    {
+      "beat": 110.0,
+      "time": 23.56,
+      "audioOnset": 23.576,
+      "differenceMs": 16.4,
+      "isolated": false
+    },
+    {
+      "beat": 111.0,
+      "time": 23.78,
+      "audioOnset": 23.766,
+      "differenceMs": -14.0,
+      "isolated": false
+    },
+    {
+      "beat": 112.0,
+      "time": 24.0,
+      "audioOnset": 24.015,
+      "differenceMs": 15.4,
+      "isolated": false
+    },
+    {
+      "beat": 113.0,
+      "time": 24.24,
+      "audioOnset": 24.36,
+      "differenceMs": 119.6,
+      "isolated": false
+    },
+    {
+      "beat": 113.5,
+      "time": 24.34,
+      "audioOnset": 24.36,
+      "differenceMs": 19.6,
+      "isolated": false
+    },
+    {
+      "beat": 114.0,
+      "time": 24.44,
+      "audioOnset": 24.474,
+      "differenceMs": 34.4,
+      "isolated": false
+    },
+    {
+      "beat": 114.5,
+      "time": 24.54,
+      "audioOnset": 24.474,
+      "differenceMs": -65.6,
+      "isolated": false
+    },
+    {
+      "beat": 115.0,
+      "time": 24.64,
+      "audioOnset": 24.674,
+      "differenceMs": 33.9,
+      "isolated": false
+    },
+    {
+      "beat": 115.5,
+      "time": 24.74,
+      "audioOnset": 24.674,
+      "differenceMs": -66.1,
+      "isolated": false
+    },
+    {
+      "beat": 116.0,
+      "time": 24.86,
+      "audioOnset": 24.883,
+      "differenceMs": 23.4,
+      "isolated": false
+    },
+    {
+      "beat": 116.5,
+      "time": 24.96,
+      "audioOnset": 24.883,
+      "differenceMs": -76.6,
+      "isolated": false
+    },
+    {
+      "beat": 117.0,
+      "time": 25.08,
+      "audioOnset": 25.108,
+      "differenceMs": 27.9,
+      "isolated": false
+    },
+    {
+      "beat": 117.5,
+      "time": 25.18,
+      "audioOnset": 25.108,
+      "differenceMs": -72.1,
+      "isolated": false
+    },
+    {
+      "beat": 118.0,
+      "time": 25.3,
+      "audioOnset": 25.322,
+      "differenceMs": 22.4,
+      "isolated": false
+    },
+    {
+      "beat": 118.5,
+      "time": 25.42,
+      "audioOnset": 25.322,
+      "differenceMs": -97.6,
+      "isolated": false
+    },
+    {
+      "beat": 119.0,
+      "time": 25.52,
+      "audioOnset": 25.522,
+      "differenceMs": 2.0,
+      "isolated": false
+    },
+    {
+      "beat": 119.5,
+      "time": 25.62,
+      "audioOnset": 25.522,
+      "differenceMs": -98.0,
+      "isolated": false
+    },
+    {
+      "beat": 120.0,
+      "time": 25.72,
+      "audioOnset": 25.741,
+      "differenceMs": 21.5,
+      "isolated": false
+    },
+    {
+      "beat": 120.5,
+      "time": 25.84,
+      "audioOnset": 25.741,
+      "differenceMs": -98.5,
+      "isolated": false
+    },
+    {
+      "beat": 121.0,
+      "time": 25.96,
+      "audioOnset": 25.846,
+      "differenceMs": -113.7,
+      "isolated": false
+    },
+    {
+      "beat": 121.5,
+      "time": 26.06,
+      "audioOnset": 26.176,
+      "differenceMs": 115.5,
+      "isolated": false
+    },
+    {
+      "beat": 122.0,
+      "time": 26.18,
+      "audioOnset": 26.176,
+      "differenceMs": -4.5,
+      "isolated": false
+    },
+    {
+      "beat": 122.5,
+      "time": 26.28,
+      "audioOnset": 26.176,
+      "differenceMs": -104.5,
+      "isolated": false
+    },
+    {
+      "beat": 123.0,
+      "time": 26.38,
+      "audioOnset": 26.265,
+      "differenceMs": -114.7,
+      "isolated": false
+    },
+    {
+      "beat": 123.5,
+      "time": 26.5,
+      "audioOnset": 26.59,
+      "differenceMs": 89.6,
+      "isolated": false
+    },
+    {
+      "beat": 124.0,
+      "time": 26.6,
+      "audioOnset": 26.59,
+      "differenceMs": -10.4,
+      "isolated": false
+    },
+    {
+      "beat": 125.0,
+      "time": 26.82,
+      "audioOnset": 26.794,
+      "differenceMs": -25.9,
+      "isolated": false
+    },
+    {
+      "beat": 126.0,
+      "time": 27.02,
+      "audioOnset": 27.019,
+      "differenceMs": -1.4,
+      "isolated": false
+    },
+    {
+      "beat": 127.0,
+      "time": 27.22,
+      "audioOnset": 27.188,
+      "differenceMs": -31.8,
+      "isolated": false
+    },
+    {
+      "beat": 128.0,
+      "time": 27.42,
+      "audioOnset": 27.413,
+      "differenceMs": -7.3,
+      "isolated": false
+    },
+    {
+      "beat": 130.0,
+      "time": 27.86,
+      "audioOnset": 27.892,
+      "differenceMs": 31.6,
+      "isolated": true
+    },
+    {
+      "beat": 132.0,
+      "time": 28.32,
+      "audioOnset": 28.326,
+      "differenceMs": 5.6,
+      "isolated": true
+    },
+    {
+      "beat": 134.0,
+      "time": 28.78,
+      "audioOnset": 28.755,
+      "differenceMs": -25.4,
+      "isolated": true
+    },
+    {
+      "beat": 136.0,
+      "time": 29.22,
+      "audioOnset": 29.224,
+      "differenceMs": 3.6,
+      "isolated": true
+    },
+    {
+      "beat": 138.0,
+      "time": 29.66,
+      "audioOnset": 29.722,
+      "differenceMs": 62.4,
+      "isolated": true
+    },
+    {
+      "beat": 140.0,
+      "time": 30.12,
+      "audioOnset": 30.141,
+      "differenceMs": 21.5,
+      "isolated": true
+    },
+    {
+      "beat": 141.0,
+      "time": 30.34,
+      "audioOnset": 30.346,
+      "differenceMs": 6.0,
+      "isolated": true
+    },
+    {
+      "beat": 142.0,
+      "time": 30.54,
+      "audioOnset": 30.566,
+      "differenceMs": 25.5,
+      "isolated": true
+    },
+    {
+      "beat": 143.0,
+      "time": 30.76,
+      "audioOnset": 30.78,
+      "differenceMs": 20.0,
+      "isolated": true
+    },
+    {
+      "beat": 144.0,
+      "time": 30.96,
+      "audioOnset": 30.965,
+      "differenceMs": 4.6,
+      "isolated": true
+    },
+    {
+      "beat": 146.0,
+      "time": 31.42,
+      "audioOnset": 31.409,
+      "differenceMs": -11.4,
+      "isolated": true
+    },
+    {
+      "beat": 148.0,
+      "time": 31.84,
+      "audioOnset": 31.888,
+      "differenceMs": 47.5,
+      "isolated": true
+    },
+    {
+      "beat": 150.0,
+      "time": 32.32,
+      "audioOnset": 32.327,
+      "differenceMs": 6.5,
+      "isolated": true
+    },
+    {
+      "beat": 152.0,
+      "time": 32.78,
+      "audioOnset": 32.78,
+      "differenceMs": 0.5,
+      "isolated": true
+    },
+    {
+      "beat": 154.0,
+      "time": 33.22,
+      "audioOnset": 33.254,
+      "differenceMs": 34.4,
+      "isolated": true
+    },
+    {
+      "beat": 156.0,
+      "time": 33.64,
+      "audioOnset": 33.673,
+      "differenceMs": 33.5,
+      "isolated": true
+    },
+    {
+      "beat": 157.0,
+      "time": 33.88,
+      "audioOnset": 33.888,
+      "differenceMs": 8.0,
+      "isolated": true
+    },
+    {
+      "beat": 158.0,
+      "time": 34.08,
+      "audioOnset": 34.083,
+      "differenceMs": 2.5,
+      "isolated": true
+    },
+    {
+      "beat": 159.0,
+      "time": 34.3,
+      "audioOnset": 34.272,
+      "differenceMs": -27.9,
+      "isolated": true
+    },
+    {
+      "beat": 160.0,
+      "time": 34.5,
+      "audioOnset": 34.502,
+      "differenceMs": 1.6,
+      "isolated": true
+    },
+    {
+      "beat": 162.0,
+      "time": 34.96,
+      "audioOnset": 34.976,
+      "differenceMs": 15.5,
+      "isolated": true
+    },
+    {
+      "beat": 164.0,
+      "time": 35.42,
+      "audioOnset": 35.429,
+      "differenceMs": 9.5,
+      "isolated": true
+    },
+    {
+      "beat": 165.0,
+      "time": 35.66,
+      "audioOnset": 35.589,
+      "differenceMs": -70.9,
+      "isolated": false
+    },
+    {
+      "beat": 166.0,
+      "time": 35.82,
+      "audioOnset": 35.824,
+      "differenceMs": 3.6,
+      "isolated": false
+    },
+    {
+      "beat": 167.0,
+      "time": 36.02,
+      "audioOnset": 36.018,
+      "differenceMs": -1.9,
+      "isolated": true
+    },
+    {
+      "beat": 168.0,
+      "time": 36.24,
+      "audioOnset": 36.268,
+      "differenceMs": 27.6,
+      "isolated": false
+    },
+    {
+      "beat": 170.0,
+      "time": 36.64,
+      "audioOnset": 36.702,
+      "differenceMs": 61.6,
+      "isolated": false
+    },
+    {
+      "beat": 172.0,
+      "time": 37.1,
+      "audioOnset": 37.136,
+      "differenceMs": 35.6,
+      "isolated": false
+    },
+    {
+      "beat": 173.0,
+      "time": 37.34,
+      "audioOnset": 37.34,
+      "differenceMs": 0.1,
+      "isolated": false
+    },
+    {
+      "beat": 174.0,
+      "time": 37.54,
+      "audioOnset": 37.565,
+      "differenceMs": 24.6,
+      "isolated": false
+    },
+    {
+      "beat": 175.0,
+      "time": 37.78,
+      "audioOnset": 37.759,
+      "differenceMs": -20.8,
+      "isolated": false
+    },
+    {
+      "beat": 176.0,
+      "time": 38.02,
+      "audioOnset": 37.989,
+      "differenceMs": -31.3,
+      "isolated": false
+    },
+    {
+      "beat": 178.0,
+      "time": 38.42,
+      "audioOnset": 38.433,
+      "differenceMs": 12.7,
+      "isolated": false
+    },
+    {
+      "beat": 180.0,
+      "time": 38.86,
+      "audioOnset": 38.877,
+      "differenceMs": 16.6,
+      "isolated": false
+    },
+    {
+      "beat": 181.0,
+      "time": 39.1,
+      "audioOnset": 39.091,
+      "differenceMs": -8.8,
+      "isolated": false
+    },
+    {
+      "beat": 182.0,
+      "time": 39.34,
+      "audioOnset": 39.306,
+      "differenceMs": -34.3,
+      "isolated": false
+    },
+    {
+      "beat": 183.0,
+      "time": 39.54,
+      "audioOnset": 39.535,
+      "differenceMs": -4.9,
+      "isolated": false
+    },
+    {
+      "beat": 184.0,
+      "time": 39.74,
+      "audioOnset": 39.75,
+      "differenceMs": 9.7,
+      "isolated": false
+    },
+    {
+      "beat": 185.0,
+      "time": 39.98,
+      "audioOnset": 39.964,
+      "differenceMs": -15.8,
+      "isolated": false
+    },
+    {
+      "beat": 186.0,
+      "time": 40.22,
+      "audioOnset": 40.194,
+      "differenceMs": -26.3,
+      "isolated": false
+    },
+    {
+      "beat": 187.0,
+      "time": 40.46,
+      "audioOnset": 40.388,
+      "differenceMs": -71.8,
+      "isolated": false
+    },
+    {
+      "beat": 188.0,
+      "time": 40.64,
+      "audioOnset": 40.618,
+      "differenceMs": -22.3,
+      "isolated": false
+    },
+    {
+      "beat": 188.5,
+      "time": 40.74,
+      "audioOnset": 40.842,
+      "differenceMs": 102.2,
+      "isolated": false
+    },
+    {
+      "beat": 189.0,
+      "time": 40.84,
+      "audioOnset": 40.942,
+      "differenceMs": 102.0,
+      "isolated": false
+    },
+    {
+      "beat": 189.5,
+      "time": 40.94,
+      "audioOnset": 41.047,
+      "differenceMs": 106.7,
+      "isolated": false
+    },
+    {
+      "beat": 190.0,
+      "time": 41.04,
+      "audioOnset": 41.047,
+      "differenceMs": 6.7,
+      "isolated": false
+    },
+    {
+      "beat": 190.5,
+      "time": 41.14,
+      "audioOnset": 41.241,
+      "differenceMs": 101.3,
+      "isolated": false
+    },
+    {
+      "beat": 191.0,
+      "time": 41.24,
+      "audioOnset": 41.241,
+      "differenceMs": 1.3,
+      "isolated": false
+    },
+    {
+      "beat": 191.5,
+      "time": 41.36,
+      "audioOnset": 41.456,
+      "differenceMs": 95.8,
+      "isolated": false
+    },
+    {
+      "beat": 192.0,
+      "time": 41.46,
+      "audioOnset": 41.456,
+      "differenceMs": -4.2,
+      "isolated": false
+    },
+    {
+      "beat": 194.0,
+      "time": 41.92,
+      "audioOnset": 41.88,
+      "differenceMs": -40.2,
+      "isolated": true
+    },
+    {
+      "beat": 196.0,
+      "time": 42.4,
+      "audioOnset": 42.329,
+      "differenceMs": -71.2,
+      "isolated": true
+    },
+    {
+      "beat": 198.0,
+      "time": 42.88,
+      "audioOnset": 42.783,
+      "differenceMs": -97.2,
+      "isolated": true
+    },
+    {
+      "beat": 200.0,
+      "time": 43.36,
+      "audioOnset": 43.252,
+      "differenceMs": -108.3,
+      "isolated": false
+    },
+    {
+      "beat": 232.0,
+      "time": 50.1,
+      "audioOnset": 50.096,
+      "differenceMs": -3.9,
+      "isolated": false
+    },
+    {
+      "beat": 232.5,
+      "time": 50.2,
+      "audioOnset": 50.096,
+      "differenceMs": -103.9,
+      "isolated": false
+    },
+    {
+      "beat": 233.0,
+      "time": 50.32,
+      "audioOnset": 50.311,
+      "differenceMs": -9.3,
+      "isolated": false
+    },
+    {
+      "beat": 233.5,
+      "time": 50.42,
+      "audioOnset": 50.525,
+      "differenceMs": 105.2,
+      "isolated": false
+    },
+    {
+      "beat": 234.0,
+      "time": 50.54,
+      "audioOnset": 50.525,
+      "differenceMs": -14.8,
+      "isolated": false
+    },
+    {
+      "beat": 234.5,
+      "time": 50.64,
+      "audioOnset": 50.525,
+      "differenceMs": -114.8,
+      "isolated": false
+    },
+    {
+      "beat": 235.0,
+      "time": 50.74,
+      "audioOnset": 50.74,
+      "differenceMs": -0.3,
+      "isolated": false
+    },
+    {
+      "beat": 235.5,
+      "time": 50.84,
+      "audioOnset": 50.944,
+      "differenceMs": 104.2,
+      "isolated": false
+    },
+    {
+      "beat": 236.0,
+      "time": 50.94,
+      "audioOnset": 50.944,
+      "differenceMs": 4.2,
+      "isolated": false
+    },
+    {
+      "beat": 236.5,
+      "time": 51.06,
+      "audioOnset": 50.944,
+      "differenceMs": -115.8,
+      "isolated": false
+    },
+    {
+      "beat": 237.0,
+      "time": 51.16,
+      "audioOnset": 51.164,
+      "differenceMs": 3.7,
+      "isolated": false
+    },
+    {
+      "beat": 237.5,
+      "time": 51.26,
+      "audioOnset": 51.378,
+      "differenceMs": 118.2,
+      "isolated": false
+    },
+    {
+      "beat": 238.0,
+      "time": 51.36,
+      "audioOnset": 51.378,
+      "differenceMs": 18.2,
+      "isolated": false
+    },
+    {
+      "beat": 238.5,
+      "time": 51.48,
+      "audioOnset": 51.378,
+      "differenceMs": -101.8,
+      "isolated": false
+    },
+    {
+      "beat": 239.0,
+      "time": 51.6,
+      "audioOnset": 51.603,
+      "differenceMs": 2.7,
+      "isolated": false
+    },
+    {
+      "beat": 239.5,
+      "time": 51.7,
+      "audioOnset": 51.807,
+      "differenceMs": 107.3,
+      "isolated": false
+    },
+    {
+      "beat": 240.0,
+      "time": 51.82,
+      "audioOnset": 51.807,
+      "differenceMs": -12.7,
+      "isolated": false
+    },
+    {
+      "beat": 240.5,
+      "time": 51.92,
+      "audioOnset": 51.807,
+      "differenceMs": -112.7,
+      "isolated": false
+    },
+    {
+      "beat": 241.0,
+      "time": 52.02,
+      "audioOnset": 52.122,
+      "differenceMs": 101.5,
+      "isolated": false
+    },
+    {
+      "beat": 241.5,
+      "time": 52.12,
+      "audioOnset": 52.122,
+      "differenceMs": 1.5,
+      "isolated": false
+    },
+    {
+      "beat": 242.0,
+      "time": 52.22,
+      "audioOnset": 52.241,
+      "differenceMs": 21.3,
+      "isolated": false
+    },
+    {
+      "beat": 242.5,
+      "time": 52.32,
+      "audioOnset": 52.241,
+      "differenceMs": -78.7,
+      "isolated": false
+    },
+    {
+      "beat": 243.0,
+      "time": 52.44,
+      "audioOnset": 52.351,
+      "differenceMs": -89.0,
+      "isolated": false
+    },
+    {
+      "beat": 243.5,
+      "time": 52.56,
+      "audioOnset": 52.665,
+      "differenceMs": 105.3,
+      "isolated": false
+    },
+    {
+      "beat": 244.0,
+      "time": 52.68,
+      "audioOnset": 52.665,
+      "differenceMs": -14.7,
+      "isolated": false
+    },
+    {
+      "beat": 244.5,
+      "time": 52.8,
+      "audioOnset": 52.875,
+      "differenceMs": 74.8,
+      "isolated": false
+    },
+    {
+      "beat": 245.0,
+      "time": 52.9,
+      "audioOnset": 52.875,
+      "differenceMs": -25.2,
+      "isolated": false
+    },
+    {
+      "beat": 245.5,
+      "time": 53.0,
+      "audioOnset": 53.099,
+      "differenceMs": 99.3,
+      "isolated": false
+    },
+    {
+      "beat": 246.0,
+      "time": 53.1,
+      "audioOnset": 53.099,
+      "differenceMs": -0.7,
+      "isolated": false
+    },
+    {
+      "beat": 246.5,
+      "time": 53.22,
+      "audioOnset": 53.299,
+      "differenceMs": 78.9,
+      "isolated": false
+    },
+    {
+      "beat": 247.0,
+      "time": 53.34,
+      "audioOnset": 53.299,
+      "differenceMs": -41.1,
+      "isolated": false
+    },
+    {
+      "beat": 247.5,
+      "time": 53.46,
+      "audioOnset": 53.498,
+      "differenceMs": 38.4,
+      "isolated": false
+    },
+    {
+      "beat": 248.0,
+      "time": 53.58,
+      "audioOnset": 53.498,
+      "differenceMs": -81.6,
+      "isolated": false
+    },
+    {
+      "beat": 249.0,
+      "time": 53.78,
+      "audioOnset": 53.753,
+      "differenceMs": -27.2,
+      "isolated": false
+    },
+    {
+      "beat": 249.5,
+      "time": 53.88,
+      "audioOnset": 53.957,
+      "differenceMs": 77.4,
+      "isolated": false
+    },
+    {
+      "beat": 250.0,
+      "time": 53.98,
+      "audioOnset": 53.957,
+      "differenceMs": -22.6,
+      "isolated": false
+    },
+    {
+      "beat": 250.5,
+      "time": 54.08,
+      "audioOnset": 54.162,
+      "differenceMs": 81.9,
+      "isolated": false
+    },
+    {
+      "beat": 251.0,
+      "time": 54.18,
+      "audioOnset": 54.162,
+      "differenceMs": -18.1,
+      "isolated": false
+    },
+    {
+      "beat": 251.5,
+      "time": 54.28,
+      "audioOnset": 54.162,
+      "differenceMs": -118.1,
+      "isolated": false
+    },
+    {
+      "beat": 252.0,
+      "time": 54.38,
+      "audioOnset": 54.381,
+      "differenceMs": 1.4,
+      "isolated": false
+    },
+    {
+      "beat": 274.0,
+      "time": 59.1,
+      "audioOnset": 59.081,
+      "differenceMs": -19.3,
+      "isolated": false
+    },
+    {
+      "beat": 284.0,
+      "time": 61.18,
+      "audioOnset": 61.206,
+      "differenceMs": 25.9,
+      "isolated": false
+    },
+    {
+      "beat": 400.0,
+      "time": 86.6,
+      "audioOnset": 86.483,
+      "differenceMs": -116.6,
+      "isolated": true
+    },
+    {
+      "beat": 404.0,
+      "time": 87.48,
+      "audioOnset": 87.471,
+      "differenceMs": -8.8,
+      "isolated": true
+    },
+    {
+      "beat": 406.0,
+      "time": 87.9,
+      "audioOnset": 87.865,
+      "differenceMs": -34.7,
+      "isolated": true
+    },
+    {
+      "beat": 466.0,
+      "time": 101.22,
+      "audioOnset": 101.18,
+      "differenceMs": -40.0,
+      "isolated": true
+    },
+    {
+      "beat": 468.0,
+      "time": 101.68,
+      "audioOnset": 101.764,
+      "differenceMs": 83.7,
+      "isolated": true
+    },
+    {
+      "beat": 472.0,
+      "time": 102.56,
+      "audioOnset": 102.677,
+      "differenceMs": 116.6,
+      "isolated": true
+    },
+    {
+      "beat": 498.0,
+      "time": 108.36,
+      "audioOnset": 108.284,
+      "differenceMs": -76.1,
+      "isolated": false
+    },
+    {
+      "beat": 502.0,
+      "time": 109.28,
+      "audioOnset": 109.267,
+      "differenceMs": -13.3,
+      "isolated": false
+    },
+    {
+      "beat": 506.0,
+      "time": 110.16,
+      "audioOnset": 110.14,
+      "differenceMs": -20.3,
+      "isolated": false
+    },
+    {
+      "beat": 508.0,
+      "time": 110.6,
+      "audioOnset": 110.594,
+      "differenceMs": -6.3,
+      "isolated": false
+    },
+    {
+      "beat": 509.0,
+      "time": 110.84,
+      "audioOnset": 110.808,
+      "differenceMs": -31.8,
+      "isolated": false
+    },
+    {
+      "beat": 510.0,
+      "time": 111.04,
+      "audioOnset": 111.028,
+      "differenceMs": -12.3,
+      "isolated": false
+    },
+    {
+      "beat": 511.0,
+      "time": 111.26,
+      "audioOnset": 111.237,
+      "differenceMs": -22.8,
+      "isolated": false
+    },
+    {
+      "beat": 512.0,
+      "time": 111.48,
+      "audioOnset": 111.477,
+      "differenceMs": -3.4,
+      "isolated": false
+    },
+    {
+      "beat": 521.0,
+      "time": 113.52,
+      "audioOnset": 113.502,
+      "differenceMs": -18.0,
+      "isolated": false
+    },
+    {
+      "beat": 522.0,
+      "time": 113.72,
+      "audioOnset": 113.702,
+      "differenceMs": -18.4,
+      "isolated": false
+    },
+    {
+      "beat": 523.0,
+      "time": 113.94,
+      "audioOnset": 113.911,
+      "differenceMs": -28.9,
+      "isolated": false
+    },
+    {
+      "beat": 524.0,
+      "time": 114.14,
+      "audioOnset": 114.121,
+      "differenceMs": -19.4,
+      "isolated": false
+    },
+    {
+      "beat": 525.0,
+      "time": 114.38,
+      "audioOnset": 114.355,
+      "differenceMs": -24.9,
+      "isolated": false
+    },
+    {
+      "beat": 526.0,
+      "time": 114.6,
+      "audioOnset": 114.505,
+      "differenceMs": -95.2,
+      "isolated": false
+    },
+    {
+      "beat": 528.0,
+      "time": 115.04,
+      "audioOnset": 115.019,
+      "differenceMs": -21.4,
+      "isolated": false
+    },
+    {
+      "beat": 544.0,
+      "time": 118.4,
+      "audioOnset": 118.401,
+      "differenceMs": 0.9,
+      "isolated": false
+    },
+    {
+      "beat": 545.0,
+      "time": 118.68,
+      "audioOnset": 118.765,
+      "differenceMs": 85.1,
+      "isolated": false
+    },
+    {
+      "beat": 547.0,
+      "time": 119.14,
+      "audioOnset": 119.254,
+      "differenceMs": 114.0,
+      "isolated": false
+    },
+    {
+      "beat": 549.0,
+      "time": 119.58,
+      "audioOnset": 119.563,
+      "differenceMs": -16.7,
+      "isolated": false
+    },
+    {
+      "beat": 551.0,
+      "time": 120.02,
+      "audioOnset": 120.072,
+      "differenceMs": 52.1,
+      "isolated": false
+    },
+    {
+      "beat": 553.0,
+      "time": 120.44,
+      "audioOnset": 120.511,
+      "differenceMs": 71.1,
+      "isolated": false
+    },
+    {
+      "beat": 555.0,
+      "time": 120.88,
+      "audioOnset": 120.9,
+      "differenceMs": 20.2,
+      "isolated": false
+    },
+    {
+      "beat": 557.0,
+      "time": 121.3,
+      "audioOnset": 121.344,
+      "differenceMs": 44.2,
+      "isolated": false
+    },
+    {
+      "beat": 559.0,
+      "time": 121.72,
+      "audioOnset": 121.773,
+      "differenceMs": 53.2,
+      "isolated": false
+    },
+    {
+      "beat": 560.0,
+      "time": 121.98,
+      "audioOnset": 122.008,
+      "differenceMs": 27.7,
+      "isolated": false
+    },
+    {
+      "beat": 568.0,
+      "time": 123.82,
+      "audioOnset": 123.789,
+      "differenceMs": -31.3,
+      "isolated": false
+    },
+    {
+      "beat": 572.0,
+      "time": 124.74,
+      "audioOnset": 124.722,
+      "differenceMs": -18.5,
+      "isolated": true
+    },
+    {
+      "beat": 574.0,
+      "time": 125.22,
+      "audioOnset": 125.161,
+      "differenceMs": -59.5,
+      "isolated": true
+    },
+    {
+      "beat": 592.0,
+      "time": 129.1,
+      "audioOnset": 129.201,
+      "differenceMs": 101.4,
+      "isolated": false
+    },
+    {
+      "beat": 593.0,
+      "time": 129.38,
+      "audioOnset": 129.376,
+      "differenceMs": -4.0,
+      "isolated": false
+    },
+    {
+      "beat": 595.0,
+      "time": 129.86,
+      "audioOnset": 129.835,
+      "differenceMs": -25.1,
+      "isolated": false
+    },
+    {
+      "beat": 597.0,
+      "time": 130.26,
+      "audioOnset": 130.294,
+      "differenceMs": 33.9,
+      "isolated": false
+    },
+    {
+      "beat": 601.0,
+      "time": 131.2,
+      "audioOnset": 131.152,
+      "differenceMs": -48.1,
+      "isolated": false
+    },
+    {
+      "beat": 603.0,
+      "time": 131.62,
+      "audioOnset": 131.581,
+      "differenceMs": -39.0,
+      "isolated": false
+    },
+    {
+      "beat": 607.0,
+      "time": 132.44,
+      "audioOnset": 132.529,
+      "differenceMs": 88.8,
+      "isolated": false
+    },
+    {
+      "beat": 608.0,
+      "time": 132.68,
+      "audioOnset": 132.673,
+      "differenceMs": -6.5,
+      "isolated": false
+    },
+    {
+      "beat": 611.0,
+      "time": 133.32,
+      "audioOnset": 133.362,
+      "differenceMs": 41.9,
+      "isolated": false
+    },
+    {
+      "beat": 615.0,
+      "time": 134.22,
+      "audioOnset": 134.255,
+      "differenceMs": 34.9,
+      "isolated": false
+    },
+    {
+      "beat": 617.0,
+      "time": 134.68,
+      "audioOnset": 134.689,
+      "differenceMs": 8.9,
+      "isolated": false
+    },
+    {
+      "beat": 619.0,
+      "time": 135.12,
+      "audioOnset": 135.203,
+      "differenceMs": 82.7,
+      "isolated": false
+    },
+    {
+      "beat": 621.0,
+      "time": 135.56,
+      "audioOnset": 135.597,
+      "differenceMs": 36.8,
+      "isolated": false
+    },
+    {
+      "beat": 623.0,
+      "time": 136.02,
+      "audioOnset": 136.061,
+      "differenceMs": 40.8,
+      "isolated": false
+    },
+    {
+      "beat": 624.0,
+      "time": 136.24,
+      "audioOnset": 136.26,
+      "differenceMs": 20.3,
+      "isolated": false
+    },
+    {
+      "beat": 625.0,
+      "time": 136.48,
+      "audioOnset": 136.46,
+      "differenceMs": -20.1,
+      "isolated": false
+    },
+    {
+      "beat": 627.0,
+      "time": 136.94,
+      "audioOnset": 136.949,
+      "differenceMs": 8.8,
+      "isolated": false
+    },
+    {
+      "beat": 629.0,
+      "time": 137.4,
+      "audioOnset": 137.393,
+      "differenceMs": -7.3,
+      "isolated": false
+    },
+    {
+      "beat": 631.0,
+      "time": 137.8,
+      "audioOnset": 137.782,
+      "differenceMs": -18.1,
+      "isolated": false
+    },
+    {
+      "beat": 632.0,
+      "time": 138.0,
+      "audioOnset": 138.021,
+      "differenceMs": 21.3,
+      "isolated": false
+    },
+    {
+      "beat": 633.0,
+      "time": 138.2,
+      "audioOnset": 138.096,
+      "differenceMs": -103.9,
+      "isolated": false
+    },
+    {
+      "beat": 635.0,
+      "time": 138.62,
+      "audioOnset": 138.665,
+      "differenceMs": 44.9,
+      "isolated": false
+    },
+    {
+      "beat": 637.0,
+      "time": 139.1,
+      "audioOnset": 139.124,
+      "differenceMs": 23.8,
+      "isolated": false
+    },
+    {
+      "beat": 639.0,
+      "time": 139.54,
+      "audioOnset": 139.513,
+      "differenceMs": -27.1,
+      "isolated": false
+    },
+    {
+      "beat": 640.0,
+      "time": 139.78,
+      "audioOnset": 139.742,
+      "differenceMs": -37.6,
+      "isolated": false
+    },
+    {
+      "beat": 642.0,
+      "time": 140.18,
+      "audioOnset": 140.221,
+      "differenceMs": 41.3,
+      "isolated": false
+    },
+    {
+      "beat": 646.0,
+      "time": 141.14,
+      "audioOnset": 141.089,
+      "differenceMs": -50.7,
+      "isolated": false
+    },
+    {
+      "beat": 648.0,
+      "time": 141.64,
+      "audioOnset": 141.648,
+      "differenceMs": 8.1,
+      "isolated": false
+    },
+    {
+      "beat": 654.0,
+      "time": 143.08,
+      "audioOnset": 142.98,
+      "differenceMs": -100.0,
+      "isolated": true
+    },
+    {
+      "beat": 672.0,
+      "time": 147.08,
+      "audioOnset": 147.106,
+      "differenceMs": 25.7,
+      "isolated": false
+    },
+    {
+      "beat": 688.0,
+      "time": 150.74,
+      "audioOnset": 150.747,
+      "differenceMs": 7.4,
+      "isolated": false
+    },
+    {
+      "beat": 696.0,
+      "time": 152.48,
+      "audioOnset": 152.493,
+      "differenceMs": 13.4,
+      "isolated": false
+    },
+    {
+      "beat": 704.0,
+      "time": 154.22,
+      "audioOnset": 154.12,
+      "differenceMs": -100.3,
+      "isolated": false
+    },
+    {
+      "beat": 788.0,
+      "time": 172.2,
+      "audioOnset": 172.184,
+      "differenceMs": -16.3,
+      "isolated": false
+    },
+    {
+      "beat": 792.0,
+      "time": 173.02,
+      "audioOnset": 173.037,
+      "differenceMs": 16.7,
+      "isolated": false
+    },
+    {
+      "beat": 794.0,
+      "time": 173.48,
+      "audioOnset": 173.58,
+      "differenceMs": 100.5,
+      "isolated": false
+    },
+    {
+      "beat": 801.0,
+      "time": 174.98,
+      "audioOnset": 175.012,
+      "differenceMs": 32.2,
+      "isolated": false
+    },
+    {
+      "beat": 802.0,
+      "time": 175.22,
+      "audioOnset": 175.222,
+      "differenceMs": 1.8,
+      "isolated": false
+    },
+    {
+      "beat": 803.0,
+      "time": 175.42,
+      "audioOnset": 175.431,
+      "differenceMs": 11.3,
+      "isolated": false
+    },
+    {
+      "beat": 804.0,
+      "time": 175.64,
+      "audioOnset": 175.641,
+      "differenceMs": 0.8,
+      "isolated": false
+    },
+    {
+      "beat": 804.5,
+      "time": 175.74,
+      "audioOnset": 175.641,
+      "differenceMs": -99.2,
+      "isolated": false
+    },
+    {
+      "beat": 805.0,
+      "time": 175.84,
+      "audioOnset": 175.746,
+      "differenceMs": -94.4,
+      "isolated": false
+    },
+    {
+      "beat": 805.5,
+      "time": 175.94,
+      "audioOnset": 175.86,
+      "differenceMs": -79.7,
+      "isolated": false
+    },
+    {
+      "beat": 806.0,
+      "time": 176.06,
+      "audioOnset": 176.07,
+      "differenceMs": 9.8,
+      "isolated": false
+    },
+    {
+      "beat": 806.5,
+      "time": 176.16,
+      "audioOnset": 176.07,
+      "differenceMs": -90.2,
+      "isolated": false
+    },
+    {
+      "beat": 807.0,
+      "time": 176.28,
+      "audioOnset": 176.274,
+      "differenceMs": -5.6,
+      "isolated": false
+    },
+    {
+      "beat": 807.5,
+      "time": 176.38,
+      "audioOnset": 176.274,
+      "differenceMs": -105.6,
+      "isolated": false
+    },
+    {
+      "beat": 808.0,
+      "time": 176.5,
+      "audioOnset": 176.514,
+      "differenceMs": 13.8,
+      "isolated": false
+    },
+    {
+      "beat": 810.0,
+      "time": 176.92,
+      "audioOnset": 176.918,
+      "differenceMs": -2.1,
+      "isolated": false
+    },
+    {
+      "beat": 812.0,
+      "time": 177.32,
+      "audioOnset": 177.367,
+      "differenceMs": 46.9,
+      "isolated": false
+    },
+    {
+      "beat": 814.0,
+      "time": 177.74,
+      "audioOnset": 177.786,
+      "differenceMs": 45.9,
+      "isolated": false
+    },
+    {
+      "beat": 816.0,
+      "time": 178.2,
+      "audioOnset": 178.22,
+      "differenceMs": 20.0,
+      "isolated": false
+    },
+    {
+      "beat": 816.5,
+      "time": 178.32,
+      "audioOnset": 178.22,
+      "differenceMs": -100.0,
+      "isolated": false
+    },
+    {
+      "beat": 817.0,
+      "time": 178.44,
+      "audioOnset": 178.33,
+      "differenceMs": -110.3,
+      "isolated": false
+    },
+    {
+      "beat": 817.5,
+      "time": 178.56,
+      "audioOnset": 178.659,
+      "differenceMs": 99.0,
+      "isolated": false
+    },
+    {
+      "beat": 818.0,
+      "time": 178.66,
+      "audioOnset": 178.659,
+      "differenceMs": -1.0,
+      "isolated": false
+    },
+    {
+      "beat": 818.5,
+      "time": 178.76,
+      "audioOnset": 178.659,
+      "differenceMs": -101.0,
+      "isolated": false
+    },
+    {
+      "beat": 819.0,
+      "time": 178.86,
+      "audioOnset": 178.774,
+      "differenceMs": -86.3,
+      "isolated": false
+    },
+    {
+      "beat": 819.5,
+      "time": 178.98,
+      "audioOnset": 179.098,
+      "differenceMs": 118.0,
+      "isolated": false
+    },
+    {
+      "beat": 820.0,
+      "time": 179.08,
+      "audioOnset": 179.098,
+      "differenceMs": 18.0,
+      "isolated": false
+    },
+    {
+      "beat": 820.5,
+      "time": 179.18,
+      "audioOnset": 179.098,
+      "differenceMs": -82.0,
+      "isolated": false
+    },
+    {
+      "beat": 821.0,
+      "time": 179.3,
+      "audioOnset": 179.203,
+      "differenceMs": -97.3,
+      "isolated": false
+    },
+    {
+      "beat": 821.5,
+      "time": 179.42,
+      "audioOnset": 179.527,
+      "differenceMs": 107.0,
+      "isolated": false
+    },
+    {
+      "beat": 822.0,
+      "time": 179.52,
+      "audioOnset": 179.527,
+      "differenceMs": 7.0,
+      "isolated": false
+    },
+    {
+      "beat": 822.5,
+      "time": 179.62,
+      "audioOnset": 179.722,
+      "differenceMs": 101.5,
+      "isolated": false
+    },
+    {
+      "beat": 823.0,
+      "time": 179.72,
+      "audioOnset": 179.722,
+      "differenceMs": 1.5,
+      "isolated": false
+    },
+    {
+      "beat": 823.5,
+      "time": 179.84,
+      "audioOnset": 179.722,
+      "differenceMs": -118.5,
+      "isolated": false
+    },
+    {
+      "beat": 824.0,
+      "time": 179.94,
+      "audioOnset": 179.966,
+      "differenceMs": 26.0,
+      "isolated": false
+    },
+    {
+      "beat": 824.5,
+      "time": 180.06,
+      "audioOnset": 179.966,
+      "differenceMs": -94.0,
+      "isolated": false
+    },
+    {
+      "beat": 825.0,
+      "time": 180.18,
+      "audioOnset": 180.161,
+      "differenceMs": -19.5,
+      "isolated": false
+    },
+    {
+      "beat": 825.5,
+      "time": 180.28,
+      "audioOnset": 180.385,
+      "differenceMs": 105.0,
+      "isolated": false
+    },
+    {
+      "beat": 826.0,
+      "time": 180.38,
+      "audioOnset": 180.385,
+      "differenceMs": 5.0,
+      "isolated": false
+    },
+    {
+      "beat": 826.5,
+      "time": 180.48,
+      "audioOnset": 180.385,
+      "differenceMs": -95.0,
+      "isolated": false
+    },
+    {
+      "beat": 827.0,
+      "time": 180.6,
+      "audioOnset": 180.684,
+      "differenceMs": 84.4,
+      "isolated": false
+    },
+    {
+      "beat": 827.5,
+      "time": 180.72,
+      "audioOnset": 180.684,
+      "differenceMs": -35.6,
+      "isolated": false
+    },
+    {
+      "beat": 828.0,
+      "time": 180.84,
+      "audioOnset": 180.844,
+      "differenceMs": 4.0,
+      "isolated": false
+    },
+    {
+      "beat": 829.0,
+      "time": 181.04,
+      "audioOnset": 181.044,
+      "differenceMs": 3.5,
+      "isolated": false
+    },
+    {
+      "beat": 830.0,
+      "time": 181.24,
+      "audioOnset": 181.248,
+      "differenceMs": 8.1,
+      "isolated": false
+    },
+    {
+      "beat": 831.0,
+      "time": 181.44,
+      "audioOnset": 181.448,
+      "differenceMs": 7.6,
+      "isolated": false
+    },
+    {
+      "beat": 832.0,
+      "time": 181.68,
+      "audioOnset": 181.677,
+      "differenceMs": -2.9,
+      "isolated": false
+    },
+    {
+      "beat": 832.5,
+      "time": 181.78,
+      "audioOnset": 181.677,
+      "differenceMs": -102.9,
+      "isolated": false
+    },
+    {
+      "beat": 833.0,
+      "time": 181.9,
+      "audioOnset": 181.917,
+      "differenceMs": 16.6,
+      "isolated": false
+    },
+    {
+      "beat": 833.5,
+      "time": 182.02,
+      "audioOnset": 182.126,
+      "differenceMs": 106.1,
+      "isolated": false
+    },
+    {
+      "beat": 834.0,
+      "time": 182.12,
+      "audioOnset": 182.126,
+      "differenceMs": 6.1,
+      "isolated": false
+    },
+    {
+      "beat": 834.5,
+      "time": 182.22,
+      "audioOnset": 182.126,
+      "differenceMs": -93.9,
+      "isolated": false
+    },
+    {
+      "beat": 835.0,
+      "time": 182.32,
+      "audioOnset": 182.231,
+      "differenceMs": -89.2,
+      "isolated": false
+    },
+    {
+      "beat": 835.5,
+      "time": 182.44,
+      "audioOnset": 182.545,
+      "differenceMs": 105.1,
+      "isolated": false
+    },
+    {
+      "beat": 836.0,
+      "time": 182.54,
+      "audioOnset": 182.545,
+      "differenceMs": 5.1,
+      "isolated": false
+    },
+    {
+      "beat": 836.5,
+      "time": 182.66,
+      "audioOnset": 182.545,
+      "differenceMs": -114.9,
+      "isolated": false
+    },
+    {
+      "beat": 837.0,
+      "time": 182.76,
+      "audioOnset": 182.775,
+      "differenceMs": 14.6,
+      "isolated": false
+    },
+    {
+      "beat": 837.5,
+      "time": 182.86,
+      "audioOnset": 182.974,
+      "differenceMs": 114.1,
+      "isolated": false
+    },
+    {
+      "beat": 838.0,
+      "time": 182.98,
+      "audioOnset": 182.974,
+      "differenceMs": -5.9,
+      "isolated": false
+    },
+    {
+      "beat": 838.5,
+      "time": 183.08,
+      "audioOnset": 182.974,
+      "differenceMs": -105.9,
+      "isolated": false
+    },
+    {
+      "beat": 839.0,
+      "time": 183.2,
+      "audioOnset": 183.104,
+      "differenceMs": -96.1,
+      "isolated": false
+    },
+    {
+      "beat": 839.5,
+      "time": 183.32,
+      "audioOnset": 183.428,
+      "differenceMs": 108.1,
+      "isolated": false
+    },
+    {
+      "beat": 840.0,
+      "time": 183.42,
+      "audioOnset": 183.428,
+      "differenceMs": 8.1,
+      "isolated": false
+    },
+    {
+      "beat": 840.5,
+      "time": 183.54,
+      "audioOnset": 183.428,
+      "differenceMs": -111.9,
+      "isolated": false
+    },
+    {
+      "beat": 841.0,
+      "time": 183.66,
+      "audioOnset": 183.722,
+      "differenceMs": 62.4,
+      "isolated": false
+    },
+    {
+      "beat": 841.5,
+      "time": 183.76,
+      "audioOnset": 183.837,
+      "differenceMs": 77.2,
+      "isolated": false
+    },
+    {
+      "beat": 842.0,
+      "time": 183.88,
+      "audioOnset": 183.837,
+      "differenceMs": -42.8,
+      "isolated": false
+    },
+    {
+      "beat": 842.5,
+      "time": 183.98,
+      "audioOnset": 183.942,
+      "differenceMs": -38.0,
+      "isolated": false
+    },
+    {
+      "beat": 843.0,
+      "time": 184.08,
+      "audioOnset": 184.052,
+      "differenceMs": -28.3,
+      "isolated": false
+    },
+    {
+      "beat": 843.5,
+      "time": 184.18,
+      "audioOnset": 184.281,
+      "differenceMs": 101.2,
+      "isolated": false
+    },
+    {
+      "beat": 844.0,
+      "time": 184.28,
+      "audioOnset": 184.281,
+      "differenceMs": 1.2,
+      "isolated": false
+    },
+    {
+      "beat": 845.0,
+      "time": 184.48,
+      "audioOnset": 184.486,
+      "differenceMs": 5.7,
+      "isolated": false
+    },
+    {
+      "beat": 846.0,
+      "time": 184.7,
+      "audioOnset": 184.695,
+      "differenceMs": -4.8,
+      "isolated": false
+    },
+    {
+      "beat": 847.0,
+      "time": 184.9,
+      "audioOnset": 184.915,
+      "differenceMs": 14.7,
+      "isolated": false
+    },
+    {
+      "beat": 848.0,
+      "time": 185.12,
+      "audioOnset": 185.134,
+      "differenceMs": 14.2,
+      "isolated": false
+    },
+    {
+      "beat": 906.0,
+      "time": 197.72,
+      "audioOnset": 197.746,
+      "differenceMs": 25.6,
+      "isolated": false
+    },
+    {
+      "beat": 910.0,
+      "time": 198.58,
+      "audioOnset": 198.614,
+      "differenceMs": 33.6,
+      "isolated": false
+    },
+    {
+      "beat": 912.0,
+      "time": 199.04,
+      "audioOnset": 199.053,
+      "differenceMs": 12.6,
+      "isolated": false
+    },
+    {
+      "beat": 914.0,
+      "time": 199.48,
+      "audioOnset": 199.457,
+      "differenceMs": -23.3,
+      "isolated": false
+    },
+    {
+      "beat": 918.0,
+      "time": 200.34,
+      "audioOnset": 200.37,
+      "differenceMs": 29.6,
+      "isolated": false
+    },
+    {
+      "beat": 930.0,
+      "time": 202.98,
+      "audioOnset": 203.004,
+      "differenceMs": 23.6,
+      "isolated": false
+    },
+    {
+      "beat": 932.0,
+      "time": 203.4,
+      "audioOnset": 203.433,
+      "differenceMs": 32.7,
+      "isolated": false
+    },
+    {
+      "beat": 934.0,
+      "time": 203.82,
+      "audioOnset": 203.832,
+      "differenceMs": 11.7,
+      "isolated": false
+    },
+    {
+      "beat": 936.0,
+      "time": 204.26,
+      "audioOnset": 204.291,
+      "differenceMs": 30.7,
+      "isolated": false
+    },
+    {
+      "beat": 938.0,
+      "time": 204.7,
+      "audioOnset": 204.72,
+      "differenceMs": 19.7,
+      "isolated": false
+    },
+    {
+      "beat": 940.0,
+      "time": 205.12,
+      "audioOnset": 205.139,
+      "differenceMs": 18.8,
+      "isolated": false
+    },
+    {
+      "beat": 942.0,
+      "time": 205.58,
+      "audioOnset": 205.608,
+      "differenceMs": 27.7,
+      "isolated": false
+    },
+    {
+      "beat": 944.0,
+      "time": 206.02,
+      "audioOnset": 206.042,
+      "differenceMs": 21.7,
+      "isolated": false
+    },
+    {
+      "beat": 946.0,
+      "time": 206.48,
+      "audioOnset": 206.466,
+      "differenceMs": -14.2,
+      "isolated": false
+    },
+    {
+      "beat": 948.0,
+      "time": 206.88,
+      "audioOnset": 206.895,
+      "differenceMs": 14.8,
+      "isolated": false
+    },
+    {
+      "beat": 950.0,
+      "time": 207.34,
+      "audioOnset": 207.454,
+      "differenceMs": 113.5,
+      "isolated": false
+    },
+    {
+      "beat": 952.0,
+      "time": 207.78,
+      "audioOnset": 207.773,
+      "differenceMs": -7.2,
+      "isolated": false
+    },
+    {
+      "beat": 954.0,
+      "time": 208.22,
+      "audioOnset": 208.222,
+      "differenceMs": 1.8,
+      "isolated": true
+    },
+    {
+      "beat": 968.0,
+      "time": 211.22,
+      "audioOnset": 211.255,
+      "differenceMs": 34.9,
+      "isolated": false
+    },
+    {
+      "beat": 974.0,
+      "time": 212.62,
+      "audioOnset": 212.602,
+      "differenceMs": -18.2,
+      "isolated": false
+    },
+    {
+      "beat": 976.0,
+      "time": 213.04,
+      "audioOnset": 213.071,
+      "differenceMs": 30.7,
+      "isolated": false
+    },
+    {
+      "beat": 980.0,
+      "time": 213.96,
+      "audioOnset": 214.004,
+      "differenceMs": 43.6,
+      "isolated": false
+    },
+    {
+      "beat": 983.5,
+      "time": 214.72,
+      "audioOnset": 214.627,
+      "differenceMs": -92.8,
+      "isolated": false
+    },
+    {
+      "beat": 984.0,
+      "time": 214.84,
+      "audioOnset": 214.867,
+      "differenceMs": 26.7,
+      "isolated": false
+    },
+    {
+      "beat": 990.0,
+      "time": 216.18,
+      "audioOnset": 216.169,
+      "differenceMs": -11.3,
+      "isolated": false
+    },
+    {
+      "beat": 992.0,
+      "time": 216.58,
+      "audioOnset": 216.648,
+      "differenceMs": 67.6,
+      "isolated": false
+    },
+    {
+      "beat": 996.0,
+      "time": 217.5,
+      "audioOnset": 217.506,
+      "differenceMs": 5.7,
+      "isolated": false
+    },
+    {
+      "beat": 999.5,
+      "time": 218.28,
+      "audioOnset": 218.384,
+      "differenceMs": 103.7,
+      "isolated": false
+    },
+    {
+      "beat": 1000.0,
+      "time": 218.4,
+      "audioOnset": 218.384,
+      "differenceMs": -16.3,
+      "isolated": false
+    },
+    {
+      "beat": 1006.0,
+      "time": 219.66,
+      "audioOnset": 219.716,
+      "differenceMs": 55.6,
+      "isolated": false
+    },
+    {
+      "beat": 1008.0,
+      "time": 220.1,
+      "audioOnset": 220.13,
+      "differenceMs": 29.7,
+      "isolated": false
+    },
+    {
+      "beat": 1012.0,
+      "time": 221.02,
+      "audioOnset": 221.033,
+      "differenceMs": 12.7,
+      "isolated": false
+    },
+    {
+      "beat": 1015.5,
+      "time": 221.8,
+      "audioOnset": 221.831,
+      "differenceMs": 30.8,
+      "isolated": false
+    },
+    {
+      "beat": 1016.0,
+      "time": 221.92,
+      "audioOnset": 221.951,
+      "differenceMs": 30.6,
+      "isolated": false
+    },
+    {
+      "beat": 1024.0,
+      "time": 223.66,
+      "audioOnset": 223.682,
+      "differenceMs": 21.6,
+      "isolated": false
+    },
+    {
+      "beat": 1028.0,
+      "time": 224.56,
+      "audioOnset": 224.595,
+      "differenceMs": 34.6,
+      "isolated": false
+    },
+    {
+      "beat": 1032.0,
+      "time": 225.44,
+      "audioOnset": 225.458,
+      "differenceMs": 17.6,
+      "isolated": false
+    },
+    {
+      "beat": 1036.0,
+      "time": 226.32,
+      "audioOnset": 226.336,
+      "differenceMs": 15.6,
+      "isolated": false
+    },
+    {
+      "beat": 1038.0,
+      "time": 226.78,
+      "audioOnset": 226.79,
+      "differenceMs": 9.6,
+      "isolated": false
+    },
+    {
+      "beat": 1040.0,
+      "time": 227.22,
+      "audioOnset": 227.219,
+      "differenceMs": -1.4,
+      "isolated": false
+    },
+    {
+      "beat": 1042.0,
+      "time": 227.66,
+      "audioOnset": 227.648,
+      "differenceMs": -12.4,
+      "isolated": false
+    },
+    {
+      "beat": 1044.0,
+      "time": 228.12,
+      "audioOnset": 228.112,
+      "differenceMs": -8.4,
+      "isolated": false
+    },
+    {
+      "beat": 1045.0,
+      "time": 228.32,
+      "audioOnset": 228.346,
+      "differenceMs": 26.0,
+      "isolated": false
+    },
+    {
+      "beat": 1046.0,
+      "time": 228.52,
+      "audioOnset": 228.516,
+      "differenceMs": -4.4,
+      "isolated": false
+    },
+    {
+      "beat": 1047.0,
+      "time": 228.72,
+      "audioOnset": 228.74,
+      "differenceMs": 20.1,
+      "isolated": false
+    },
+    {
+      "beat": 1048.0,
+      "time": 228.94,
+      "audioOnset": 228.94,
+      "differenceMs": -0.3,
+      "isolated": false
+    },
+    {
+      "beat": 1050.0,
+      "time": 229.36,
+      "audioOnset": 229.384,
+      "differenceMs": 23.7,
+      "isolated": false
+    },
+    {
+      "beat": 1052.0,
+      "time": 229.82,
+      "audioOnset": 229.868,
+      "differenceMs": 47.6,
+      "isolated": false
+    },
+    {
+      "beat": 1054.0,
+      "time": 230.26,
+      "audioOnset": 230.337,
+      "differenceMs": 76.5,
+      "isolated": false
+    },
+    {
+      "beat": 1056.0,
+      "time": 230.68,
+      "audioOnset": 230.716,
+      "differenceMs": 35.6,
+      "isolated": false
+    },
+    {
+      "beat": 1058.0,
+      "time": 231.12,
+      "audioOnset": 231.16,
+      "differenceMs": 39.6,
+      "isolated": false
+    },
+    {
+      "beat": 1061.0,
+      "time": 231.78,
+      "audioOnset": 231.803,
+      "differenceMs": 23.2,
+      "isolated": false
+    },
+    {
+      "beat": 1062.0,
+      "time": 232.0,
+      "audioOnset": 232.023,
+      "differenceMs": 22.7,
+      "isolated": false
+    },
+    {
+      "beat": 1063.0,
+      "time": 232.2,
+      "audioOnset": 232.222,
+      "differenceMs": 22.2,
+      "isolated": false
+    },
+    {
+      "beat": 1064.0,
+      "time": 232.42,
+      "audioOnset": 232.447,
+      "differenceMs": 26.7,
+      "isolated": false
+    },
+    {
+      "beat": 1066.0,
+      "time": 232.86,
+      "audioOnset": 232.886,
+      "differenceMs": 25.7,
+      "isolated": false
+    },
+    {
+      "beat": 1078.0,
+      "time": 235.46,
+      "audioOnset": 235.485,
+      "differenceMs": 24.8,
+      "isolated": false
+    },
+    {
+      "beat": 1080.0,
+      "time": 235.92,
+      "audioOnset": 235.954,
+      "differenceMs": 33.7,
+      "isolated": false
+    },
+    {
+      "beat": 1088.0,
+      "time": 237.68,
+      "audioOnset": 237.68,
+      "differenceMs": -0.2,
+      "isolated": false
+    },
+    {
+      "beat": 1102.0,
+      "time": 240.72,
+      "audioOnset": 240.833,
+      "differenceMs": 112.7,
+      "isolated": false
+    },
+    {
+      "beat": 1104.0,
+      "time": 241.18,
+      "audioOnset": 241.162,
+      "differenceMs": -18.1,
+      "isolated": false
+    },
+    {
+      "beat": 1112.0,
+      "time": 242.92,
+      "audioOnset": 242.948,
+      "differenceMs": 27.8,
+      "isolated": false
+    },
+    {
+      "beat": 1126.0,
+      "time": 246.0,
+      "audioOnset": 246.001,
+      "differenceMs": 0.9,
+      "isolated": false
+    },
+    {
+      "beat": 1128.0,
+      "time": 246.44,
+      "audioOnset": 246.445,
+      "differenceMs": 4.9,
+      "isolated": false
+    },
+    {
+      "beat": 1161.0,
+      "time": 253.66,
+      "audioOnset": 253.639,
+      "differenceMs": -21.5,
+      "isolated": true
+    },
+    {
+      "beat": 1162.0,
+      "time": 253.86,
+      "audioOnset": 253.853,
+      "differenceMs": -6.9,
+      "isolated": true
+    },
+    {
+      "beat": 1164.0,
+      "time": 254.34,
+      "audioOnset": 254.302,
+      "differenceMs": -38.0,
+      "isolated": true
+    },
+    {
+      "beat": 1165.0,
+      "time": 254.58,
+      "audioOnset": 254.556,
+      "differenceMs": -23.5,
+      "isolated": true
+    },
+    {
+      "beat": 1166.0,
+      "time": 254.78,
+      "audioOnset": 254.751,
+      "differenceMs": -29.0,
+      "isolated": true
+    },
+    {
+      "beat": 1167.0,
+      "time": 255.02,
+      "audioOnset": 254.941,
+      "differenceMs": -79.4,
+      "isolated": true
+    },
+    {
+      "beat": 1168.0,
+      "time": 255.22,
+      "audioOnset": 255.175,
+      "differenceMs": -44.9,
+      "isolated": true
+    },
+    {
+      "beat": 1169.0,
+      "time": 255.4,
+      "audioOnset": 255.454,
+      "differenceMs": 54.4,
+      "isolated": true
+    },
+    {
+      "beat": 1170.0,
+      "time": 255.64,
+      "audioOnset": 255.629,
+      "differenceMs": -11.0,
+      "isolated": true
+    },
+    {
+      "beat": 1171.0,
+      "time": 255.84,
+      "audioOnset": 255.849,
+      "differenceMs": 8.5,
+      "isolated": true
+    },
+    {
+      "beat": 1172.0,
+      "time": 256.08,
+      "audioOnset": 256.073,
+      "differenceMs": -7.0,
+      "isolated": true
+    },
+    {
+      "beat": 1173.0,
+      "time": 256.28,
+      "audioOnset": 256.293,
+      "differenceMs": 12.5,
+      "isolated": true
+    },
+    {
+      "beat": 1174.0,
+      "time": 256.48,
+      "audioOnset": 256.497,
+      "differenceMs": 17.1,
+      "isolated": true
+    },
+    {
+      "beat": 1175.0,
+      "time": 256.72,
+      "audioOnset": 256.722,
+      "differenceMs": 1.5,
+      "isolated": true
+    },
+    {
+      "beat": 1176.0,
+      "time": 256.94,
+      "audioOnset": 256.921,
+      "differenceMs": -18.9,
+      "isolated": true
+    },
+    {
+      "beat": 1177.0,
+      "time": 257.16,
+      "audioOnset": 257.136,
+      "differenceMs": -24.4,
+      "isolated": true
+    },
+    {
+      "beat": 1178.0,
+      "time": 257.38,
+      "audioOnset": 257.36,
+      "differenceMs": -19.9,
+      "isolated": true
+    },
+    {
+      "beat": 1179.0,
+      "time": 257.62,
+      "audioOnset": 257.51,
+      "differenceMs": -110.2,
+      "isolated": true
+    },
+    {
+      "beat": 1180.0,
+      "time": 257.82,
+      "audioOnset": 257.814,
+      "differenceMs": -5.9,
+      "isolated": true
+    },
+    {
+      "beat": 1181.0,
+      "time": 258.04,
+      "audioOnset": 258.009,
+      "differenceMs": -31.4,
+      "isolated": true
+    },
+    {
+      "beat": 1182.0,
+      "time": 258.24,
+      "audioOnset": 258.243,
+      "differenceMs": 3.1,
+      "isolated": true
+    },
+    {
+      "beat": 1183.0,
+      "time": 258.48,
+      "audioOnset": 258.463,
+      "differenceMs": -17.4,
+      "isolated": true
+    },
+    {
+      "beat": 1184.0,
+      "time": 258.68,
+      "audioOnset": 258.672,
+      "differenceMs": -7.9,
+      "isolated": true
+    },
+    {
+      "beat": 1185.0,
+      "time": 258.88,
+      "audioOnset": 258.912,
+      "differenceMs": 31.6,
+      "isolated": true
+    },
+    {
+      "beat": 1186.0,
+      "time": 259.12,
+      "audioOnset": 259.096,
+      "differenceMs": -23.9,
+      "isolated": true
+    },
+    {
+      "beat": 1187.0,
+      "time": 259.32,
+      "audioOnset": 259.331,
+      "differenceMs": 10.6,
+      "isolated": true
+    },
+    {
+      "beat": 1188.0,
+      "time": 259.56,
+      "audioOnset": 259.525,
+      "differenceMs": -34.8,
+      "isolated": true
+    },
+    {
+      "beat": 1189.0,
+      "time": 259.78,
+      "audioOnset": 259.775,
+      "differenceMs": -5.4,
+      "isolated": true
+    },
+    {
+      "beat": 1190.0,
+      "time": 259.98,
+      "audioOnset": 259.979,
+      "differenceMs": -0.9,
+      "isolated": true
+    },
+    {
+      "beat": 1191.0,
+      "time": 260.18,
+      "audioOnset": 260.194,
+      "differenceMs": 13.7,
+      "isolated": true
+    },
+    {
+      "beat": 1192.0,
+      "time": 260.4,
+      "audioOnset": 260.398,
+      "differenceMs": -1.8,
+      "isolated": true
+    },
+    {
+      "beat": 1194.0,
+      "time": 260.84,
+      "audioOnset": 260.822,
+      "differenceMs": -17.8,
+      "isolated": true
+    },
+    {
+      "beat": 1196.0,
+      "time": 261.28,
+      "audioOnset": 261.276,
+      "differenceMs": -3.8,
+      "isolated": true
+    },
+    {
+      "beat": 1197.0,
+      "time": 261.5,
+      "audioOnset": 261.501,
+      "differenceMs": 0.7,
+      "isolated": true
+    },
+    {
+      "beat": 1198.0,
+      "time": 261.7,
+      "audioOnset": 261.72,
+      "differenceMs": 20.2,
+      "isolated": true
+    },
+    {
+      "beat": 1199.0,
+      "time": 261.9,
+      "audioOnset": 261.95,
+      "differenceMs": 49.7,
+      "isolated": true
+    },
+    {
+      "beat": 1200.0,
+      "time": 262.14,
+      "audioOnset": 262.144,
+      "differenceMs": 4.2,
+      "isolated": true
+    },
+    {
+      "beat": 1201.0,
+      "time": 262.34,
+      "audioOnset": 262.369,
+      "differenceMs": 28.7,
+      "isolated": true
+    },
+    {
+      "beat": 1202.0,
+      "time": 262.58,
+      "audioOnset": 262.563,
+      "differenceMs": -16.7,
+      "isolated": true
+    },
+    {
+      "beat": 1203.0,
+      "time": 262.78,
+      "audioOnset": 262.813,
+      "differenceMs": 32.7,
+      "isolated": true
+    },
+    {
+      "beat": 1204.0,
+      "time": 263.02,
+      "audioOnset": 263.002,
+      "differenceMs": -17.7,
+      "isolated": true
+    },
+    {
+      "beat": 1205.0,
+      "time": 263.22,
+      "audioOnset": 263.242,
+      "differenceMs": 21.7,
+      "isolated": true
+    },
+    {
+      "beat": 1206.0,
+      "time": 263.44,
+      "audioOnset": 263.446,
+      "differenceMs": 6.3,
+      "isolated": true
+    },
+    {
+      "beat": 1207.0,
+      "time": 263.64,
+      "audioOnset": 263.656,
+      "differenceMs": 15.8,
+      "isolated": true
+    },
+    {
+      "beat": 1208.0,
+      "time": 263.86,
+      "audioOnset": 263.865,
+      "differenceMs": 5.3,
+      "isolated": true
+    },
+    {
+      "beat": 1210.0,
+      "time": 264.26,
+      "audioOnset": 264.289,
+      "differenceMs": 29.3,
+      "isolated": false
+    },
+    {
+      "beat": 1212.0,
+      "time": 264.78,
+      "audioOnset": 264.743,
+      "differenceMs": -36.7,
+      "isolated": true
+    },
+    {
+      "beat": 1214.0,
+      "time": 265.26,
+      "audioOnset": 265.232,
+      "differenceMs": -27.8,
+      "isolated": true
+    },
+    {
+      "beat": 1216.0,
+      "time": 265.7,
+      "audioOnset": 265.641,
+      "differenceMs": -58.7,
+      "isolated": true
+    },
+    {
+      "beat": 1218.0,
+      "time": 266.12,
+      "audioOnset": 266.085,
+      "differenceMs": -34.7,
+      "isolated": true
+    },
+    {
+      "beat": 1220.0,
+      "time": 266.56,
+      "audioOnset": 266.539,
+      "differenceMs": -20.8,
+      "isolated": false
+    },
+    {
+      "beat": 1221.0,
+      "time": 266.76,
+      "audioOnset": 266.759,
+      "differenceMs": -1.3,
+      "isolated": false
+    },
+    {
+      "beat": 1222.0,
+      "time": 266.96,
+      "audioOnset": 266.948,
+      "differenceMs": -11.7,
+      "isolated": false
+    },
+    {
+      "beat": 1223.0,
+      "time": 267.2,
+      "audioOnset": 267.168,
+      "differenceMs": -32.2,
+      "isolated": false
+    },
+    {
+      "beat": 1224.0,
+      "time": 267.4,
+      "audioOnset": 267.422,
+      "differenceMs": 22.2,
+      "isolated": false
+    },
+    {
+      "beat": 1226.0,
+      "time": 267.88,
+      "audioOnset": 267.836,
+      "differenceMs": -43.7,
+      "isolated": true
+    },
+    {
+      "beat": 1228.0,
+      "time": 268.32,
+      "audioOnset": 268.29,
+      "differenceMs": -29.8,
+      "isolated": true
+    },
+    {
+      "beat": 1230.0,
+      "time": 268.76,
+      "audioOnset": 268.749,
+      "differenceMs": -10.8,
+      "isolated": true
+    },
+    {
+      "beat": 1232.0,
+      "time": 269.2,
+      "audioOnset": 269.173,
+      "differenceMs": -26.8,
+      "isolated": true
+    },
+    {
+      "beat": 1234.0,
+      "time": 269.64,
+      "audioOnset": 269.632,
+      "differenceMs": -7.8,
+      "isolated": true
+    },
+    {
+      "beat": 1236.0,
+      "time": 270.04,
+      "audioOnset": 270.081,
+      "differenceMs": 41.2,
+      "isolated": true
+    },
+    {
+      "beat": 1238.0,
+      "time": 270.48,
+      "audioOnset": 270.49,
+      "differenceMs": 10.2,
+      "isolated": true
+    },
+    {
+      "beat": 1242.0,
+      "time": 271.38,
+      "audioOnset": 271.363,
+      "differenceMs": -16.7,
+      "isolated": true
+    },
+    {
+      "beat": 1244.0,
+      "time": 271.82,
+      "audioOnset": 271.822,
+      "differenceMs": 2.2,
+      "isolated": true
+    },
+    {
+      "beat": 1246.0,
+      "time": 272.2,
+      "audioOnset": 272.221,
+      "differenceMs": 21.3,
+      "isolated": true
+    },
+    {
+      "beat": 1248.0,
+      "time": 272.64,
+      "audioOnset": 272.665,
+      "differenceMs": 25.3,
+      "isolated": true
+    },
+    {
+      "beat": 1250.0,
+      "time": 273.12,
+      "audioOnset": 273.154,
+      "differenceMs": 34.2,
+      "isolated": true
+    },
+    {
+      "beat": 1252.0,
+      "time": 273.6,
+      "audioOnset": 273.538,
+      "differenceMs": -61.7,
+      "isolated": true
+    },
+    {
+      "beat": 1254.0,
+      "time": 274.02,
+      "audioOnset": 274.062,
+      "differenceMs": 42.1,
+      "isolated": true
+    },
+    {
+      "beat": 1256.0,
+      "time": 274.48,
+      "audioOnset": 274.461,
+      "differenceMs": -18.8,
+      "isolated": true
+    },
+    {
+      "beat": 1258.0,
+      "time": 274.9,
+      "audioOnset": 274.92,
+      "differenceMs": 20.2,
+      "isolated": true
+    },
+    {
+      "beat": 1260.0,
+      "time": 275.34,
+      "audioOnset": 275.359,
+      "differenceMs": 19.2,
+      "isolated": true
+    },
+    {
+      "beat": 1261.0,
+      "time": 275.56,
+      "audioOnset": 275.589,
+      "differenceMs": 28.7,
+      "isolated": false
+    },
+    {
+      "beat": 1262.0,
+      "time": 275.76,
+      "audioOnset": 275.788,
+      "differenceMs": 28.2,
+      "isolated": false
+    },
+    {
+      "beat": 1263.0,
+      "time": 275.96,
+      "audioOnset": 275.973,
+      "differenceMs": 12.8,
+      "isolated": false
+    },
+    {
+      "beat": 1264.0,
+      "time": 276.2,
+      "audioOnset": 276.217,
+      "differenceMs": 17.2,
+      "isolated": false
+    },
+    {
+      "beat": 1266.0,
+      "time": 276.7,
+      "audioOnset": 276.686,
+      "differenceMs": -13.8,
+      "isolated": false
+    },
+    {
+      "beat": 1268.0,
+      "time": 277.12,
+      "audioOnset": 277.115,
+      "differenceMs": -4.8,
+      "isolated": false
+    },
+    {
+      "beat": 1270.0,
+      "time": 277.54,
+      "audioOnset": 277.549,
+      "differenceMs": 9.2,
+      "isolated": false
+    },
+    {
+      "beat": 1272.0,
+      "time": 278.02,
+      "audioOnset": 277.993,
+      "differenceMs": -26.8,
+      "isolated": false
+    },
+    {
+      "beat": 1274.0,
+      "time": 278.42,
+      "audioOnset": 278.442,
+      "differenceMs": 22.2,
+      "isolated": false
+    },
+    {
+      "beat": 1276.0,
+      "time": 278.86,
+      "audioOnset": 278.886,
+      "differenceMs": 26.2,
+      "isolated": false
+    },
+    {
+      "beat": 1278.0,
+      "time": 279.32,
+      "audioOnset": 279.285,
+      "differenceMs": -34.7,
+      "isolated": false
+    },
+    {
+      "beat": 1280.0,
+      "time": 279.72,
+      "audioOnset": 279.719,
+      "differenceMs": -0.7,
+      "isolated": false
+    },
+    {
+      "beat": 1282.0,
+      "time": 280.18,
+      "audioOnset": 280.188,
+      "differenceMs": 8.2,
+      "isolated": false
+    },
+    {
+      "beat": 1282.5,
+      "time": 280.28,
+      "audioOnset": 280.188,
+      "differenceMs": -91.8,
+      "isolated": false
+    },
+    {
+      "beat": 1283.0,
+      "time": 280.4,
+      "audioOnset": 280.403,
+      "differenceMs": 2.7,
+      "isolated": false
+    },
+    {
+      "beat": 1283.5,
+      "time": 280.52,
+      "audioOnset": 280.607,
+      "differenceMs": 87.3,
+      "isolated": false
+    },
+    {
+      "beat": 1284.0,
+      "time": 280.62,
+      "audioOnset": 280.607,
+      "differenceMs": -12.7,
+      "isolated": false
+    },
+    {
+      "beat": 1284.5,
+      "time": 280.72,
+      "audioOnset": 280.607,
+      "differenceMs": -112.7,
+      "isolated": false
+    },
+    {
+      "beat": 1285.0,
+      "time": 280.84,
+      "audioOnset": 280.822,
+      "differenceMs": -18.2,
+      "isolated": false
+    },
+    {
+      "beat": 1285.5,
+      "time": 280.94,
+      "audioOnset": 280.822,
+      "differenceMs": -118.2,
+      "isolated": false
+    },
+    {
+      "beat": 1286.0,
+      "time": 281.04,
+      "audioOnset": 281.061,
+      "differenceMs": 21.2,
+      "isolated": false
+    },
+    {
+      "beat": 1286.5,
+      "time": 281.14,
+      "audioOnset": 281.061,
+      "differenceMs": -78.8,
+      "isolated": false
+    },
+    {
+      "beat": 1287.0,
+      "time": 281.26,
+      "audioOnset": 281.256,
+      "differenceMs": -4.2,
+      "isolated": false
+    },
+    {
+      "beat": 1287.5,
+      "time": 281.36,
+      "audioOnset": 281.475,
+      "differenceMs": 115.3,
+      "isolated": false
+    },
+    {
+      "beat": 1288.0,
+      "time": 281.48,
+      "audioOnset": 281.475,
+      "differenceMs": -4.7,
+      "isolated": false
+    },
+    {
+      "beat": 1288.5,
+      "time": 281.6,
+      "audioOnset": 281.59,
+      "differenceMs": -10.0,
+      "isolated": false
+    },
+    {
+      "beat": 1289.0,
+      "time": 281.72,
+      "audioOnset": 281.71,
+      "differenceMs": -10.2,
+      "isolated": false
+    },
+    {
+      "beat": 1289.5,
+      "time": 281.82,
+      "audioOnset": 281.914,
+      "differenceMs": 94.3,
+      "isolated": false
+    },
+    {
+      "beat": 1290.0,
+      "time": 281.92,
+      "audioOnset": 281.914,
+      "differenceMs": -5.7,
+      "isolated": false
+    },
+    {
+      "beat": 1290.5,
+      "time": 282.02,
+      "audioOnset": 281.914,
+      "differenceMs": -105.7,
+      "isolated": false
+    },
+    {
+      "beat": 1291.0,
+      "time": 282.14,
+      "audioOnset": 282.129,
+      "differenceMs": -11.2,
+      "isolated": false
+    },
+    {
+      "beat": 1291.5,
+      "time": 282.26,
+      "audioOnset": 282.363,
+      "differenceMs": 103.3,
+      "isolated": false
+    },
+    {
+      "beat": 1292.0,
+      "time": 282.36,
+      "audioOnset": 282.363,
+      "differenceMs": 3.3,
+      "isolated": false
+    },
+    {
+      "beat": 1292.5,
+      "time": 282.46,
+      "audioOnset": 282.363,
+      "differenceMs": -96.7,
+      "isolated": false
+    },
+    {
+      "beat": 1293.0,
+      "time": 282.58,
+      "audioOnset": 282.558,
+      "differenceMs": -22.2,
+      "isolated": false
+    },
+    {
+      "beat": 1293.5,
+      "time": 282.7,
+      "audioOnset": 282.777,
+      "differenceMs": 77.3,
+      "isolated": false
+    },
+    {
+      "beat": 1294.0,
+      "time": 282.78,
+      "audioOnset": 282.777,
+      "differenceMs": -2.7,
+      "isolated": false
+    },
+    {
+      "beat": 1294.5,
+      "time": 282.88,
+      "audioOnset": 282.777,
+      "differenceMs": -102.7,
+      "isolated": false
+    },
+    {
+      "beat": 1295.0,
+      "time": 283.0,
+      "audioOnset": 282.892,
+      "differenceMs": -107.9,
+      "isolated": false
+    },
+    {
+      "beat": 1295.5,
+      "time": 283.1,
+      "audioOnset": 283.196,
+      "differenceMs": 96.4,
+      "isolated": false
+    },
+    {
+      "beat": 1296.0,
+      "time": 283.22,
+      "audioOnset": 283.196,
+      "differenceMs": -23.6,
+      "isolated": false
+    },
+    {
+      "beat": 1296.5,
+      "time": 283.32,
+      "audioOnset": 283.426,
+      "differenceMs": 105.9,
+      "isolated": false
+    },
+    {
+      "beat": 1297.0,
+      "time": 283.42,
+      "audioOnset": 283.426,
+      "differenceMs": 5.9,
+      "isolated": false
+    },
+    {
+      "beat": 1297.5,
+      "time": 283.54,
+      "audioOnset": 283.63,
+      "differenceMs": 90.4,
+      "isolated": false
+    },
+    {
+      "beat": 1298.0,
+      "time": 283.64,
+      "audioOnset": 283.63,
+      "differenceMs": -9.6,
+      "isolated": false
+    },
+    {
+      "beat": 1298.5,
+      "time": 283.74,
+      "audioOnset": 283.63,
+      "differenceMs": -109.6,
+      "isolated": false
+    },
+    {
+      "beat": 1299.0,
+      "time": 283.84,
+      "audioOnset": 283.87,
+      "differenceMs": 29.8,
+      "isolated": false
+    },
+    {
+      "beat": 1299.5,
+      "time": 283.94,
+      "audioOnset": 283.87,
+      "differenceMs": -70.2,
+      "isolated": false
+    },
+    {
+      "beat": 1300.0,
+      "time": 284.04,
+      "audioOnset": 284.084,
+      "differenceMs": 44.4,
+      "isolated": false
+    },
+    {
+      "beat": 1300.5,
+      "time": 284.16,
+      "audioOnset": 284.084,
+      "differenceMs": -75.6,
+      "isolated": false
+    },
+    {
+      "beat": 1301.0,
+      "time": 284.26,
+      "audioOnset": 284.269,
+      "differenceMs": 8.9,
+      "isolated": false
+    },
+    {
+      "beat": 1301.5,
+      "time": 284.36,
+      "audioOnset": 284.478,
+      "differenceMs": 118.5,
+      "isolated": false
+    },
+    {
+      "beat": 1302.0,
+      "time": 284.48,
+      "audioOnset": 284.478,
+      "differenceMs": -1.5,
+      "isolated": false
+    },
+    {
+      "beat": 1302.5,
+      "time": 284.58,
+      "audioOnset": 284.478,
+      "differenceMs": -101.5,
+      "isolated": false
+    },
+    {
+      "beat": 1303.0,
+      "time": 284.68,
+      "audioOnset": 284.713,
+      "differenceMs": 32.9,
+      "isolated": false
+    },
+    {
+      "beat": 1303.5,
+      "time": 284.8,
+      "audioOnset": 284.823,
+      "differenceMs": 22.7,
+      "isolated": false
+    },
+    {
+      "beat": 1304.0,
+      "time": 284.92,
+      "audioOnset": 284.922,
+      "differenceMs": 2.4,
+      "isolated": false
+    },
+    {
+      "beat": 1314.0,
+      "time": 287.1,
+      "audioOnset": 287.127,
+      "differenceMs": 27.4,
+      "isolated": false
+    },
+    {
+      "beat": 1324.0,
+      "time": 289.32,
+      "audioOnset": 289.317,
+      "differenceMs": -2.5,
+      "isolated": false
+    },
+    {
+      "beat": 1332.0,
+      "time": 291.04,
+      "audioOnset": 291.063,
+      "differenceMs": 23.5,
+      "isolated": false
+    },
+    {
+      "beat": 1338.0,
+      "time": 292.34,
+      "audioOnset": 292.361,
+      "differenceMs": 20.5,
+      "isolated": false
+    },
+    {
+      "beat": 1340.0,
+      "time": 292.78,
+      "audioOnset": 292.884,
+      "differenceMs": 104.4,
+      "isolated": false
+    },
+    {
+      "beat": 1342.0,
+      "time": 293.22,
+      "audioOnset": 293.298,
+      "differenceMs": 78.4,
+      "isolated": false
+    },
+    {
+      "beat": 1344.0,
+      "time": 293.62,
+      "audioOnset": 293.648,
+      "differenceMs": 27.6,
+      "isolated": false
+    },
+    {
+      "beat": 1346.0,
+      "time": 294.08,
+      "audioOnset": 294.067,
+      "differenceMs": -13.3,
+      "isolated": false
+    },
+    {
+      "beat": 1348.0,
+      "time": 294.52,
+      "audioOnset": 294.526,
+      "differenceMs": 5.6,
+      "isolated": false
+    },
+    {
+      "beat": 1349.0,
+      "time": 294.72,
+      "audioOnset": 294.72,
+      "differenceMs": 0.2,
+      "isolated": false
+    },
+    {
+      "beat": 1350.0,
+      "time": 294.94,
+      "audioOnset": 294.94,
+      "differenceMs": -0.3,
+      "isolated": false
+    },
+    {
+      "beat": 1351.0,
+      "time": 295.16,
+      "audioOnset": 295.149,
+      "differenceMs": -10.8,
+      "isolated": false
+    },
+    {
+      "beat": 1352.0,
+      "time": 295.36,
+      "audioOnset": 295.339,
+      "differenceMs": -21.2,
+      "isolated": false
+    },
+    {
+      "beat": 1354.0,
+      "time": 295.76,
+      "audioOnset": 295.813,
+      "differenceMs": 52.7,
+      "isolated": false
+    },
+    {
+      "beat": 1356.0,
+      "time": 296.24,
+      "audioOnset": 296.252,
+      "differenceMs": 11.7,
+      "isolated": true
+    },
+    {
+      "beat": 1358.0,
+      "time": 296.72,
+      "audioOnset": 296.746,
+      "differenceMs": 25.6,
+      "isolated": true
+    },
+    {
+      "beat": 1360.0,
+      "time": 297.2,
+      "audioOnset": 297.16,
+      "differenceMs": -40.4,
+      "isolated": true
+    },
+    {
+      "beat": 1362.0,
+      "time": 297.68,
+      "audioOnset": 297.619,
+      "differenceMs": -61.4,
+      "isolated": true
+    },
+    {
+      "beat": 1364.0,
+      "time": 298.1,
+      "audioOnset": 298.083,
+      "differenceMs": -17.5,
+      "isolated": true
+    },
+    {
+      "beat": 1365.0,
+      "time": 298.3,
+      "audioOnset": 298.297,
+      "differenceMs": -2.9,
+      "isolated": true
+    },
+    {
+      "beat": 1366.0,
+      "time": 298.5,
+      "audioOnset": 298.502,
+      "differenceMs": 1.6,
+      "isolated": true
+    },
+    {
+      "beat": 1367.0,
+      "time": 298.7,
+      "audioOnset": 298.716,
+      "differenceMs": 16.1,
+      "isolated": true
+    },
+    {
+      "beat": 1368.0,
+      "time": 298.9,
+      "audioOnset": 298.926,
+      "differenceMs": 25.6,
+      "isolated": true
+    },
+    {
+      "beat": 1370.0,
+      "time": 299.3,
+      "audioOnset": 299.395,
+      "differenceMs": 94.6,
+      "isolated": true
+    },
+    {
+      "beat": 1372.0,
+      "time": 299.78,
+      "audioOnset": 299.854,
+      "differenceMs": 73.5,
+      "isolated": true
+    },
+    {
+      "beat": 1374.0,
+      "time": 300.26,
+      "audioOnset": 300.293,
+      "differenceMs": 32.5,
+      "isolated": true
+    },
+    {
+      "beat": 1376.0,
+      "time": 300.74,
+      "audioOnset": 300.727,
+      "differenceMs": -13.5,
+      "isolated": true
+    },
+    {
+      "beat": 1378.0,
+      "time": 301.22,
+      "audioOnset": 301.205,
+      "differenceMs": -14.6,
+      "isolated": true
+    },
+    {
+      "beat": 1380.0,
+      "time": 301.64,
+      "audioOnset": 301.639,
+      "differenceMs": -0.5,
+      "isolated": true
+    },
+    {
+      "beat": 1381.0,
+      "time": 301.84,
+      "audioOnset": 301.849,
+      "differenceMs": 9.0,
+      "isolated": true
+    },
+    {
+      "beat": 1382.0,
+      "time": 302.04,
+      "audioOnset": 302.039,
+      "differenceMs": -1.5,
+      "isolated": true
+    },
+    {
+      "beat": 1383.0,
+      "time": 302.24,
+      "audioOnset": 302.268,
+      "differenceMs": 28.0,
+      "isolated": true
+    },
+    {
+      "beat": 1384.0,
+      "time": 302.46,
+      "audioOnset": 302.483,
+      "differenceMs": 22.5,
+      "isolated": true
+    },
+    {
+      "beat": 1386.0,
+      "time": 302.94,
+      "audioOnset": 302.922,
+      "differenceMs": -18.5,
+      "isolated": true
+    },
+    {
+      "beat": 1388.0,
+      "time": 303.4,
+      "audioOnset": 303.371,
+      "differenceMs": -29.5,
+      "isolated": true
+    },
+    {
+      "beat": 1389.0,
+      "time": 303.6,
+      "audioOnset": 303.6,
+      "differenceMs": -0.0,
+      "isolated": true
+    },
+    {
+      "beat": 1390.0,
+      "time": 303.8,
+      "audioOnset": 303.78,
+      "differenceMs": -20.4,
+      "isolated": true
+    },
+    {
+      "beat": 1391.0,
+      "time": 304.0,
+      "audioOnset": 304.019,
+      "differenceMs": 19.0,
+      "isolated": true
+    },
+    {
+      "beat": 1392.0,
+      "time": 304.2,
+      "audioOnset": 304.219,
+      "differenceMs": 18.6,
+      "isolated": true
+    },
+    {
+      "beat": 1394.0,
+      "time": 304.68,
+      "audioOnset": 304.658,
+      "differenceMs": -22.4,
+      "isolated": true
+    },
+    {
+      "beat": 1396.0,
+      "time": 305.08,
+      "audioOnset": 305.102,
+      "differenceMs": 21.6,
+      "isolated": true
+    },
+    {
+      "beat": 1397.0,
+      "time": 305.28,
+      "audioOnset": 305.321,
+      "differenceMs": 41.1,
+      "isolated": true
+    },
+    {
+      "beat": 1398.0,
+      "time": 305.48,
+      "audioOnset": 305.536,
+      "differenceMs": 55.6,
+      "isolated": true
+    },
+    {
+      "beat": 1399.0,
+      "time": 305.68,
+      "audioOnset": 305.73,
+      "differenceMs": 50.2,
+      "isolated": true
+    },
+    {
+      "beat": 1400.0,
+      "time": 305.92,
+      "audioOnset": 305.965,
+      "differenceMs": 44.6,
+      "isolated": true
+    },
+    {
+      "beat": 1401.0,
+      "time": 306.16,
+      "audioOnset": 306.179,
+      "differenceMs": 19.1,
+      "isolated": true
+    },
+    {
+      "beat": 1402.0,
+      "time": 306.36,
+      "audioOnset": 306.389,
+      "differenceMs": 28.7,
+      "isolated": true
+    },
+    {
+      "beat": 1403.0,
+      "time": 306.56,
+      "audioOnset": 306.578,
+      "differenceMs": 18.2,
+      "isolated": true
+    },
+    {
+      "beat": 1404.0,
+      "time": 306.78,
+      "audioOnset": 306.798,
+      "differenceMs": 17.7,
+      "isolated": true
+    },
+    {
+      "beat": 1405.0,
+      "time": 306.98,
+      "audioOnset": 307.012,
+      "differenceMs": 32.2,
+      "isolated": true
+    },
+    {
+      "beat": 1406.0,
+      "time": 307.18,
+      "audioOnset": 307.212,
+      "differenceMs": 31.8,
+      "isolated": true
+    },
+    {
+      "beat": 1407.0,
+      "time": 307.38,
+      "audioOnset": 307.401,
+      "differenceMs": 21.4,
+      "isolated": true
+    },
+    {
+      "beat": 1408.0,
+      "time": 307.58,
+      "audioOnset": 307.616,
+      "differenceMs": 35.9,
+      "isolated": true
+    },
+    {
+      "beat": 1409.0,
+      "time": 307.78,
+      "audioOnset": 307.825,
+      "differenceMs": 45.4,
+      "isolated": true
+    },
+    {
+      "beat": 1410.0,
+      "time": 307.98,
+      "audioOnset": 308.03,
+      "differenceMs": 49.9,
+      "isolated": true
+    },
+    {
+      "beat": 1411.0,
+      "time": 308.18,
+      "audioOnset": 308.264,
+      "differenceMs": 84.4,
+      "isolated": true
+    },
+    {
+      "beat": 1412.0,
+      "time": 308.42,
+      "audioOnset": 308.449,
+      "differenceMs": 29.0,
+      "isolated": true
+    },
+    {
+      "beat": 1413.0,
+      "time": 308.62,
+      "audioOnset": 308.659,
+      "differenceMs": 38.5,
+      "isolated": true
+    },
+    {
+      "beat": 1414.0,
+      "time": 308.82,
+      "audioOnset": 308.873,
+      "differenceMs": 53.0,
+      "isolated": true
+    },
+    {
+      "beat": 1415.0,
+      "time": 309.04,
+      "audioOnset": 309.043,
+      "differenceMs": 2.6,
+      "isolated": true
+    },
+    {
+      "beat": 1416.0,
+      "time": 309.26,
+      "audioOnset": 309.267,
+      "differenceMs": 7.1,
+      "isolated": true
+    },
+    {
+      "beat": 1420.0,
+      "time": 310.16,
+      "audioOnset": 310.17,
+      "differenceMs": 10.1,
+      "isolated": false
+    },
+    {
+      "beat": 1424.0,
+      "time": 310.98,
+      "audioOnset": 311.023,
+      "differenceMs": 43.1,
+      "isolated": false
+    },
+    {
+      "beat": 1432.0,
+      "time": 312.72,
+      "audioOnset": 312.729,
+      "differenceMs": 9.3,
+      "isolated": false
+    },
+    {
+      "beat": 1436.0,
+      "time": 313.56,
+      "audioOnset": 313.572,
+      "differenceMs": 12.3,
+      "isolated": false
+    },
+    {
+      "beat": 1440.0,
+      "time": 314.44,
+      "audioOnset": 314.46,
+      "differenceMs": 20.3,
+      "isolated": false
+    },
+    {
+      "beat": 1448.0,
+      "time": 316.16,
+      "audioOnset": 316.151,
+      "differenceMs": -8.5,
+      "isolated": false
+    },
+    {
+      "beat": 1452.0,
+      "time": 317.04,
+      "audioOnset": 317.149,
+      "differenceMs": 109.2,
+      "isolated": false
+    },
+    {
+      "beat": 1460.0,
+      "time": 318.8,
+      "audioOnset": 318.86,
+      "differenceMs": 60.3,
+      "isolated": false
+    },
+    {
+      "beat": 1468.0,
+      "time": 320.6,
+      "audioOnset": 320.606,
+      "differenceMs": 6.3,
+      "isolated": false
+    },
+    {
+      "beat": 1476.0,
+      "time": 322.28,
+      "audioOnset": 322.372,
+      "differenceMs": 92.3,
+      "isolated": false
+    },
+    {
+      "beat": 1478.0,
+      "time": 322.76,
+      "audioOnset": 322.796,
+      "differenceMs": 36.4,
+      "isolated": false
+    },
+    {
+      "beat": 1480.0,
+      "time": 323.22,
+      "audioOnset": 323.171,
+      "differenceMs": -49.5,
+      "isolated": false
+    },
+    {
+      "beat": 1482.0,
+      "time": 323.68,
+      "audioOnset": 323.679,
+      "differenceMs": -0.6,
+      "isolated": false
+    },
+    {
+      "beat": 1484.0,
+      "time": 324.14,
+      "audioOnset": 324.113,
+      "differenceMs": -26.6,
+      "isolated": false
+    },
+    {
+      "beat": 1486.0,
+      "time": 324.56,
+      "audioOnset": 324.542,
+      "differenceMs": -17.6,
+      "isolated": false
+    },
+    {
+      "beat": 1488.0,
+      "time": 324.98,
+      "audioOnset": 325.026,
+      "differenceMs": 46.3,
+      "isolated": false
+    },
+    {
+      "beat": 1496.0,
+      "time": 326.82,
+      "audioOnset": 326.752,
+      "differenceMs": -67.6,
+      "isolated": false
+    },
+    {
+      "beat": 1504.0,
+      "time": 328.5,
+      "audioOnset": 328.503,
+      "differenceMs": 3.4,
+      "isolated": false
+    },
+    {
+      "beat": 1512.0,
+      "time": 330.28,
+      "audioOnset": 330.289,
+      "differenceMs": 9.3,
+      "isolated": false
+    },
+    {
+      "beat": 1516.0,
+      "time": 331.16,
+      "audioOnset": 331.232,
+      "differenceMs": 72.2,
+      "isolated": false
+    },
+    {
+      "beat": 1522.0,
+      "time": 332.52,
+      "audioOnset": 332.474,
+      "differenceMs": -45.6,
+      "isolated": false
+    },
+    {
+      "beat": 1524.0,
+      "time": 332.98,
+      "audioOnset": 332.973,
+      "differenceMs": -6.8,
+      "isolated": false
+    },
+    {
+      "beat": 1528.0,
+      "time": 333.86,
+      "audioOnset": 333.846,
+      "differenceMs": -13.7,
+      "isolated": false
+    },
+    {
+      "beat": 1530.0,
+      "time": 334.28,
+      "audioOnset": 334.305,
+      "differenceMs": 25.2,
+      "isolated": false
+    },
+    {
+      "beat": 1532.0,
+      "time": 334.72,
+      "audioOnset": 334.744,
+      "differenceMs": 24.2,
+      "isolated": false
+    },
+    {
+      "beat": 1536.0,
+      "time": 335.66,
+      "audioOnset": 335.632,
+      "differenceMs": -27.8,
+      "isolated": false
+    },
+    {
+      "beat": 1538.0,
+      "time": 336.1,
+      "audioOnset": 336.101,
+      "differenceMs": 1.1,
+      "isolated": false
+    },
+    {
+      "beat": 1540.0,
+      "time": 336.52,
+      "audioOnset": 336.51,
+      "differenceMs": -9.8,
+      "isolated": false
+    },
+    {
+      "beat": 1542.0,
+      "time": 336.9,
+      "audioOnset": 336.944,
+      "differenceMs": 44.2,
+      "isolated": false
+    },
+    {
+      "beat": 1544.0,
+      "time": 337.36,
+      "audioOnset": 337.378,
+      "differenceMs": 18.2,
+      "isolated": false
+    },
+    {
+      "beat": 1548.0,
+      "time": 338.24,
+      "audioOnset": 338.296,
+      "differenceMs": 56.1,
+      "isolated": false
+    },
+    {
+      "beat": 1560.0,
+      "time": 341.04,
+      "audioOnset": 341.035,
+      "differenceMs": -5.1,
+      "isolated": false
+    },
+    {
+      "beat": 1564.0,
+      "time": 341.9,
+      "audioOnset": 341.908,
+      "differenceMs": 7.9,
+      "isolated": false
+    },
+    {
+      "beat": 1570.0,
+      "time": 343.22,
+      "audioOnset": 343.1,
+      "differenceMs": -119.8,
+      "isolated": false
+    },
+    {
+      "beat": 1574.0,
+      "time": 344.14,
+      "audioOnset": 344.118,
+      "differenceMs": -22.1,
+      "isolated": false
+    },
+    {
+      "beat": 1576.0,
+      "time": 344.62,
+      "audioOnset": 344.732,
+      "differenceMs": 111.5,
+      "isolated": false
+    },
+    {
+      "beat": 1580.0,
+      "time": 345.5,
+      "audioOnset": 345.53,
+      "differenceMs": 29.7,
+      "isolated": false
+    },
+    {
+      "beat": 1586.0,
+      "time": 346.88,
+      "audioOnset": 346.897,
+      "differenceMs": 16.6,
+      "isolated": false
+    },
+    {
+      "beat": 1588.0,
+      "time": 347.34,
+      "audioOnset": 347.341,
+      "differenceMs": 0.6,
+      "isolated": false
+    },
+    {
+      "beat": 1590.0,
+      "time": 347.78,
+      "audioOnset": 347.795,
+      "differenceMs": 14.6,
+      "isolated": false
+    },
+    {
+      "beat": 1592.0,
+      "time": 348.26,
+      "audioOnset": 348.244,
+      "differenceMs": -16.5,
+      "isolated": false
+    },
+    {
+      "beat": 1600.0,
+      "time": 350.04,
+      "audioOnset": 350.01,
+      "differenceMs": -30.5,
+      "isolated": false
+    },
+    {
+      "beat": 1608.0,
+      "time": 351.8,
+      "audioOnset": 351.805,
+      "differenceMs": 5.4,
+      "isolated": false
+    },
+    {
+      "beat": 1611.0,
+      "time": 352.46,
+      "audioOnset": 352.459,
+      "differenceMs": -1.0,
+      "isolated": false
+    },
+    {
+      "beat": 1612.0,
+      "time": 352.7,
+      "audioOnset": 352.693,
+      "differenceMs": -6.6,
+      "isolated": false
+    },
+    {
+      "beat": 1615.0,
+      "time": 353.34,
+      "audioOnset": 353.357,
+      "differenceMs": 16.9,
+      "isolated": false
+    },
+    {
+      "beat": 1616.0,
+      "time": 353.58,
+      "audioOnset": 353.686,
+      "differenceMs": 106.2,
+      "isolated": false
+    },
+    {
+      "beat": 1619.0,
+      "time": 354.26,
+      "audioOnset": 354.275,
+      "differenceMs": 14.8,
+      "isolated": false
+    },
+    {
+      "beat": 1620.0,
+      "time": 354.52,
+      "audioOnset": 354.509,
+      "differenceMs": -10.7,
+      "isolated": false
+    },
+    {
+      "beat": 1622.0,
+      "time": 354.96,
+      "audioOnset": 354.953,
+      "differenceMs": -6.7,
+      "isolated": false
+    },
+    {
+      "beat": 1624.0,
+      "time": 355.4,
+      "audioOnset": 355.407,
+      "differenceMs": 7.3,
+      "isolated": false
+    },
+    {
+      "beat": 1627.0,
+      "time": 356.04,
+      "audioOnset": 356.061,
+      "differenceMs": 20.8,
+      "isolated": false
+    },
+    {
+      "beat": 1628.0,
+      "time": 356.28,
+      "audioOnset": 356.29,
+      "differenceMs": 10.2,
+      "isolated": false
+    },
+    {
+      "beat": 1631.0,
+      "time": 356.92,
+      "audioOnset": 356.919,
+      "differenceMs": -1.2,
+      "isolated": false
+    },
+    {
+      "beat": 1632.0,
+      "time": 357.16,
+      "audioOnset": 357.158,
+      "differenceMs": -1.7,
+      "isolated": false
+    },
+    {
+      "beat": 1635.0,
+      "time": 357.8,
+      "audioOnset": 357.812,
+      "differenceMs": 11.8,
+      "isolated": false
+    },
+    {
+      "beat": 1636.0,
+      "time": 358.04,
+      "audioOnset": 358.046,
+      "differenceMs": 6.3,
+      "isolated": false
+    },
+    {
+      "beat": 1638.0,
+      "time": 358.5,
+      "audioOnset": 358.51,
+      "differenceMs": 10.2,
+      "isolated": false
+    },
+    {
+      "beat": 1640.0,
+      "time": 358.96,
+      "audioOnset": 358.954,
+      "differenceMs": -5.8,
+      "isolated": false
+    },
+    {
+      "beat": 1643.0,
+      "time": 359.58,
+      "audioOnset": 359.588,
+      "differenceMs": 7.8,
+      "isolated": false
+    },
+    {
+      "beat": 1644.0,
+      "time": 359.82,
+      "audioOnset": 359.847,
+      "differenceMs": 27.2,
+      "isolated": false
+    },
+    {
+      "beat": 1646.0,
+      "time": 360.3,
+      "audioOnset": 360.291,
+      "differenceMs": -8.8,
+      "isolated": false
+    },
+    {
+      "beat": 1648.0,
+      "time": 360.74,
+      "audioOnset": 360.72,
+      "differenceMs": -19.8,
+      "isolated": false
+    },
+    {
+      "beat": 1651.0,
+      "time": 361.36,
+      "audioOnset": 361.364,
+      "differenceMs": 3.7,
+      "isolated": false
+    },
+    {
+      "beat": 1652.0,
+      "time": 361.56,
+      "audioOnset": 361.623,
+      "differenceMs": 63.1,
+      "isolated": false
+    },
+    {
+      "beat": 1655.0,
+      "time": 362.28,
+      "audioOnset": 362.297,
+      "differenceMs": 16.6,
+      "isolated": false
+    },
+    {
+      "beat": 1656.0,
+      "time": 362.52,
+      "audioOnset": 362.546,
+      "differenceMs": 26.0,
+      "isolated": false
+    },
+    {
+      "beat": 1659.0,
+      "time": 363.2,
+      "audioOnset": 363.175,
+      "differenceMs": -25.4,
+      "isolated": false
+    },
+    {
+      "beat": 1660.0,
+      "time": 363.4,
+      "audioOnset": 363.469,
+      "differenceMs": 68.9,
+      "isolated": false
+    },
+    {
+      "beat": 1663.0,
+      "time": 364.1,
+      "audioOnset": 364.182,
+      "differenceMs": 82.3,
+      "isolated": false
+    },
+    {
+      "beat": 1664.0,
+      "time": 364.34,
+      "audioOnset": 364.412,
+      "differenceMs": 71.8,
+      "isolated": false
+    },
+    {
+      "beat": 1672.0,
+      "time": 366.22,
+      "audioOnset": 366.223,
+      "differenceMs": 2.7,
+      "isolated": false
+    },
+    {
+      "beat": 1674.0,
+      "time": 366.68,
+      "audioOnset": 366.672,
+      "differenceMs": -8.3,
+      "isolated": false
+    },
+    {
+      "beat": 1697.0,
+      "time": 371.74,
+      "audioOnset": 371.765,
+      "differenceMs": 25.1,
+      "isolated": false
+    },
+    {
+      "beat": 1697.5,
+      "time": 371.84,
+      "audioOnset": 371.765,
+      "differenceMs": -74.9,
+      "isolated": false
+    },
+    {
+      "beat": 1698.0,
+      "time": 371.96,
+      "audioOnset": 371.98,
+      "differenceMs": 19.6,
+      "isolated": false
+    },
+    {
+      "beat": 1698.5,
+      "time": 372.08,
+      "audioOnset": 371.98,
+      "differenceMs": -100.4,
+      "isolated": false
+    },
+    {
+      "beat": 1699.0,
+      "time": 372.18,
+      "audioOnset": 372.214,
+      "differenceMs": 34.1,
+      "isolated": false
+    },
+    {
+      "beat": 1699.5,
+      "time": 372.28,
+      "audioOnset": 372.214,
+      "differenceMs": -65.9,
+      "isolated": false
+    },
+    {
+      "beat": 1700.0,
+      "time": 372.4,
+      "audioOnset": 372.419,
+      "differenceMs": 18.6,
+      "isolated": false
+    },
+    {
+      "beat": 1700.5,
+      "time": 372.5,
+      "audioOnset": 372.419,
+      "differenceMs": -81.4,
+      "isolated": false
+    },
+    {
+      "beat": 1701.0,
+      "time": 372.6,
+      "audioOnset": 372.633,
+      "differenceMs": 33.1,
+      "isolated": false
+    },
+    {
+      "beat": 1701.5,
+      "time": 372.72,
+      "audioOnset": 372.633,
+      "differenceMs": -86.9,
+      "isolated": false
+    },
+    {
+      "beat": 1702.0,
+      "time": 372.84,
+      "audioOnset": 372.843,
+      "differenceMs": 2.6,
+      "isolated": false
+    },
+    {
+      "beat": 1702.5,
+      "time": 372.94,
+      "audioOnset": 372.843,
+      "differenceMs": -97.4,
+      "isolated": false
+    },
+    {
+      "beat": 1703.0,
+      "time": 373.04,
+      "audioOnset": 373.042,
+      "differenceMs": 2.2,
+      "isolated": false
+    },
+    {
+      "beat": 1703.5,
+      "time": 373.16,
+      "audioOnset": 373.272,
+      "differenceMs": 111.7,
+      "isolated": false
+    },
+    {
+      "beat": 1704.0,
+      "time": 373.26,
+      "audioOnset": 373.272,
+      "differenceMs": 11.7,
+      "isolated": false
+    },
+    {
+      "beat": 1708.0,
+      "time": 374.22,
+      "audioOnset": 374.19,
+      "differenceMs": -30.4,
+      "isolated": true
+    },
+    {
+      "beat": 1710.0,
+      "time": 374.62,
+      "audioOnset": 374.738,
+      "differenceMs": 118.3,
+      "isolated": true
+    },
+    {
+      "beat": 1712.0,
+      "time": 375.06,
+      "audioOnset": 375.147,
+      "differenceMs": 87.4,
+      "isolated": true
+    }
+  ]
+}

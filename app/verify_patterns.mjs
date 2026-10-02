@@ -540,7 +540,7 @@ assert(
 );
 
 const d = JSON.parse(
-  fs.readFileSync(new URL("./assets/score.json", import.meta.url)),
+  fs.readFileSync(process.argv[2] || new URL("./assets/score.json", import.meta.url)),
 );
 const original = JSON.stringify(d.notes),
   actual = detectPatterns(d.notes, d.piece.parts.length, d.piece.beats_per_bar);
@@ -560,7 +560,8 @@ for (const arrival of actual.arrivals) {
   const lives = arrival.events.map(effectLife);
   assert(lives.every(life => life === effectLife(arrival)), "ensemble parts and shared pulse use one envelope despite different rhythms");
 }
-assert.equal(actual.arrivals.filter(e => e.bloomStrength).length, 2, "two selective blooms in this excerpt");
+if (d.piece.bars === 51)
+  assert.equal(actual.arrivals.filter(e => e.bloomStrength).length, 2, "two selective blooms in the accepted excerpt");
 assert(actual.events.some(e => releaseStrength(e)), "the piece has confirmed long figures to preview");
 for (const e of actual.sustains) {
   assert(e.end > e.start);

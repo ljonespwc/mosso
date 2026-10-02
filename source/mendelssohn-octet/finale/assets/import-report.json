@@ -1,0 +1,57 @@
+{
+  "parts": [
+    {
+      "file": "violin1_4.ly",
+      "sha256": "0e3a92b0480c1b65c017b6163f5f6719db3770c16c8f651d5a715feceaaf65b9",
+      "bars": 429,
+      "checked_barlines": 376
+    },
+    {
+      "file": "violin2_4.ly",
+      "sha256": "b7deca611538854c19a584b3ef1ef90f72b2cc327cb286bfeca979d9a9b66848",
+      "bars": 429,
+      "checked_barlines": 379
+    },
+    {
+      "file": "violin3_4.ly",
+      "sha256": "d75b2149be9d477775e0d68e752cf005d35d80cae5817bd70efa1c141e2711af",
+      "bars": 429,
+      "checked_barlines": 366
+    },
+    {
+      "file": "violin4_4.ly",
+      "sha256": "9fef0408b9835d7c20599e9af25401e8402116750dcccfaee026528e7d9ebde9",
+      "bars": 429,
+      "checked_barlines": 373
+    },
+    {
+      "file": "viola1_4.ly",
+      "sha256": "3df7d8415592c3be6ac4ef82701004647f2d25cc21314c5da201bba5fc2c0262",
+      "bars": 429,
+      "checked_barlines": 389
+    },
+    {
+      "file": "viola2_4.ly",
+      "sha256": "2e169e902231609298716e038d5a8303f76383aafd4d58f317eb7a8fd7cfc212",
+      "bars": 429,
+      "checked_barlines": 394
+    },
+    {
+      "file": "cello1_4.ly",
+      "sha256": "31f54aabbd6e5c01ae317b670e3b53755fef384292e86f582e2f8d852deeb70d",
+      "bars": 429,
+      "checked_barlines": 380
+    },
+    {
+      "file": "cello2_4.ly",
+      "sha256": "ed3c36b2b8d597f4a6e457fc3d4f55711f1b16e836ca1de68205df368a5fe9a6",
+      "bars": 429,
+      "checked_barlines": 369
+    }
+  ],
+  "bars": 429,
+  "source_notes": 9806,
+  "grace_notes": 44,
+  "opening_matches_accepted_excerpt": true,
+  "original_source_unchanged": true
+}

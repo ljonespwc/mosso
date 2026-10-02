@@ -42,12 +42,17 @@ import { DynamicsRenderer } from "./dynamics.mjs";
   const readMask = document.createElement("canvas"),
     edgeMask = document.createElement("canvas");
   let sc, fx, tileCache;
+  const assetURL = (src) => {
+    const url = new URL("assets/" + src, location.href);
+    if (data?.assetRevision) url.searchParams.set("v", data.assetRevision);
+    return url.href;
+  };
   const image = (src) =>
     new Promise((resolve, reject) => {
       const im = new Image();
       im.onload = () => resolve(im);
       im.onerror = () => reject(new Error("Could not load " + src));
-      im.src = "assets/" + src;
+      im.src = assetURL(src);
     });
   const timeText = (n) =>
     `${Math.floor(n / 60)}:${String(Math.floor(n % 60)).padStart(2, "0")}`;
@@ -363,13 +368,14 @@ import { DynamicsRenderer } from "./dynamics.mjs";
     }
   }
   function updatePosition(time, bar) {
+    const shownTime = time >= L.DURATION - 0.01 ? Math.ceil(L.DURATION) : time;
     seek.value = time;
     seek.style.setProperty("--progress", `${(time / L.DURATION) * 100}%`);
     seek.setAttribute(
       "aria-valuetext",
-      `${timeText(time)} of ${timeText(Math.ceil(L.DURATION))}`,
+      `${timeText(shownTime)} of ${timeText(Math.ceil(L.DURATION))}`,
     );
-    $("elapsed").textContent = timeText(time);
+    $("elapsed").textContent = timeText(shownTime);
     $("bar").textContent = `Bar ${bar} / ${data.piece.bars}`;
   }
   function controls() {
@@ -585,7 +591,7 @@ import { DynamicsRenderer } from "./dynamics.mjs";
   });
 
   async function init() {
-    const response = await fetch("assets/score.json");
+    const response = await fetch("assets/score.json", { cache: "no-cache" });
     if (!response.ok) throw new Error("Could not load the musical score.");
     data = await response.json();
     validateScore(data);
@@ -610,7 +616,7 @@ import { DynamicsRenderer } from "./dynamics.mjs";
     // Missing or invalid optional energy data leaves V9 playback intact.
     let energy = null;
     try {
-      const response = await fetch("assets/energy.json");
+      const response = await fetch(assetURL("energy.json"));
       if (response.ok) energy = await response.json();
     } catch { /* Atmosphere is optional. */ }
     dynamics = new DynamicsRenderer(L, energy);
@@ -634,7 +640,7 @@ import { DynamicsRenderer } from "./dynamics.mjs";
         audio.addEventListener("loadedmetadata", done);
         audio.addEventListener("error", error);
         audio.preload = "metadata";
-        audio.src = "assets/performance.m4a";
+        audio.src = assetURL("performance.m4a");
         audio.load();
       });
     [back, atlases] = await Promise.all([

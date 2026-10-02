@@ -2,8 +2,8 @@
 
 The current player retains the attribution in app/index.html under About this performance. Migration does not change any license.
 
-- Work: Felix Mendelssohn, Octet in E-flat major, Op. 20, IV. Presto; opening 51 bars.
-- Recording: Amadeus Chamber Orchestra of Polish Radio, performance dated 27 June 2021, CC BY 3.0. The delivered excerpt has the existing lead-in and closing fade.
+- Work: Felix Mendelssohn, Octet in E-flat major, Op. 20, IV. Presto; complete finale, 429 bars.
+- Recording: Amadeus Chamber Orchestra of Polish Radio, performance dated 27 June 2021, CC BY 3.0. The complete 376.63-second recording is transcoded for browser playback with its natural beginning and ending. No excerpt lead-in or closing fade is added.
 - Recording source: https://commons.wikimedia.org/wiki/File:The_Amadeus_Chamber_Orchestra_of_Polish_Radio_-_Mendelssohn%27s_String_Octet_in_E-flat_major,_Op._20,_MWV_R_20_-_IV._Presto.ogg
 - Score: Alexander Klein / Mutopia Project, based on Julius Rietz's 1877 edition, CC BY-SA 4.0.
 - Score source: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=612

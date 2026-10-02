@@ -48,15 +48,22 @@ tiles=[]
 for i in range(math.ceil(v['SW']/v['TW'])):
  im=v['gettile'](i);im=im.crop((0,round(v['SCORETOP']*S),im.width,round(v['SCORETOP']*S)+v['CH']))
  path=f'score-{i}.webp';im.save(A/path,lossless=True,method=4);tiles.append(path)
-# Prefer a prepared browser recording; otherwise derive the excerpt directly
-# from the human recording. Rendering a video is never needed.
+# Prefer a prepared browser recording. Complete pieces retain the natural
+# recording; only the legacy excerpt recipe requests trimming and a fade.
 prepared=Path(sys.argv[3]).resolve() if len(sys.argv)>3 else None
 if prepared:
  shutil.copyfile(prepared,A/'performance.m4a')
 else:
- subprocess.run(['ffmpeg','-v','error','-y','-i',str(source/'assets/performance.ogg'),'-af',f'atrim=0:{v["FINISH"]},asetpts=PTS-STARTPTS,afade=t=out:st={v["FINISH"]-1}:d=1,adelay=800|800,apad=pad_dur=0.7','-t',str(v['DURATION']),'-c:a','aac','-b:a','256k','-ar','48000','-movflags','+faststart',str(A/'performance.m4a')],check=True)
+ filters=[] if v['C'].get('complete') else ['-af',f'atrim=0:{v["FINISH"]},asetpts=PTS-STARTPTS,afade=t=out:st={v["FINISH"]-1}:d=1,adelay=800|800,apad=pad_dur=0.7','-t',str(v['DURATION'])]
+ subprocess.run(['ffmpeg','-v','error','-y','-i',str(source/'assets'/v['C'].get('audio','performance.ogg')),*filters,'-c:a','aac','-b:a','256k','-ar','48000','-movflags','+faststart',str(A/'performance.m4a')],check=True)
+actual_duration=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=nw=1:nk=1',str(A/'performance.m4a')]))
+assert abs(actual_duration-v['DURATION'])<.06,'Recording duration does not match the prepared score'
+assert v['FINISH']+v['LEAD']<=actual_duration,'Recording ends before the score'
 data={'version':'V5 browser','piece':v['C'],'notes':sorted(notes,key=lambda n:n['start']),'anchors':v['anchors'],'sprites':sprites,'atlases':sheet_paths,'portraits':portrait_frames,'tiles':tiles,
  'layout':{k:v[k] for k in ['W','H','TOP','BOTTOM','LANE','CY','K','LEFT','RIGHT','NOW','SPEED','PAD','LEAD','FINISH','DURATION','SW','TW','SCORETOP','CW','CH']},'assetScale':scale}
 data['layout']['CW']=v['CW']/S;data['layout']['CH']=v['CH']/S
+revision=hashlib.sha256(json.dumps(data,separators=(',',':')).encode())
+for filename in sheet_paths+tiles+['backdrop.webp','performance.m4a']:revision.update((A/filename).read_bytes())
+data['assetRevision']=revision.hexdigest()[:16]
 (A/'score.json').write_text(json.dumps(data,separators=(',',':')))
 print(f'Exported {len(notes)} notes, {len(tiles)} score tiles, {len(sheet_paths)} sprite atlases; audio-only soundtrack.')

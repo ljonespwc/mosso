@@ -6,13 +6,13 @@ import { detectPatterns } from "./patterns.mjs";
 import { PatternRenderer } from "./pattern-effects.mjs";
 
 const data = JSON.parse(
-  fs.readFileSync(new URL("./assets/score.json", import.meta.url)),
+  fs.readFileSync(process.argv[2] || new URL("./assets/score.json", import.meta.url)),
 );
 validateScore(data);
 const notes = data.notes;
 const timeline = new NoteTimeline(notes),
   out = [];
-for (let t = -1; t < 47; t += 0.037) {
+for (let t = -1; t < data.layout.DURATION + 1; t += Math.max(0.037, data.layout.DURATION / 1500)) {
   const expected = notes.filter(
     (n) => n.start <= t && Math.max(n.end + 0.18, n.start + 0.27) > t,
   );

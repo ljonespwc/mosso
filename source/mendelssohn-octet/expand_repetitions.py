@@ -12,7 +12,7 @@ TYPES={Fraction(1,2):'eighth',Fraction(1,4):'16th',Fraction(1,8):'32nd',Fraction
 def expand_note(note,event,divisions):
  unit=event.get('repeat_unit_beats')
  if unit is None:
-  return [(copy.deepcopy(note),dict(event,source_id=event['id'],repetition_index=0,repetition_count=1,attack=not event.get('tie_stop',False)))]
+  return [(copy.deepcopy(note),dict(event,source_id=event['id'],repetition_index=0,repetition_count=1,attack=not event.get('tie_stop',False) and not event.get('grace',False)))]
  ornament=note.find('./notations/ornaments/tremolo')
  if ornament is None or ornament.get('type','single')!='single':
   raise ValueError('An explicit repeat rate requires measured single-note notation: '+event['id'])
