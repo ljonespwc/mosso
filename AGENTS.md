@@ -1,4 +1,4 @@
-# Scorelight working agreements
+# Mosso working agreements
 
 Read `README.md` and `HANDOFF.md` first. The current app is `app/`; the source music is `source/mendelssohn-octet/`. Current priorities are in `docs/next-steps.md`. `archive/` is comparison material, not the working source.
 

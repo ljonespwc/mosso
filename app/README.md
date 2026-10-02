@@ -1,4 +1,4 @@
-# Scorelight player — V9 plus dynamics
+# Mosso player — V9 plus dynamics
 
 The current player keeps V9's five note effects, source score, human performance, and visual instrument focus, with the recording-energy glow selected by Lance after review. The earlier V9 code review is preserved in `../docs/code-review.md`; the retained addition is documented in `../docs/dynamics.md`.
 

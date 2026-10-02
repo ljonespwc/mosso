@@ -1,4 +1,4 @@
-# Scorelight
+# Mosso
 
 A browser-based music visualization built around a real performance and its score. Instrument lanes scroll continuously, notes illuminate as they sound, and five score-derived effects reveal patterns in the music. Selecting an instrument focuses its visuals while the full ensemble recording continues.
 
@@ -55,6 +55,8 @@ The prepared complete-finale assets are already in `app/assets/`, ready for list
 This offline command needs NumPy, Pillow, CairoSVG, and FFmpeg, and currently uses macOS fonts. Source-stage requirements are recorded in `source/mendelssohn-octet/requirements.txt`. The recipe command in [adding a piece](docs/adding-a-piece.md) produces a separate runnable preview, musical review report, and verification results from the preserved sources. It keeps the active player unchanged. Alignment and export are reusable; the LilyPond importer remains a checked adapter for this edition, not an arbitrary-score importer.
 
 ## Git and future hosting
+
+The product, Codex project label, and local Git description are **Mosso**. The checkout remains at `/Users/lancejones/projects/scorelight` by Lance's choice so this Codex workspace continues working. There is no remote repository to rename.
 
 The accepted excerpt player is saved in baseline commit `a67f5a7` on `main`, including the application, prepared playback assets, original score source, and documentation. The complete-finale implementation is saved in milestone commit `7fc4e30`. Local archives, scratch files, caches, and the Python environment are intentionally ignored. No remote is configured, and nothing has been pushed or deployed.
 

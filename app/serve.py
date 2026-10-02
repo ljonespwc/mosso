@@ -61,7 +61,7 @@ if __name__ == '__main__':
     root = Path(__file__).resolve().parent
     server = ThreadingHTTPServer(('127.0.0.1', args.port), partial(RangeHandler, directory=str(root)))
     url = f'http://127.0.0.1:{args.port}'
-    print(f'Eight Voices V9: {url} — Ctrl+C stops the local server.', flush=True)
+    print(f'Mosso: {url} — Ctrl+C stops the local server.', flush=True)
     if not args.no_open:
         threading.Timer(.5, lambda: webbrowser.open(url)).start()
     try:

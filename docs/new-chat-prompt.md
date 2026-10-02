@@ -1,9 +1,9 @@
-# Start the new Scorelight chat
+# Start the new Mosso chat
 
-Add `/Users/lancejones/projects/scorelight` as a project in the Codex sidebar, then start a fresh chat within that project. Paste this:
+Open the **Mosso** project in Codex. Its physical checkout remains `/Users/lancejones/projects/scorelight` by Lance's choice. Start a fresh chat within that project and paste this:
 
 ```text
-We are continuing Scorelight from an earlier chat. Read AGENTS.md, README.md,
+We are continuing Mosso from an earlier chat. Read AGENTS.md, README.md,
 HANDOFF.md, docs/visualization-principles.md, and docs/next-steps.md. The active
 browser app is in app/; archive/ contains historical versions only.
 

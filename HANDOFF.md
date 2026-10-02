@@ -1,8 +1,10 @@
-# Start here: Scorelight handoff
+# Start here: Mosso handoff
 
 This project was created from Lance's original projectless music-visualization chat on 2 October 2026. It contains the active code, source assets, decisions, test evidence, and a local archive. A new chat can continue from these files without recovering the earlier conversation.
 
 ## Current state
+
+- **Name and checkout:** Mosso. Lance explicitly chose to retain the physical checkout at `/Users/lancejones/projects/scorelight` because this Codex workspace is bound to that path. It is a normal directory, not a compatibility symlink. The active branding and local Git description use Mosso; historical migration records and earlier commits retain their original names and paths. No remote repository is configured.
 
 - **Active player:** `app/`, V9 plus dynamics, selected by Lance after review. Do not edit archived copies as the working app.
 - **Latest requested work:** the complete fourth movement, not all four movements. The active player now contains all 429 bars and the full 376.63-second recording, with the accepted presentation preserved. Lance wants a library of roughly 20 pieces over the next couple of weeks. Preparation and verification were made reusable where needed; no library UI or new visual effects were added. Lance listened to the finale and authorized saving its checkpoint and building the shared preparation workflow. No new musical timing corrections were supplied.
