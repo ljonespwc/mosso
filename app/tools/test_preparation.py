@@ -97,6 +97,10 @@ class Preparation(unittest.TestCase):
         self.assertIn('Other performance', result)
         self.assertNotIn('Mendelssohn', result)
         self.assertTrue((player/'patterns.mjs').exists())
+        self.assertTrue((player/'information-panel.mjs').exists())
+        self.assertTrue((player/'theme.css').exists())
+        self.assertNotIn('Follow the first idea', result)
+        self.assertEqual(result.count('<!-- piece-information:start -->'), 1)
         self.assertIn('id="stage"', result)
         self.assertIn('href="brand/mosso-bloom.png"', result)
         self.assertEqual((player/'brand/mosso-bloom.png').read_bytes(),

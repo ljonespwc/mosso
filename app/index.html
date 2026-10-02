@@ -3,11 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#080e15">
-  <meta name="description" content="See classical music in motion. Explore real performances and the scores that bring them to life.">
+  <meta name="theme-color" content="#101211">
+  <meta name="description" content="Watch the music move you. Explore real classical performances through a moving score, starting with Mendelssohn’s Octet finale.">
   <title>Mosso — See classical music in motion</title>
   <link rel="icon" href="brand/mosso-bloom.png" type="image/png">
-  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="theme.css?v=mosso-1">
+  <link rel="stylesheet" href="home.css?v=home-3">
 </head>
 <body>
   <div class="page">
@@ -15,32 +16,43 @@
       <div class="brand">
         <img class="brand-mark" src="brand/mosso-bloom.png" alt="" width="1254" height="1254" fetchpriority="high">
         <div class="brand-type">
-          <h1 class="brand-name">mosso</h1>
+          <p class="brand-name">mosso</p>
           <p class="brand-tagline">See classical music in motion</p>
         </div>
       </div>
     </header>
 
     <main>
-      <section aria-labelledby="pieces-heading">
-        <h2 id="pieces-heading">The pieces</h2>
-        <ul class="pieces">
-          <li>
-            <a class="piece" href="player.html" aria-labelledby="octet-composer octet-title octet-movement" aria-describedby="octet-details">
-              <div class="piece-info">
-                <p class="composer" id="octet-composer">Felix Mendelssohn</p>
-                <h3 id="octet-title">Octet in E-flat major, <span class="catalogue">Op. 20</span></h3>
-                <p class="movement" id="octet-movement">IV. Presto</p>
-                <p class="piece-details" id="octet-details"><span>8 string parts</span><span aria-hidden="true">·</span><span>6 min 17 sec</span></p>
-              </div>
-              <span class="open-piece" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </span>
-            </a>
-          </li>
-        </ul>
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="hero-copy">
+          <h1 id="hero-heading">Watch the music move you.</h1>
+          <p class="hero-description">Real performances, brought to life through a moving score. Follow each instrument, catch new details, and rediscover some of your favourites.</p>
+          <a class="hero-link" href="#first-listen">Explore the music <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <img src="images/home-instruments.webp" width="1448" height="1086" alt="" fetchpriority="high">
+        </div>
+      </section>
+
+      <section class="first-listen" id="first-listen" aria-labelledby="listen-heading">
+        <h2 id="listen-heading">Choose a piece to experience:</h2>
+        <a class="piece" href="player.html" aria-labelledby="octet-action octet-composer octet-title octet-movement" aria-describedby="octet-details">
+          <div class="piece-preview">
+            <img src="images/octet-preview.webp" width="1440" height="641" alt="Eight instrument parts illuminated in colour in Mosso’s moving score." loading="lazy">
+            <span class="preview-caption">A moment from the score</span>
+          </div>
+          <div class="piece-info">
+            <p class="composer" id="octet-composer">Felix Mendelssohn</p>
+            <h3 id="octet-title">Octet in E-flat major</h3>
+            <p class="movement" id="octet-movement">Finale · Presto · Op. 20</p>
+            <p class="listening-hook">A quick idea starts in the cellos and gathers all eight parts. Watch the conversation unfold.</p>
+            <p class="piece-details" id="octet-details"><span>6 min 17 sec</span><span aria-hidden="true">·</span><span>8 string parts</span></p>
+            <span class="open-piece" id="octet-action">Watch &amp; listen <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </div>
+        </a>
       </section>
     </main>
+    <footer class="site-footer"><small>© 2026 Lance Jones</small></footer>
   </div>
 </body>
 </html>

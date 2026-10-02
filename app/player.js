@@ -7,7 +7,9 @@ import { NoteTimeline, InstrumentActivity, validateScore } from "./timeline.mjs?
 import { preparePortraitFrames } from "./portraits.mjs";
 import { ScoreTiles } from "./score-tiles.mjs";
 import { DynamicsRenderer } from "./dynamics.mjs";
+import { setupInformationPanel } from "./information-panel.mjs";
 (() => {
+  setupInformationPanel();
   const $ = (id) => document.getElementById(id);
   const audio = $("audio"),
     canvas = $("stage"),
@@ -551,7 +553,7 @@ import { DynamicsRenderer } from "./dynamics.mjs";
       return;
     }
     if (
-      e.target.closest("input,button,a,summary") ||
+      e.target.closest("input,button,a,summary,#piece-panel") ||
       e.ctrlKey ||
       e.metaKey ||
       e.altKey
@@ -596,6 +598,11 @@ import { DynamicsRenderer } from "./dynamics.mjs";
     data = await response.json();
     validateScore(data);
     L = { ...data.layout };
+    $("piece-title").textContent = data.piece.work || data.piece.title;
+    $("piece-composer").textContent = data.piece.composer;
+    // The original bitmap header is replaced by responsive HTML. Crop only
+    // that header; canvas coordinates and instrument hit areas stay together.
+    $("player").style.setProperty("--header-crop", `${(Math.max(0, L.SCORETOP - 11) / L.W) * 100}%`);
     L.LANE = (L.BOTTOM - L.TOP) / data.piece.parts.length;
     patterns = detectPatterns(
       data.notes,

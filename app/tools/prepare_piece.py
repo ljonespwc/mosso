@@ -170,9 +170,11 @@ def build_preview(player, piece, about):
     shutil.copytree(APP/'brand', player/'brand')
     page = (APP/'player.html').read_text()
     page = re.sub(r'<title>.*?</title>', lambda _: '<title>'+html.escape(piece['title'])+' — Mosso</title>', page)
-    page = re.sub(r'<h1 class="sr-only">.*?</h1>', lambda _: '<h1 class="sr-only">'+html.escape(piece['composer']+' — '+piece['title'])+'</h1>', page)
     page = re.sub(r'(<canvas[^>]*aria-label=")[^"]*', r'\1Scrolling score with live note illumination.', page)
-    page = re.sub(r'  <details class="credits">.*?</details>', lambda _: about.read_text().strip(), page, flags=re.S)
+    page, count = re.subn(r'<!-- piece-information:start -->.*?<!-- piece-information:end -->',
+                         lambda _: '<!-- piece-information:start -->\n'+about.read_text().strip()+'\n<!-- piece-information:end -->',
+                         page, flags=re.S)
+    require(count == 1, 'Player template needs one piece-information slot')
     (player/'index.html').write_text(page)
 
 

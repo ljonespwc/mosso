@@ -47,7 +47,7 @@ All paths resolve relative to the recipe, regardless of the process's working di
 | `recording` | Exact human recording to align. |
 | `portraits` | Folder of existing PNG instrument portraits. |
 | `reviewed_anchors` | Timing-correction JSON; an empty array is valid. |
-| `about` | Trusted local HTML for the complete About this performance element, including credits. |
+| `about` | Trusted local HTML for the piece-information slot: an optional listening guide and background, plus the complete recording/score credits disclosure. Listening text is piece-specific and static. |
 | `piece` | Titles, composer, performer, bars, constant meter, credit line, and ordered parts with names, clefs, colours, and portrait filenames. |
 
 Edit the timing-correction file, not generated timing or visual effects. Each entry has `beat` (quarter-note beats from zero, even in cut time) and `time` (recording seconds). Use reviewed values on half-quarter positions, within the score/recording, increasing strictly in both fields. Every entry constrains alignment and survives rebuilding into a new output folder.

@@ -10,7 +10,7 @@ The current player keeps V9's five note effects, source score, human performance
 
 Click **Play** to watch the scrolling score and five note effects. A soft atmospheric glow follows the full recording's smoothed energy.
 
-The page leads with the piece title, **Octet in E-flat major, Op. 20**, beneath the composer. The recording credit remains below the score. Playback progress, elapsed/total time, and the bar counter appear only in the transport. The former product tagline, upper-right movement/part summary, entered-voice count, duplicate progress/bar displays, fast-passage shortcut, and visible focus instructions are removed. **About this performance** remains collapsed beneath the player with its full content, pending a separate information-panel design.
+The page leads with the piece title, **Octet in E-flat major, Op. 20**, beneath the composer. The recording credit remains below the score. Playback progress, elapsed/total time, and the bar counter appear only in the transport. The former product tagline, upper-right movement/part summary, entered-voice count, duplicate progress/bar displays, fast-passage shortcut, and visible focus instructions are removed. **About the piece** opens an optional information panel; its **Recording, score & sources** disclosure retains the complete attribution and explanatory content.
 
 Click a row to keep its notation and effects bright and dim the others. Click it again or press Escape outside fullscreen to restore the ensemble. The full human recording always plays. Seeking, volume, fullscreen, and keyboard controls are retained.
 
@@ -22,9 +22,19 @@ The vertical colour stripes and horizontal activity bars have been removed. The 
 
 Double-click **Open Player.command**, or run `python3 serve.py` in this folder. The local server opens the Mosso homepage at `http://127.0.0.1:8050`; choose the Octet listing to open `/player.html`. Keep its terminal open; Ctrl+C stops it. If the preview server is already running, use that address directly.
 
-The entry page uses the approved Balanced bloom-C lockup: Helvetica Neue for the lowercase wordmark, Avenir Next for the tagline “See classical music in motion,” and the existing dark player palette. The lockup scales proportionally to a 96px logo box on desktop/tablet and 90px on phones, with compact header spacing so the pieces lead. The bloom alone is the shared homepage and player favicon, also copied into standalone prepared previews. Fonts use local system stacks with fallbacks; no font service is required. The logo is stored separately in `brand/` so offline music-asset exports do not replace it. `home.css` applies only to the homepage; the player retains `style.css`. Piece preparation reads `player.html` as its template and continues to write a standalone `index.html` in each generated preview.
+The entry page uses the approved Balanced bloom-C lockup: Helvetica Neue for the lowercase wordmark, Avenir Next for the tagline “See classical music in motion,” and the existing dark player palette. The lockup scales proportionally to a 96px logo box on desktop/tablet and 90px on phones, with compact header spacing so the pieces lead. The bloom alone is the shared homepage and player favicon, also copied into standalone prepared previews. Fonts use local system stacks with fallbacks; no font service is required. The logo is stored separately in `brand/` so offline music-asset exports do not replace it. `theme.css` supplies shared neutral dark surfaces, soft off-white text, mint accents, and the Avenir-based sans-serif stack. `home.css` and `style.css` keep the homepage and player layouts separate. The provisional serif piece titles have been replaced with the shared sans-serif. Piece preparation reads `player.html` as its template and continues to write a standalone `index.html` in each generated preview.
 
 Any static HTTP server works. No build, external service, or package installation is needed. Opening the HTML as a local file will not work because browser fetches require HTTP. This version has not been published. Earlier versions are preserved under `../archive/`; archived preview addresses are historical snapshots.
+
+The homepage introduces Mosso with “Watch the music move you,” a decorative instrument ensemble, and one featured finale. Its score preview is exported from the actual player at 20.2 seconds, bar 24. The whole feature is a keyboard-accessible link to the player. Homepage-only artwork and generation provenance live in `images/`; these assets are separate from the shared brand files and are not copied into prepared player previews. The homepage uses no JavaScript or autoplay audio.
+
+## Information panel
+
+About the piece opens a non-modal reading panel alongside the player on wide screens (over 1100px), and below it on smaller screens. It starts closed, slides in over 260ms, and uses no animation when reduced motion is requested. Its close control remains visible while its content scrolls. Opening and closing never changes the audio, position, volume, or focused instrument. Escape inside the panel closes it outside fullscreen; the player's existing Escape behavior remains elsewhere.
+
+The composer and title are responsive HTML populated from score metadata. The original prepared bitmap header is clipped above the score; the canvas keeps its original aspect ratio and all instrument hit targets remain in the same coordinate system. Musical images, notation, timing, and rendering rules are unchanged.
+
+`information-panel.mjs` handles the small independent open/close interaction. The piece-specific guide, background, and source disclosure come from the existing recipe's `about` HTML file. `build_preview()` replaces the entire marked piece-information slot, allowing a future piece to contain its own guide or only credits. Mendelssohn's guide describes the opening, not the current playback moment. Shared CSS/modules are included in prepared previews.
 
 ## Reusable score rules
 
@@ -58,7 +68,7 @@ Focus filters all five effects, suppresses the shared ensemble bloom/pulse, and 
 
 ## Sources and verification
 
-The active assets cover the complete 429-bar finale: 10,866 animated notes plus 44 grace notes retained as notation, 48 score tiles, 11 deduplicated sprite atlases, and the full 376.63-second recording. Original portrait artwork and accepted effect rules are retained. Recording: Amadeus Chamber Orchestra of Polish Radio, CC BY 3.0. Score: Alexander Klein / Mutopia Project, CC BY-SA 4.0. Attribution and source links remain under **About this performance**. The adaptation remains CC BY-SA 4.0 with recording attribution retained. The complete timing map follows the human performance; it remains estimated ensemble alignment, not isolated tracking of each instrument.
+The active assets cover the complete 429-bar finale: 10,866 animated notes plus 44 grace notes retained as notation, 48 score tiles, 11 deduplicated sprite atlases, and the full 376.63-second recording. Original portrait artwork and accepted effect rules are retained. Recording: Amadeus Chamber Orchestra of Polish Radio, CC BY 3.0. Score: Alexander Klein / Mutopia Project, CC BY-SA 4.0. Attribution and source links remain under **Recording, score & sources** inside the information panel. The adaptation remains CC BY-SA 4.0 with recording attribution retained. The complete timing map follows the human performance; it remains estimated ensemble alignment, not isolated tracking of each instrument.
 
 The full finale contains 236 entrance cues after priority, 259 repeated-note runs with 251 confirmed releases, 109 ensemble arrivals, 680 directional runs with 2,966 directional attack cues after priority, and 1,527 held-note cues. Visual cues do not add musical notes.
 
