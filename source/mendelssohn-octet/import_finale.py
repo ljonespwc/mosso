@@ -171,11 +171,12 @@ def notations(note):
     return found if found is not None else el(note, 'notations')
 
 
-def write_score(destination):
+def write_score(destination, source_directory=None, config=None):
     destination = Path(destination)
     assets = destination / 'assets'
     assets.mkdir(parents=True, exist_ok=True)
-    config = json.loads((ROOT/'assets/piece.json').read_text())
+    source_directory = Path(source_directory) if source_directory else ROOT/'assets'
+    config = dict(config) if config is not None else json.loads((source_directory/'piece.json').read_text())
     config.update(bars=429, score='display.musicxml', complete=True, title=config['work'])
     score = E.Element('score-partwise', version='4.0')
     el(el(score, 'work'), 'work-title', config['work'])
@@ -186,7 +187,7 @@ def write_score(destination):
     plist = el(score, 'part-list')
     events, rests, reports = [], [], []
     for pi, (filename, part_config) in enumerate(zip(FILES, config['parts'])):
-        records, directions, report = read_part(ROOT/'assets/lilypond/MendelssohnOctet-lys'/f'{filename}_4.ly')
+        records, directions, report = read_part(source_directory/'lilypond/MendelssohnOctet-lys'/f'{filename}_4.ly')
         reports.append(report)
         definition = el(plist, 'score-part', id=f'P{pi+1}')
         el(definition, 'part-name', part_config['name'])
@@ -329,7 +330,7 @@ def write_score(destination):
             if mi == config['bars']-1: el(el(measure, 'barline', location='right'), 'bar-style', 'light-heavy')
         assert not pending_ties, (filename, pending_ties)
     # A regression against the previously accepted excerpt, independent of IDs.
-    old = json.loads((ROOT/'assets/source-events.json').read_text())
+    old = json.loads((source_directory/'source-events.json').read_text())
     signature = lambda e: (e['part'], e['beat'], e['duration'], e['pitch'], e['tie_stop'], e['tie_start'], e.get('repeat_unit_beats'))
     assert Counter(map(signature, old)) == Counter(signature(e) for e in events if e['measure'] <= 51), 'Opening changed'
     E.indent(score)

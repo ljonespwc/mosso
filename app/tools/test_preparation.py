@@ -1,0 +1,103 @@
+"""Preparation boundaries: bad inputs fail safely; musical corrections persist."""
+from pathlib import Path
+from copy import deepcopy
+import contextlib
+import io
+import json
+import tempfile
+import unittest
+from unittest.mock import patch
+
+from prepare_piece import (ROOT, load_recipe, claim_output, validate_anchors,
+                           validate_source, build_preview, prepare)
+
+
+class Preparation(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.root = Path(self.temp.name).resolve()
+        self.recipe = json.loads((ROOT/'source/mendelssohn-octet/finale/recipe.json').read_text())
+
+    def write(self, name, value):
+        path = self.root/name
+        path.write_text(json.dumps(value))
+        return path
+
+    def test_recipe_paths_are_relative_to_recipe_not_process(self):
+        recipe, paths = load_recipe(self.write('recipe.json', self.recipe))
+        self.assertEqual(paths['recording'], (self.root/'../assets/performance.ogg').resolve())
+        self.assertEqual(len(recipe['piece']['parts']), 8)
+
+    def test_unsupported_adapter_or_invalid_part_fails_before_build(self):
+        for mutate in [lambda r: r['source'].update(adapter='arbitrary-musicxml'),
+                       lambda r: r['piece']['parts'][0].update(color='yellow'),
+                       lambda r: r['piece'].update(beats_per_bar=3.3)]:
+            recipe = deepcopy(self.recipe); mutate(recipe)
+            with self.assertRaises(ValueError): load_recipe(self.write('recipe.json', recipe))
+
+    def test_existing_output_and_source_are_never_overwritten(self):
+        out = self.root/'output'; out.mkdir(); sentinel = out/'keep.txt'; sentinel.write_text('accepted')
+        with self.assertRaises(ValueError): claim_output(out, self.root/'cache', [])
+        self.assertEqual(sentinel.read_text(), 'accepted')
+        for protected in [ROOT/'app', ROOT/'source/mendelssohn-octet/finale', ROOT]:
+            with self.assertRaises(ValueError): claim_output(protected, self.root/'cache', [])
+
+    def test_cache_cannot_write_into_source_or_output(self):
+        for cache in [ROOT/'app/.build', self.root/'output/cache', ROOT/'source/cache']:
+            with self.assertRaises(ValueError): claim_output(self.root/'output', cache, [])
+
+    def test_reviewed_anchors_are_exactly_preserved(self):
+        anchors = [{'beat':0,'time':.04}, {'beat':16.5,'time':3.72}, {'beat':1716,'time':375.9}]
+        path = self.write('anchors.json', anchors); before = path.read_bytes()
+        self.assertEqual(validate_anchors(path, 1716, 376.63), anchors)
+        self.assertEqual(path.read_bytes(), before)
+
+    def test_bad_anchor_order_grid_or_recording_bounds_is_rejected(self):
+        for anchors in [[{'beat':1,'time':3},{'beat':1,'time':4}],
+                        [{'beat':2,'time':4},{'beat':3,'time':2}],
+                        [{'beat':.25,'time':1}], [{'beat':4,'time':11}],
+                        [{'beat':float('nan'),'time':2}]]:
+            with self.assertRaises(ValueError): validate_anchors(self.write('anchors.json', anchors), 8, 10)
+
+    def source_fixture(self):
+        (self.root/'source-score.musicxml').write_text('''<score-partwise><part><measure number="1">
+          <attributes><divisions>4</divisions></attributes>
+          <note id="n1"><pitch><step>C</step><octave>4</octave></pitch><duration>16</duration></note>
+          </measure></part></score-partwise>''')
+        self.write('source-events.json', [dict(id='n1', part=0, beat=0, duration=4, pitch=60)])
+        self.write('rests.json', [])
+        return dict(parts=[{'name':'Test'}], bars=1, beats_per_bar=4)
+
+    def test_source_validator_catches_pitch_and_duration_loss(self):
+        piece = self.source_fixture()
+        self.assertEqual(validate_source(self.root, piece)['events'], 1)
+        for field, value in [('pitch',61), ('duration',2)]:
+            events = [dict(id='n1', part=0, beat=0, duration=4, pitch=60)]; events[0][field]=value
+            self.write('source-events.json', events)
+            with self.assertRaises(ValueError): validate_source(self.root, piece)
+
+    def test_failed_preflight_leaves_a_failure_report_not_a_playable_preview(self):
+        path = self.write('recipe.json', self.recipe)
+        with patch('prepare_piece.shutil.which', return_value=None), contextlib.redirect_stdout(io.StringIO()):
+            with self.assertRaises(ValueError): prepare(path, self.root/'output', self.root/'cache')
+        report = json.loads((self.root/'output/review.json').read_text())
+        self.assertEqual(report['status'], 'failed')
+        self.assertEqual(report['stages'][0]['status'], 'failed')
+        self.assertIn('ffmpeg', report['error'])
+        self.assertFalse((self.root/'output/player/index.html').exists())
+
+    def test_preview_uses_piece_metadata_and_copies_runtime_without_touching_app(self):
+        player = self.root/'player'; player.mkdir()
+        about = self.root/'about.html'; about.write_text('<details class="credits"><summary>Other performance</summary></details>')
+        before = (ROOT/'app/index.html').read_bytes()
+        build_preview(player, dict(title='Another <piece>', composer='Another composer'), about)
+        result = (player/'index.html').read_text()
+        self.assertIn('Another &lt;piece&gt;', result)
+        self.assertIn('Other performance', result)
+        self.assertNotIn('Mendelssohn', result)
+        self.assertTrue((player/'patterns.mjs').exists())
+        self.assertEqual((ROOT/'app/index.html').read_bytes(), before)
+
+
+if __name__ == '__main__': unittest.main(verbosity=2)

@@ -1,0 +1,71 @@
+{
+  "id": "mendelssohn-octet-finale",
+  "source": {
+    "adapter": "mendelssohn-octet-finale",
+    "directory": "../assets"
+  },
+  "recording": "../assets/performance.ogg",
+  "portraits": "../assets",
+  "reviewed_anchors": "timing-corrections.json",
+  "about": "about.html",
+  "piece": {
+    "title": "Octet in E-flat major, Op. 20",
+    "composer": "FELIX MENDELSSOHN",
+    "work": "Octet in E-flat major, Op. 20",
+    "movement": "IV. PRESTO",
+    "performer": "Amadeus Chamber Orchestra of Polish Radio",
+    "bars": 429,
+    "beats_per_bar": 4,
+    "parts": [
+      {
+        "name": "Violin I",
+        "clef": "G",
+        "portrait": "violin-1",
+        "color": "#ffd477"
+      },
+      {
+        "name": "Violin II",
+        "clef": "G",
+        "portrait": "violin-2",
+        "color": "#ffad65"
+      },
+      {
+        "name": "Violin III",
+        "clef": "G",
+        "portrait": "violin-1",
+        "color": "#ff829f"
+      },
+      {
+        "name": "Violin IV",
+        "clef": "G",
+        "portrait": "violin-2",
+        "color": "#e889f2"
+      },
+      {
+        "name": "Viola I",
+        "clef": "C",
+        "portrait": "viola",
+        "color": "#afa0ff"
+      },
+      {
+        "name": "Viola II",
+        "clef": "C",
+        "portrait": "viola",
+        "color": "#77b9ff"
+      },
+      {
+        "name": "Cello I",
+        "clef": "F",
+        "portrait": "cello",
+        "color": "#66eadb"
+      },
+      {
+        "name": "Cello II",
+        "clef": "F",
+        "portrait": "cello",
+        "color": "#b1eb86"
+      }
+    ],
+    "credit_line": "Recording: CC BY 3.0  \u00b7  Score: Alexander Klein / Mutopia, CC BY-SA 4.0  \u00b7  Complete finale"
+  }
+}

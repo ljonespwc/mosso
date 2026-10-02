@@ -1,7 +1,13 @@
 """Check timing behavior independently of the Mendelssohn recording."""
 import unittest
+from pathlib import Path
+import contextlib
+import io
+import json
+import tempfile
+from unittest.mock import patch
 import numpy as np
-from align_score import align_segment, score_features
+from align_score import align_segment, score_features, prepare
 
 
 class Alignment(unittest.TestCase):
@@ -31,6 +37,25 @@ class Alignment(unittest.TestCase):
     def test_score_cannot_silently_extend_beyond_timing_coverage(self):
         with self.assertRaises(AssertionError):
             score_features([dict(beat=3,duration=2,pitch=60)],4,np.arange(60,65))
+
+    def test_reviewed_corrections_constrain_exported_timing_and_survive_rebuild(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            events = root/'events.json'
+            events.write_text(json.dumps([dict(id='n1',beat=0,duration=4,pitch=60)]))
+            corrections = [{'beat':2,'time':.5}, {'beat':4,'time':1.0}]
+            anchors = root/'reviewed.json'; anchors.write_text(json.dumps(corrections))
+            features = np.ones((1,61), np.float32)
+            with (patch('align_score.acoustic_features', return_value=(features,np.arange(61)*.02,np.array([60]),'fixture')),
+                  patch('align_score.find_opening', return_value=(1,.2,0)), contextlib.redirect_stdout(io.StringIO())):
+                prepare(events,root/'unused.wav',root/'first',4,root/'cache',anchors)
+                prepare(events,root/'unused.wav',root/'second',4,root/'cache',anchors)
+            alignment = json.loads((root/'first/alignment.json').read_text())
+            self.assertEqual(next(a['time'] for a in alignment if a['beat']==2), .5)
+            self.assertEqual(alignment[-1]['time'], 1.0)
+            self.assertEqual((root/'first/alignment.json').read_bytes(), (root/'second/alignment.json').read_bytes())
+            self.assertEqual(json.loads((root/'first/alignment-report.json').read_text())['reviewedAnchors'], corrections)
+            self.assertEqual(json.loads(anchors.read_text()), corrections)
 
 
 if __name__=='__main__':unittest.main(verbosity=2)

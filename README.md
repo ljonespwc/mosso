@@ -52,11 +52,11 @@ The prepared complete-finale assets are already in `app/assets/`, ready for list
 
     python3 app/tools/export_assets.py source/mendelssohn-octet/finale scratch/export app/assets/performance.m4a
 
-This offline command needs NumPy, Pillow, CairoSVG, and FFmpeg, and currently uses macOS fonts. Source-stage requirements are recorded in `source/mendelssohn-octet/requirements.txt`. The complete source-to-browser command and library workflow are in [adding a piece](docs/adding-a-piece.md). Alignment and export are reusable; the LilyPond importer remains a checked adapter for this edition, not an arbitrary-score importer.
+This offline command needs NumPy, Pillow, CairoSVG, and FFmpeg, and currently uses macOS fonts. Source-stage requirements are recorded in `source/mendelssohn-octet/requirements.txt`. The recipe command in [adding a piece](docs/adding-a-piece.md) produces a separate runnable preview, musical review report, and verification results from the preserved sources. It keeps the active player unchanged. Alignment and export are reusable; the LilyPond importer remains a checked adapter for this edition, not an arbitrary-score importer.
 
 ## Git and future hosting
 
-The accepted excerpt player is saved in baseline commit `a67f5a7` on `main`, including the application, prepared playback assets, original score source, and documentation. The complete-finale implementation is saved in the following milestone commit. Local archives, scratch files, caches, and the Python environment are intentionally ignored. No remote is configured, and nothing has been pushed or deployed.
+The accepted excerpt player is saved in baseline commit `a67f5a7` on `main`, including the application, prepared playback assets, original score source, and documentation. The complete-finale implementation is saved in milestone commit `7fc4e30`. Local archives, scratch files, caches, and the Python environment are intentionally ignored. No remote is configured, and nothing has been pushed or deployed.
 
 The browser is static HTML, CSS, JavaScript modules, images, JSON, and audio. `app/` is the intended site directory for eventual Vercel hosting. The Python server is only a local preview tool. No Vercel project has been linked or configured; deployment is separate work.
 

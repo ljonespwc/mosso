@@ -4,13 +4,18 @@ Usage: python export_assets.py PATH_TO_PREPARED_SCORE PATH_TO_BROWSER_FOLDER [PR
 The browser runtime itself has no Python, Blender or package dependencies.
 """
 from pathlib import Path
-import sys,json,hashlib,subprocess,math,shutil
+import sys,json,hashlib,subprocess,math,shutil,argparse
 from prepare_assets import prepare_assets
 from PIL import Image
 
-source=Path(sys.argv[1]).resolve();destination=Path(sys.argv[2]).resolve()
+parser=argparse.ArgumentParser(description=__doc__)
+parser.add_argument('source',type=Path);parser.add_argument('destination',type=Path)
+parser.add_argument('prepared_audio',type=Path,nargs='?')
+parser.add_argument('--cache',type=Path,help='Reusable artwork cache outside the preview')
+args=parser.parse_args()
+source=args.source.resolve();destination=args.destination.resolve()
 A=destination/'assets';A.mkdir(parents=True,exist_ok=True)
-v=prepare_assets(source,destination/'.build',scale=2)
+v=prepare_assets(source,args.cache or destination/'.build',scale=2)
 S=v['S'];scale=2;sheet=Image.new('RGBA',(2048,2048));sheet_index=0;x=y=row=0
 sprites=[];image_lookup={};sprite_lookup={};sheet_paths=[]
 def save_sheet():
@@ -50,7 +55,7 @@ for i in range(math.ceil(v['SW']/v['TW'])):
  path=f'score-{i}.webp';im.save(A/path,lossless=True,method=4);tiles.append(path)
 # Prefer a prepared browser recording. Complete pieces retain the natural
 # recording; only the legacy excerpt recipe requests trimming and a fade.
-prepared=Path(sys.argv[3]).resolve() if len(sys.argv)>3 else None
+prepared=args.prepared_audio.resolve() if args.prepared_audio else None
 if prepared:
  shutil.copyfile(prepared,A/'performance.m4a')
 else:
