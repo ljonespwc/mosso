@@ -20,7 +20,9 @@ The vertical colour stripes and horizontal activity bars have been removed. The 
 
 ## Open locally
 
-Double-click **Open Player.command**, or run `python3 serve.py` in this folder. The local server opens `http://127.0.0.1:8050`. Keep its terminal open; Ctrl+C stops it. If the preview server is already running, use that address directly.
+Double-click **Open Player.command**, or run `python3 serve.py` in this folder. The local server opens the Mosso homepage at `http://127.0.0.1:8050`; choose the Octet listing to open `/player.html`. Keep its terminal open; Ctrl+C stops it. If the preview server is already running, use that address directly.
+
+The entry page uses the approved Balanced bloom-C lockup: Helvetica Neue for the lowercase wordmark, Avenir Next for the tagline “See classical music in motion,” and the existing dark player palette. The lockup scales proportionally to a 96px logo box on desktop/tablet and 90px on phones, with compact header spacing so the pieces lead. The bloom alone is the shared homepage and player favicon, also copied into standalone prepared previews. Fonts use local system stacks with fallbacks; no font service is required. The logo is stored separately in `brand/` so offline music-asset exports do not replace it. `home.css` applies only to the homepage; the player retains `style.css`. Piece preparation reads `player.html` as its template and continues to write a standalone `index.html` in each generated preview.
 
 Any static HTTP server works. No build, external service, or package installation is needed. Opening the HTML as a local file will not work because browser fetches require HTTP. This version has not been published. Earlier versions are preserved under `../archive/`; archived preview addresses are historical snapshots.
 

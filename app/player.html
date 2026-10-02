@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080e15">
+  <title>Octet in E-flat major, Op. 20 — Mosso</title>
+  <link rel="icon" href="brand/mosso-bloom.png" type="image/png">
+  <link rel="stylesheet" href="style.css?v=piece-ui-1">
+  <script src="player.js?v=full-finale-1" type="module"></script>
+</head>
+<body>
+<main>
+  <h1 class="sr-only">Felix Mendelssohn — Octet in E-flat major, Op. 20</h1>
+  <section class="player" id="player" aria-label="Mosso music player">
+    <div class="stage-wrap">
+      <canvas id="stage" width="1920" height="1080" role="img" aria-label="Eight scrolling instrument staves with live note illumination and particles. Violin I, II, III and IV; Viola I and II; Cello I and II."></canvas>
+      <div id="instrument-rows" class="instrument-rows" role="group" aria-label="Focus an instrument"></div>
+      <div id="loading" class="loading" role="status">Preparing the score<span></span></div>
+    </div>
+    <div class="transport">
+      <button id="play" class="play" disabled aria-label="Play" title="Play or pause (Space)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path id="play-icon" d="M8 5v14l11-7z"/></svg><span id="play-label">Play</span>
+      </button>
+      <button id="restart" class="icon-button" disabled aria-label="Restart" title="Restart">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h2v16H5zm4 8 11-8v16z"/></svg>
+      </button>
+      <div class="timeline">
+        <label class="sr-only" for="seek">Playback position</label>
+        <input id="seek" type="range" min="0" max="1" value="0" step="0.01" disabled aria-valuetext="Preparing the recording">
+        <div class="timeline-labels"><span id="elapsed">0:00</span><span id="bar">Preparing score</span><span id="duration">—</span></div>
+      </div>
+      <div class="volume-control">
+        <button id="mute" class="icon-button" aria-label="Mute" title="Mute">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><path id="sound-waves" d="M15 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </button>
+        <label class="sr-only" for="volume">Volume</label><input id="volume" type="range" min="0" max="1" step="0.01" value="1">
+      </div>
+      <button id="fullscreen" class="icon-button" aria-label="Enter fullscreen" title="Fullscreen">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+      </button>
+    </div>
+    <audio id="audio" preload="auto"></audio>
+  </section>
+  <p id="message" role="status" aria-live="polite"></p>
+  <p id="focus-status" class="sr-only" role="status"></p>
+  <p id="focus-help" class="sr-only">Visual focus keeps the full ensemble playing. Select a row to highlight its notes and effects and dim the others. Select it again to restore all instruments.</p>
+  <details class="credits">
+    <summary>About this performance</summary>
+    <p>Felix Mendelssohn · Octet in E-flat major, Op. 20 · IV. Presto. A real performance by the Amadeus Chamber Orchestra of Polish Radio, 27 June 2021. The lanes represent the score's eight string parts.</p>
+    <p>Recording: <a href="https://commons.wikimedia.org/wiki/File:The_Amadeus_Chamber_Orchestra_of_Polish_Radio_-_Mendelssohn%27s_String_Octet_in_E-flat_major,_Op._20,_MWV_R_20_-_IV._Presto.ogg" target="_blank" rel="noreferrer">Amadeus Chamber Orchestra of Polish Radio</a>, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noreferrer">CC BY 3.0</a>. The complete finale, with its natural beginning and ending, transcoded for browser playback.</p>
+    <p>Score: Alexander Klein / <a href="https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=612" target="_blank" rel="noreferrer">Mutopia Project</a>, based on Julius Rietz's 1877 edition, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>. All 429 bars re-engraved, timed and animated. Precisely measured repeated-note abbreviations are expanded into individual notes; ties remain sustained. Grace notes and trills retain their notation without invented individual attack timings. The original source is preserved.</p>
+    <p>This adaptation is shared under CC BY-SA 4.0 with the original recording's attribution retained. No performer endorsement is implied. Timing is estimated against the recording; it is not isolated tracking of each instrument. Instrument portraits turn from grayscale to their natural colour while their score part plays, staying in colour through very brief gaps. They indicate playing and resting, not loudness.</p>
+    <p>Click any instrument row to focus its notation and effects. Click it again, or press Escape outside fullscreen, to restore the ensemble. Visual focus keeps the full recording playing.</p>
+    <p>Five score-based effects follow the music: entrance rings, repeating-note charges with curved light fans at the ends of longer figures, a shared pulse that opens into a larger bloom at selected ensemble arrivals, directional sparks for rising or falling runs, and a small, soft glow while longer notes sound. Brief returns receive quieter entrance accents, and ordinary trails clear faster in busy passages. Consecutive longer notes receive the same glow; ties continue it without another attack. These cues describe score patterns, not measured loudness or inferred climaxes.</p>
+    <p>A soft field of light follows the recording’s smoothed overall energy. It reflects the full ensemble, not an individual instrument’s loudness.</p>
+    <p class="keyboard-help">Space: play/pause · Left/right arrows: seek five seconds · Home: restart. Tab to a row and press Enter or Space to focus it. Escape restores all instruments outside fullscreen. Keyboard playback controls work when focus is outside a slider or button.</p>
+  </details>
+  <noscript>This player needs JavaScript to animate the score. Enable JavaScript and reload.</noscript>
+</main>
+</body>
+</html>

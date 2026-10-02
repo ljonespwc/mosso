@@ -90,14 +90,19 @@ class Preparation(unittest.TestCase):
     def test_preview_uses_piece_metadata_and_copies_runtime_without_touching_app(self):
         player = self.root/'player'; player.mkdir()
         about = self.root/'about.html'; about.write_text('<details class="credits"><summary>Other performance</summary></details>')
-        before = (ROOT/'app/index.html').read_bytes()
+        before = {name: (ROOT/'app'/name).read_bytes() for name in ('index.html', 'player.html')}
         build_preview(player, dict(title='Another <piece>', composer='Another composer'), about)
         result = (player/'index.html').read_text()
         self.assertIn('Another &lt;piece&gt;', result)
         self.assertIn('Other performance', result)
         self.assertNotIn('Mendelssohn', result)
         self.assertTrue((player/'patterns.mjs').exists())
-        self.assertEqual((ROOT/'app/index.html').read_bytes(), before)
+        self.assertIn('id="stage"', result)
+        self.assertIn('href="brand/mosso-bloom.png"', result)
+        self.assertEqual((player/'brand/mosso-bloom.png').read_bytes(),
+                         (ROOT/'app/brand/mosso-bloom.png').read_bytes())
+        for name, contents in before.items():
+            self.assertEqual((ROOT/'app'/name).read_bytes(), contents)
 
 
 if __name__ == '__main__': unittest.main(verbosity=2)

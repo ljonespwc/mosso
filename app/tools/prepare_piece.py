@@ -167,7 +167,8 @@ def build_preview(player, piece, about):
         if path.suffix in ('.js', '.mjs', '.css') and not path.name.startswith('verify_'):
             shutil.copyfile(path, player/path.name)
     shutil.copyfile(APP/'serve.py', player/'serve.py')
-    page = (APP/'index.html').read_text()
+    shutil.copytree(APP/'brand', player/'brand')
+    page = (APP/'player.html').read_text()
     page = re.sub(r'<title>.*?</title>', lambda _: '<title>'+html.escape(piece['title'])+' — Mosso</title>', page)
     page = re.sub(r'<h1 class="sr-only">.*?</h1>', lambda _: '<h1 class="sr-only">'+html.escape(piece['composer']+' — '+piece['title'])+'</h1>', page)
     page = re.sub(r'(<canvas[^>]*aria-label=")[^"]*', r'\1Scrolling score with live note illumination.', page)

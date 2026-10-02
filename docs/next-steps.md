@@ -1,6 +1,6 @@
 # Next conversation
 
-Updated 2 October 2026 after the full-finale checkpoint and recipe-driven preparation workflow.
+Updated 2 October 2026 after the full-finale preparation workflow and Mosso homepage integration review.
 
 ## Current priority
 
@@ -10,9 +10,9 @@ The accepted 46-second player remains preserved in Git baseline `a67f5a7`. The f
 
 ## Resume here
 
-1. Check Git status and the local player at http://127.0.0.1:8051/. The recipe command creates a separate preview on port 8054 when started; verify current process and Git state before assuming a preview is still running.
+1. Check Git status and the local homepage at http://127.0.0.1:8051/, then follow its listing to `/player.html`. Continue player work in `app/player.html`; `app/index.html` and `app/home.css` now own the separately requested entry page. The recipe command creates a separate preview on port 8054 when started; verify current process and Git state before assuming a preview is still running.
 2. Review timing and notation across the whole movement, especially grace notes, trills, alternating tremolos, sparse passages, and the natural ending. Automated alignment and independent acoustic checks are evidence, not exact tracking of every instrument. Keep reviewed timing corrections in the alignment inputs rather than hard-coding visual triggers.
-3. Finish the UI, then choose a contrasting second piece with a complete score and a usable human recording. Lance wants roughly 20 pieces over the next couple of weeks. Reuse preparation and verification, improving import support when a real source requires it. Do not infer authorization to select and ingest 19 unchosen works or build library navigation yet.
+3. Finish the UI, then choose a contrasting second piece with a complete score and a usable human recording. Lance wants roughly 20 pieces over the next couple of weeks. Reuse preparation and verification, improving import support when a real source requires it. The explicitly requested homepage now contains the approved Balanced Mosso header and a single finale listing. Do not infer authorization to select and ingest 19 unchosen works or add further library features.
 4. Preserve the accepted UI, note effects, grayscale/colour portrait activity, and visual-only focus. A future plaque/information box and instrument-specific styling remain discussion topics.
 
 ## Accepted visual direction

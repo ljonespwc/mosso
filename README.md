@@ -10,7 +10,7 @@ From this project folder:
 
     python3 app/serve.py
 
-The player opens at http://127.0.0.1:8050/. If that port is still occupied by the original chat's preview, use:
+The homepage opens at http://127.0.0.1:8050/; its piece listing links to the existing finale player at `/player.html`. If that port is still occupied by the original chat's preview, use:
 
     python3 app/serve.py --port 8051
 
@@ -36,7 +36,7 @@ The saved measurements are evidence from the original local Chrome checks, not a
 
 | Folder | Purpose |
 | --- | --- |
-| `app/` | Active V9 player with dynamics, prepared assets, verification scripts, and local server. |
+| `app/` | Mosso homepage and active V9 player with dynamics, prepared assets, verification scripts, and local server. |
 | `app/tools/` | Offline browser asset preparation and export. |
 | `source/mendelssohn-octet/` | Original LilyPond and MusicXML, timed events and alignment, human recording, engraving assets, Blender source and portraits, and original production scripts. |
 | `source/mendelssohn-octet/finale/` | Complete-finale MusicXML, engraving, timed events, alignment and review evidence. The original excerpt assets remain separate regression fixtures. |
