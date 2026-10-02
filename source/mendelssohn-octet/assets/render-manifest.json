@@ -1,0 +1,16 @@
+{
+  "parts": 8,
+  "resolution": [
+    3840,
+    2160
+  ],
+  "fps": 60,
+  "duration": 45.6,
+  "notes": 1426,
+  "tile_width": 1920,
+  "cache_tiles": 3,
+  "notation_scale": 0.6091867469879518,
+  "instrument_column_fraction": 0.14479166666666668,
+  "bar_duration_beats": 4,
+  "score_alignment": "spectral alignment in half-quarter steps, 20 ms audio grid; estimated, not hand-verified note by note"
+}

@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "partCounts": [
+    1,
+    4,
+    6,
+    8,
+    10,
+    12,
+    15,
+    16
+  ],
+  "sourceUnchanged": true,
+  "tiesExcluded": true,
+  "chordsGrouped": true,
+  "tempoInvariant": true,
+  "stableReplay": true,
+  "focusRespected": true,
+  "reducedMotionRespected": true,
+  "noTruncatedRepeatRelease": true,
+  "directionalRunsRespectPitch": true,
+  "restsChordsAndOverlapsExcluded": true,
+  "tiedHaloContinuous": true,
+  "sourceNotes": 1426,
+  "events": 784,
+  "entrances": 18,
+  "repeatRuns": 34,
+  "repeatReleases": 30,
+  "ensembleArrivals": 9,
+  "directionalRuns": 64,
+  "directionalAttacks": 252,
+  "sustainedLandings": 25,
+  "examples": {
+    "entrance": 4.9,
+    "repeat": 16.2,
+    "ensemble": 16.4,
+    "direction": 2.58,
+    "sustain": 16.62
+  },
+  "rules": {
+    "restBeats": 2,
+    "repeatMinAttacks": 4,
+    "repeatMaxInterval": 1,
+    "ensembleFraction": 0.75,
+    "ensembleCooldownBeats": 8,
+    "directionMinAttacks": 4,
+    "directionMaxInterval": 1,
+    "directionMaxSemitones": 12,
+    "sustainPrecedingAttacks": 3,
+    "sustainMinBeats": 2,
+    "sustainDurationRatio": 2
+  }
+}

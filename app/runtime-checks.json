@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "sourceNoteQueries": 1298,
+  "longHeldFixtureNotes": 120000,
+  "timelineMatchesFullScan": true,
+  "invalidDataRejected": true,
+  "tileConcurrencyBound": 3,
+  "staleLoadsDiscarded": true,
+  "sameWindowNoAsyncWork": true,
+  "effectCacheBound": 256,
+  "cacheEvictionDeterministic": true
+}

@@ -1,0 +1,42 @@
+{
+  "byteRanges": true,
+  "deterministicSeek": true,
+  "errors": "",
+  "examples": {
+    "direction": 2.08,
+    "ensemble": 15.899999,
+    "entrance": 4.399999,
+    "repeat": 15,
+    "sustain": 15.42
+  },
+  "focusRows": 8,
+  "nativeAudio": true,
+  "passed": true,
+  "pausedStable": true,
+  "range416": true,
+  "rapidPausedSeeks": 80,
+  "rapidPlayingSeeks": 25,
+  "replayFromEnd": true,
+  "version": "V9",
+  "keyboardSeek": true,
+  "escapeFocus": true,
+  "homeKey": true,
+  "volume": true,
+  "mute": true,
+  "fullscreen": true,
+  "narrowLayoutNoOverflow": true,
+  "reducedMotionRedraw": true,
+  "uncaughtBrowserErrors": 0,
+  "visualComparison": {
+    "sampleTimes": [
+      0,
+      2.8,
+      16.93,
+      31.9,
+      37.3,
+      43.1
+    ],
+    "matchingPixelsExceptCorrectedBorder": true,
+    "startingFrameRepeatable": true
+  }
+}

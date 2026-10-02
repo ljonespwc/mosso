@@ -1,0 +1,19 @@
+{
+  "allAssetsByteIdentical": true,
+  "assets": {
+    "atlas-2.webp": "0bafa179c21accc00d5a7457d5388a9af03f91b2ac38a18023be61140026de1f",
+    "score-2.webp": "df51319538535c73a2614489e1e7b37a3bcb4ffd56f432b3921684bf6ad23ff6",
+    "score-3.webp": "94d7b70a74c8aecbb7eea7c7db887936bc5d09d6e90bcfb138dd6f8c473bb415",
+    "score-4.webp": "a96970822b6b0de5252c1150cdae6945e4d66ae2988eb3fc90256318191d6d38",
+    "score.json": "1957d0a97ebedceae88ae1ce470d7ac2f88551b84a815ed48fc31b7696af3d95",
+    "score-5.webp": "a56e81fc39bdde101c694fc655e63330d2b8349972a466b885b9d905ea8535e1",
+    "backdrop.webp": "8eff0216ba5f3163f49e52aa7c8c346498ed35daa543f5a43dfb77bc499b493d",
+    "atlas-0.webp": "2de827e4c0fd4dd27f0f1dd08e0d6f10096d9af0680d46e7b1e81e4a896b4068",
+    "score-0.webp": "a1a10ebd847c48ee70546b9bb6605dd8c25dad47dbeb6927b4f681d234aae687",
+    "score-1.webp": "115c7772c8da9503256de9c078d34f5605fa34c6a0637c2ee50151bc79cd0370",
+    "atlas-1.webp": "508fd2d802018ba5b9fd154653267f7ce88a449820121d4934d143fb8b002cf6",
+    "performance.m4a": "90cab7c5581ae41cf3465465493dc045fde352ada14f1beafd4b3caf572119cf"
+  },
+  "videoDependency": false,
+  "uncompressedNotesProcessedOneAtATime": true
+}

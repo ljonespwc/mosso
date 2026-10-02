@@ -1,0 +1,197 @@
+"""Prepare browser artwork from an already engraved, aligned score.
+
+This offline stage creates tiles, note glyphs, and instrument portraits. It
+never imports or executes the video compositor and writes only to cache_dir.
+The existing V5 score importer and alignment remain piece-specific inputs.
+"""
+from pathlib import Path
+from functools import lru_cache
+import xml.etree.ElementTree as E
+import copy, json, io, re, math, hashlib
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance, ImageChops
+import cairosvg
+
+def prepare_assets(source, cache_dir, scale=2):
+ R=Path(source).resolve()/'assets';cache_dir=Path(cache_dir);cache_dir.mkdir(parents=True,exist_ok=True)
+ C=json.load(open(R/'piece.json'));PARTS=C['parts'];N_PARTS=len(PARTS)
+ S=scale;W,H=1920,1080;WW,HH=round(W*S),round(H*S)
+ TOP,BOTTOM=183,992;LANE=(BOTTOM-TOP)/N_PARTS;CY=[TOP+LANE*(p+.5) for p in range(N_PARTS)]
+ K=min(.88,LANE/166);LEFT,RIGHT,NOW=390,1862,737;SPEED=240.;PAD=180;LEAD=.8
+ COLORS=[p['color'] for p in PARTS];RGB=[tuple(bytes.fromhex(c[1:])) for c in COLORS]
+ NS='http://www.w3.org/2000/svg';N={'s':NS};E.register_namespace('',NS);E.register_namespace('xlink','http://www.w3.org/1999/xlink')
+ root=E.parse(R/'continuous.svg').getroot();mei=E.parse(R/'continuous.mei').getroot()
+ ids={el.get('{http://www.w3.org/XML/1998/namespace}id'):el for el in mei.iter()}
+ es=json.load(open(R/'timed-notes.json'));rests=json.load(open(R/'rests.json'));anchors=json.load(open(R/'alignment.json'))
+ bb=np.array([a['beat'] for a in anchors]);tt=np.array([a['time'] for a in anchors]);FINISH=float(tt[-1]);DURATION=FINISH+LEAD+.7
+ SW=math.ceil(PAD+SPEED*FINISH+400);TW=1920
+ byid={e['id']:e for e in es};note_groups={g.get('id'):g for g in root.findall('.//s:g[@class="note"]',N)}
+ def xyof(use):return tuple(map(float,re.search(r'translate\(([-\d.]+), ([-\d.]+)\)',use.get('transform')).groups()))
+ def timeof(beat):return float(np.interp(beat,bb,tt))
+ def target(t):return (PAD+t*SPEED)*10/K
+ for e in es:
+  g=note_groups[e['id']];x,y=xyof(g.find('s:g[@class="notehead"]/s:use',N));e['oldx']=x+113;e['oldy']=y;e['worldx']=target(e['start']);e['dx']=e['worldx']-e['oldx']
+ shifts={}
+ for e in es:shifts.setdefault(e['oldx'],[]).append(e['dx'])
+ xa=np.array(sorted(shifts));dxa=np.array([np.mean(shifts[x]) for x in xa])
+ knots=[];deltas=[]
+ for i,x in enumerate(xa):
+  gap=min(x-xa[i-1] if i else 1000,xa[i+1]-x if i+1<len(xa) else 1000);pad=min(150,gap*.35)
+  knots.extend([x-pad,x+pad]);deltas.extend([dxa[i],dxa[i]])
+ def warp(x):return float(x+np.interp(x,knots,deltas))
+ def near_shift(x):
+  right=min(len(xa)-1,int(np.searchsorted(xa,x)));left=max(0,right-1)
+  return float(dxa[left if abs(xa[left]-x)<=abs(xa[right]-x) else right])
+ num=r'[-+]?(?:\d*\.\d+|\d+)(?:[eE][-+]?\d+)?'
+ def warped_path(s):
+  parts=re.findall('[A-Za-z]|'+num,s);count=0;out=[]
+  for v in parts:
+   if v.isalpha():
+    assert v in 'MLCZ','Unexpected path command '+v
+    out.append(v);count=0
+   else:out.append(f'{warp(float(v)):.3f}' if count%2==0 else v);count+=1
+  return ' '.join(out)
+ def transform_geom(g):
+  for p in g.iter():
+   if p.tag=='{'+NS+'}path':p.set('d',warped_path(p.get('d')))
+   elif p.tag=='{'+NS+'}polygon':
+    nums=list(map(float,re.findall(num,p.get('points'))));p.set('points',' '.join(f'{warp(nums[i]):.3f},{nums[i+1]}' for i in range(0,len(nums),2)))
+  return g
+ first=root.find('.//s:g[@class="measure"]',N);centers=[]
+ for st in first.findall('s:g[@class="staff"]',N):centers.append((float(re.search(r'M[\d.]+ ([\d.]+)',st.find('s:path',N).get('d')).group(1))+360)/10)
+ assert len(centers)==N_PARTS
+ for e in es:e['y']=CY[e['part']]+K*(e['oldy']/10-centers[e['part']])
+ def svg_container(width=SW,height=H):
+  out=E.Element('{'+NS+'}svg',{'viewBox':f'0 0 {width} {height}','id':root.get('id')})
+  out.append(copy.deepcopy(root.find('s:defs',N)));out.append(copy.deepcopy(root.find('s:style',N)))
+  inn=E.SubElement(out,'{'+NS+'}g',{'fill':'#d8e0dc','color':'#d8e0dc','font-family':'Times, serif'})
+  return out,inn
+ out,inn=svg_container();lanes=[E.SubElement(inn,'{'+NS+'}g',{'transform':f'translate(0,{CY[p]-K*centers[p]}) scale({K/10})'}) for p in range(N_PARTS)]
+ restmap={r['id']:r for r in rests}
+ placed_notes={}
+ for e in es:
+  g=copy.deepcopy(note_groups[e['id']]);g.set('transform',f'translate({e["dx"]},0)');lanes[e['part']].append(g);placed_notes[e['id']]=g
+ for p in range(N_PARTS):
+  for st in root.findall('.//s:g[@class="staff"]',N)[p::N_PARTS]:
+   for r in st.findall('.//s:g',N):
+    cl=r.get('class','')
+    if cl in ['rest','mRest']:
+     ev=restmap[r.get('id')];ng=copy.deepcopy(r);x,y=xyof(ng.find('.//s:use',N));beat=ev['beat']+(ev['duration']/2 if ev['whole'] else 0)
+     ng.set('transform',f'translate({target(timeof(beat))-x-100},0)');ng.set('fill','#a1afb6');ng.set('color','#a1afb6');lanes[p].append(ng)
+    elif cl.startswith('ledgerLines'):
+     for path in r.findall('s:path',N):
+      vals=list(map(float,re.findall(num,path.get('d'))));cx=(vals[0]+vals[2])/2;ng=copy.deepcopy(path);ng.set('transform',f'translate({near_shift(cx)},0)');lanes[p].append(ng)
+    elif cl=='bTrem':
+     ev=byid[r.find('s:g[@class="note"]',N).get('id')]
+     for use in r.findall('s:use',N):
+      ng=E.Element('{'+NS+'}g',{'transform':f'translate({ev["dx"]},0)'});ng.append(copy.deepcopy(use));lanes[p].append(ng)
+    elif cl=='chord':
+     firstnote=r.find('s:g[@class="note"]',N);ev=byid[firstnote.get('id')]
+     for child in r:
+      if child.get('class')!='note':
+       ng=copy.deepcopy(child);ng.set('transform',f'translate({ev["dx"]},0)');lanes[p].append(ng)
+    elif cl=='beam':
+     polygons=r.findall('s:polygon',N)
+     if not polygons:continue
+     original=list(map(float,re.findall(num,polygons[0].get('points'))));warped=[warp(v) if i%2==0 else v for i,v in enumerate(original)]
+     for poly in polygons:lanes[p].append(transform_geom(copy.deepcopy(poly)))
+     x1,y1,x2,y2=original[:4];nx1,ny1,nx2,ny2=warped[:4]
+     for ng in r.findall('s:g[@class="note"]',N):
+      ev=byid[ng.get('id')];cloned=placed_notes[ev['id']];stem=cloned.find('s:g[@class="stem"]/s:path',N)
+      if stem is None:continue
+      sx,sy,ex,ey=list(map(float,re.findall(num,stem.get('d'))))
+      oldbeam=y1+(y2-y1)*(ex-x1)/(x2-x1);newbeam=ny1+(ny2-ny1)*(ex+ev['dx']-nx1)/(nx2-nx1)
+      stem.set('d',f'M{sx} {sy} L{ex} {newbeam+ey-oldbeam}')
+ for ev in es:
+  g=copy.deepcopy(placed_notes[ev['id']]);g.attrib.pop('transform',None);note_groups[ev['id']]=g
+ barx=[]
+ for mi,m in enumerate(root.findall('.//s:g[@class="measure"]',N)):
+  barx.append(PAD+SPEED*timeof(mi*C['beats_per_bar'])-18)
+  for g in m:
+   cl=g.get('class');mid=ids.get(g.get('id'))
+   if cl in ['staff','barLine','mNum autogenerated'] or mid is None:continue
+   p=int(mid.get('staff','0'))-1
+   if p<0:
+    match=re.match(r'#n(\d+)',mid.get('startid',''))
+    if match:p=int(match.group(1))-1
+   assert p>=0,(cl,g.attrib)
+   ng=copy.deepcopy(g)
+   if cl in ['slur','tie']:ng=transform_geom(ng);ng.set('fill','#a9b5b8');ng.set('color','#a9b5b8')
+   elif cl=='dynam':
+    u=ng.find('s:use',N);ax,ay=xyof(u)
+    # MEI tstamp uses half-note beats in cut time; infer position from engraving instead.
+    tx=warp(ax)
+    ng.set('transform',f'translate({tx},{(centers[p]+64)*10}) scale(.62) translate({-ax},{-ay})');ng.set('fill','#899da3');ng.set('color','#899da3')
+   else:raise ValueError('Unexpected annotation '+cl)
+   lanes[p].append(ng)
+ for x in barx+[PAD+SPEED*FINISH-18]:
+  for p in range(N_PARTS):E.SubElement(inn,'{'+NS+'}path',{'d':f'M{x} {CY[p]-36*K} L{x} {CY[p]+36*K}','stroke':'#607681','stroke-width':'.8'})
+ (cache_dir/'scrolling-score.svg').write_bytes(E.tostring(out))
+ F='/System/Library/Fonts/Supplemental/'
+ serif=lambda size:ImageFont.truetype(F+'Baskerville.ttc',round(size*S))
+ sans=lambda size:ImageFont.truetype('/System/Library/Fonts/HelveticaNeue.ttc',round(size*S))
+ bold=lambda size:ImageFont.truetype(F+'Arial Bold.ttf',round(size*S))
+ def text(d,xy,s,font,fill):d.text((round(xy[0]*S),round(xy[1]*S)),s,font=font,fill=fill)
+ def line(d,xy,fill,width=1):d.line(tuple(round(v*S) for v in xy),fill=fill,width=max(1,round(width*S)))
+ def letters(d,xy,s,font,fill,spacing=2):
+  x,y=xy
+  for c in s:text(d,(x,y),c,font,fill);x+=d.textlength(c,font=font)/S+spacing
+ # Tiles are reusable across frames; cache identity includes source, timing, layout, resolution.
+ key=hashlib.sha256(E.tostring(out)+str((S,TW,'no-measure-labels')).encode()).hexdigest()[:12];tile_dir=cache_dir/('tiles-'+key);tile_dir.mkdir(exist_ok=True)
+ for i in range(math.ceil(SW/TW)):
+  path=tile_dir/f'{i}.png'
+  if path.exists():continue
+  out.set('viewBox',f'{i*TW} 0 {TW} {H}')
+  tile=Image.open(io.BytesIO(cairosvg.svg2png(bytestring=E.tostring(out),output_width=round(TW*S),output_height=HH))).convert('RGBA')
+  tile.save(path)
+  print('Engraved tile',i+1,flush=True)
+ @lru_cache(maxsize=3)
+ def gettile(i):return Image.open(tile_dir/f'{i}.png').convert('RGBA')
+ def render_note(ev,head_only=False):
+  old=note_groups[ev['id']];ax,ay=ev['oldx'],ev['oldy'];x0=math.floor(ax/10)-56;y0=math.floor(ay/10)-130
+  rr=E.Element('{'+NS+'}svg',{'viewBox':f'{x0*10} {y0*10} 1250 2600','color':'white','fill':'white','id':root.get('id')})
+  rr.append(copy.deepcopy(root.find('s:defs',N)));rr.append(copy.deepcopy(root.find('s:style',N)));rr.append(copy.deepcopy(old.find('s:g[@class="notehead"]',N) if head_only else old))
+  mask=Image.open(io.BytesIO(cairosvg.svg2png(bytestring=E.tostring(rr),output_width=round(125*K*S),output_height=round(260*K*S)))).getchannel('A')
+  return mask,((x0-ax/10)*K*S,(y0-ay/10)*K*S)
+ def glyph(ev):
+  mask,off=render_note(ev);head,_=render_note(ev,True);glow=head.filter(ImageFilter.GaussianBlur(5*S));soft=mask.filter(ImageFilter.GaussianBlur(1.3*S))
+  baseglow=ImageChops.add(glow.point(lambda x:min(170,round(x*2.9))),soft.point(lambda x:round(x*.6)))
+  rgba=Image.new('RGBA',mask.size,COLORS[ev['part']]);rgba.putalpha(ImageChops.lighter(mask,baseglow))
+  core=Image.new('RGBA',mask.size,tuple(round(x*.22+255*.78) for x in RGB[ev['part']]));core.putalpha(head.point(lambda x:round(x*.7)));rgba.alpha_composite(core)
+  pulse=Image.new('RGBA',mask.size,COLORS[ev['part']]);pulse.putalpha(glow.point(lambda x:min(240,round(x*4))))
+  return rgba,pulse,off
+ def backdrop():
+  yy,xx=np.mgrid[0:HH,0:WW];u=xx/S;v=yy/S;amb=np.exp(-((u-150)/480)**2-((v-510)/780)**2)
+  a=np.zeros((HH,WW,3),np.uint8)
+  for i,b in enumerate([8,14,21]):a[:,:,i]=b+amb*[10,10,11][i]
+  im=Image.fromarray(a).convert('RGBA');d=ImageDraw.Draw(im)
+  letters(d,(57,27),C['composer'],sans(12),'#92a5ad',2.7)
+  text(d,(55,52),C['work'],bold(43),'#f1f5fa')
+  line(d,(55,144,1862,144),'#283b46')
+  for p,y in enumerate(CY):
+   if p:line(d,(55,y-LANE/2,1862,y-LANE/2),'#1b2b36',.65)
+   text(d,(134,y-18),PARTS[p]['name'],bold(19),'#d4e2ed')
+   letters(d,(136,y+15),{'G':'TREBLE','C':'ALTO','F':'BASS'}[PARTS[p]['clef']],sans(8.5),'#6e8794',1.6)
+   for j in range(-2,3):line(d,(278,y+j*18*K,RIGHT,y+j*18*K),'#304652',.75)
+  line(d,(NOW,TOP+7,NOW,BOTTOM-6),'#466c80',1)
+  letters(d,(NOW-12,TOP-32),'NOW',bold(9),'#b1eafa',1.5)
+  line(d,(55,1007,1862,1007),'#283b46')
+  text(d,(55,1025),C['performer'],sans(14),'#94a4ab')
+  text(d,(55,1047),'Recording: CC BY 3.0  ·  Score: Alexander Klein / Mutopia, CC BY-SA 4.0  ·  Adapted excerpt',sans(10),'#6a818e')
+  rr,inn2=svg_container(W,H)
+  for p,st in enumerate(first.findall('s:g[@class="staff"]',N)):
+   # Remove the first system's engraving offset; fixed clef and signature stay left.
+   clef=st.find('s:g[@class="clef"]',N);cx,_=xyof(clef.find('s:use',N))
+   gg=E.SubElement(inn2,'{'+NS+'}g',{'transform':f'translate({279-K*cx/10},{CY[p]-K*centers[p]}) scale({K/10})','fill':'#899da8','color':'#899da8'})
+   for g in st:
+    if g.get('class') in ['clef','keySig','meterSig']:gg.append(copy.deepcopy(g))
+  fixed=Image.open(io.BytesIO(cairosvg.svg2png(bytestring=E.tostring(rr),output_width=WW,output_height=HH))).convert('RGBA');im.alpha_composite(fixed)
+  return im
+ back=backdrop();portraits=[]
+ for p in PARTS:
+  im=Image.open(R/(p['portrait']+'.png')).convert('RGBA');im=im.crop(im.getbbox());im.thumbnail((round(58*S),round(LANE*.89*S)),Image.Resampling.LANCZOS)
+  portraits.append([ImageEnhance.Brightness(im).enhance(.59+.53*j/16) for j in range(17)])
+
+ return dict(S=S,C=C,es=es,glyph=glyph,portraits=portraits,back=back,gettile=gettile,anchors=anchors,
+  W=W,H=H,TOP=TOP,BOTTOM=BOTTOM,LANE=LANE,CY=CY,K=K,LEFT=LEFT,RIGHT=RIGHT,NOW=NOW,SPEED=SPEED,
+  PAD=PAD,LEAD=LEAD,FINISH=FINISH,DURATION=DURATION,SW=SW,TW=TW,SCORETOP=TOP-28,CW=round((RIGHT-LEFT)*S),CH=round((BOTTOM-TOP+28)*S))

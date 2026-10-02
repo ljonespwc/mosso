@@ -1,0 +1,177 @@
+{
+  "browser": "Local Chrome 154, macOS",
+  "framesPerSample": 240,
+  "warmupFrames": 15,
+  "cpuTimeMeaning": "Synchronous draw and tile scheduling; not isolated GPU time",
+  "syntheticLargerScores": true,
+  "samples": [
+    {
+      "cachedTiles": 2,
+      "canvas": [
+        1550,
+        872
+      ],
+      "cpuMs": {
+        "max": 1.9,
+        "median": 0.7,
+        "p95": 1.2
+      },
+      "duration": 45.6,
+      "errors": "",
+      "frameIntervalMs": {
+        "max": 16.8,
+        "median": 16.7,
+        "p95": 16.7
+      },
+      "frames": 240,
+      "heapBytes": 5671685,
+      "notes": 1426,
+      "parts": 8,
+      "route": "/baseline-8/"
+    },
+    {
+      "cachedTiles": 2,
+      "canvas": [
+        1550,
+        872
+      ],
+      "cpuMs": {
+        "max": 1.5,
+        "median": 0.4,
+        "p95": 1
+      },
+      "duration": 45.6,
+      "errors": "",
+      "frameIntervalMs": {
+        "max": 16.8,
+        "median": 16.7,
+        "p95": 16.7
+      },
+      "frames": 240,
+      "heapBytes": 7337868,
+      "notes": 1426,
+      "parts": 8,
+      "route": "/v9-8/"
+    },
+    {
+      "cachedTiles": 3,
+      "canvas": [
+        1550,
+        872
+      ],
+      "cpuMs": {
+        "max": 1.4,
+        "median": 0.6,
+        "p95": 1.2
+      },
+      "duration": 618.9,
+      "errors": "",
+      "frameIntervalMs": {
+        "max": 16.8,
+        "median": 16.7,
+        "p95": 16.8
+      },
+      "frames": 240,
+      "heapBytes": 44102322,
+      "notes": 29610,
+      "parts": 12,
+      "route": "/baseline-12/"
+    },
+    {
+      "cachedTiles": 3,
+      "canvas": [
+        1550,
+        872
+      ],
+      "cpuMs": {
+        "max": 2,
+        "median": 0.8,
+        "p95": 1.4
+      },
+      "duration": 618.9,
+      "errors": "",
+      "frameIntervalMs": {
+        "max": 16.8,
+        "median": 16.7,
+        "p95": 16.7
+      },
+      "frames": 240,
+      "heapBytes": 59905259,
+      "notes": 29610,
+      "parts": 12,
+      "route": "/v9-12/"
+    },
+    {
+      "cachedTiles": 3,
+      "canvas": [
+        1550,
+        872
+      ],
+      "cpuMs": {
+        "max": 29.1,
+        "median": 0.9,
+        "p95": 1.5
+      },
+      "duration": 1192.2,
+      "errors": "",
+      "frameIntervalMs": {
+        "max": 16.8,
+        "median": 16.7,
+        "p95": 16.7
+      },
+      "frames": 240,
+      "heapBytes": 113002296,
+      "notes": 71712,
+      "parts": 15,
+      "route": "/baseline-15/"
+    },
+    {
+      "cachedTiles": 3,
+      "canvas": [
+        1550,
+        872
+      ],
+      "cpuMs": {
+        "max": 31.2,
+        "median": 0.9,
+        "p95": 1.6
+      },
+      "duration": 1192.2,
+      "errors": "",
+      "frameIntervalMs": {
+        "max": 16.8,
+        "median": 16.7,
+        "p95": 16.7
+      },
+      "frames": 240,
+      "heapBytes": 164897074,
+      "notes": 71712,
+      "parts": 15,
+      "route": "/v9-15/"
+    },
+    {
+      "cachedTiles": 3,
+      "canvas": [
+        3836,
+        2158
+      ],
+      "cpuMs": {
+        "max": 21.1,
+        "median": 0.8,
+        "p95": 1.4
+      },
+      "duration": 1192.2,
+      "errors": "",
+      "frameIntervalMs": {
+        "max": 16.8,
+        "median": 16.7,
+        "p95": 16.7
+      },
+      "frames": 240,
+      "heapBytes": 115803707,
+      "notes": 71712,
+      "parts": 15,
+      "route": "/v9-15/"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "score_parts": 8,
+  "complete_measures_per_part": 51,
+  "source_pitched_symbols": 1120,
+  "source_measured_repeat_groups": 102,
+  "expanded_repeat_notes": 408,
+  "additional_visible_notes": 306,
+  "visual_pitched_events": 1426,
+  "attacks": 1418,
+  "tied_continuations_without_attack": 8,
+  "rests": 211,
+  "rendered_note_and_rest_ids": 1637,
+  "interpretation_tests_passed": 8,
+  "source_score_sha256": "8f771a9f73e4493bc128230db502dd89d18b10884ed61c58f3dae602cb93044b",
+  "resolution": [
+    3840,
+    2160
+  ],
+  "fps": "60/1",
+  "duration": 45.6,
+  "audio_channels": 2,
+  "sample_rate": "48000",
+  "source_audio_correlation_after_0.8s_delay": 0.999902914385256,
+  "complete_decode": "passed",
+  "video_sha256": "54336dd6e06eadabaa2ffc7e4a80478785c39fcaa5008f00a0a8bc058049a528",
+  "alignment_limit": "Spectral timing estimate; onset accuracy not certified for every note."
+}
