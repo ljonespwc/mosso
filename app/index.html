@@ -4,11 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#101211">
-  <meta name="description" content="Watch the music move you. Explore real classical performances through a moving score, starting with Mendelssohn’s Octet finale.">
-  <title>Mosso — See classical music in motion</title>
+  <meta name="description" content="See classical music in motion. Follow hidden details, feel the music build, and rediscover your favourites through real performances and an illuminated score.">
+  <title>Mosso — see classical music in motion</title>
   <link rel="icon" href="brand/mosso-bloom.png" type="image/png">
   <link rel="stylesheet" href="theme.css?v=mosso-1">
   <link rel="stylesheet" href="home.css?v=home-3">
+  <link rel="stylesheet" href="home-motion.css?v=home-4">
+  <script src="home-motion.js?v=home-4" defer></script>
 </head>
 <body>
   <div class="page">
@@ -25,12 +27,13 @@
     <main>
       <section class="hero" aria-labelledby="hero-heading">
         <div class="hero-copy">
-          <h1 id="hero-heading">Watch the music move you.</h1>
+          <h1 id="hero-heading">Classical music hits different here.</h1>
           <p class="hero-description">Real performances, brought to life through a moving score. Follow each instrument, catch new details, and rediscover some of your favourites.</p>
           <a class="hero-link" href="#first-listen">Explore the music <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </div>
-        <div class="hero-art" aria-hidden="true">
-          <img src="images/home-instruments.webp" width="1448" height="1086" alt="" fetchpriority="high">
+        <div class="note-band">
+          <canvas id="note-motion" aria-hidden="true"></canvas>
+          <button class="motion-toggle" type="button" aria-label="Pause animation">Pause animation</button>
         </div>
       </section>
 
@@ -50,6 +53,28 @@
             <span class="open-piece" id="octet-action">Watch &amp; listen <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           </div>
         </a>
+      </section>
+
+      <section class="listening-story" id="listen-closer" aria-labelledby="benefits-heading">
+        <h2 id="benefits-heading">Hear what you’ve been missing.</h2>
+        <div class="listening-benefit">
+          <h3>Notice the <span class="quiet-accent">quiet</span> part.</h3>
+          <p>Follow one instrument through the whole performance and catch the details that usually slip past.</p>
+        </div>
+        <div class="listening-benefit">
+          <h3>Feel the music <span class="gather-accent">gather.</span></h3>
+          <p>See the parts coming together before the big moments arrive.</p>
+        </div>
+        <div class="listening-benefit">
+          <h3>Find a <span class="new-accent">new</span> favourite moment.</h3>
+          <p>Return to a familiar piece, follow a different part, and hear it with fresh ears.</p>
+        </div>
+      </section>
+
+      <section class="listening-story evening-story" id="make-a-night" aria-labelledby="watch-heading">
+        <h2 id="watch-heading">Your desk. Your sofa. The whole room.</h2>
+        <p>Headphones for a few minutes to yourself. A laptop connected to a TV or projector for a bigger listen. Watch with a friend or in a classroom, pick different parts, and compare what you notice.</p>
+        <a class="choose-music" href="player.html">Watch the Octet <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </section>
     </main>
     <footer class="site-footer"><small>© 2026 Lance Jones</small></footer>

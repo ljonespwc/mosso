@@ -1,7 +1,8 @@
 # Homepage artwork
 
 - `../brand/mosso-bloom.png`: the previously approved Mosso logo, unchanged by the homepage redesign.
-- `home-instruments.webp`: decorative cello, violin, horn, and clarinet ensemble generated with the built-in Image Generation tool on 2 October 2026. Style references were the existing `source/mendelssohn-octet/assets/violin-1.png` and `cello.png` renderings. The generated transparent PNG was converted to WebP without changing its composition. These instruments illustrate classical music broadly; they are not the instrumentation of the featured Octet.
+- `home-notes/`: the current decorative hero motif, extracted from the actual engraved Cello II part. See its [source and adaptation notes](home-notes/README.md). The animation is silent and does not claim synchronization to a recording.
+- `home-instruments.webp`: the former decorative hero artwork, retained as a reference but no longer displayed. Cello, violin, horn, and clarinet ensemble generated with the built-in Image Generation tool on 2 October 2026. Style references were the existing `source/mendelssohn-octet/assets/violin-1.png` and `cello.png` renderings. The generated transparent PNG was converted to WebP without changing its composition. These instruments illustrate classical music broadly; they are not the instrumentation of the featured Octet.
 - `octet-preview.webp`: a still exported directly from the actual player canvas at 20.2 seconds, bar 24. It includes all eight staves and their real deterministic effects, with the header, transport, and recording-credit area cropped out. This is not generated notation. Score source and adaptation attribution remain in the linked player's Recording, score & sources disclosure and in `docs/credits.md`; the score adaptation is CC BY-SA 4.0.
 
 ## Hero generation prompt

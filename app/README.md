@@ -26,7 +26,7 @@ The entry page uses the approved Balanced bloom-C lockup: Helvetica Neue for the
 
 Any static HTTP server works. No build, external service, or package installation is needed. Opening the HTML as a local file will not work because browser fetches require HTTP. This version has not been published. Earlier versions are preserved under `../archive/`; archived preview addresses are historical snapshots.
 
-The homepage introduces Mosso with “Watch the music move you,” a decorative instrument ensemble, and one featured finale. Its score preview is exported from the actual player at 20.2 seconds, bar 24. The whole feature is a keyboard-accessible link to the player. Homepage-only artwork and generation provenance live in `images/`; these assets are separate from the shared brand files and are not copied into prepared player previews. The homepage uses no JavaScript or autoplay audio.
+The homepage introduces Mosso with “Classical music hits different here,” the approved supporting copy, and a silent moving-note motif. The Type and Colour section explains listening benefits and ways to watch in one reading flow. The featured finale and closing “Watch the Octet” link both open `player.html`; Explore the music scrolls to the piece selection. Its score preview is exported from the actual player at 20.2 seconds, bar 24. `home-motion.css` extends the existing homepage layout; `home-motion.js` animates source-engraved notes with pause, reduced-motion, and offscreen suspension. Homepage-only assets and their provenance live in `images/` and are not copied into prepared player previews. No audio plays on the homepage.
 
 ## Information panel
 
