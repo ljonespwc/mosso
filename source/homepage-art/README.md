@@ -2,7 +2,7 @@
 
 Lance selected **Instrument detail** on 3 October 2026 to replace the dense notation screenshots on all three homepage cards. This is the reference style for additional pieces.
 
-The original approved PNGs live in [masters](masters/). [prompts.json](prompts.json) preserves each exact generation prompt, piece mapping, dimensions, image hash, exported asset path, and crop position. These files are part of the project, outside ignored scratch folders. The images were generated with the built-in Image Generation tool; they illustrate instruments and are not photographs of the featured performances.
+The original PNGs live in [masters](masters/). [prompts.json](prompts.json) preserves each exact generation prompt, piece mapping, dimensions, image hash, exported asset path, and crop position. These files are part of the project, outside ignored scratch folders. The images were generated with the built-in Image Generation tool; they illustrate instruments and are not photographs of the featured performances.
 
 ## The visual style
 
@@ -30,13 +30,16 @@ Constraints: one instrument only, physically plausible construction. No text, ty
 
 For another string piece, vary the crop or detail instead of adding more instruments. For a concerto, start with the solo instrument. For orchestral works, choose a recognisable instrument or material that suits the piece; avoid implying the artwork documents the recording.
 
-## Approved images and current placement
+## Images and current placement
 
 | Piece | Original | Web asset in `app/images/` | CSS focal position |
 | --- | --- | --- | --- |
 | Mendelssohn Octet, Finale | [Violin](masters/mendelssohn-octet.png) | `mendelssohn-octet-art.webp` | `15% 50%` |
 | Beethoven Symphony No. 5, I | [French horn](masters/beethoven-symphony-5.png) | `beethoven-symphony-5-art.webp` | `80% 50%` |
 | Mozart Piano Concerto No. 21, II | [Grand piano](masters/mozart-piano-concerto-21.png) | `mozart-piano-concerto-21-art.webp` | `80% 50%` |
+| Vivaldi Summer, III | [Violin scroll](masters/vivaldi-summer.png) | `vivaldi-summer-art.webp` | `80% 50%` |
+
+Vivaldi extends the selected style with a carved violin scroll and pegbox. Its generation used the approved Octet master as a style reference, keeping the same restrained light while choosing a distinct violin detail.
 
 The web copies preserve the approved composition and colour at original dimensions, exported as WebP at quality 91, method 6. Trimming is reversible: `object-fit: cover` and a per-subject `object-position` fill the card's artwork panel. Desktop artwork follows the text panel's height; mobile artwork uses a 16:9 frame. Keep the focus on the bridge, bell rim, or keys when choosing a new crop.
 

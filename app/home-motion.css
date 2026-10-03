@@ -43,6 +43,12 @@
 .quiet-accent { color: var(--accent); }
 .gather-accent { color: #eab25d; }
 .new-accent { color: #b4b8e5; }
+.quiet-accent, .gather-accent, .new-accent {
+  text-shadow:
+    0 0 .2em color-mix(in srgb, currentColor 50%, transparent),
+    0 0 .5em color-mix(in srgb, currentColor 28%, transparent),
+    0 0 .95em color-mix(in srgb, currentColor 15%, transparent);
+}
 .listening-benefit p,
 .evening-story > p {
   max-width: 740px;

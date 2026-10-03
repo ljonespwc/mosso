@@ -76,7 +76,7 @@ main { margin-top: 28px; }
 }
 .piece-art { position: relative; min-width: 0; overflow: hidden; background: #101211; }
 .piece-art--strings { --art-position: 15% 50%; }
-.piece-art--brass, .piece-art--piano { --art-position: 80% 50%; }
+.piece-art--brass, .piece-art--piano, .piece-art--scroll { --art-position: 80% 50%; }
 .piece + .piece { margin-top: 24px; }
 .piece-art img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; object-position: var(--art-position, center); }
 .piece-info { min-width: 0; padding: 32px; }

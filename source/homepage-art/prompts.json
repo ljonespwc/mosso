@@ -44,6 +44,21 @@
       "object_position": "80% 50%",
       "sha256": "cfb81a7b51283ac0f744dc53c0bb673b78a8e7386d34e66dc5e7f180c7e9ee3e",
       "prompt": "Use case: product-mockup. Create one finished high-end modern classical artwork for a Mosso homepage thumbnail representing Mozart Piano Concerto No. 21, II. Andante. This is a single image, not a layout or collage. Aspect ratio: wide horizontal approximately 2.2:1. A photorealistic extreme close-up of one short elegant diagonal section of a grand piano keyboard: only several ivory and black keys are recognizable, their tactile polished surfaces fading gently into deep charcoal shadow. One very soft mint-silver reflection traces the polished black piano edge. Composition feels calm, graceful, tender, and spacious. Restrained ivory highlights, nearly black charcoal #101211 surroundings, minimum 60% dark negative space. Keep the focal keys modest in scale within the wide frame; edges fade into charcoal so the image integrates naturally into a dark website. Lighting is precise and expensive studio photography, soft and quiet rather than dramatic spotlights. No hands, stage, people, sheet music, staves, clefs, notation, typography, logos, watermark, UI, grids, contact sheets, bright white backdrop, extra instruments, or instrument heaps. One elegant focal gesture; legible when reduced to 540 by 245 pixels."
+    },
+    {
+      "piece": "The Four Seasons: Summer \u2014 III. Presto, RV 315",
+      "instrument": "Violin scroll and pegbox",
+      "concept_id": "a-vivaldi",
+      "master": "masters/vivaldi-summer.png",
+      "web_asset": "app/images/vivaldi-summer-art.webp",
+      "dimensions": [
+        1862,
+        845
+      ],
+      "object_position": "80% 50%",
+      "sha256": "d4e6d5523a6ae0b43d7ac320c2ad59c437cd060be534fc04900d9e611bcadc57",
+      "style_reference": "masters/mendelssohn-octet.png",
+      "prompt": "Use case: photorealistic-natural.\nAsset type: one finished repertoire-card image for Mosso, a premium modern classical-music website on charcoal #101211.\nPiece: Antonio Vivaldi \u2014 The Four Seasons: Summer, RV 315 \u2014 III. Presto.\nInput image: the attached approved Mendelssohn violin image is a STYLE REFERENCE ONLY for tactile realism, quiet low-key light, warm natural wood, and charcoal darkness. Create a NEW companion composition; do not reproduce the bridge-and-body composition.\nPrimary request: a photorealistic extreme close-up of the carved scroll and a small section of the pegbox of ONE beautiful violin. A single sculptural spiral of aged warm russet/amber maple, with dark ebony tuning pegs partly disappearing into shadow. Anatomically credible violin scroll, pegbox, pegs, and visible strings where relevant. It should feel taut and energetic through a strong diagonal, precise edges, and grazing light, suitable for Summer's storm finale.\nComposition: wide horizontal approximately 2.2:1, around 1860 by 845 pixels or larger. The carved scroll is the one main focal point, placed around the right-centre of the frame, with the neck receding diagonally down toward the lower left. Roughly 60% charcoal negative space overall; one instrument detail only. The main scroll remains intact within a tighter 3:2 or 16:9 card crop. No important part touches the top or right edge. Legible at 540 by 245.\nLighting and palette: restrained warm russet amber grazing light on real fine wood grain, with the faintest cool sage/mint edge reflection. Quiet near-black #101211 background and dark soft edges that merge into the website. Match the reference's exposure, premium editorial photography, material detail, and soft selective focus. Do not brighten the whole frame.\nConstraints: no typography, captions, music notation, staff lines, clefs, logos, watermarks, UI, collage, people, hands, extra instruments, stage, sheet music, smoke, storm clouds, lightning, particles, neon, exaggerated bloom, or overpowering bright areas. One clean tactile photographic image, illustrating an instrument rather than documenting the featured performance."
     }
   ]
 }

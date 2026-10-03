@@ -2,11 +2,12 @@
 
 ## Current repertoire cards
 
-Lance selected direction A, **Instrument detail**, on 3 October 2026. The three cards use generated instrument macro artwork in place of score screenshots. Approved originals, exact prompts, a reusable prompt template, export settings, and crop guidance are preserved in [the repertoire artwork guide](../../source/homepage-art/README.md).
+Lance selected direction A, **Instrument detail**, on 3 October 2026. The four cards use generated instrument macro artwork in place of score screenshots. Original images, exact prompts, a reusable prompt template, export settings, and crop guidance are preserved in [the repertoire artwork guide](../../source/homepage-art/README.md).
 
 - `mendelssohn-octet-art.webp`: amber violin bridge and strings.
 - `beethoven-symphony-5-art.webp`: bronze French horn bell rim.
 - `mozart-piano-concerto-21-art.webp`: grand piano keys in shadow.
+- `vivaldi-summer-art.webp`: a carved violin scroll and ebony pegs in warm amber light, generated with the approved Octet image as its style reference. The card's title, third movement (Presto, RV 315), and instrumentation come from `source/vivaldi-summer/recipe.json`; the recording is 158.96 seconds, displayed as 2 min 39 sec. It links to the existing Vivaldi player on port 8056.
 
 These are illustrations of musical instruments, not photographs of the featured performances. The WebP files preserve the selected originals; the homepage trims them with per-subject CSS focal positions. The old “A moment from the score” caption is removed.
 
