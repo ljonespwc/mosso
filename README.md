@@ -8,7 +8,7 @@ The player has eleven optional backgrounds: use the picture button beside fullsc
 
 The browser remembers volume (including mute and the level to restore on unmute), background choice, and Image strength across pieces, reloads, and later visits on the same site. New pieces start paused at the beginning with no instrument focused. These preferences stay in browser storage; blocked storage or invalid saved values leave the normal controls and defaults usable.
 
-Unwired instrument artwork, atmospheric background studies, and the email signup plan are indexed in [design continuation](docs/design-continuation.md).
+The approved sculpted instrument portraits are wired into all four players. Atmospheric background studies and the email signup plan are indexed alongside them in [design continuation](docs/design-continuation.md).
 
 Three additional complete movements have their own hosted player paths and durable source recipes:
 

@@ -5,7 +5,7 @@
     "directory": "../assets"
   },
   "recording": "../assets/performance.ogg",
-  "portraits": "../assets",
+  "portraits": "../../instrument-miniatures/imagegen",
   "reviewed_anchors": "timing-corrections.json",
   "about": "about.html",
   "piece": {
@@ -20,25 +20,25 @@
       {
         "name": "Violin I",
         "clef": "G",
-        "portrait": "violin-1",
+        "portrait": "violin",
         "color": "#ffd477"
       },
       {
         "name": "Violin II",
         "clef": "G",
-        "portrait": "violin-2",
+        "portrait": "violin",
         "color": "#ffad65"
       },
       {
         "name": "Violin III",
         "clef": "G",
-        "portrait": "violin-1",
+        "portrait": "violin",
         "color": "#ff829f"
       },
       {
         "name": "Violin IV",
         "clef": "G",
-        "portrait": "violin-2",
+        "portrait": "violin",
         "color": "#e889f2"
       },
       {

@@ -1,5 +1,22 @@
 # Mosso instrument miniature study
 
+## Local player integration, 3 October 2026
+
+Lance authorized wiring the complete generated collection into all four local players for review. All four canonical URLs are under `/pieces/`, including `/pieces/mendelssohn-octet/`. The review galleries and original PNGs remain unchanged. The earlier deferred-integration statements below describe the study checkpoint.
+
+The four source recipes now select `imagegen/`, with numbered violin parts sharing `violin.png`. The existing 17-frame brightness/saturation transition, compact sizing, row focus, and piano's single portrait across two staves are preserved. Export crops use the same visible alpha threshold as the approved gallery so faint transparent padding does not shrink the instruments.
+
+To refresh only portraits without re-engraving or changing recordings, from the project root:
+
+```sh
+.venv/bin/python app/tools/export_portraits.py source/mendelssohn-octet/finale/recipe.json app
+.venv/bin/python app/tools/export_portraits.py source/beethoven-symphony-5/recipe.json app/pieces/beethoven-symphony-5
+.venv/bin/python app/tools/export_portraits.py source/mozart-piano-concerto-21/recipe.json app/pieces/mozart-piano-concerto-21
+.venv/bin/python app/tools/export_portraits.py source/vivaldi-summer/recipe.json app/pieces/vivaldi-summer
+```
+
+The normal preparation pipeline shares the same portrait sizing function. Source PNGs are never overwritten. Only portrait sprite regions, references, and asset revisions change; note sprite pixels and coordinates, notation, timing, layout, recordings, and backgrounds remain intact. Pattern/runtime checks pass for every piece, and all nine preparation checks pass. Local screenshots and exact musical-asset preservation evidence are in ignored `scratch/portrait-integration/`. Lance accepted the local result and subsequently authorized committing and pushing it for production on 3 October 2026; all four dynamics checks and the production site build also pass.
+
 ## Complete image-generated collection
 
 Lance selected the generated style and requested the remaining current-project instrument types, with no player integration. The seven new portraits are **bassoon, trumpet, timpani, viola, cello, double bass, and piano**. Together with the first five they cover all **12 instrument types** in the Mendelssohn, Beethoven, Mozart, and Vivaldi source recipes.

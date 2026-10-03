@@ -9,8 +9,9 @@ from functools import lru_cache
 import xml.etree.ElementTree as E
 import copy, json, io, re, math, hashlib
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance, ImageChops
+from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageChops
 import cairosvg
+from export_portraits import prepare_portraits
 
 def outline_metronome(tempo):
  """Cairo ignores embedded text fonts; outline a leading metronome symbol."""
@@ -260,10 +261,8 @@ def prepare_assets(source, cache_dir, scale=2, artwork_only=False):
     E.SubElement(inn2,'{'+NS+'}path',{'d':f'M278 {a} L278 {b}','stroke':'#607681','stroke-width':'.8'})
   fixed=Image.open(io.BytesIO(cairosvg.svg2png(bytestring=E.tostring(rr),output_width=WW,output_height=HH))).convert('RGBA');im.alpha_composite(fixed)
   return im
- back=backdrop();foreground=backdrop(transparent=True);portraits=[]
- for pi,p in enumerate(PARTS):
-  im=Image.open(R/C.get('portrait_directory','.')/(p['portrait']+'.png')).convert('RGBA');im=im.crop(im.getbbox());im.thumbnail((round(76*S if len(p.get('staff_clefs',[p['clef']]))>1 else 58*S),round((PART_BOUNDS[pi][1]-PART_BOUNDS[pi][0])*.89*S)),Image.Resampling.LANCZOS)
-  portraits.append([ImageEnhance.Brightness(im).enhance(.59+.53*j/16) for j in range(17)])
+ back=backdrop();foreground=backdrop(transparent=True)
+ portraits=prepare_portraits(PARTS,R/C.get('portrait_directory','.'),PART_BOUNDS,S)
 
  return dict(S=S,C=C,es=[e for e in es if not e.get('grace')],glyph=glyph,portraits=portraits,back=back,foreground=foreground,gettile=gettile,anchors=anchors,
   W=W,H=H,TOP=TOP,BOTTOM=BOTTOM,LANE=LANE,CY=CY,SCY=SCY,STAVES=STAVES,PART_BOUNDS=PART_BOUNDS,K=K,LEFT=LEFT,RIGHT=RIGHT,NOW=NOW,SPEED=SPEED,

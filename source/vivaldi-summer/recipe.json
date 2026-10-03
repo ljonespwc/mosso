@@ -5,7 +5,7 @@
     "directory": "."
   },
   "recording": "harrison-summer-3.oga",
-  "portraits": "portraits",
+  "portraits": "../instrument-miniatures/imagegen",
   "reviewed_anchors": "timing-corrections.json",
   "about": "about.html",
   "piece": {
@@ -23,19 +23,19 @@
         "name": "Solo violin",
         "clef": "G",
         "color": "#ffd477",
-        "portrait": "violin-1"
+        "portrait": "violin"
       },
       {
         "name": "Violin I",
         "clef": "G",
         "color": "#ffad65",
-        "portrait": "violin-2"
+        "portrait": "violin"
       },
       {
         "name": "Violin II",
         "clef": "G",
         "color": "#f2779c",
-        "portrait": "violin-1"
+        "portrait": "violin"
       },
       {
         "name": "Viola",

@@ -5,7 +5,7 @@
     "directory": "."
   },
   "recording": "beethoven-5-1-fulda.ogg",
-  "portraits": "portraits",
+  "portraits": "../instrument-miniatures/imagegen",
   "reviewed_anchors": "timing-corrections.json",
   "about": "about.html",
   "piece": {
@@ -728,13 +728,13 @@
         "name": "Violin I",
         "clef": "G",
         "color": "#ffd477",
-        "portrait": "violin-1"
+        "portrait": "violin"
       },
       {
         "name": "Violin II",
         "clef": "G",
         "color": "#ffad65",
-        "portrait": "violin-2"
+        "portrait": "violin"
       },
       {
         "name": "Viola",

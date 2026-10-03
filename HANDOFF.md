@@ -1,5 +1,15 @@
 # Start here: Mosso handoff
 
+## Sculpted instrument portraits, release approval, 3 October 2026
+
+Lance reviewed the local integration, accepted the result, and explicitly requested a commit and push to trigger Vercel production. This approval supersedes the local-only status in the integration checkpoint below. Release scope is the twelve selected miniature portraits across the four existing players, recipe selections, and the portrait-only exporter. Pattern/runtime checks passed across all four pieces during local review; all four dynamics checks and the production site build also pass. Verify Vercel's Ready state and matching Git SHA, then the public players and asset bytes, following `docs/hosting.md`.
+
+## Sculpted instrument portraits, local review, 3 October 2026
+
+Lance authorized wiring the selected image-generated collection into all four local players after the other agents finished. The starting tree was clean at `4296a55`. Twelve portrait types from `source/instrument-miniatures/imagegen/` now cover all 44 instrument rows across the four pieces; numbered violin parts share one image while retaining independent activity and focus. Mozart keeps one piano portrait across its two staves. The new Mendelssohn route is `/pieces/mendelssohn-octet/`; its assets still live in `app/assets/`.
+
+Only prepared portrait artwork/references and recipe selections change. `app/tools/export_portraits.py` refreshes portraits in place using the same sizing helper as the full preparation pipeline, preserving note sprite pixels and coordinates. Exact comparisons verified every note event, anchor, layout value, score tile, recording, backdrop, foreground, and energy file unchanged. Pattern/runtime checks pass for all four pieces; nine preparation tests pass. Browser checks cover playback, seeking, grayscale/color activity, Beethoven's 18 rows, and Mozart's shared piano focus. Review evidence and screenshots are in ignored `scratch/portrait-integration/`. This integration is local and uncommitted; no push or deployment is authorized by this request.
+
 ## Approved backgrounds and preferences release, 3 October 2026
 
 Lance watched the local tests, accepted the result, and explicitly requested one clean commit and a GitHub push to trigger Vercel production. This release combines the five selected 4K sky backgrounds with saved volume/mute, background choice, and Image strength across all four players. Existing backgrounds remain available. The local-only and awaiting-review statements in the earlier checkpoints below are historical; this request authorizes their release. Verify Vercel's Ready state and Git SHA, then the production routes, following `docs/hosting.md`.

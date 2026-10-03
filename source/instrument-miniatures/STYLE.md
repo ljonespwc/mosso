@@ -33,4 +33,4 @@ Store each deliverable at `imagegen/<instrument-type>.png`. Preserve generated o
 
 Inspect new portraits individually and beside the approved set, at a large review size and at 25/32/56 px row heights, in playing and resting treatments. Check subject identity, style consistency, full framing, alpha, and readability. Review-gallery canvases may trim transparent padding for display without changing the PNG.
 
-This collection is local review material. Lance explicitly withheld player integration until after reviewing the complete set. No recipe, player asset, sprite atlas, score, or runtime change is authorized by this image-generation task.
+The image-generation task originally withheld player integration. On 3 October 2026, Lance subsequently authorized local integration across all four pieces, reviewed and accepted it, then requested a commit and production push. See `README.md` for the current integration checkpoint.
