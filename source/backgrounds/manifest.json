@@ -95,6 +95,87 @@
       "sha256": "cf7bd6f197fdea50a3954d9b1045f401be61d389d221184fd452ee1b7fbab891",
       "reference_sha256": "e65e619cd15dffc45549f3fcce21bbf126dd243441af405a58d61e102c63feb7",
       "original_prompt": "Use case: stylized-concept.\nAsset type: a standalone still background for Mosso, a sophisticated classical-music score player displayed on large Retina monitors.\nOutput: ONE full-bleed landscape image, exact 16:9 composition, request 3840 x 2160 pixels or the highest native resolution available. Not a contact sheet, not a UI mockup. No borders or letterboxing.\nStyle: original digitally generated cinematic environment art, refined physically believable lighting and materials with a subtle painterly softness. Entirely imagined, not a photograph, not a reproduction of a real venue.\nComposition: elegant broad forms and restrained fine detail, soft middle values, shadow-rich but recognizable. A moving musical score will later occupy most of the image, so the central 70 percent must remain visually quiet, with the richest detail and subdued light toward the outer sides. Leave enough spatial breathing room for wide crops. No sharp glaring white highlights. Preserve usable tonal detail rather than baking in a heavy black overlay; the app will darken it separately.\nConstraints: no text, letters, logo, watermark, music notation, instruments, people, performers, UI, particles, sparkles, lens flare, or animated-motion blur. Rich, beautiful and emotionally inviting, never gaudy.\nScene: purely abstract atmospheric light in a deep graphite and indigo space. Very broad veils of muted mint and blue-green drift inward from the upper right and lower left edges, a faint lavender undertone creates depth far behind them. A spacious quiet dark centre, soft layered luminous volume, natural graceful asymmetry and fluid transitions. Ethereal and expansive, like an imagined light installation viewed in complete stillness, no literal sky or landscape. Restrained Mosso-like colour, no high-saturation cyan. No sharp ribbons, thin laser lines, rainbow spectrum, stars, particles, glitter, obvious aurora curtains or decorative patterns. Sophisticated original digital environment art with refined silky gradients and smooth tonal detail."
+    },
+    {
+      "id": "07-sky-wispy",
+      "name": "Wispy blue sky",
+      "date": "2026-10-03",
+      "master": "masters/07-sky-wispy.png",
+      "reference": "references/07-sky-wispy.png",
+      "prompt": "prompts/07-sky-wispy.txt",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "bytes": 8947040,
+      "sha256": "ef853a37ee1f50094b2e63f814c45fd5b975637d98c4b8f8a7fd17c0e433cfd4",
+      "reference_sha256": "f01d93a8a1ffdd37e89e7ccf14ac468764068f906aee4bc6ee8e8958f97943f6",
+      "original_prompt": "Use case: stylized-concept. Asset: standalone sky atmosphere background for a classical-music score player. Generate ONE complete full-bleed 16:9 landscape image, request 3840x2160 pixels or the highest available native resolution. Show the sky image alone, NOT a UI mockup, contact sheet, framed print or screenshot. Sophisticated cinematic environmental art with physically believable natural light and subtle painterly softness. The entire scene is sky and atmosphere: no land, horizon line, mountains, sea, trees, buildings, people, birds, aircraft, musical notation, interface, typography, labels, borders, logos or watermark. Broad graceful cloud forms and spacious tonal depth, very little small-scale texture, designed to remain calm behind fine musical notation. The centre must be especially uncluttered, but avoid a conspicuous empty rectangular hole. No baked-in black overlay, no dark central vignette, no faded corners, no lens flare, bloom spikes or glaring clipped highlights. Preserve natural colour and usable tonal detail; the player will control darkening separately. Avoid visual noise, heavy HDR, posterized gradients and repetitive cloud patterns. Scene: a bright, beautiful, fresh blue daytime sky with only a few very delicate high-altitude cirrus clouds. Broad luminous azure and gently pale blue gradients convey open air and height. Thin soft feathered wisps stretch quietly across the upper left and lower right regions, occupying at most 15 percent of the image; leave most of the central field clear blue. Wisps should feel natural and sparse, not parallel stripes, contrails, smoke or filigree. A calm spacious uplifting mood, no visible sun disk. Bright daytime exposure, richly blue but not electric or oversaturated."
+    },
+    {
+      "id": "08-sky-cumulus",
+      "name": "Soft cumulus",
+      "date": "2026-10-03",
+      "master": "masters/08-sky-cumulus.png",
+      "reference": "references/08-sky-cumulus.png",
+      "prompt": "prompts/08-sky-cumulus.txt",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "bytes": 9488757,
+      "sha256": "917f1c41def9fdc2326789793aa852356a9aa7aef69aba8d16a521ffce5a557a",
+      "reference_sha256": "8016504853fd72946a31d9f970c5763cb21296892c127fe18f4df7b8493b6e72",
+      "original_prompt": "Use case: stylized-concept. Asset: standalone sky atmosphere background for a classical-music score player. Generate ONE complete full-bleed 16:9 landscape image, request 3840x2160 pixels or the highest available native resolution. Show the sky image alone, NOT a UI mockup, contact sheet, framed print or screenshot. Sophisticated cinematic environmental art with physically believable natural light and subtle painterly softness. The entire scene is sky and atmosphere: no land, horizon line, mountains, sea, trees, buildings, people, birds, aircraft, musical notation, interface, typography, labels, borders, logos or watermark. Broad graceful cloud forms and spacious tonal depth, very little small-scale texture, designed to remain calm behind fine musical notation. The centre must be especially uncluttered, but avoid a conspicuous empty rectangular hole. No baked-in black overlay, no dark central vignette, no faded corners, no lens flare, bloom spikes or glaring clipped highlights. Preserve natural colour and usable tonal detail; the player will control darkening separately. Avoid visual noise, heavy HDR, posterized gradients and repetitive cloud patterns. Scene: a beautiful bright blue daytime sky with a FEW very large, soft, sunlit cumulus cloud masses, full and expansive rather than dozens of small puffs. A broad white cloud bank gently enters from lower left, another softer rounded mass at far right and one faint high cloud toward the upper edge; the central third remains mostly open mid-blue atmosphere. Clouds occupy around half the composition with softly feathered boundaries and subtle pearly blue-grey undersides. Suggest height, buoyancy and spaciousness. Moderate local contrast, no sharply sculpted cauliflower texture or intricate edges. Natural luminous blue, ivory white and soft cool-grey palette. No visible sun, no rays or glints, no ominous tones. Airy, inviting and quietly grand."
+    },
+    {
+      "id": "09-sky-overcast",
+      "name": "Overcast",
+      "date": "2026-10-03",
+      "master": "masters/09-sky-overcast.png",
+      "reference": "references/09-sky-overcast.png",
+      "prompt": "prompts/09-sky-overcast.txt",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "bytes": 9647254,
+      "sha256": "fe09ea948f87a0d22154d41a29eca7ac419e05a32983d521820ef8e76d2b1c9c",
+      "reference_sha256": "23d5eb8fa9b284849ee53eb1ecdf564c01d0af567d7d0b4cb9741623bf901565",
+      "original_prompt": "Use case: stylized-concept. Asset: standalone sky atmosphere background for a classical-music score player. Generate ONE complete full-bleed 16:9 landscape image, request 3840x2160 pixels or the highest available native resolution. Show the sky image alone, NOT a UI mockup, contact sheet, framed print or screenshot. Sophisticated cinematic environmental art with physically believable natural light and subtle painterly softness. The entire scene is sky and atmosphere: no land, horizon line, mountains, sea, trees, buildings, people, birds, aircraft, musical notation, interface, typography, labels, borders, logos or watermark. Broad graceful cloud forms and spacious tonal depth, very little small-scale texture, designed to remain calm behind fine musical notation. The centre must be especially uncluttered, but avoid a conspicuous empty rectangular hole. No baked-in black overlay, no dark central vignette, no faded corners, no lens flare, bloom spikes or glaring clipped highlights. Preserve natural colour and usable tonal detail; the player will control darkening separately. Avoid visual noise, heavy HDR, posterized gradients and repetitive cloud patterns. Scene: a fully cloudy daytime sky, a continuous luminous canopy of broad smooth overcast stratus and gently layered altostratus. Absolutely no blue-sky holes. Soft pearl, pale slate blue and silver grey, diffused daylight from above left without a visible sun or concentrated hot spot. Only four or five very broad tonal cloud masses across the whole frame, subtly darker near the upper right, lighter toward the lower left, fading naturally into one another. Restrained cloud texture, no bumpy mosaic, no sharp cumulus lobes, no streaks or dramatic rays. The feeling of a peaceful grey day with enormous quiet space overhead, contemplative and tender, not flat blank grey and not ominous. Moderate bright exposure with ample gently shaded depth; everything airy, soft and uncluttered."
+    },
+    {
+      "id": "10-sky-storm",
+      "name": "Gathering storm",
+      "date": "2026-10-03",
+      "master": "masters/10-sky-storm.png",
+      "reference": "references/10-sky-storm.png",
+      "prompt": "prompts/10-sky-storm.txt",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "bytes": 10446295,
+      "sha256": "3e1258a2c8097a81f827563dc1d5c6ca5f2ce64e9267a4b2626d0c63ad76fdd8",
+      "reference_sha256": "36e814b9164240664aa29fdb402837ae435460443c9043ab2fb656386c3412a6",
+      "original_prompt": "Use case: stylized-concept. Asset: standalone sky atmosphere background for a classical-music score player. Generate ONE complete full-bleed 16:9 landscape image, request 3840x2160 pixels or the highest available native resolution. Show the sky image alone, NOT a UI mockup, contact sheet, framed print or screenshot. Sophisticated cinematic environmental art with physically believable natural light and subtle painterly softness. The entire scene is sky and atmosphere: no land, horizon line, mountains, sea, trees, buildings, people, birds, aircraft, musical notation, interface, typography, labels, borders, logos or watermark. Broad graceful cloud forms and spacious tonal depth, very little small-scale texture, designed to remain calm behind fine musical notation. The centre must be especially uncluttered, but avoid a conspicuous empty rectangular hole. No baked-in black overlay, no dark central vignette, no faded corners, no lens flare, bloom spikes or glaring clipped highlights. Preserve natural colour and usable tonal detail; the player will control darkening separately. Avoid visual noise, heavy HDR, posterized gradients and repetitive cloud patterns. Scene: a restrained thunderstorm sky, viewed looking upward into a vast approaching storm. Three enormous smooth layered storm-cloud masses, blue-grey, deep slate and a trace of muted violet. A dark broad cloud ceiling across the upper third gradually softens into smoky medium-grey atmospheric depth at the centre and lower half. A VERY faint diffused cool glow within a cloud near the far upper-right suggests distant sheet lightning, but no visible forked bolt, no lightning web, no violent flash or glowing bright focal point. No rain streaks, vortex, shelf-cloud teeth or tornado. Natural storm exposure with clearly readable shadow detail, not near-black overall. Majestic and brooding, quietly charged with anticipation, large soft forms and very low-frequency detail. The central half is a broad calm expanse of softly lit grey cloud, not empty black. Do not make a busy dramatic disaster-movie storm."
+    },
+    {
+      "id": "11-sky-moonlit",
+      "name": "Moonlit night",
+      "date": "2026-10-03",
+      "master": "masters/11-sky-moonlit.png",
+      "reference": "references/11-sky-moonlit.png",
+      "prompt": "prompts/11-sky-moonlit.txt",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "bytes": 10253990,
+      "sha256": "90194962587f5f15c78beb3d3e0eb69988f2eb6b922c161fb0ca03e1a8083d06",
+      "reference_sha256": "9f8417ae3c4084f0d685691db17b9d09e25de37f16bfdb9e047249d43b3c9bb0",
+      "original_prompt": "Use case: stylized-concept. Asset: standalone sky atmosphere background for a classical-music score player. Generate ONE complete full-bleed 16:9 landscape image, request 3840x2160 pixels or the highest available native resolution. Show the sky image alone, NOT a UI mockup, contact sheet, framed print or screenshot. Sophisticated cinematic environmental art with physically believable natural light and subtle painterly softness. The entire scene is sky and atmosphere: no land, horizon line, mountains, sea, trees, buildings, people, birds, aircraft, musical notation, interface, typography, labels, borders, logos or watermark. Broad graceful cloud forms and spacious tonal depth, very little small-scale texture, designed to remain calm behind fine musical notation. The centre must be especially uncluttered, but avoid a conspicuous empty rectangular hole. No baked-in black overlay, no dark central vignette, no faded corners, no lens flare, bloom spikes or glaring clipped highlights. Preserve natural colour and usable tonal detail; the player will control darkening separately. Avoid visual noise, heavy HDR, posterized gradients and repetitive cloud patterns. Scene: an expansive deep blue night sky, subtly graduated from midnight indigo above to muted blue slate below, with a small natural-looking waning gibbous moon placed in the upper-right region, about 84 percent across and 19 percent down. Moon diameter only about 3 percent of total image width, clearly a distant moon rather than a giant fantasy planet. Its softly luminous ivory face has barely perceptible natural surface detail, not a clipped pure-white disk; a very gentle local atmospheric halo only. Two or three broad, extremely thin semi-transparent clouds near the upper right and lower left softly catch the moonlight, leaving most of the sky and the entire centre calm and almost clear. Very few barely visible stars, no starfield. Retain deep blue colour and useful cloud detail, do not render an almost black empty rectangle. Mood intimate, nocturnal, spacious and contemplative. No moonbeam, rays, dramatic cloud rim light, aurora, Milky Way, celestial fantasy or second moon."
     }
-  ]
+  ],
+  "updated": "2026-10-03"
 }

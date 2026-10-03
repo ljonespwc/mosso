@@ -1,5 +1,7 @@
 // Optional still artwork. Composite only on selection, intensity, or size changes;
 // playback reuses one frame and keeps the score and effects on their existing clock.
+import { readPlayerPreferences, savePlayerPreferences } from './player-preferences.mjs';
+
 export function setupBackground({ canvas, layout: L, originalBackdrop, loadForeground, redraw }) {
   const $ = id => document.getElementById(id);
   const trigger = $('background-toggle');
@@ -9,10 +11,20 @@ export function setupBackground({ canvas, layout: L, originalBackdrop, loadForeg
   const status = $('background-status');
   const frame = document.createElement('canvas');
   let selected = '', pendingForeground, artwork, foreground, dirty = true, selection = 0;
+  const preferences = readPlayerPreferences();
+  strength.value = preferences.imageStrength ?? strength.value;
+
+  function updateStrength() {
+    $('background-value').textContent = `${strength.value}%`;
+    strength.style.setProperty('--progress', `${(Number(strength.value) - 15) * 2}%`);
+    dirty = true;
+  }
+  updateStrength();
 
   function fit() {
-    // Keep the longer picker above the controls, including on narrow screens.
-    panel.style.maxHeight = `${Math.max(120, trigger.closest('.transport').getBoundingClientRect().top - 20)}px`;
+    // Keep the longer picker inside the player's clipped frame and the viewport.
+    const playerTop = Math.max(0, trigger.closest('.player').getBoundingClientRect().top);
+    panel.style.maxHeight = `${Math.max(120, trigger.closest('.transport').getBoundingClientRect().top - playerTop - 20)}px`;
   }
 
   function open(show, returnFocus = false) {
@@ -49,7 +61,7 @@ export function setupBackground({ canvas, layout: L, originalBackdrop, loadForeg
   document.addEventListener('focusin', event => {
     if (!panel.hidden && !panel.contains(event.target) && event.target !== trigger) open(false);
   });
-  for (const button of choices) button.addEventListener('click', async () => {
+  async function choose(button, persist = true) {
     const token = ++selection;
     const next = button.dataset.background;
     for (const choice of choices) choice.removeAttribute('aria-busy');
@@ -57,6 +69,7 @@ export function setupBackground({ canvas, layout: L, originalBackdrop, loadForeg
       selected = next;
       if (!next) artwork = null;
       status.textContent = '';
+      if (persist) savePlayerPreferences({ background: next });
       update();
       return;
     }
@@ -82,6 +95,7 @@ export function setupBackground({ canvas, layout: L, originalBackdrop, loadForeg
       foreground = nextForeground;
       selected = next;
       status.textContent = '';
+      if (persist) savePlayerPreferences({ background: next });
       update();
     } catch {
       if (token !== selection) return;
@@ -90,14 +104,17 @@ export function setupBackground({ canvas, layout: L, originalBackdrop, loadForeg
     } finally {
       if (token === selection) button.removeAttribute('aria-busy');
     }
-  });
+  }
+  for (const button of choices) button.addEventListener('click', () => choose(button));
   strength.addEventListener('input', () => {
-    $('background-value').textContent = `${strength.value}%`;
-    strength.style.setProperty('--progress', `${(Number(strength.value) - 15) * 2}%`);
-    dirty = true;
+    updateStrength();
+    savePlayerPreferences({ imageStrength: Number(strength.value) });
     redraw();
   });
   trigger.disabled = false;
+  // Resolve saved names against the current picker; removed scenes fall back to none.
+  const restoredChoice = choices.find(button => button.dataset.background === preferences.background);
+  if (restoredChoice && preferences.background) void choose(restoredChoice, false);
 
   return {
     draw(context) {

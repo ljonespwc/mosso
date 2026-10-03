@@ -1,0 +1,5 @@
+Use case: precise-object-edit.
+The attached image is the approved overcast sky background and is the authoritative visual reference. Produce a faithful high-resolution master of this SAME image at the requested API size of 3840 x 2160 pixels, full bleed 16:9.
+Preserve its composition, framing, sky colours, brightness, contrast, lighting, cloud placement, cloud shapes, atmospheric depth and overall mood as closely as possible. Where present, preserve the moon's relative size and position and the existing restrained star treatment. This is a resolution refinement, not a new creative variant.
+Resolve smooth gradients and coherent natural cloud detail at the higher native resolution without adding texture, sharpening cloud edges, increasing contrast, saturation or drama, or inventing new objects. Keep the quiet central areas quiet.
+Do not add stars, new clouds, lightning bolts, a moon, sun, landscape, horizon, buildings, people, text, UI, notation, logos, watermarks, borders or letterboxing that are not in the reference. Do not bake in any player darkening or vignette. Return one finished opaque PNG directly at 3840 x 2160.

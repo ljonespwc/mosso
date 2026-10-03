@@ -4,7 +4,9 @@ A browser-based music visualization built around a real performance and its scor
 
 The current piece is the complete finale of Mendelssohn's Octet: **429 bars and 6:17 of the human performance**. It retains the accepted **V9 plus dynamics** presentation: five note effects with a broad glow following the recording's overall energy. Lance requested the full finale before further visual work, with reusable preparation for a future library of 20 pieces. **Start with [HANDOFF.md](HANDOFF.md)** when opening a new Codex chat.
 
-The player has six optional backgrounds: use the picture button beside fullscreen to choose either auditorium, either lake, or one of two abstract light scenes, then adjust **Image strength**. Scenery sits behind the notation and clefs, fading out before the instrument names. **No background** restores the accepted dark view and remains the default. Six canonical 4K background masters and their provenance are in [source/backgrounds](source/backgrounds/README.md).
+The player has eleven optional backgrounds: use the picture button beside fullscreen to choose a sky, lake, theatre, or abstract light scene, then adjust **Image strength**. Scenery sits behind the notation and clefs, fading out before the instrument names. **No background** restores the accepted dark view and is the first-visit default. Eleven canonical 4K background masters and their provenance are in [source/backgrounds](source/backgrounds/README.md).
+
+The browser remembers volume (including mute and the level to restore on unmute), background choice, and Image strength across pieces, reloads, and later visits on the same site. New pieces start paused at the beginning with no instrument focused. These preferences stay in browser storage; blocked storage or invalid saved values leave the normal controls and defaults usable.
 
 Unwired instrument artwork, atmospheric background studies, and the email signup plan are indexed in [design continuation](docs/design-continuation.md).
 
@@ -37,6 +39,7 @@ With Node.js and Python available:
     node app/verify_patterns.mjs
     node app/verify_runtime.mjs
     node app/verify_dynamics.mjs
+    node app/verify_preferences.mjs
     node scripts/share-metadata.mjs --check
 
 The optional source-interpretation tests need the source-stage Python dependencies, including NumPy. Create a local environment before running them:

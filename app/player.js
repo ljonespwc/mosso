@@ -9,13 +9,17 @@ import { preparePartBounds } from "./score-layout.mjs";
 import { ScoreTiles } from "./score-tiles.mjs";
 import { DynamicsRenderer } from "./dynamics.mjs";
 import { setupInformationPanel } from "./information-panel.mjs";
-import { setupBackground } from "./background.mjs";
+import { setupBackground } from "./background.mjs?v=preferences-1";
+import { readPlayerPreferences, savePlayerPreferences } from "./player-preferences.mjs";
 (() => {
   setupInformationPanel();
   const $ = (id) => document.getElementById(id);
   const audio = $("audio"),
     canvas = $("stage"),
     ctx = canvas.getContext("2d", { alpha: false });
+  const preferences = readPlayerPreferences();
+  audio.volume = preferences.volume ?? audio.volume;
+  audio.muted = preferences.muted ?? audio.muted;
   const play = $("play"),
     seek = $("seek"),
     loading = $("loading"),
@@ -523,11 +527,13 @@ import { setupBackground } from "./background.mjs";
   $("volume").addEventListener("input", (e) => {
     audio.volume = Number(e.target.value);
     audio.muted = false;
+    savePlayerPreferences({ volume: audio.volume, muted: audio.muted });
   });
   $("mute").addEventListener("click", () => {
     audio.muted = !audio.muted;
+    savePlayerPreferences({ volume: audio.volume, muted: audio.muted });
   });
-  audio.addEventListener("volumechange", () => {
+  function updateVolume() {
     const muted = audio.muted || audio.volume === 0;
     $("mute").setAttribute("aria-label", muted ? "Unmute" : "Mute");
     $("mute").title = muted ? "Unmute" : "Mute";
@@ -537,7 +543,9 @@ import { setupBackground } from "./background.mjs";
       "--progress",
       `${(audio.muted ? 0 : audio.volume) * 100}%`,
     );
-  });
+  }
+  audio.addEventListener("volumechange", updateVolume);
+  updateVolume();
   $("fullscreen").addEventListener("click", async () => {
     try {
       if (document.fullscreenElement) await document.exitFullscreen();
