@@ -6,13 +6,23 @@ The current piece is the complete finale of Mendelssohn's Octet: **429 bars and 
 
 The player has six optional backgrounds: use the picture button beside fullscreen to choose either auditorium, either lake, or one of two abstract light scenes, then adjust **Image strength**. Scenery sits behind the notation and clefs, fading out before the instrument names. **No background** restores the accepted dark view and remains the default. Six canonical 4K background masters and their provenance are in [source/backgrounds](source/backgrounds/README.md).
 
+Three additional complete movements have separate local players and durable source recipes:
+
+| Movement | Presentation | Source and review |
+| --- | --- | --- |
+| Beethoven, Symphony No. 5, I. Allegro con brio | 18 individual parts; 502 written bars, 626 with the performed repeat; 7:16 | [Beethoven](source/beethoven-symphony-5/README.md) |
+| Mozart, Piano Concerto No. 21, II. Andante | 13 instruments, 14 staves; one connected piano grand staff; separate wind players; 8:15 | [Mozart](source/mozart-piano-concerto-21/README.md) |
+| Vivaldi, Summer, III. Presto | Five separate string parts; 130 bars; 2:39 | [Vivaldi](source/vivaldi-summer/README.md) |
+
+“Preview” in the preparation notes means a development build of a complete movement, not an excerpt. Review notes preserve remaining notation, alignment, and reuse questions. The [movement completion plan](docs/movement-completion-plan.md) tracks the movements still to add.
+
 ## Run locally
 
 From this project folder:
 
     python3 app/serve.py
 
-The homepage opens at http://127.0.0.1:8050/; its piece listing links to the existing finale player at `/player.html`. If that port is still occupied by the original chat's preview, use:
+The homepage opens at http://127.0.0.1:8050/. Mendelssohn opens at `/player.html`; the other three cards currently link to separate local servers on ports 8054–8056. Their source READMEs describe preparing and serving those outputs. A clean checkout preserves the inputs and recipes, but those ignored scratch builds need regenerating. For the main app's usual local port, use:
 
     python3 app/serve.py --port 8051
 
@@ -66,7 +76,9 @@ The browser is static HTML, CSS, JavaScript modules, images, JSON, and audio. `a
 
 ## Continue next session
 
-Read [the next-conversation notes](docs/next-steps.md), [preparation workflow](docs/adding-a-piece.md), and [dynamics documentation](docs/dynamics.md). Review the complete finale before more visual work. Dynamics remains the only retained scene addition. Discuss the next score and future library navigation before building them.
+Start with [the movement completion plan](docs/movement-completion-plan.md): Lance's current priority is to finish the existing Octet, Beethoven Fifth, Mozart K.467, and Four Seasons before adding new compositions. It lists every missing movement and distinguishes complete musical coverage from development review.
+
+Read [the next-conversation notes](docs/next-steps.md), [preparation workflow](docs/adding-a-piece.md), and [dynamics documentation](docs/dynamics.md) for the supporting workflow. Dynamics remains the only retained scene addition.
 
 Dynamics preparation is offline and leaves the score and recording unchanged:
 

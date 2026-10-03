@@ -1,0 +1,3 @@
+# Preserve original fixed-column MuseData bytes and source documentation.
+source/mozart-piano-concerto-21/winds/*.md2 -text -whitespace
+source/mozart-piano-concerto-21/winds/source-doc.txt -text -whitespace

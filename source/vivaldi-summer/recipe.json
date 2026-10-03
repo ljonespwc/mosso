@@ -1,0 +1,54 @@
+{
+  "id": "vivaldi-summer-presto",
+  "source": {
+    "adapter": "vivaldi-summer-presto",
+    "directory": "."
+  },
+  "recording": "harrison-summer-3.oga",
+  "portraits": "portraits",
+  "reviewed_anchors": "timing-corrections.json",
+  "about": "about.html",
+  "piece": {
+    "title": "The Four Seasons: Summer",
+    "composer": "ANTONIO VIVALDI",
+    "work": "The Four Seasons: Summer, RV 315",
+    "movement": "III. PRESTO",
+    "performer": "John Harrison · Wichita State University Chamber Players · Robert Turizziani",
+    "credit_line": "Recording: John Harrison · CC BY-SA 4.0 · Score: bach2practice / PDMX",
+    "bars": 130,
+    "beats_per_bar": 3,
+    "preserve_beams": true,
+    "parts": [
+      {
+        "name": "Solo violin",
+        "clef": "G",
+        "color": "#ffd477",
+        "portrait": "violin-1"
+      },
+      {
+        "name": "Violin I",
+        "clef": "G",
+        "color": "#ffad65",
+        "portrait": "violin-2"
+      },
+      {
+        "name": "Violin II",
+        "clef": "G",
+        "color": "#f2779c",
+        "portrait": "violin-1"
+      },
+      {
+        "name": "Viola",
+        "clef": "C",
+        "color": "#afa0ff",
+        "portrait": "viola"
+      },
+      {
+        "name": "Cello",
+        "clef": "F",
+        "color": "#66eadb",
+        "portrait": "cello"
+      }
+    ]
+  }
+}

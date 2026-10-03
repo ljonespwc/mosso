@@ -34,6 +34,27 @@ class Interpretation(unittest.TestCase):
  def test_tied_continuation_does_not_hit(self):
   n,e=fixture();del e['repeat_unit_beats'];e['tie_stop']=True
   self.assertFalse(expand_note(n,e,8)[0][1]['attack'])
+ def test_measured_ties_remain_only_on_boundary_subdivisions(self):
+  n,e=fixture();e.update(tie_stop=True,tie_start=True)
+  for kind in ('stop','start'):
+   E.SubElement(n,'tie',type=kind);E.SubElement(n.find('notations'),'tied',type=kind)
+  pairs=expand_note(n,e,8)
+  self.assertEqual([v['attack'] for _,v in pairs],[False,True,True,True])
+  self.assertEqual([v['tie_stop'] for _,v in pairs],[True,False,False,False])
+  self.assertEqual([v['tie_start'] for _,v in pairs],[False,False,False,True])
+  for tag in ('tie','notations/tied'):
+   self.assertEqual([[t.get('type') for t in n.findall(tag)] for n,_ in pairs],[['stop'],[],[],['start']])
+ def test_repeated_chord_pitches_share_each_onset(self):
+  n,e=fixture();tail=copy.deepcopy(n);tail.set('id','upper');tail.insert(0,E.Element('chord'))
+  tail.find('pitch/octave').text='6';tail.find('notations/ornaments').remove(tail.find('.//tremolo'))
+  t=dict(e,id='upper',pitch=94,chord=True);del t['repeat_unit_beats']
+  source=E.fromstring('<score-partwise><part><measure><attributes><divisions>8</divisions></attributes></measure></part></score-partwise>')
+  measure=source.find('.//measure');measure.extend([n,tail])
+  display,events,groups=expand_score(source,[e,t]);notes=display.findall('.//note')
+  self.assertEqual([(v['beat'],v['pitch']) for v in events],[(b,p) for b in (8,8.5,9,9.5) for p in (82,94)])
+  self.assertEqual([n.find('chord') is not None for n in notes],[False,True]*4)
+  self.assertEqual(sum(int(n.findtext('duration')) for n in notes if n.find('chord') is None),16)
+  self.assertEqual(groups[0]['source_ids'],['example','upper'])
  def test_invalid_subdivisions_rejected(self):
   for unit in [0,-.5,.3,.0625]:
    with self.subTest(unit=unit),self.assertRaises(ValueError):

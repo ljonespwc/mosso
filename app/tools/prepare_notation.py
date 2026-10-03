@@ -21,7 +21,7 @@ def beam_notes(score, events):
             if not event or event.get('grace') or event.get('chord'):
                 continue
             for beam in note.findall('beam'): note.remove(beam)
-            groups[(event.get('voice',1), int(event['beat']//2))].append((note,event))
+            groups[(event.get('staff',1), event.get('voice',1), int(event['beat']//2))].append((note,event))
         for candidates in groups.values():
             run = []
             def flush():
@@ -44,14 +44,29 @@ def prepare(assets):
     source = E.parse(assets/'source-score.musicxml').getroot()
     events = json.loads((assets/'source-events.json').read_text())
     display, played, groups = expand_score(source,events)
-    beam_notes(display,played)
+    config = json.loads((assets/'piece.json').read_text()) if (assets/'piece.json').exists() else {}
+    if not config.get('preserve_beams'):
+        beam_notes(display,played)
+    # The player has a fixed clef at the left of each lane. Re-engrave all
+    # written pitches in that initial clef; preserve source clef changes in
+    # source-score.musicxml rather than showing notes under the wrong clef.
+    normalized_clefs = 0
+    for part in display.findall('part'):
+        seen_clefs = set()
+        for attributes in part.findall('measure/attributes'):
+            for clef in attributes.findall('clef'):
+                staff = clef.get('number','1')
+                if staff in seen_clefs:
+                    attributes.remove(clef); normalized_clefs += 1
+                else: seen_clefs.add(staff)
     # Blank engraved part labels: the fixed portraits provide the names.
     for name in display.findall('./part-list/score-part/part-name'): name.text = ''
     E.indent(display)
     (assets/'display.musicxml').write_bytes(E.tostring(display,encoding='utf-8',xml_declaration=True))
     (assets/'score-events.json').write_text(json.dumps(played,indent=2)+'\n')
     report = dict(source_symbols=len(events),visual_note_events=len(played),
-                  measured_repeat_groups=len(groups),groups=groups)
+                  measured_repeat_groups=len(groups),groups=groups,
+                  clefChangesReengraved=normalized_clefs)
     (assets/'expansion-report.json').write_text(json.dumps(report,indent=2)+'\n')
     tk = verovio.toolkit()
     tk.setOptions({'breaks':'none','pageWidth':60000,'pageHeight':5000,'adjustPageHeight':True,

@@ -1,6 +1,7 @@
 // These effects are pure functions of cue + audio time. No animation state or
 // random generator can drift after a seek. All marks are clipped to their lane.
 import { eventsAt, sustainsAt, HOLD_RELEASE } from "./patterns.mjs?v=blooms-2";
+import { preparePartBounds } from "./score-layout.mjs";
 const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
 const color = (rgb, a) => `rgba(${rgb.join(",")},${clamp(a, 0, 1)})`;
 export const MAX_EFFECT_LIFE = 0.68;
@@ -113,7 +114,7 @@ function directionalSparks(ctx, e, age, life, x, y, size, rgb, bright, particles
   }
 }
 
-function heldHalo(ctx, e, t, L, parts, size, laneHeight) {
+function heldHalo(ctx, e, t, L, parts, size, bounds) {
   const age = t - e.start;
   // The note sprite supplies the crisp attack. This smaller glow only marks
   // the continuing sound, without an expanding ring or another pulse at ties.
@@ -131,7 +132,8 @@ function heldHalo(ctx, e, t, L, parts, size, laneHeight) {
   }
   const index = lo - 1;
   if (index < 0) return;
-  const top = L.TOP + e.part * laneHeight - L.SCORETOP + 3;
+  const top = bounds[e.part][0] - L.SCORETOP + 3;
+  const laneHeight = bounds[e.part][1] - bounds[e.part][0];
   ctx.save();
   ctx.beginPath();
   ctx.rect(0, top, L.CW, laneHeight - 6);
@@ -168,6 +170,7 @@ export class PatternRenderer {
     this.patterns = patterns;
     this.layout = layout;
     this.parts = parts;
+    this.bounds = preparePartBounds(layout, parts.length);
     this.bright = parts.map((p) =>
       p.rgb.map((c) => Math.round(c * 0.55 + 255 * 0.45)),
     );
@@ -192,12 +195,11 @@ export class PatternRenderer {
   }
 
   draw(ctx, t, focusedPart, reducedMotion) {
-    const { patterns, layout: L, parts } = this;
+    const { patterns, layout: L, parts, bounds } = this;
     if (reducedMotion) return;
-    const laneHeight = (L.BOTTOM - L.TOP) / parts.length;
-    const size = clamp(laneHeight / 101, 0.48, 1.25);
+    const size = clamp((L.LANE ?? (L.BOTTOM - L.TOP) / parts.length) / 101, 0.48, 1.25);
     for (const e of sustainsAt(patterns, t, focusedPart))
-      heldHalo(ctx, e, t, L, parts, size, laneHeight);
+      heldHalo(ctx, e, t, L, parts, size, bounds);
     if (focusedPart === null)
       for (const arrival of eventsAt(patterns.arrivals, t, MAX_EFFECT_LIFE)) {
         const age = t - arrival.start,
@@ -208,7 +210,8 @@ export class PatternRenderer {
         // collective pulse supplies scale without eight separate shock rings.
         for (const p of arrival.parts) {
           const rgb = parts[p].rgb,
-            y = L.TOP + p * laneHeight - L.SCORETOP + 3;
+            y = bounds[p][0] - L.SCORETOP + 3;
+          const laneHeight = bounds[p][1] - bounds[p][0];
           const x = L.NOW - L.LEFT,
             width = (20 + 12 * (1 - fade) + (arrival.bloomStrength || 0) * 18) * size,
             g = ctx.createLinearGradient(x - width, 0, x + width, 0);
@@ -230,7 +233,8 @@ export class PatternRenderer {
         rgb = parts[e.part].rgb;
       const x = L.NOW + (e.start - t) * L.SPEED - L.LEFT,
         y = e.y - L.SCORETOP;
-      const top = L.TOP + e.part * laneHeight - L.SCORETOP + 3;
+      const top = bounds[e.part][0] - L.SCORETOP + 3;
+      const laneHeight = bounds[e.part][1] - bounds[e.part][0];
       ctx.save();
       ctx.beginPath();
       ctx.rect(0, top, L.CW, laneHeight - 6);

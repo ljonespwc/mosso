@@ -65,6 +65,8 @@ assert.equal(
 );
 
 const chord = Array.from({ length: 8 }, (_, i) => note(`c${i}`, 0, 0, 60 + i));
+assert.equal(detectPatterns(chord.map((n,i)=>({...n,staff:i%2+1})),8).arrivals.length,0,
+  "two piano staves still count as one instrument");
 assert.equal(
   detectPatterns(chord, 8).arrivals.length,
   0,
@@ -86,7 +88,7 @@ assert.equal(
 );
 
 const partCounts = [];
-for (const count of [1, 4, 6, 8, 10, 12, 15, 16]) {
+for (const count of [1, 4, 6, 8, 10, 12, 15, 16, 18]) {
   const tutti = [];
   for (let b = 0; b <= 16; b++)
     for (let part = 0; part < count; part++)
@@ -544,6 +546,7 @@ const d = JSON.parse(
 );
 const original = JSON.stringify(d.notes),
   actual = detectPatterns(d.notes, d.piece.parts.length, d.piece.beats_per_bar);
+const mendelssohnFixture = d.piece.work === "Octet in E-flat major, Op. 20" && d.piece.composer === "FELIX MENDELSSOHN";
 assert.equal(JSON.stringify(d.notes), original);
 for (const e of actual.events)
   for (const id of e.noteIds) {
@@ -552,7 +555,7 @@ for (const e of actual.events)
     assert.equal(n.part, e.part);
     assert(Math.abs(n.start - e.start) < 0.001);
   }
-assert(
+if (mendelssohnFixture) assert(
   Object.values(actual.examples).every(Boolean),
   "all five patterns occur in the actual piece",
 );
@@ -560,9 +563,9 @@ for (const arrival of actual.arrivals) {
   const lives = arrival.events.map(effectLife);
   assert(lives.every(life => life === effectLife(arrival)), "ensemble parts and shared pulse use one envelope despite different rhythms");
 }
-if (d.piece.bars === 51)
+if (mendelssohnFixture && d.piece.bars === 51)
   assert.equal(actual.arrivals.filter(e => e.bloomStrength).length, 2, "two selective blooms in the accepted excerpt");
-assert(actual.events.some(e => releaseStrength(e)), "the piece has confirmed long figures to preview");
+if (mendelssohnFixture) assert(actual.events.some(e => releaseStrength(e)), "the fixture has confirmed long figures to preview");
 for (const e of actual.sustains) {
   assert(e.end > e.start);
   assert(e.endBeat - e.beat >= 2 - 1e-5);
@@ -574,6 +577,9 @@ for (const e of actual.sustains) {
     else assert(n.attack && !n.tie_stop);
   }
 }
+// This is a Mendelssohn regression fixture, not a requirement that every new
+// work contain two half notes in these particular bars.
+if (mendelssohnFixture)
 for (const measure of [37, 41])
   for (let part = 0; part < d.piece.parts.length; part++) {
     const halves = d.notes.filter((n) => n.measure === measure && n.part === part);
@@ -623,7 +629,7 @@ const report = {
   examples: Object.fromEntries(
     Object.entries(actual.examples).map(([k, e]) => [
       k,
-      +(e.start + d.layout.LEAD).toFixed(3),
+      e ? +(e.start + d.layout.LEAD).toFixed(3) : null,
     ]),
   ),
   rules: actual.rules,

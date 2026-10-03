@@ -1,0 +1,443 @@
+
+
+
+01/29/09 W Hewlett
+WK#:467       MV#:2
+Neue Mozart Augabe      
+Mozart Piano Concerto No. 21 in C-major, K.467 (1785)
+Second Movement
+Fagotto 1
+0 0 
+Group memberships: data
+data: part 4 of 13 
+&
+Conversion from DWP-stage 1 to stage 2
+&
+Pv4.02
+Pxs
+$  K:-1   Q:24   T:0/0  C:22  D:Andante
+P   C0:p100k16t3a1r1z31Fag_1_ 
+rest  96         
+measure 2
+rest  96
+measure 3
+rest  96
+measure 4
+rest  96
+measure 5
+rest  96
+measure 6
+rest  96
+measure 7
+rest  96
+measure 8
+C4    96        w     d         sfp
+measure 9
+D4    96        w     d
+measure 10
+D4    96        w     d         sfp
+measure 11
+C4    72        h.    d
+F3    24-       q     d        -
+measure 12
+F3    24        q     d        (
+E3    24        q     d
+G3    48-       h     d        -)
+measure 13
+G3    24        q     d        (
+F3    24        q     d
+Af3   48-       h f   d        -)
+measure 14
+Af3   24        q     d        (
+G3    24        q     d
+Bf3   48-       h     d        -)
+measure 15
+Bf3   24        q     d        (
+Af3   24        q f   d
+B3    48        h n   d        )
+measure 16
+C4    24        q     d        (
+Df4   24        q f   d
+C4    24        q     d        )
+rest  24        q
+measure 17
+rest  96
+measure 18
+rest  96
+measure 19
+rest  48        h
+rest   8        e  3            * 
+C4     8        e  3  d  [     ( 
+C#4    8        e #3  d  ]      !  
+D4     8        e  3  d  [      * 
+Ef4    8        e f3  d  = 
+E4     8        e n3  d  ]     )!  
+measure 20
+F4    48        h     d
+E4    12        e     d  [     (+
+D4    12        e     d  =     )
+C4    12        e     d  =     (
+Bf3   12        e     d  ]     )
+measure 21
+gA3    6        e     u        (
+G3    48-       h     d        -)
+G3    12        e     d  [     (
+A3     3        t     d  =[[
+G3     3        t     d  ===
+F#3    3        t #   d  ===
+G3     3        t     d  ]]]
+C4    24        q     d        )
+measure 22
+F3     8        e  3  d  [      *+ 
+A3     8        e  3  d  = 
+A3     8        e  3  d  ]      !  
+A3     8        e  3  d  [      * 
+F3     8        e  3  d  = 
+F3     8        e  3  d  ]      !  
+F3     8        e  3  d  [      * 
+C3     8        e  3  d  = 
+C3     8        e  3  d  ]      !  
+C3     8        e  3  u  [      * 
+C3     8        e  3  u  = 
+C3     8        e  3  u  ]      !  
+measure 23
+C3    24        q     u
+rest  24        q
+rest  48        h
+measure 24
+rest  96
+measure 25
+rest  96
+measure 26
+rest  96
+measure 27
+rest  96
+measure 28
+rest  96
+measure 29
+rest  96
+measure 30
+C4    96        w     d         p
+measure 31
+D4    96-       w     d        -
+measure 32
+D4    96        w     d
+measure 33
+C4    96        w     d
+measure 34
+E4    96        w     d
+measure 35
+F4    24        q     d
+rest  24        q
+rest   8        e  3            * 
+A3     8        e  3  d  [ 
+A3     8        e  3  d  ]      !  
+A3     8        e  3  d  [      * 
+A3     8        e  3  d  = 
+A3     8        e  3  d  ]      !  
+measure 36
+G3     8        e  6  d  [ 
+P   C26:c 
+G3     8        e  6  d  = 
+G3     8        e  6  d  = 
+G3     8        e  6  d  = 
+G3     8        e  6  d  = 
+G3     8        e  6  d  ] 
+C#4    8        e #6  d  [ 
+P   C26:c 
+C#4    8        e  6  d  = 
+C#4    8        e  6  d  = 
+C#4    8        e  6  d  = 
+C#4    8        e  6  d  = 
+C#4    8        e  6  d  ] 
+measure 37
+D4    24        q     d
+rest  24        q
+rest  48        h
+measure 38
+rest  96
+measure 39
+rest  96
+measure 40
+rest  96
+measure 41
+rest  96
+measure 42
+rest  96
+measure 43
+rest  96
+measure 44
+rest  96
+measure 45
+rest  24        q
+Af3   72        h.f   d
+measure 46
+rest  24        q
+G3    24        q     d        (
+G4    48        h     d        )
+measure 47
+rest  24        q
+F3    24        q     d        (
+F4    48        h     d        )
+measure 48
+rest  24        q
+Ef3   24        q f   d        (
+Ef4   48        h f   d        )
+measure 49
+rest  24        q
+D3    24        q     d        (
+D4    48        h     d        )
+measure 50
+C4    24        q     d
+rest  24        q
+rest  48        h
+measure 51
+rest  96
+measure 52
+rest  96
+measure 53
+C4    48        h     d
+B3    12        e n   d  [     (
+A3    12        e     d  =     )
+G3    12        e     d  =     (
+F3    12        e     d  ]     )
+measure 54
+gE3    6        e     u        (
+D3    72        h.    d        )( 
+G3    24        q     d        ) 
+measure 55
+C3    24        q     u
+rest  24        q
+rest  48        h
+measure 56
+C4    96-       w     d        -
+measure 57
+C4    24        q     d
+A3    48        h     d        (
+D4    24        q     d        )
+measure 58
+D4    24        q     d
+G3    48        h     d        (
+F3    24        q     d        )+
+measure 59
+Ef3   72        h.f   d        (
+D3    24        q     d        )
+measure 60
+C#3   24        q #   u        (
+E3    24        q     d         +
+A2    24        q     u
+C#3   24        q     u        )
+measure 61
+D3    24        q     d
+rest  24        q
+Ef4    8        e f3  d  [      *f 
+Ef4    8        e  3  d  = 
+Ef4    8        e  3  d  ]      !  
+Ef4    8        e  3  d  [      * 
+Ef4    8        e  3  d  = 
+Ef4    8        e  3  d  ]      !  
+measure 62
+D4    24        q     d
+rest  24        q
+rest  48        h
+measure 63
+rest  96
+measure 64
+rest  96
+measure 65
+rest  96
+measure 66
+C4    96        w     d         sfp
+measure 67
+D4    96        w     d         sfp
+measure 68
+Bf3   96        w     d         sfp
+measure 69
+C4    96        w     d         sfp
+measure 70
+rest  96
+measure 71
+rest  96
+measure 72
+Ef4   96-       w f   d        -p
+measure 73
+Ef4   24        q     d
+rest  24        q
+rest  48        h
+measure 74
+rest  96
+measure 75
+Ef4   96-       w f   d        -
+measure 76
+Ef4   96-       w     d        -
+measure 77
+Ef4   96-       w     d        -
+measure 78
+Ef4   24        q     d
+rest  24        q
+rest  48        h
+measure 79
+Gf4   48        h f   d        (
+F4    24        q     d
+Ef4   24        q f   d        )
+measure 80
+Df4   24        q f   d
+rest  24        q
+rest  48        h
+measure 81
+rest  96
+measure 82
+rest  24        q
+C4    24        q     d        (
+Af3   24        q f   d
+F3    24-       q     d        -)
+measure 83
+F3    24        q     d        (
+E3    24        q     d        )
+G3    48-       h     d        -
+measure 84
+G3    24        q     d        (
+F3    24        q     d        )
+Af3   48-       h f   d        -
+measure 85
+Af3   24        q     d        (
+G3    24        q     d        )
+Bf3   48-       h     d        -
+measure 86
+Bf3   24        q     d        (
+Af3   24        q f   d        )
+B3    48        h n   d
+measure 87
+C4    24        q     d        (
+Df4   24        q f   d
+C4    24        q     d        )
+rest  24        q
+measure 88
+rest  96
+measure 89
+rest  96
+measure 90
+rest  96
+measure 91
+F4    48        h     d
+E4    12        e     d  [     (
+D4    12        e     d  =     )
+C4    12        e     d  =     (
+Bf3   12        e     d  ]     )
+measure 92
+gA3    6        e     u        (+
+G3    72        h.    d        )( 
+C4    24        q     d        ) 
+measure 93
+C4     8        e  3  d  [      * 
+C4     8        e  3  d  = 
+C4     8        e  3  d  ]      !  
+*               D       cresc.  
+P    C25:f36  C17:Y75 
+B3     8        e n3  d  [      *
+B3     8        e  3  d  = 
+B3     8        e  3  d  ]      !  
+C4     8        e  3  d  [                 
+P   C26:c
+C4     8        e  3  d  =                 
+C4     8        e  3  d  ]                 
+D4     8        e  3  d  [                 
+P   C26:c
+D4     8        e  3  d  =                 
+D4     8        e  3  d  ]                 
+measure 94
+Ef4   24        q f   d         p
+rest  24        q
+rest  48        h
+measure 95
+D4     8        e  3  d  [      *p 
+D4     8        e  3  d  = 
+D4     8        e  3  d  ]      !  
+*               D       cresc.  
+P    C25:f36  C17:Y70 
+C#4    8        e #3  d  [      * 
+C#4    8        e  3  d  = 
+C#4    8        e  3  d  ]      !  
+D4     8        e  3  d  [                 
+P   C26:c
+D4     8        e  3  d  =                 
+D4     8        e  3  d  ]                 
+C#4    8        e  3  d  [                 
+P   C26:c
+C#4    8        e  3  d  =                 
+C#4    8        e  3  d  ]                 
+measure 96
+D4    24        q     d         p
+rest  24        q
+rest  48        h
+measure 97
+C4    96        w     d         p
+measure 98
+E4    96        w     d
+measure 99
+F4    24        q     d
+rest  24        q
+rest  48        h
+measure 100
+Bf3    8        e  3  d  [      * 
+Bf3    8        e  3  d  = 
+Bf3    8        e  3  d  ]      !  
+Bf3    8        e  3  d  [      * 
+Bf3    8        e  3  d  = 
+Bf3    8        e  3  d  ]      !  
+Bf3    8        e  6  d  [ 
+P   C26:c 
+Bf3    8        e  6  d  = 
+Bf3    8        e  6  d  = 
+Bf3    8        e  6  d  = 
+Bf3    8        e  6  d  = 
+Bf3    8        e  6  d  ] 
+measure 101
+A3     8        e  6  d  [ 
+P   C26:c 
+A3     8        e  6  d  = 
+A3     8        e  6  d  = 
+A3     8        e  6  d  = 
+A3     8        e  6  d  = 
+A3     8        e  6  d  ] 
+A3     8        e  6  d  [ 
+P   C26:c 
+A3     8        e  6  d  = 
+A3     8        e  6  d  = 
+A3     8        e  6  d  = 
+A3     8        e  6  d  = 
+A3     8        e  6  d  ] 
+measure 102
+Bf3    8        e  6  d  [ 
+P   C26:c 
+Bf3    8        e  6  d  = 
+Bf3    8        e  6  d  = 
+Bf3    8        e  6  d  = 
+Bf3    8        e  6  d  = 
+Bf3    8        e  6  d  ] 
+Bf3    8        e  6  d  [ 
+P   C26:c 
+Bf3    8        e  6  d  = 
+Bf3    8        e  6  d  = 
+Bf3    8        e  6  d  = 
+Bf3    8        e  6  d  = 
+Bf3    8        e  6  d  ] 
+measure 103
+A3     8        e  3  d  [      pp
+A3     8        e  3  d  =
+A3     8        e  3  d  ]
+A3     8        e  3  d  [
+F3     8        e  3  d  =
+F3     8        e  3  d  ]
+F3     8        e  3  d  [
+C3     8        e  3  d  =
+C3     8        e  3  d  ]
+C3     8        e  3  u  [
+C3     8        e  3  u  =
+C3     8        e  3  u  ]
+measure 104
+C3    24        q     u
+rest  24        q
+rest  48        h
+mheavy2              FE
+/END

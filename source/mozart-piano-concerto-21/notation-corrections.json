@@ -1,0 +1,8 @@
+[
+  {"part":5,"bar":66,"note":3,"from":["D",0,5],"to":["E",-1,5],"reference":"1878 score, PDF page 38, first system: E-flat after the eighth rest. MuseData also has E-flat 5."},
+  {"part":5,"bar":87,"note":12,"from":["B",-1,3],"to":["B",-1,2],"reference":"1878 score, PDF page 40, first system: lower-staff final quarter at B-flat 2. MuseData agrees."},
+  {"part":6,"bar":40,"note":2,"from":["F",0,4],"to":["E",0,4],"reference":"1878 score, PDF page 36, first system: Violin I begins its triplets on E4 after the rest. MuseData agrees."},
+  {"part":7,"bar":19,"note":2,"from":["A",0,4],"to":["F",0,4],"reference":"1878 score, PDF page 34, first system: Violin II shorthand heads E4, F4, F4, G4. MuseData agrees."},
+  {"part":7,"bar":19,"note":3,"from":["A",0,4],"to":["F",0,4],"reference":"1878 score, PDF page 34, first system: Violin II shorthand heads E4, F4, F4, G4. MuseData agrees."},
+  {"part":7,"bar":19,"note":4,"from":["B",-1,4],"to":["G",0,4],"reference":"1878 score, PDF page 34, first system: Violin II shorthand heads E4, F4, F4, G4. MuseData agrees."}
+]

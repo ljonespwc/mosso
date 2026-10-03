@@ -22,7 +22,7 @@ STEP = HOP / RATE
 
 def acoustic_features(audio, cache):
     digest = hashlib.sha256(audio.read_bytes()).hexdigest()
-    path = cache / f'acoustic-v1-{digest[:16]}.npz'
+    path = cache / f'acoustic-v2-{digest[:16]}.npz'
     if path.exists():
         saved = np.load(path)
         return saved['features'], saved['times'], saved['pitches'], digest
@@ -33,7 +33,7 @@ def acoustic_features(audio, cache):
                                       noverlap=4096-HOP, boundary='zeros')
     magnitude = np.abs(spectrum).astype(np.float32)
     del spectrum
-    pitches = np.arange(28, 101)
+    pitches = np.arange(24, 101)
     templates = np.zeros((len(freq), len(pitches)), np.float32)
     for index, fundamental in enumerate(440*2**((pitches-69)/12)):
         for harmonic in range(1, 9):
@@ -73,10 +73,13 @@ def score_features(events, end_beat, pitches, step=.5):
     return features, beats
 
 
-def find_opening(score, audio):
+def find_opening(score, audio, quarter_hint=None):
     best = (-np.inf, None, None)
     qs = np.arange(1, min(17, score.shape[1]/2), .5)
-    for quarter in np.arange(.12, .61, .002):
+    # The complete performance gives a rough tempo scale. Slow movements must
+    # not inherit the fast-movement search range used by the original excerpt.
+    low, high = (.12, .61) if quarter_hint is None else (quarter_hint*.55, quarter_hint*1.65)
+    for quarter in np.arange(low, high, .002):
         for start in np.arange(0, 3.01, .02):
             at = np.rint((start+(qs+.23)*quarter)/STEP).astype(int)
             if at[-1] >= audio.shape[1]: continue
@@ -85,19 +88,22 @@ def find_opening(score, audio):
     return best
 
 
-def align_segment(similarity, origin, expected, forced_end=None):
+def align_segment(similarity, origin, expected, forced_end=None, flexible=None):
     """Duration-aware dynamic programming, with only two cost rows in memory."""
     rows, cols = similarity.shape
     previous = np.full(cols+1, np.inf, np.float32)
     previous[origin] = 0
-    back = np.zeros((rows, cols+1), np.uint8)
+    back = np.zeros((rows, cols+1), np.uint16)
     low, high = max(2, int(expected*.55)), min(60, int(expected*1.8)+1)
     for row in range(rows):
+        free = flexible is not None and flexible[row]
+        row_high = min(cols, 250) if free else high
+        penalty = .0005 if free else .055
         cumulative = np.r_[np.float32(0), np.cumsum(.5-similarity[row], dtype=np.float32)]
         current = np.full(cols+1, np.inf, np.float32)
-        for duration in range(low, high+1):
+        for duration in range(low, row_high+1):
             candidate = (previous[:-duration] + cumulative[duration:] - cumulative[:-duration]
-                         + .055*(duration-expected)**2)
+                         + penalty*(duration-expected)**2)
             better = candidate < current[duration:]
             current[duration:][better] = candidate[better]
             back[row, duration:][better] = duration
@@ -113,12 +119,16 @@ def align_segment(similarity, origin, expected, forced_end=None):
     return np.asarray(path)
 
 
-def prepare(events_path, audio_path, output, end_beat, cache, reviewed=None, beats_per_bar=4):
+def prepare(events_path, audio_path, output, end_beat, cache, reviewed=None, beats_per_bar=4, bar_beats=None):
     output.mkdir(parents=True, exist_ok=True); cache.mkdir(parents=True, exist_ok=True)
     events = json.loads(events_path.read_text())
     features, times, pitches, digest = acoustic_features(audio_path, cache)
     score, beats = score_features(events, end_beat, pitches)
-    opening = find_opening(score, features)
+    flexible = np.zeros(len(beats), dtype=bool)
+    for event in events:
+        if event.get('fermata'):
+            flexible[(beats >= event['beat']) & (beats < event['beat']+event['duration'])] = True
+    opening = find_opening(score, features, times[-1]/end_beat)
     print('Opening similarity / quarter seconds / start:', opening, flush=True)
     similarity = score.T @ features
     # Written ensemble rests have no pitch evidence. A neutral cost preserves
@@ -138,7 +148,7 @@ def prepare(events_path, audio_path, output, end_beat, cache, reviewed=None, bea
     for (b0, t0), (b1, t1) in zip(points, points[1:]):
         assert b1 > b0 and (t1 is None or t1 > t0)
         expected = (t1-t0)/(b1-b0) if t1 is not None else opening[1]*.5/STEP
-        local = align_segment(similarity[b0:b1], t0, expected, t1)
+        local = align_segment(similarity[b0:b1], t0, expected, t1, flexible[b0:b1])
         path.extend(local[:-1]); last = local[-1]
     path.append(last)
     path = np.asarray(path)
@@ -157,9 +167,10 @@ def prepare(events_path, audio_path, output, end_beat, cache, reviewed=None, bea
     bars = []
     steps_per_bar=round(beats_per_bar*2)
     assert steps_per_bar>0 and abs(steps_per_bar-beats_per_bar*2)<1e-6
-    for row in range(0, len(beats), steps_per_bar):
-        end = min(row+steps_per_bar, len(beats))
-        bars.append(dict(measure=row//steps_per_bar+1, beat=float(beats[row]), start=float(beat_times[row]),
+    boundaries = bar_beats if bar_beats is not None else list(np.arange(0,end_beat,beats_per_bar))+[end_beat]
+    for measure, (begin, finish) in enumerate(zip(boundaries,boundaries[1:]), 1):
+        row, end = round(begin*2), round(finish*2)
+        bars.append(dict(measure=measure, beat=float(beats[row]), start=float(beat_times[row]),
                          end=float(beat_times[end]), similarity=round(float(confidence[row:end].mean()), 4)))
     report = dict(audioSha256=digest, eventsSha256=hashlib.sha256(events_path.read_bytes()).hexdigest(),
                   method='harmonic pitch features; monotonic duration-aware alignment; 20ms audio frames / half-quarter beat anchors',

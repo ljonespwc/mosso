@@ -1,0 +1,17 @@
+
+       &dI                                                    
+       &dI    T R A N S F E R    D O C U M E N T A T I O N    
+       &dI                                                    
+
+Work:           Piano Concerto No. 21 in C-major, K.467 (1785) 
+
+Loaded:         01/25/2009 
+
+Source:         Converted from DWP encoding of Neue Mozart Ausgabe 
+
+Verification:   Online NMA 
+
+.md2 construction:   07/21/19 
+
+Conversion to SCORE:  Not attempted yet 
+                      

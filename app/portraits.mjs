@@ -1,5 +1,22 @@
 // Prepare the small portrait frames once. Per-frame drawing uses only cached
 // images: no canvas filters, pixel conversion, or new artwork during playback.
+export function prepareLabelColors(data) {
+  const resting = [126, 134, 140];
+  return data.piece.parts.map((part, p) => {
+    const rgb = part.color.slice(1).match(/../g).map(channel => parseInt(channel, 16));
+    const brightness = .2126 * rgb[0] + .7152 * rgb[1] + .0722 * rgb[2];
+    // A restrained tint around the same brightness for every instrument.
+    const tint = Math.min(.48, ...rgb.map(channel => channel > brightness
+      ? 48 / (channel - brightness) : channel < brightness ? 207 / (brightness - channel) : Infinity));
+    const playing = rgb.map(channel => 207 + tint * (channel - brightness));
+    const count = data.portraits[p].length;
+    return Array.from({ length: count }, (_, step) => {
+      const level = count > 1 ? step / (count - 1) : 1;
+      return `rgb(${resting.map((channel, i) => Math.round(channel + level * (playing[i] - channel))).join(',')})`;
+    });
+  });
+}
+
 export function preparePortraitFrames(data, atlases) {
   const cache = new Map();
   return data.portraits.map((frames) => frames.map((index, step) => {

@@ -1,0 +1,61 @@
+{
+  "score": {
+    "original": "summer-3.mxl",
+    "sourceUrl": "https://musescore.com/bach2practice/scores/5573287",
+    "dataset": "https://zenodo.org/records/15571083",
+    "datasetPath": "mxl/13/16/QmVDn4WjT9xHpjcVf7wdgX8R6Urh1cPXnjw3gFMq667an8.mxl",
+    "metadataLicense": "CC0 1.0",
+    "metadataLicenseConflict": false,
+    "corrections": "notation-corrections.json"
+  },
+  "reference": {
+    "edition": "Mutopia-2010/02/08-336",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=336",
+    "download": "https://www.mutopiaproject.org/ftp/VivaldiA/O8/summer/summer-lys.zip",
+    "license": "CC BY-SA 3.0",
+    "use": "Reference-checked pitch, part assignment, and tie corrections. Original MusicXML preserved."
+  },
+  "recording": {
+    "original": "harrison-summer-3.oga",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Vivaldi_-_Four_Seasons_2_Summer_mvt_3_Presto_-_John_Harrison_violin.oga",
+    "performer": "John Harrison, violin; Wichita State University Chamber Players; Robert Turizziani, conductor",
+    "recorded": "2000-02-06",
+    "venue": "Wiedemann Recital Hall, Wichita State University",
+    "license": "CC BY-SA 4.0",
+    "licenseSource": "https://johnharrison.cc/the-four-seasons/",
+    "duration": 158.96,
+    "changes": "Complete audio transcoded to AAC for browser playback; no cuts or synthesized additions."
+  },
+  "portraits": {
+    "source": "Existing Mosso string portraits in source/mendelssohn-octet/assets",
+    "newImagesGenerated": false
+  },
+  "timing": {
+    "anchors": [
+      {
+        "beat": 0,
+        "time": 1.18
+      },
+      {
+        "beat": 15,
+        "time": 7.16
+      },
+      {
+        "beat": 387,
+        "time": 152.86
+      },
+      {
+        "beat": 390,
+        "time": 154.64
+      }
+    ],
+    "basis": "Acoustic onset/RMS and pitch-feature inspection of opening, return after bar-5 fermata rest, final chord, and release. Estimates for listening review, not performer-labelled ground truth."
+  },
+  "sha256": {
+    "summer-3.mxl": "112a0b39f767c204f251e6c01b23fb3089c7547cb9506cc3a5d2119189782ddb",
+    "harrison-summer-3.oga": "93017216c1967d288f4840861d300e3ff3047ff5df67d97e56ca82c1f24aadc8",
+    "reference/summer-lys.zip": "dfd47c6ea01078ec8828e51f55011441af87fec0ae48d708e22003f320e4c044",
+    "notation-corrections.json": "490d1eb1a296472f907d491c889df097d21cfaf5602d34f713cf9907add7b673",
+    "timing-corrections.json": "07da298960dd3373c3602349abe7825bda69a4f1488435dd98adab4dd69f039a"
+  }
+}

@@ -7,10 +7,25 @@ import json
 import tempfile
 from unittest.mock import patch
 import numpy as np
-from align_score import align_segment, score_features, prepare
+from align_score import align_segment, score_features, prepare, find_opening, STEP
 
 
 class Alignment(unittest.TestCase):
+    def test_slow_movement_opening_uses_the_recording_tempo_scale(self):
+        # A known slow, changing pitch sequence must not be fitted into the
+        # old fast-movement search window (maximum .61 seconds per quarter).
+        rng=np.random.default_rng(42)
+        score=np.eye(12,dtype=np.float32)[:,rng.integers(0,12,48)]
+        audio=np.zeros((12,1600),np.float32)
+        times=np.arange(audio.shape[1])*STEP
+        for index in range(score.shape[1]):
+            pulse=np.exp(-((times-(.8+(index/2+.23)*1.2))/.03)**2)
+            audio=np.maximum(audio,score[:,index,None]*pulse)
+        quality,quarter,start=find_opening(score,audio,quarter_hint=1.2)
+        self.assertGreater(quality,.95)
+        self.assertAlmostEqual(quarter,1.2,delta=.025)
+        self.assertAlmostEqual(start,.8,delta=.15)
+
     def test_known_tempo_changes_and_reviewed_boundary(self):
         durations = [5,5,6,6,4,4,5,6,5,4,6,5]
         edges = np.r_[3,3+np.cumsum(durations)]
@@ -23,6 +38,14 @@ class Alignment(unittest.TestCase):
     def test_unpitched_silent_intervals_keep_tempo(self):
         neutral = np.full((8,80),.5,np.float32)
         np.testing.assert_array_equal(align_segment(neutral,2,5),np.arange(2,43,5))
+
+    def test_fermata_can_hold_without_stretching_ordinary_notes(self):
+        durations = [5,5,70,5,5]
+        edges = np.r_[0,np.cumsum(durations)]
+        similarity = np.full((5,100),-.5,np.float32)
+        for i,(a,b) in enumerate(zip(edges,edges[1:])): similarity[i,a:b]=1
+        path = align_segment(similarity,0,5,forced_end=90,flexible=[False,False,True,False,False])
+        np.testing.assert_array_equal(path,edges)
 
     def test_score_features_ignore_graces_and_combine_all_parts(self):
         events = [dict(beat=0,duration=1,pitch=60,part=0),

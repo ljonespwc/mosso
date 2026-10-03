@@ -2,9 +2,10 @@
    No video frames, synthesized sound, wall-clock drift, or accumulated particles. */
 "use strict";
 import { detectPatterns } from "./patterns.mjs?v=blooms-2";
-import { PatternRenderer } from "./pattern-effects.mjs?v=blooms-2";
-import { NoteTimeline, InstrumentActivity, validateScore } from "./timeline.mjs?v=portrait-activity-1";
-import { preparePortraitFrames } from "./portraits.mjs";
+import { PatternRenderer } from "./pattern-effects.mjs?v=grand-staff-1";
+import { NoteTimeline, InstrumentActivity, validateScore, measureAtBeat } from "./timeline.mjs?v=measure-map-1";
+import { preparePortraitFrames, prepareLabelColors } from "./portraits.mjs?v=active-labels-1";
+import { preparePartBounds } from "./score-layout.mjs";
 import { ScoreTiles } from "./score-tiles.mjs";
 import { DynamicsRenderer } from "./dynamics.mjs";
 import { setupInformationPanel } from "./information-panel.mjs";
@@ -37,7 +38,8 @@ import { setupBackground } from "./background.mjs";
     patternRenderer,
     timeline,
     cancelPosition = null;
-  let active, hits, instrumentActivity, portraitFrames;
+  const instrumentLabelFont = '700 19px Arial, sans-serif';
+  let active, hits, instrumentActivity, portraitFrames, labelColors, labelOffsets;
   let dynamics, background;
   const recent = [];
   const scoreCanvas = document.createElement("canvas"),
@@ -179,9 +181,9 @@ import { setupBackground } from "./background.mjs";
   function createInstrumentRows() {
     const rows = $("instrument-rows");
     rows.replaceChildren();
-    const count = data.piece.parts.length,
-      height = (L.BOTTOM - L.TOP) / count;
+    const count = data.piece.parts.length;
     data.piece.parts.forEach((part, index) => {
+      const [top, bottom] = L.PART_BOUNDS[index], height = bottom - top;
       const button = document.createElement("button");
       button.type = "button";
       button.className = "instrument-row";
@@ -190,7 +192,7 @@ import { setupBackground } from "./background.mjs";
       button.setAttribute("aria-pressed", "false");
       button.setAttribute("aria-describedby", "focus-help");
       button.title = `Focus ${part.name}; click again to restore all instruments`;
-      button.style.cssText = `left:${(55 / L.W) * 100}%;width:${((L.RIGHT - 55) / L.W) * 100}%;top:${((L.TOP + index * height) / L.H) * 100}%;height:${(height / L.H) * 100}%;--part-color:${part.color}`;
+      button.style.cssText = `left:${(55 / L.W) * 100}%;width:${((L.RIGHT - 55) / L.W) * 100}%;top:${(top / L.H) * 100}%;height:${(height / L.H) * 100}%;--part-color:${part.color}`;
       const label = document.createElement("span");
       label.className = "focus-tag";
       label.textContent = "FOCUS";
@@ -225,16 +227,22 @@ import { setupBackground } from "./background.mjs";
       const age = t - n.start;
       if (n.attack) hits[n.part] = Math.max(hits[n.part], impact(age));
     }
+    ctx.font = instrumentLabelFont;
+    ctx.textAlign = 'left';
+    ctx.textBaseline = 'alphabetic';
     data.piece.parts.forEach((part, p) => {
       const visible = focusedPart === null || p === focusedPart;
       const frames = portraitFrames[p],
-        frame = frames[Math.round(active[p] * (frames.length - 1))];
+        step = Math.round(active[p] * (frames.length - 1)),
+        frame = frames[step];
       ctx.drawImage(
         frame.image,
         82 - frame.width / 2 + frame.dx,
-        L.CY[p] - frame.height / 2 + frame.dy,
+        L.CY[p] - frame.height / 2,
         frame.width, frame.height,
       );
+      ctx.fillStyle = labelColors[p][step];
+      ctx.fillText(part.name, 134, L.CY[p] + labelOffsets[p], 132);
       if (visible && hits[p] > 0.015)
         stroke(
           ctx,
@@ -295,8 +303,8 @@ import { setupBackground } from "./background.mjs";
         fx.roundRect(x - r * 1.25, y - r * 0.65, r * 2.5, r * 1.3, 2);
         fx.fill();
       }
-      const upper = L.TOP + n.part * L.LANE + 3 - L.SCORETOP,
-        lower = upper + L.LANE - 6;
+      const upper = L.PART_BOUNDS[n.part][0] + 3 - L.SCORETOP,
+        lower = L.PART_BOUNDS[n.part][1] - 3 - L.SCORETOP;
       for (const [vx, vy, size, kind] of n.particles) {
         const sx = x + vx * age,
           sy = y + vy * age + 130 * age * age;
@@ -352,21 +360,18 @@ import { setupBackground } from "./background.mjs";
     );
     if (focusedPart !== null) {
       ctx.fillStyle = "rgba(8,14,21,.76)";
-      const height = (L.BOTTOM - L.TOP) / data.piece.parts.length;
       data.piece.parts.forEach((_, p) => {
+        const [top, bottom] = L.PART_BOUNDS[p], height = bottom - top;
         if (p !== focusedPart)
           ctx.fillRect(
             55,
-            p === 0 ? L.SCORETOP : L.TOP + p * height,
+            p === 0 ? L.SCORETOP : top,
             L.RIGHT - 55,
             height + (p === 0 ? L.TOP - L.SCORETOP : 0),
           );
       });
     }
-    const bar = Math.min(
-      data.piece.bars,
-      Math.floor(musicalBeat(Math.max(t, 0)) / data.piece.beats_per_bar) + 1,
-    );
+    const bar = measureAtBeat(data.piece, musicalBeat(Math.max(t, 0)));
     if (Math.abs(time - lastUITime) > 0.08 || audio.paused) {
       updatePosition(time, bar);
       lastUITime = time;
@@ -381,7 +386,8 @@ import { setupBackground } from "./background.mjs";
       `${timeText(shownTime)} of ${timeText(Math.ceil(L.DURATION))}`,
     );
     $("elapsed").textContent = timeText(shownTime);
-    $("bar").textContent = `Bar ${bar} / ${data.piece.bars}`;
+    const written = data.piece.source_measures?.[bar - 1] ?? bar;
+    $("bar").textContent = `Bar ${written} / ${data.piece.written_bars ?? data.piece.bars}`;
   }
   function controls() {
     const playing = !audio.paused;
@@ -606,7 +612,8 @@ import { setupBackground } from "./background.mjs";
     // The original bitmap header is replaced by responsive HTML. Crop only
     // that header; canvas coordinates and instrument hit areas stay together.
     $("player").style.setProperty("--header-crop", `${(Math.max(0, L.SCORETOP - 11) / L.W) * 100}%`);
-    L.LANE = (L.BOTTOM - L.TOP) / data.piece.parts.length;
+    L.LANE ??= (L.BOTTOM - L.TOP) / data.piece.parts.length;
+    L.PART_BOUNDS = preparePartBounds(L, data.piece.parts.length);
     patterns = detectPatterns(
       data.notes,
       data.piece.parts.length,
@@ -660,6 +667,14 @@ import { setupBackground } from "./background.mjs";
       loadAudio(),
     ]);
     portraitFrames = preparePortraitFrames(data, atlases);
+    labelColors = prepareLabelColors(data);
+    // Centre the visible lettering, including descenders, on the row midpoint.
+    ctx.font = instrumentLabelFont;
+    ctx.textBaseline = 'alphabetic';
+    labelOffsets = data.piece.parts.map(part => {
+      const metrics = ctx.measureText(part.name);
+      return (metrics.actualBoundingBoxAscent - metrics.actualBoundingBoxDescent) / 2;
+    });
     seek.max = L.DURATION;
     $("duration").textContent = timeText(Math.ceil(L.DURATION));
     ready = true;
@@ -675,7 +690,7 @@ import { setupBackground } from "./background.mjs";
     // Read-only state and explicit frame/seek controls for local development
     // checks; absent from the normal player URL.
     if (new URLSearchParams(location.search).has("inspect"))
-      window.__playerInspect = { data, dynamics, draw, seekTo, instrumentActivity, portraitFrames,
+      window.__playerInspect = { data, dynamics, draw, seekTo, instrumentActivity, portraitFrames, labelColors, labelOffsets,
         prepare: time => tileCache.ensure(time),
         caches: () => ({ tiles: tileCache.images.size, pending: tileCache.pending.size,
           particles: patternRenderer.particleCache.size, glows: 2 }) };

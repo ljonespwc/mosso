@@ -20,11 +20,15 @@ import shutil
 import subprocess
 import sys
 import time
+from bisect import bisect_right
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[2]
 APP = ROOT/'app'
-ADAPTERS = {'mendelssohn-octet-finale': ('source/mendelssohn-octet', 'adapter_finale')}
+ADAPTERS = {'mendelssohn-octet-finale': ('source/mendelssohn-octet', 'adapter_finale'),
+            'beethoven-symphony-5-first': ('source/beethoven-symphony-5', 'adapter_beethoven'),
+            'mozart-piano-concerto-21-andante': ('source/mozart-piano-concerto-21', 'adapter_mozart'),
+            'vivaldi-summer-presto': ('source/vivaldi-summer', 'adapter_vivaldi')}
 FONTS = ['/System/Library/Fonts/Supplemental/Baskerville.ttc',
          '/System/Library/Fonts/HelveticaNeue.ttc',
          '/System/Library/Fonts/Supplemental/Arial Bold.ttf']
@@ -51,6 +55,10 @@ def number(value):
     return isinstance(value, (int, float)) and not isinstance(value, bool) and math.isfinite(value)
 
 
+def bar_beats(piece):
+    return piece.get('bar_beats', [i*piece['beats_per_bar'] for i in range(piece['bars']+1)])
+
+
 def load_recipe(path):
     recipe = read(path)
     fields = {'id', 'source', 'recording', 'portraits', 'reviewed_anchors', 'about', 'piece'}
@@ -72,12 +80,23 @@ def load_recipe(path):
     meter = piece.get('beats_per_bar')
     require(number(meter) and meter > 0 and abs(meter*2-round(meter*2)) < 1e-6,
             'Constant meter must use half-quarter beat units')
+    boundaries = bar_beats(piece)
+    require(isinstance(boundaries,list) and len(boundaries)==piece['bars']+1 and boundaries[0]==0
+            and all(number(b) and b*2==round(b*2) for b in boundaries)
+            and all(b>a for a,b in zip(boundaries,boundaries[1:])), 'Invalid measure boundaries')
+    if 'source_measures' in piece:
+        require(len(piece['source_measures'])==piece['bars'] and
+                all(isinstance(m,int) and 1<=m<=piece.get('written_bars',0) for m in piece['source_measures']),
+                'Invalid written measure map')
     parts = piece.get('parts')
     require(isinstance(parts, list) and parts, 'piece.parts must be a nonempty list')
     for index, part in enumerate(parts):
         require(isinstance(part, dict) and isinstance(part.get('name'), str) and part['name'].strip(),
                 f'Part {index+1} needs a name')
         require(part.get('clef') in ('G', 'C', 'F'), f'Unsupported clef in part {index+1}')
+        clefs = part.get('staff_clefs', [part['clef']])
+        require(isinstance(clefs,list) and 1 <= len(clefs) <= 2 and all(c in ('G','C','F') for c in clefs),
+                f'Invalid staff clefs in part {index+1}')
         require(isinstance(part.get('color'), str) and re.fullmatch(r'#[0-9a-fA-F]{6}', part['color']),
                 f'Part {index+1} needs a six-digit colour')
         require(isinstance(part.get('portrait'), str) and re.fullmatch(r'[\w-]+', part['portrait']),
@@ -129,14 +148,19 @@ def validate_source(assets, piece):
     require(len(expected) == len(events), 'Duplicate source event IDs')
     parts = score.findall('part')
     require(len(parts) == len(piece['parts']), 'MusicXML part count differs from recipe')
+    boundaries = bar_beats(piece)
     seen, ornaments = set(), []
     for pi, part in enumerate(parts):
         measures = part.findall('measure')
         require(len(measures) == piece['bars'], f'Incomplete part {pi+1}')
         divisions = None
+        transpose = 0
         for mi, measure in enumerate(measures):
             divisions = int(measure.findtext('attributes/divisions', divisions))
-            cursor = onset = mi*piece['beats_per_bar']
+            transposition = measure.find('attributes/transpose')
+            if transposition is not None:
+                transpose = int(transposition.findtext('chromatic','0')) + 12*int(transposition.findtext('octave-change','0'))
+            cursor = onset = boundaries[mi]
             for node in measure:
                 duration = int(node.findtext('duration', '0'))/divisions
                 if node.tag == 'backup': cursor -= duration
@@ -146,12 +170,17 @@ def validate_source(assets, piece):
                     event = expected.get(node.get('id'))
                     require(event is not None and event['id'] not in seen, 'Missing or duplicate MusicXML note ID')
                     seen.add(event['id'])
-                    require((onset, duration, pi) == (event['beat'], event['duration'], event['part']),
+                    require(math.isclose(onset,event['beat'],abs_tol=1e-8) and
+                            math.isclose(duration,event['duration'],abs_tol=1e-8) and pi==event['part'],
                             f'MusicXML/event timing mismatch: {event["id"]}')
+                    require(int(node.findtext('staff','1')) == event.get('staff',1) and
+                            node.findtext('voice','1') == str(event.get('voice','1')),
+                            f'MusicXML/event staff or voice mismatch: {event["id"]}')
                     pitch = node.find('pitch')
                     if pitch is not None:
                         value = (int(pitch.findtext('octave'))+1)*12 + {'C':0,'D':2,'E':4,'F':5,'G':7,'A':9,'B':11}[pitch.findtext('step')] + int(pitch.findtext('alter', '0'))
-                        require(value == event['pitch'], f'MusicXML/event pitch mismatch: {event["id"]}')
+                        require(value+transpose == event['pitch'], f'MusicXML/event sounding pitch mismatch: {event["id"]}')
+                        require(value == event.get('written_pitch',value), f'MusicXML/event written pitch mismatch: {event["id"]}')
                     kinds = ['grace'] if node.find('grace') is not None else []
                     kinds += [n.tag for n in node.findall('notations/ornaments/*')
                               if n.tag in ('trill-mark', 'turn', 'delayed-turn')]
@@ -200,6 +229,11 @@ def save_report(output, report):
                   '| Bar | Start | End | Match score |', '| --- | --- | --- | --- |']
         for bar in report['alignment']['weakestBars']:
             lines.append(f'| {bar["measure"]} | {stamp(bar["start"])} | {stamp(bar["end"])} | {bar["similarity"]} |')
+    deferred = report.get('import',{}).get('retainedTremolosForReview',[])
+    if deferred:
+        lines += ['', '## Notation still requiring review', '',
+                  f'{len(deferred)} played occurrences of free or unsupported tremolo remain in their written form. No unsupported exact subdivisions were invented.',
+                  'Every location is listed under import.retainedTremolosForReview in review.json. Resolve these before accepting the piece.']
     if 'onsets' in report:
         onset = report['onsets']; isolated = onset['isolated']
         lines += ['', f'Independent onset audit: {onset["matched"]["count"]} matched candidates, {len(onset["unmatched"])} unmatched.',
@@ -207,23 +241,25 @@ def save_report(output, report):
                   'Heuristic matches within 120 ms are not per-note ground truth. Dense passages can match neighbouring attacks.', '',
                   '| Unmatched bar | Time |', '| --- | --- |']
         for item in onset['unmatched']:
-            lines.append(f'| {int(item["beat"]//report["beatsPerBar"])+1} | {stamp(item["time"])} |')
+            measure = bisect_right(report['barBeats'], item['beat']) if 'barBeats' in report else int(item['beat']//report['beatsPerBar'])+1
+            lines.append(f'| {measure} | {stamp(item["time"])} |')
     lines += ['', '## Timing corrections', '', 'Edit the recipe’s reviewed_anchors file, then rebuild into a new output folder.',
               'Each entry is {"beat": <quarter-note beat from zero>, "time": <recording seconds>}. Use half-quarter beat positions and strictly increasing values.',
               'Keep this file beside the original recipe. The report records the exact corrections and input hashes used.']
     if report['status'] == 'ready-for-review':
         lines += ['', '## Open the separate preview', '', '```sh', report['previewCommand'], '```', '',
-                  'Open http://127.0.0.1:8054/. The active player is unchanged.', '',
+                  f'Open http://127.0.0.1:{report.get("previewPort",8054)}/. The active player is unchanged.', '',
                   'Review sparse/dense passages, ornament passages, the beginning and ending, seek in both directions, and listen through before acceptance.']
     (output/'review.md').write_text('\n'.join(lines)+'\n')
 
 
-def prepare(recipe_path, output, cache):
+def prepare(recipe_path, output, cache, port=8054):
+    require(isinstance(port,int) and 1024 <= port <= 65535, 'Invalid preview port')
     recipe_path, output, cache = recipe_path.resolve(), output.resolve(), cache.resolve()
     recipe, paths = load_recipe(recipe_path)
     claim_output(output, cache, [recipe_path, *paths.values()])
     report = dict(id=recipe['id'], recipe=os.path.relpath(recipe_path, ROOT), status='preparing', createdAt=datetime.now(timezone.utc).isoformat(),
-                  beatsPerBar=recipe['piece']['beats_per_bar'], stages=[])
+                  beatsPerBar=recipe['piece']['beats_per_bar'], barBeats=bar_beats(recipe['piece']), stages=[])
     save_report(output, report)
 
     def stage(name, action):
@@ -258,7 +294,7 @@ def prepare(recipe_path, output, cache):
                              '-of','default=nw=1:nk=1',str(paths['recording'])]))
             require(math.isfinite(duration) and duration > 0, 'Invalid recording duration')
             report['reviewedAnchors'] = validate_anchors(paths['reviewed_anchors'],
-                recipe['piece']['bars']*recipe['piece']['beats_per_bar'], duration)
+                bar_beats(recipe['piece'])[-1], duration)
             report['inputs'] = {os.path.relpath(p, recipe_path.parent): fingerprint(p) for p in sorted(set(inputs))}
             return adapter, duration, inputs
 
@@ -271,13 +307,14 @@ def prepare(recipe_path, output, cache):
                           portrait_directory=os.path.relpath(paths['portraits'], assets), audio_duration=duration)
             write(assets/'piece.json', config)
             report['source'] = validate_source(assets, config)
+            report['import'] = read(assets/'import-report.json') if (assets/'import-report.json').exists() else {}
         stage('Source import and completeness', import_score)
         from prepare_notation import prepare as notation
         stage('Viewing score and engraving', lambda: notation(assets))
         from align_score import prepare as align
         stage('Recording alignment', lambda: align(assets/'score-events.json', paths['recording'], assets,
-            recipe['piece']['bars']*recipe['piece']['beats_per_bar'], cache/'audio', paths['reviewed_anchors'],
-            recipe['piece']['beats_per_bar']))
+            bar_beats(recipe['piece'])[-1], cache/'audio', paths['reviewed_anchors'],
+            recipe['piece']['beats_per_bar'], bar_beats(recipe['piece'])))
         report['alignment'] = read(assets/'alignment-report.json')
         from check_alignment import check
         stage('Independent timing audit', lambda: check(assets/'timed-notes.json', paths['recording'],
@@ -300,7 +337,8 @@ def prepare(recipe_path, output, cache):
         stage('Playback verification and input integrity', verify)
         stage('Playable preview', lambda: build_preview(player, recipe['piece'], paths['about']))
         import shlex
-        report['previewCommand'] = 'python3 '+shlex.quote(os.path.relpath(player/'serve.py', ROOT))+' --port 8054 --no-open'
+        report['previewPort'] = port
+        report['previewCommand'] = 'python3 '+shlex.quote(os.path.relpath(player/'serve.py', ROOT))+f' --port {port} --no-open'
         report['status'] = 'ready-for-review'
     except Exception as error:
         report['status'] = 'failed'; report['error'] = f'{type(error).__name__}: {error}'
@@ -316,9 +354,10 @@ if __name__ == '__main__':
     parser.add_argument('recipe', type=Path)
     parser.add_argument('--output', type=Path, required=True)
     parser.add_argument('--cache', type=Path, default=ROOT/'scratch/preparation-cache')
+    parser.add_argument('--port', type=int, default=8054, help='Port shown in the preview instructions; does not start a server')
     args = parser.parse_args()
     try:
-        prepare(args.recipe, args.output, args.cache)
+        prepare(args.recipe, args.output, args.cache, args.port)
     except Exception as error:
         print(f'Preparation stopped: {error}', file=sys.stderr)
         sys.exit(1)

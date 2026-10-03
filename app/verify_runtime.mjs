@@ -1,14 +1,58 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
-import { NoteTimeline, InstrumentActivity, validateScore } from "./timeline.mjs";
+import { NoteTimeline, InstrumentActivity, validateScore, measureAtBeat } from "./timeline.mjs";
 import { ScoreTiles } from "./score-tiles.mjs";
 import { detectPatterns } from "./patterns.mjs";
 import { PatternRenderer } from "./pattern-effects.mjs";
+import { prepareLabelColors } from "./portraits.mjs";
+import { preparePartBounds } from "./score-layout.mjs";
+
+// One piano instrument spans two staff positions. Either staff keeps its
+// shared portrait active; seeking does not leave one staff's activity behind.
+const grandBounds = [[0,10],[10,30],[30,40]];
+assert.deepEqual(preparePartBounds({TOP:0,BOTTOM:40,PART_BOUNDS:grandBounds},3),grandBounds);
+assert.deepEqual(preparePartBounds({TOP:0,BOTTOM:30},3),[[0,10],[10,20],[20,30]]);
+assert.throws(() => preparePartBounds({TOP:0,BOTTOM:40,PART_BOUNDS:[[0,10],[11,30],[30,40]]},3),/Invalid instrument layout/);
+const pianoActivity = new InstrumentActivity([
+  {part:1,staff:2,start:0,end:1}, {part:1,staff:1,start:1,end:2},
+  {part:1,staff:2,start:1.5,end:3},
+],3);
+const pianoLevels = new Float64Array(3);
+for (const time of [0.5,1.2,2.5,0.5])
+  assert.deepEqual([...pianoActivity.at(time,pianoLevels)],[0,1,0]);
+assert.deepEqual([...pianoActivity.at(3.2,pianoLevels)],[0,0,0]);
 
 const data = JSON.parse(
   fs.readFileSync(process.argv[2] || new URL("./assets/score.json", import.meta.url)),
 );
 validateScore(data);
+// Resting labels stay readable; active colours have comparable brightness,
+// including saturated palettes, and use exactly the portrait frame count.
+const labelFixture = {
+  piece: { parts: [...data.piece.parts, ...['#ff0000','#00ff00','#0000ff','#ffffff','#000000'].map(color => ({color}))] },
+  portraits: [...data.portraits, ...Array.from({length:5}, () => Array(17).fill(0))],
+};
+const labelColors = prepareLabelColors(labelFixture);
+const linearLuminance = rgb => rgb.reduce((sum,channel,i) => {
+  const c = channel/255;
+  return sum + [0.2126,0.7152,0.0722][i] * (c <= .04045 ? c/12.92 : ((c+.055)/1.055)**2.4);
+},0);
+for (const [p, colors] of labelColors.entries()) {
+  assert.equal(colors.length,labelFixture.portraits[p].length);
+  assert.equal(colors[0],labelColors[0][0]);
+  const rgb = colors.map(color => color.match(/\d+/g).map(Number));
+  assert(rgb.flat().every(channel => channel >= 0 && channel <= 255));
+  const levels = rgb.map(linearLuminance);
+  assert((levels[0]+.05)/(linearLuminance([18,28,32])+.05) >= 4.5);
+  assert(levels.at(-1) >= .60 && levels.at(-1) <= .70);
+  assert(levels.every((level,i) => i === 0 || level >= levels[i-1]));
+}
+assert.deepEqual(prepareLabelColors(labelFixture),labelColors);
+// A cadenza occupies one extended measure; later bars must not drift.
+const irregular = { bars: 4, beats_per_bar: 2, bar_beats: [0, 2, 12, 14, 16] };
+for (const [beat, bar] of [[0,1],[1.99,1],[2,2],[11.99,2],[12,3],[16,4]])
+  assert.equal(measureAtBeat(irregular, beat), bar);
+assert.equal(measureAtBeat({bars:8, beats_per_bar:4}, 19), 5);
 const notes = data.notes;
 const timeline = new NoteTimeline(notes),
   out = [];
@@ -65,7 +109,7 @@ const replayLevels = levels(0.88);
 levels(1.6);
 assert.deepEqual(levels(0.88), replayLevels, "activity is deterministic when seeking backwards");
 assert.equal(activity.at(0.1, activityOut), activityOut, "per-frame activity reuses its buffer");
-for (const count of [1, 8, 12, 15, 16]) {
+for (const count of [1, 8, 12, 15, 16, 18]) {
   const poly = Array.from({ length: count }, (_, part) => ({ part, start: part, end: part + 2 }));
   const a = new InstrumentActivity(poly, count);
   const values = new Float64Array(count);
@@ -82,6 +126,11 @@ for (const change of [
   (d) => (d.notes[0].end = NaN),
   (d) => (d.notes[1].id = d.notes[0].id),
   (d) => (d.anchors[1].time = d.anchors[0].time),
+  (d) => (d.piece.bar_beats = [0, 2, 2]),
+  (d) => {
+    d.piece.source_measures = Array(d.piece.bars).fill(1);
+    delete d.piece.written_bars;
+  },
 ]) {
   const invalid = structuredClone(data);
   change(invalid);
@@ -180,7 +229,8 @@ console.log(
       portraitActivityBridgesBriefGaps: true,
       portraitActivityPreservesTiesAndRests: true,
       portraitActivitySeekDeterministic: true,
-      portraitActivityPartCounts: [1, 8, 12, 15, 16],
+      activityLabelsReadableAndBalanced: true,
+      portraitActivityPartCounts: [1, 8, 12, 15, 16, 18],
     },
     null,
     2,

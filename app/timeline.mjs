@@ -73,6 +73,19 @@ export class InstrumentActivity {
   }
 }
 
+// Locate performed measures, including an explicitly extended cadenza.
+export function measureAtBeat(piece, beat) {
+  if (!piece.bar_beats)
+    return Math.max(1, Math.min(piece.bars, Math.floor(beat / piece.beats_per_bar) + 1));
+  let lo = 0, hi = piece.bar_beats.length - 1;
+  while (lo < hi) {
+    const mid = (lo + hi + 1) >> 1;
+    if (piece.bar_beats[mid] <= beat) lo = mid;
+    else hi = mid - 1;
+  }
+  return Math.min(lo + 1, piece.bars);
+}
+
 // Check the contract once at load time, before a malformed asset can fail in
 // the animation loop. The score remains the source of musical truth.
 export function validateScore(data) {
@@ -123,6 +136,14 @@ export function validateScore(data) {
     fail("missing artwork");
   if (!(data.piece.beats_per_bar > 0) || !(data.piece.bars > 0))
     fail("meter or bar count");
+  const boundaries = data.piece.bar_beats, sourceMeasures = data.piece.source_measures;
+  if (boundaries && (boundaries.length !== data.piece.bars + 1 || boundaries[0] !== 0 ||
+      boundaries.some((b,i) => !Number.isFinite(b) || (i > 0 && b <= boundaries[i-1]))))
+    fail("measure boundaries");
+  if (sourceMeasures && (!Number.isInteger(data.piece.written_bars) || data.piece.written_bars < 1 ||
+      sourceMeasures.length !== data.piece.bars ||
+      sourceMeasures.some(m => !Number.isInteger(m) || m < 1 || m > data.piece.written_bars)))
+    fail("written measure map");
   if (L.CY?.length !== parts.length || data.portraits?.length !== parts.length)
     fail("part layout mismatch");
   const spriteOK = (id) =>

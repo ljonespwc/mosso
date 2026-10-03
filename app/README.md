@@ -14,7 +14,7 @@ The page leads with the piece title, **Octet in E-flat major, Op. 20**, beneath 
 
 Click a row to keep its notation and effects bright and dim the others. Click it again or press Escape outside fullscreen to restore the ensemble. The full human recording always plays. Seeking, volume, fullscreen, and keyboard controls are retained.
 
-Instrument portraits are grayscale while resting and return to their natural colour while their part plays. The transition follows the aligned notes, not whole bars: colour rises over 0.045 seconds and fades over 0.16 seconds. Notes separated by at most 0.1 seconds share one activity span, preventing flicker through rapid notes and brief gaps. Ties, chords and overlapping notes remain continuously active. Focus dims other rows without changing their underlying playing/rest state. Reduced motion retains this stationary status indication.
+Instrument portraits are grayscale while resting and return to their natural colour while their part plays. Names follow the same activity frame, moving from readable muted gray to a softly brightened tint of their note colour. Both names and cropped portraits are vertically centered in their rows; the former all-cap clef captions are removed. The transition follows the aligned notes, not whole bars: colour rises over 0.045 seconds and fades over 0.16 seconds. Notes separated by at most 0.1 seconds share one activity span, preventing flicker through rapid notes and brief gaps. Ties, chords and overlapping notes remain continuously active. Focus dims other rows without changing their underlying playing/rest state. Reduced motion retains this stationary status indication.
 
 The vertical colour stripes and horizontal activity bars have been removed. The existing portrait artwork is reused; grayscale-to-colour versions of its brightness frames are cached once at load time and shared where the original sprite is shared. Playback performs no pixel conversion or image filtering. Activity uses a binary search per part and a reused result buffer, so seeking gives the same portrait state.
 
@@ -87,7 +87,7 @@ The larger performance fixtures contain 12 parts / 29,610 notes / 10.3 minutes a
 - `player.js`: controls, audio clock, and frame composition.
 - `dynamics.mjs`: the retained recording-energy glow; two cached sprites, no live audio analysis.
 - `timeline.mjs`: load-time validation, active-note interval index, and merged instrument activity spans.
-- `portraits.mjs`: cached grayscale-to-colour portrait frames prepared once from the original sprites.
+- `portraits.mjs`: cached grayscale-to-colour portrait frames and matching label colours prepared once at load.
 - `score-tiles.mjs`: visible tiles plus one ahead, at most three concurrent loads, latest-window handling.
 - `patterns.mjs`: score interpretation, including consistent duration-based held-note cues.
 - `pattern-effects.mjs`: effect rendering, cached colors, and a bounded 256-entry particle cache.

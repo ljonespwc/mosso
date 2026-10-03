@@ -1,0 +1,18 @@
+{
+  "scoreRevision": "58715f13b943f0269f98aa2f046decdfbc295cc9",
+  "retrieved": "2026-10-02",
+  "sources": [
+    {
+      "file": "Beethoven_Op.67_1.mxl",
+      "url": "https://raw.githubusercontent.com/MarkGotham/Hauptstimme/58715f13b943f0269f98aa2f046decdfbc295cc9/data/Beethoven%2C_Ludwig_van/Symphony_No.5%2C_Op.67/1/Beethoven_Op.67_1.mxl",
+      "sha256": "62b72bb1ab6ea50f6ed6ba4be990164722f720b85b7148e033f754a8b34906e2",
+      "bytes": 232765
+    },
+    {
+      "file": "beethoven-5-1-fulda.ogg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Ludwig_van_Beethoven_-_Symphonie_5_c-moll_-_1._Allegro_con_brio.ogg",
+      "sha256": "874cc0e66bfe6eda29640711f565d8e7bbdc3f274d662466c5a6df615adde793",
+      "bytes": 7242148
+    }
+  ]
+}

@@ -8,6 +8,14 @@ import sys,json,hashlib,subprocess,math,shutil,argparse
 from prepare_assets import prepare_assets
 from PIL import Image
 
+def save_manifest(assets, data):
+ data.pop('assetRevision',None)
+ revision=hashlib.sha256(json.dumps(data,separators=(',',':')).encode())
+ for filename in data['atlases']+data['tiles']+['backdrop.webp','foreground.webp','performance.m4a']:
+  revision.update((assets/filename).read_bytes())
+ data['assetRevision']=revision.hexdigest()[:16]
+ (assets/'score.json').write_text(json.dumps(data,separators=(',',':')))
+
 parser=argparse.ArgumentParser(description=__doc__)
 parser.add_argument('source',type=Path);parser.add_argument('destination',type=Path)
 parser.add_argument('prepared_audio',type=Path,nargs='?')
@@ -17,9 +25,17 @@ args=parser.parse_args()
 source=args.source.resolve();destination=args.destination.resolve()
 A=destination/'assets';A.mkdir(parents=True,exist_ok=True)
 v=prepare_assets(source,args.cache or destination/'.build',scale=2,artwork_only=args.backdrop_only)
+manifest=A/'score.json'
+existing=json.loads(manifest.read_text()) if args.backdrop_only and manifest.exists() else None
+if existing:
+ # Equivalent layout formulas can differ by floating-point rounding.
+ old_centers=existing['layout']['CY']
+ same_centers=len(old_centers)==len(v['CY']) and all(math.isclose(a,b,rel_tol=0,abs_tol=1e-9) for a,b in zip(old_centers,v['CY']))
+ assert existing['piece']['parts']==v['C']['parts'] and same_centers,'Backdrop source does not match the player'
 v['back'].convert('RGB').save(A/'backdrop.webp',lossless=True,method=4)
 v['foreground'].save(A/'foreground.webp',lossless=True,method=4)
 if args.backdrop_only:
+ if existing:save_manifest(A,existing)
  print('Exported backdrop and transparent foreground; musical assets unchanged.')
  sys.exit(0)
 S=v['S'];scale=2;sheet=Image.new('RGBA',(2048,2048));sheet_index=0;x=y=row=0
@@ -44,6 +60,7 @@ notes=[]
 for event in v['es']:
  glyph,pulse,off=v['glyph'](event)
  note={k:event[k] for k in ['id','source_id','part','measure','beat','duration','pitch','start','end','attack','tie_stop','repetition_index','repetition_count','chord','y']}
+ note.update({k:event[k] for k in ('staff','voice','source_measure','source_part','source_note','source_notes') if k in event})
  note['glyph']=sprite(glyph,off);note['pulse']=sprite(pulse,off)
  seed=hashlib.sha256(event['id'].encode()).digest()
  note['particles']=[[
@@ -72,8 +89,7 @@ assert v['FINISH']+v['LEAD']<=actual_duration,'Recording ends before the score'
 data={'version':'V5 browser','piece':v['C'],'notes':sorted(notes,key=lambda n:n['start']),'anchors':v['anchors'],'sprites':sprites,'atlases':sheet_paths,'portraits':portrait_frames,'tiles':tiles,
  'layout':{k:v[k] for k in ['W','H','TOP','BOTTOM','LANE','CY','K','LEFT','RIGHT','NOW','SPEED','PAD','LEAD','FINISH','DURATION','SW','TW','SCORETOP','CW','CH']},'assetScale':scale}
 data['layout']['CW']=v['CW']/S;data['layout']['CH']=v['CH']/S
-revision=hashlib.sha256(json.dumps(data,separators=(',',':')).encode())
-for filename in sheet_paths+tiles+['backdrop.webp','foreground.webp','performance.m4a']:revision.update((A/filename).read_bytes())
-data['assetRevision']=revision.hexdigest()[:16]
-(A/'score.json').write_text(json.dumps(data,separators=(',',':')))
+if len(v['STAVES']) != len(v['C']['parts']):
+ data['layout'].update({k:v[k] for k in ('SCY','STAVES','PART_BOUNDS')})
+save_manifest(A,data)
 print(f'Exported {len(notes)} notes, {len(tiles)} score tiles, {len(sheet_paths)} sprite atlases; audio-only soundtrack.')

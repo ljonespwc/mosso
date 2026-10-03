@@ -1,0 +1,106 @@
+{
+  "id": "mozart-piano-concerto-21-andante",
+  "source": {
+    "adapter": "mozart-piano-concerto-21-andante",
+    "directory": "."
+  },
+  "recording": "casadesus-andante.mp3",
+  "portraits": "portraits",
+  "reviewed_anchors": "timing-corrections.json",
+  "about": "about.html",
+  "piece": {
+    "title": "Piano Concerto No. 21 in C major, K. 467",
+    "composer": "WOLFGANG AMADEUS MOZART",
+    "work": "Piano Concerto No. 21 in C major, K. 467",
+    "movement": "II. ANDANTE",
+    "performer": "Robert Casadesus \u00b7 New York Philharmonic \u00b7 Charles Munch",
+    "credit_line": "Recording: Taju archive \u00b7 Score: Yiako187 / PDMX and MuseData \u00b7 Preparation preview",
+    "bars": 104,
+    "beats_per_bar": 4,
+    "parts": [
+      {
+        "name": "Flute",
+        "clef": "G",
+        "color": "#83dacf",
+        "portrait": "flute"
+      },
+      {
+        "name": "Oboe I",
+        "clef": "G",
+        "color": "#96c8e8",
+        "portrait": "oboe"
+      },
+      {
+        "name": "Oboe II",
+        "clef": "G",
+        "color": "#96c8e8",
+        "portrait": "oboe"
+      },
+      {
+        "name": "Bassoon I",
+        "clef": "F",
+        "color": "#db9fc2",
+        "portrait": "bassoon"
+      },
+      {
+        "name": "Bassoon II",
+        "clef": "F",
+        "color": "#db9fc2",
+        "portrait": "bassoon"
+      },
+      {
+        "name": "Horn I",
+        "clef": "G",
+        "color": "#e3c27b",
+        "portrait": "horn"
+      },
+      {
+        "name": "Horn II",
+        "clef": "G",
+        "color": "#e3c27b",
+        "portrait": "horn"
+      },
+      {
+        "name": "Piano",
+        "clef": "G",
+        "color": "#c8b2f0",
+        "portrait": "piano",
+        "staff_clefs": [
+          "G",
+          "F"
+        ]
+      },
+      {
+        "name": "Violin I",
+        "clef": "G",
+        "color": "#edc76e",
+        "portrait": "violin-1"
+      },
+      {
+        "name": "Violin II",
+        "clef": "G",
+        "color": "#eea368",
+        "portrait": "violin-2"
+      },
+      {
+        "name": "Viola",
+        "clef": "C",
+        "color": "#9d9ce0",
+        "portrait": "viola"
+      },
+      {
+        "name": "Cello",
+        "clef": "F",
+        "color": "#5cd2c2",
+        "portrait": "cello"
+      },
+      {
+        "name": "Double bass",
+        "clef": "F",
+        "color": "#a9cf75",
+        "portrait": "double-bass"
+      }
+    ],
+    "preserve_beams": true
+  }
+}

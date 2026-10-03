@@ -1,0 +1,39 @@
+{
+  "score": {
+    "dataset": "https://zenodo.org/records/15571083",
+    "member": "mxl/16/35/QmYoSb5q8XUyPXGaizifu1QRsVLToY1aCQV5gDrMUa99vw.mxl",
+    "url": "https://musescore.com/user/23407441/scores/5173092",
+    "transcriber": "Yiako187",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "licenseConflict": false,
+    "sha256": "17f303a05c98f1c937d7279dcb55e9234a3121545163266d35fc60dbe04cb5df"
+  },
+  "recording": {
+    "url": "https://taju.uniarts.fi/items/be9bc46f-6c4b-4194-8484-f31531bf7c47",
+    "file": "https://taju.uniarts.fi/bitstreams/aac76b3b-0f8a-433b-9018-4cb2a840ca7d/download",
+    "performers": "Robert Casadesus; Philharmonic-Symphony Orchestra of New York; Charles Munch",
+    "archiveDate": "1953 (estimated 1953\u20131956)",
+    "archiveLicense": "Public Domain Mark 1.0",
+    "distributionStatus": "Local evaluation only; archive claim is not worldwide clearance. IMSLP lists Casadesus/Munch recording as Non-PD US.",
+    "sha256": "2372db4bec6cff1d61bff609876a7c420fe33c41eb5744d489c1a407566f4984"
+  },
+  "reference": {
+    "url": "https://ks15.imslp.org/files/imglnks/usimg/9/95/IMSLP442212-PMLP05554-mozartpianoconcertoNo.21score.pdf",
+    "edition": "Breitkopf & H\u00e4rtel, 1878; Broude reprint",
+    "movementPages": "PDF 33\u201341, printed 31\u201339"
+  },
+  "individualWinds": {
+    "source": "https://bitbucket.org/musedata/mozart/src/51c534f8deebe0dceb91e7bba76dea97aed73bca/nma/conc/k467/stage2/02/",
+    "files": [
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07"
+    ],
+    "description": "Separate oboe, bassoon and F-horn parts from DWP/NMA encoding; original bytes and checked single-staff MusicXML conversion retained in winds/.",
+    "license": "Not verified for redistribution; local review only. This is not covered by the PDMX CC0 metadata.",
+    "conversion": "winds/convert.py; music21 10.5.0; full event comparison including sounding transposition and ties in winds/conversion.json."
+  }
+}

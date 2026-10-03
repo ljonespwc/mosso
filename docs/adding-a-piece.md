@@ -42,7 +42,7 @@ All paths resolve relative to the recipe, regardless of the process's working di
 | Field | Purpose |
 | --- | --- |
 | `id` | Stable name for this prepared performance. |
-| `source.adapter` | Tested reader; currently `mendelssohn-octet-finale`. |
+| `source.adapter` | Checked edition reader: `mendelssohn-octet-finale`, `beethoven-symphony-5-first`, `mozart-piano-concerto-21-andante`, or `vivaldi-summer-presto`. |
 | `source.directory` | Preserved files required by that reader. |
 | `recording` | Exact human recording to align. |
 | `portraits` | Folder of existing PNG instrument portraits. |
@@ -63,6 +63,18 @@ The edition adapter is `source/mendelssohn-octet/adapter_finale.py`. A new check
 5. **Playback export and review.** `app/tools/export_assets.py` and `prepare_energy.py` create tiled notation, deduplicated note/portrait atlases, browser audio, and the energy envelope. Recording duration must match the recipe and cover the entire score. Review the result before copying its assets into the active player.
 
 The generated aligner report deliberately says `reviewRequired: true`. The combined `review.md` lists completeness, retained ornaments, weak pitch-match passages with bars/timestamps, unmatched onset candidates, and stage results. Detailed `review.json` includes every ornament location, onset candidate, input hash, dependency version, and correction used. Listening and browser checks remain separate evidence.
+
+## Second-piece coverage: Beethoven's Fifth
+
+The [Beethoven source folder](../source/beethoven-symphony-5/README.md) exercises a complete MusicXML edition and a separate human recording with 18 parts. The importer distinguishes written pitches from sounding pitches for transposing clarinets, horns, and double bass. Its explicit performance order unfolds the exposition repeat while preserving written-bar labels. Source note references identify part, original measure, and note ordinal; repeat passes get distinct event IDs.
+
+Two optional piece fields describe irregular measures and performance order: `bar_beats` contains all measure-start quarter beats plus the final boundary, and `source_measures` maps each played measure to a written bar (`written_bars` is the source total). Beethoven's written bar 268 contains ten quarter beats of cadenza, without changing the surrounding 2/4 meter. The validator, alignment reports, tile barlines, and transport use these boundaries. Constant-meter recipes still work without these fields.
+
+The new edition sets `preserve_beams` to retain its MusicXML beams. Viewing notation uses each part's initial clef consistently; later source clef changes are re-engraved without changing written pitches. Fermata events permit longer alignment intervals; explicit acoustic anchors constrain difficult passages. The pitch-analysis range now includes MIDI 24–100 and uses a new cache key, covering Beethoven's low D (26).
+
+This remains a bounded importer, not arbitrary MusicXML support. One or two staves per instrument are supported when the recipe declares `staff_clefs`; unpitched percussion and meter changes still stop import. Explicitly measured chords expand as simultaneous pitch groups. Ties attach only to their first/last subdivisions, preserving the continuation without another attack. Free rolls and trills stay written; their individual attacks are not guessed. Dotted expression extensions have source/engraver warnings. See the piece README before promoting the preview.
+
+Run `.venv/bin/python app/tools/test_musicxml.py` alongside the existing checks. The current tests cover the real edition's 18 parts, repeat equivalence, sounding/written pitches, complete event coverage, the extended cadenza, and source preservation.
 
 ## Checks
 
@@ -87,3 +99,17 @@ Reuse the alignment, event-expansion, asset-export, energy, and verification sta
 The remaining import work must stay explicit. The new LilyPond adapter is checked for this particular edition; it is not an arbitrary-score importer. Prefer complete MusicXML for the next pieces and add supported interpretation with fixtures when a real score requires it. A score's repeat order must match the chosen performance before alignment. Changing meter, transposing instruments, unpitched percussion, unfamiliar ornaments, and different engraving conventions need explicit support and validation; a synthetic part-count benchmark does not establish that support.
 
 Prepare a second contrasting piece before designing library navigation or claiming a fully automatic import process. That will expose which metadata and import steps genuinely repeat across works. The 20-piece target remains a preparation and review workload, not a promise that every recording can be aligned without musical review. No service, database, separation system, synthesized soundtrack, or library UI has been added.
+
+## Piano and independent orchestral parts
+
+The checked Mozart Andante adapter is in `source/mozart-piano-concerto-21/`. Its 13 instruments occupy 14 staff positions. Optional `staff_clefs` distinguishes staff positions from instrument identity; `PART_BOUNDS` gives one focus/activity region per instrument. Legacy assets need no regeneration. Both piano staves retain source voice/staff identifiers and one colour. Do not combine separate wind players just because an edition prints them on one staff: use verified individual parts or stop for source review.
+
+Measured triplet repetitions require an explicit MusicXML ratio. Engraved tuplet numbers and brackets survive retiming. Hidden playback realizations are normalized only by the checked edition adapter, with original source references retained. Unsupported ornament timing is not invented. Initial clefs remain fixed in the viewing score; later clef changes stay in the preserved source.
+
+For concurrent previews, pass `--port 8055` (or another available local port) to the preparation command. It changes the generated instructions, not running servers. Existing projects and homepage listings remain separate from preparation.
+
+## Vivaldi: checked source corrections
+
+The [Summer finale](../source/vivaldi-summer/README.md) uses the same five-part preparation path with an explicit edition correction map. Original MusicXML remains unchanged. A derived score corrects verified pitches, restores solo double-stops to their actual player, and preserves missing tie chains. Moved notes retain the original part/bar/note address through `data-source-part` and `data-source-note`. Regression coverage verifies every pitched event against that original address, including the exact set of repaired pitches.
+
+The player still derives effects from musical data. Corrections belong in the edition adapter and timing anchors, never in per-piece animation rules. The metronome glyph is outlined from the bundled notation font during artwork export because Cairo does not render SVG-embedded text fonts. No font installation is needed.

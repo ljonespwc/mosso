@@ -12,11 +12,52 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance, ImageChops
 import cairosvg
 
+def outline_metronome(tempo):
+ """Cairo ignores embedded text fonts; outline a leading metronome symbol."""
+ NS='http://www.w3.org/2000/svg'
+ text=tempo.find('.//{'+NS+'}text')
+ if text is None or not len(text):return
+ leading=text[0]
+ runs=[e for e in leading.iter() if e.get('font-family') in ('Leipzig','Bravura')]
+ if len(runs)!=1:return
+ run=runs[0];characters=(run.text or '').strip()
+ if not characters or any(not 0xE000<=ord(c)<=0xF8FF for c in characters):return
+ import verovio
+ resources=Path(verovio.__file__).parent/'data'
+ family=run.get('font-family');metrics=E.parse(resources/(family+'.xml')).getroot()
+ scale=float(run.get('font-size').removesuffix('px'))/float(metrics.get('units-per-em'))
+ x=float(text.get('x'));y=float(text.get('y'));advance=0
+ for character in characters:
+  code=f'{ord(character):04X}';metric=metrics.find(f"g[@c='{code}']")
+  glyph=E.parse(resources/family/(code+'.xml')).getroot()
+  # Resource paths use font coordinates; retain their own y-axis transform.
+  group=E.SubElement(tempo,'{'+NS+'}g',{'transform':f'translate({x+advance},{y}) scale({scale})'})
+  for child in glyph:
+   for element in child.iter():element.tag='{'+NS+'}'+element.tag.rsplit('}',1)[-1]
+   group.append(child)
+  advance+=float(metric.get('h-a-x'))*scale
+ text.remove(leading)
+ text.set('x',str(x+advance))
+
+def staff_layout(parts, top=183, bottom=992):
+ """Staff positions and instrument blocks share one explicit geometry."""
+ staves=[(p,n+1) for p,part in enumerate(parts) for n in range(len(part.get('staff_clefs',[part['clef']])))]
+ lane=(bottom-top)/len(staves)
+ scy=[top+lane*(s+.5) for s in range(len(staves))]
+ bounds=[];cursor=top
+ for part in parts:
+  end=cursor+lane*len(part.get('staff_clefs',[part['clef']]))
+  bounds.append([cursor,end]);cursor=end
+ return staves,lane,scy,bounds
+
 def prepare_assets(source, cache_dir, scale=2, artwork_only=False):
  R=Path(source).resolve()/'assets';cache_dir=Path(cache_dir);cache_dir.mkdir(parents=True,exist_ok=True)
  C=json.load(open(R/'piece.json'));PARTS=C['parts'];N_PARTS=len(PARTS)
  S=scale;W,H=1920,1080;WW,HH=round(W*S),round(H*S)
- TOP,BOTTOM=183,992;LANE=(BOTTOM-TOP)/N_PARTS;CY=[TOP+LANE*(p+.5) for p in range(N_PARTS)]
+ TOP,BOTTOM=183,992
+ STAVES,LANE,SCY,PART_BOUNDS=staff_layout(PARTS,TOP,BOTTOM)
+ N_STAVES=len(STAVES);staff_index={key:i for i,key in enumerate(STAVES)}
+ CY=[(a+b)/2 for a,b in PART_BOUNDS]
  K=min(.88,LANE/166);LEFT,RIGHT,NOW=390,1862,737;SPEED=240.;PAD=180;LEAD=C.get('lead_in',.8)
  COLORS=[p['color'] for p in PARTS];RGB=[tuple(bytes.fromhex(c[1:])) for c in COLORS]
  NS='http://www.w3.org/2000/svg';N={'s':NS};E.register_namespace('',NS);E.register_namespace('xlink','http://www.w3.org/1999/xlink')
@@ -24,7 +65,8 @@ def prepare_assets(source, cache_dir, scale=2, artwork_only=False):
  ids={el.get('{http://www.w3.org/XML/1998/namespace}id'):el for el in mei.iter()}
  es=json.load(open(R/'timed-notes.json'));rests=json.load(open(R/'rests.json'));anchors=json.load(open(R/'alignment.json'))
  bb=np.array([a['beat'] for a in anchors]);tt=np.array([a['time'] for a in anchors]);FINISH=float(tt[-1]);DURATION=C.get('audio_duration',FINISH+LEAD+.7)
- assert bb[0]<=0 and bb[-1]>=C['bars']*C['beats_per_bar'],'Alignment does not cover the score'
+ bar_beats=C.get('bar_beats',[i*C['beats_per_bar'] for i in range(C['bars']+1)])
+ assert bb[0]<=0 and bb[-1]>=bar_beats[-1],'Alignment does not cover the score'
  SW=math.ceil(PAD+SPEED*FINISH+400);TW=1920
  byid={e['id']:e for e in es};note_groups={g.get('id'):g for g in root.findall('.//s:g[@class="note"]',N)}
  def xyof(use):return tuple(map(float,re.search(r'translate\(([-\d.]+), ([-\d.]+)\)',use.get('transform')).groups()))
@@ -59,25 +101,27 @@ def prepare_assets(source, cache_dir, scale=2, artwork_only=False):
  def transform_geom(g):
   for p in g.iter():
    if p.tag=='{'+NS+'}path':p.set('d',warped_path(p.get('d')))
-   elif p.tag=='{'+NS+'}polygon':
+   elif p.tag in ('{'+NS+'}polygon','{'+NS+'}polyline'):
     nums=list(map(float,re.findall(num,p.get('points'))));p.set('points',' '.join(f'{warp(nums[i]):.3f},{nums[i+1]}' for i in range(0,len(nums),2)))
   return g
  first=root.find('.//s:g[@class="measure"]',N);centers=[]
  for st in first.findall('s:g[@class="staff"]',N):centers.append((float(re.search(r'M[\d.]+ ([\d.]+)',st.find('s:path',N).get('d')).group(1))+360)/10)
- assert len(centers)==N_PARTS
- for e in es:e['y']=CY[e['part']]+K*(e['oldy']/10-centers[e['part']])
+ assert len(centers)==N_STAVES
+ for e in es:
+  slot=staff_index[(e['part'],e.get('staff',1))]
+  e['y']=SCY[slot]+K*(e['oldy']/10-centers[slot])
  def svg_container(width=SW,height=H):
   out=E.Element('{'+NS+'}svg',{'viewBox':f'0 0 {width} {height}','id':root.get('id')})
   out.append(copy.deepcopy(root.find('s:defs',N)));out.append(copy.deepcopy(root.find('s:style',N)))
   inn=E.SubElement(out,'{'+NS+'}g',{'fill':'#d8e0dc','color':'#d8e0dc','font-family':'Times, serif'})
   return out,inn
- out,inn=svg_container();lanes=[E.SubElement(inn,'{'+NS+'}g',{'transform':f'translate(0,{CY[p]-K*centers[p]}) scale({K/10})'}) for p in range(N_PARTS)]
+ out,inn=svg_container();lanes=[E.SubElement(inn,'{'+NS+'}g',{'transform':f'translate(0,{SCY[p]-K*centers[p]}) scale({K/10})'}) for p in range(N_STAVES)]
  restmap={r['id']:r for r in rests}
  placed_notes={}
  for e in es:
-  g=copy.deepcopy(note_groups[e['id']]);g.set('transform',f'translate({e["dx"]},0)');lanes[e['part']].append(g);placed_notes[e['id']]=g
- for p in range(N_PARTS):
-  for st in root.findall('.//s:g[@class="staff"]',N)[p::N_PARTS]:
+  g=copy.deepcopy(note_groups[e['id']]);g.set('transform',f'translate({e["dx"]},0)');lanes[staff_index[(e['part'],e.get('staff',1))]].append(g);placed_notes[e['id']]=g
+ for p in range(N_STAVES):
+  for st in root.findall('.//s:g[@class="staff"]',N)[p::N_STAVES]:
    for r in st.findall('.//s:g',N):
     cl=r.get('class','')
     if cl in ['rest','mRest']:
@@ -86,8 +130,15 @@ def prepare_assets(source, cache_dir, scale=2, artwork_only=False):
     elif cl.startswith('ledgerLines'):
      for path in r.findall('s:path',N):
       vals=list(map(float,re.findall(num,path.get('d'))));cx=(vals[0]+vals[2])/2;ng=copy.deepcopy(path);ng.set('transform',f'translate({near_shift(cx)},0)');lanes[p].append(ng)
+    elif cl=='tupletNum':
+     # Keep the printed ratio alongside its retimed notes. The numeral itself
+     # keeps its shape; only its horizontal position changes.
+     ng=copy.deepcopy(r);ax,_=xyof(ng.find('s:use',N))
+     ng.set('transform',f'translate({warp(ax)-ax},0)');lanes[p].append(ng)
+    elif cl=='tupletBracket':
+     lanes[p].append(transform_geom(copy.deepcopy(r)))
     elif cl=='bTrem':
-     ev=byid[r.find('s:g[@class="note"]',N).get('id')]
+     ev=byid[r.find('.//s:g[@class="note"]',N).get('id')]
      for use in r.findall('s:use',N):
       ng=E.Element('{'+NS+'}g',{'transform':f'translate({ev["dx"]},0)'});ng.append(copy.deepcopy(use));lanes[p].append(ng)
     elif cl=='chord':
@@ -111,14 +162,14 @@ def prepare_assets(source, cache_dir, scale=2, artwork_only=False):
   g=copy.deepcopy(placed_notes[ev['id']]);g.attrib.pop('transform',None);note_groups[ev['id']]=g
  barx=[]
  for mi,m in enumerate(root.findall('.//s:g[@class="measure"]',N)):
-  barx.append(PAD+SPEED*timeof(mi*C['beats_per_bar'])-18)
+  barx.append(PAD+SPEED*timeof(bar_beats[mi])-18)
   for g in m:
    cl=g.get('class');mid=ids.get(g.get('id'))
    if cl in ['staff','barLine','mNum autogenerated'] or mid is None:continue
-   p=int(mid.get('staff','0'))-1
+   p=int(mid.get('staff','0').split()[0])-1
    if p<0:
-    match=re.match(r'#n(\d+)',mid.get('startid',''))
-    if match:p=int(match.group(1))-1
+    event=byid.get(mid.get('startid','').lstrip('#'))
+    if event:p=staff_index[(event['part'],event.get('staff',1))]
    assert p>=0,(cl,g.attrib)
    ng=copy.deepcopy(g)
    if cl in ['slur','tie','hairpin']:ng=transform_geom(ng);ng.set('fill','#a9b5b8');ng.set('color','#a9b5b8')
@@ -130,16 +181,17 @@ def prepare_assets(source, cache_dir, scale=2, artwork_only=False):
     # MEI tstamp uses half-note beats in cut time; infer position from engraving instead.
     tx=warp(ax)
     ng.set('transform',f'translate({tx},{(centers[p]+64)*10}) scale(.62) translate({-ax},{-ay})');ng.set('fill','#899da3');ng.set('color','#899da3')
-   elif cl in ['dir','trill','turn']:
+   elif cl.split()[0] in ['dir','trill','turn','fermata','tempo']:
     use=ng.find('.//s:use',N);txt=ng.find('.//s:text',N)
     if use is not None:ax,ay=xyof(use)
     elif txt is not None:ax=float(txt.get('x'));ay=float(txt.get('y'))
     else:raise ValueError('Missing annotation position '+cl)
     ng.set('transform',f'translate({warp(ax)-ax},0)');ng.set('fill','#899da3');ng.set('color','#899da3')
    else:raise ValueError('Unexpected annotation '+cl)
+   if cl=='tempo':outline_metronome(ng)
    lanes[p].append(ng)
  for x in barx+[PAD+SPEED*FINISH-18]:
-  for p in range(N_PARTS):E.SubElement(inn,'{'+NS+'}path',{'d':f'M{x} {CY[p]-36*K} L{x} {CY[p]+36*K}','stroke':'#607681','stroke-width':'.8'})
+  for p in range(N_STAVES):E.SubElement(inn,'{'+NS+'}path',{'d':f'M{x} {SCY[p]-36*K} L{x} {SCY[p]+36*K}','stroke':'#607681','stroke-width':'.8'})
  (cache_dir/'scrolling-score.svg').write_bytes(E.tostring(out))
  F='/System/Library/Fonts/Supplemental/'
  serif=lambda size:ImageFont.truetype(F+'Baskerville.ttc',round(size*S))
@@ -184,31 +236,35 @@ def prepare_assets(source, cache_dir, scale=2, artwork_only=False):
   d=ImageDraw.Draw(im)
   letters(d,(57,27),C['composer'],sans(12),'#92a5ad',2.7)
   text(d,(55,52),C['work'],bold(43),'#f1f5fa')
-  line(d,(55,144,1862,144),'#283b46')
-  for p,y in enumerate(CY):
-   if p:line(d,(55,y-LANE/2,1862,y-LANE/2),'#1b2b36',.65)
-   text(d,(134,y-18),PARTS[p]['name'],bold(19),'#d4e2ed')
-   letters(d,(136,y+15),{'G':'TREBLE','C':'ALTO','F':'BASS'}[PARTS[p]['clef']],sans(8.5),'#6e8794',1.6)
+  for p,(top,bottom) in enumerate(PART_BOUNDS):
+   if p:line(d,(55,top,1862,top),'#1b2b36',.65)
+  for y in SCY:
+   # Instrument names are drawn live beside the portraits using their activity.
    for j in range(-2,3):line(d,(278,y+j*18*K,RIGHT,y+j*18*K),'#304652',.75)
   line(d,(NOW,TOP+7,NOW,BOTTOM-6),'#466c80',1)
   letters(d,(NOW-12,TOP-32),'NOW',bold(9),'#b1eafa',1.5)
-  line(d,(55,1007,1862,1007),'#283b46')
   text(d,(55,1025),C['performer'],sans(14),'#94a4ab')
   text(d,(55,1047),C.get('credit_line','Recording: CC BY 3.0  ·  Score: Alexander Klein / Mutopia, CC BY-SA 4.0  ·  Adapted excerpt'),sans(10),'#6a818e')
   rr,inn2=svg_container(W,H)
   for p,st in enumerate(first.findall('s:g[@class="staff"]',N)):
    # Remove the first system's engraving offset; fixed clef and signature stay left.
    clef=st.find('s:g[@class="clef"]',N);cx,_=xyof(clef.find('s:use',N))
-   gg=E.SubElement(inn2,'{'+NS+'}g',{'transform':f'translate({279-K*cx/10},{CY[p]-K*centers[p]}) scale({K/10})','fill':'#899da8','color':'#899da8'})
+   gg=E.SubElement(inn2,'{'+NS+'}g',{'transform':f'translate({279-K*cx/10},{SCY[p]-K*centers[p]}) scale({K/10})','fill':'#899da8','color':'#899da8'})
    for g in st:
     if g.get('class') in ['clef','keySig','meterSig']:gg.append(copy.deepcopy(g))
+  for p,part in enumerate(PARTS):
+   if len(part.get('staff_clefs',[part['clef']]))>1:
+    a=SCY[staff_index[(p,1)]]-36*K;b=SCY[staff_index[(p,2)]]+36*K;c=(a+b)/2
+    E.SubElement(inn2,'{'+NS+'}path',{'d':f'M270 {a} C253 {a+8},275 {c-12},257 {c} C275 {c+12},253 {b-8},270 {b}',
+       'fill':'none','stroke':'#899da8','stroke-width':'1.6'})
+    E.SubElement(inn2,'{'+NS+'}path',{'d':f'M278 {a} L278 {b}','stroke':'#607681','stroke-width':'.8'})
   fixed=Image.open(io.BytesIO(cairosvg.svg2png(bytestring=E.tostring(rr),output_width=WW,output_height=HH))).convert('RGBA');im.alpha_composite(fixed)
   return im
  back=backdrop();foreground=backdrop(transparent=True);portraits=[]
- for p in PARTS:
-  im=Image.open(R/C.get('portrait_directory','.')/(p['portrait']+'.png')).convert('RGBA');im=im.crop(im.getbbox());im.thumbnail((round(58*S),round(LANE*.89*S)),Image.Resampling.LANCZOS)
+ for pi,p in enumerate(PARTS):
+  im=Image.open(R/C.get('portrait_directory','.')/(p['portrait']+'.png')).convert('RGBA');im=im.crop(im.getbbox());im.thumbnail((round(76*S if len(p.get('staff_clefs',[p['clef']]))>1 else 58*S),round((PART_BOUNDS[pi][1]-PART_BOUNDS[pi][0])*.89*S)),Image.Resampling.LANCZOS)
   portraits.append([ImageEnhance.Brightness(im).enhance(.59+.53*j/16) for j in range(17)])
 
  return dict(S=S,C=C,es=[e for e in es if not e.get('grace')],glyph=glyph,portraits=portraits,back=back,foreground=foreground,gettile=gettile,anchors=anchors,
-  W=W,H=H,TOP=TOP,BOTTOM=BOTTOM,LANE=LANE,CY=CY,K=K,LEFT=LEFT,RIGHT=RIGHT,NOW=NOW,SPEED=SPEED,
+  W=W,H=H,TOP=TOP,BOTTOM=BOTTOM,LANE=LANE,CY=CY,SCY=SCY,STAVES=STAVES,PART_BOUNDS=PART_BOUNDS,K=K,LEFT=LEFT,RIGHT=RIGHT,NOW=NOW,SPEED=SPEED,
   PAD=PAD,LEAD=LEAD,FINISH=FINISH,DURATION=DURATION,SW=SW,TW=TW,SCORETOP=TOP-28,CW=round((RIGHT-LEFT)*S),CH=round((BOTTOM-TOP+28)*S))
