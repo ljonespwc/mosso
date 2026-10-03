@@ -14,7 +14,11 @@ Lance authorized this setup on 3 October 2026. Product and infrastructure names 
 - Runtime environment variables: **none**. No Supabase or database. Beehiiv integration remains separate work.
 - Deployment mechanism: Vercel's native GitHub integration. No GitHub Actions deployment token or local push hook is needed.
 
-Setup is being verified in this chat; the final verification entry below records completion.
+Verified live on 3 October 2026. GitHub push `52614f6` created production deployment `dpl_4yQUSnfZy1MQPYdyZpRpWV4mynmk` with source `git` and status `READY`. Both custom domains are verified with no DNS misconfiguration. Subsequent pushes should be checked independently.
+
+GoDaddy DNS: apex `@` A record `216.150.1.1`; `www` CNAME `a3975752b64fe757.vercel-dns-016.com`. Existing nameservers and other records are unchanged. Vercel provides HTTPS and redirects `www` to the apex with status 308. Project ID: `prj_AZjJxKQsGNzk7rc0e87aRE2qONoT`. Preview deployments keep Vercel authentication protection; the custom production domain is public.
+
+Verification covered all four live routes, byte-for-byte matches for score JSON, energy, backdrop, and foreground assets, and HTTP 206 audio ranges matching local bytes. Private source, tools, and environment paths returned 404. Browser checks confirmed all four players initialize and enter playback, Beethoven/Mozart seek to the final bar, Mozart piano focus works, and Vivaldi loads shared backgrounds. These are hosting smoke checks, not a new full listening or notation review. Local HTTP evidence is in ignored `scratch/hosting/live-http-checks.json`.
 
 ## Files and public routes
 
@@ -54,5 +58,7 @@ vercel list mosso --scope lances-projects-6d1c03d4
 ```
 
 For API operations, installed Vercel 48 lacks `api`; use `npx --yes vercel@62.2.0 api ... --scope lances-projects-6d1c03d4`. Use existing CLI authentication; never print or commit tokens. `.vercel/`, `.env*`, and `dist/` are ignored.
+
+`.vercelignore` excludes scratch, archives, sources, and local dependencies from manual CLI uploads. The Git integration is the normal deployment path. `vercel link` may create an ignored local OIDC token file; this is CLI tooling state, not an app environment-variable requirement.
 
 To undo an authorized release, prefer reverting its commit and pushing the revert so Git and production agree. Vercel rollback is available for urgent recovery; reconcile Git afterward. Do not rewrite shared history.

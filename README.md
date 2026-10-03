@@ -8,7 +8,7 @@ The player has six optional backgrounds: use the picture button beside fullscree
 
 Unwired instrument artwork, atmospheric background studies, and the email signup plan are indexed in [design continuation](docs/design-continuation.md).
 
-Three additional complete movements have separate local players and durable source recipes:
+Three additional complete movements have their own hosted player paths and durable source recipes:
 
 | Movement | Presentation | Source and review |
 | --- | --- | --- |

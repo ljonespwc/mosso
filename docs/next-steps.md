@@ -2,6 +2,8 @@
 
 Updated 3 October 2026 for the completion-first repertoire direction.
 
+Hosting update, 3 October 2026: Lance subsequently authorized and completed private GitHub/Vercel setup at playmosso.com. See `hosting.md`. This supersedes the older no-deployment statements below for that setup; future publication still follows the current request. All four existing players are now committed under `app/` and served from one origin.
+
 ## Current priority
 
 **Complete the works already started before adding new compositions.** Lance's durable checklist is [the movement completion plan](movement-completion-plan.md): every movement of the Mendelssohn Octet, Beethoven's Fifth, Mozart K.467, and the complete Four Seasons cycle, with built/missing status and continuation links. Four complete movements are built; 19 remain. Summer I and II are the recommended next milestone. This documentation request does not start those builds. Moonlight, Berlioz, and other new-work candidates are deferred unless Lance changes direction.
