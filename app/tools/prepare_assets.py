@@ -12,7 +12,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance, ImageChops
 import cairosvg
 
-def prepare_assets(source, cache_dir, scale=2):
+def prepare_assets(source, cache_dir, scale=2, artwork_only=False):
  R=Path(source).resolve()/'assets';cache_dir=Path(cache_dir);cache_dir.mkdir(parents=True,exist_ok=True)
  C=json.load(open(R/'piece.json'));PARTS=C['parts'];N_PARTS=len(PARTS)
  S=scale;W,H=1920,1080;WW,HH=round(W*S),round(H*S)
@@ -152,7 +152,7 @@ def prepare_assets(source, cache_dir, scale=2):
   for c in s:text(d,(x,y),c,font,fill);x+=d.textlength(c,font=font)/S+spacing
  # Tiles are reusable across frames; cache identity includes source, timing, layout, resolution.
  key=hashlib.sha256(E.tostring(out)+str((S,TW,'no-measure-labels')).encode()).hexdigest()[:12];tile_dir=cache_dir/('tiles-'+key);tile_dir.mkdir(exist_ok=True)
- for i in range(math.ceil(SW/TW)):
+ for i in range(0 if artwork_only else math.ceil(SW/TW)):
   path=tile_dir/f'{i}.png'
   if path.exists():continue
   out.set('viewBox',f'{i*TW} 0 {TW} {H}')
@@ -174,11 +174,14 @@ def prepare_assets(source, cache_dir, scale=2):
   core=Image.new('RGBA',mask.size,tuple(round(x*.22+255*.78) for x in RGB[ev['part']]));core.putalpha(head.point(lambda x:round(x*.7)));rgba.alpha_composite(core)
   pulse=Image.new('RGBA',mask.size,COLORS[ev['part']]);pulse.putalpha(glow.point(lambda x:min(240,round(x*4))))
   return rgba,pulse,off
- def backdrop():
-  yy,xx=np.mgrid[0:HH,0:WW];u=xx/S;v=yy/S;amb=np.exp(-((u-150)/480)**2-((v-510)/780)**2)
-  a=np.zeros((HH,WW,3),np.uint8)
-  for i,b in enumerate([8,14,21]):a[:,:,i]=b+amb*[10,10,11][i]
-  im=Image.fromarray(a).convert('RGBA');d=ImageDraw.Draw(im)
+ def backdrop(transparent=False):
+  if transparent:im=Image.new('RGBA',(WW,HH))
+  else:
+   yy,xx=np.mgrid[0:HH,0:WW];u=xx/S;v=yy/S;amb=np.exp(-((u-150)/480)**2-((v-510)/780)**2)
+   a=np.zeros((HH,WW,3),np.uint8)
+   for i,b in enumerate([8,14,21]):a[:,:,i]=b+amb*[10,10,11][i]
+   im=Image.fromarray(a).convert('RGBA')
+  d=ImageDraw.Draw(im)
   letters(d,(57,27),C['composer'],sans(12),'#92a5ad',2.7)
   text(d,(55,52),C['work'],bold(43),'#f1f5fa')
   line(d,(55,144,1862,144),'#283b46')
@@ -201,11 +204,11 @@ def prepare_assets(source, cache_dir, scale=2):
     if g.get('class') in ['clef','keySig','meterSig']:gg.append(copy.deepcopy(g))
   fixed=Image.open(io.BytesIO(cairosvg.svg2png(bytestring=E.tostring(rr),output_width=WW,output_height=HH))).convert('RGBA');im.alpha_composite(fixed)
   return im
- back=backdrop();portraits=[]
+ back=backdrop();foreground=backdrop(transparent=True);portraits=[]
  for p in PARTS:
   im=Image.open(R/C.get('portrait_directory','.')/(p['portrait']+'.png')).convert('RGBA');im=im.crop(im.getbbox());im.thumbnail((round(58*S),round(LANE*.89*S)),Image.Resampling.LANCZOS)
   portraits.append([ImageEnhance.Brightness(im).enhance(.59+.53*j/16) for j in range(17)])
 
- return dict(S=S,C=C,es=[e for e in es if not e.get('grace')],glyph=glyph,portraits=portraits,back=back,gettile=gettile,anchors=anchors,
+ return dict(S=S,C=C,es=[e for e in es if not e.get('grace')],glyph=glyph,portraits=portraits,back=back,foreground=foreground,gettile=gettile,anchors=anchors,
   W=W,H=H,TOP=TOP,BOTTOM=BOTTOM,LANE=LANE,CY=CY,K=K,LEFT=LEFT,RIGHT=RIGHT,NOW=NOW,SPEED=SPEED,
   PAD=PAD,LEAD=LEAD,FINISH=FINISH,DURATION=DURATION,SW=SW,TW=TW,SCORETOP=TOP-28,CW=round((RIGHT-LEFT)*S),CH=round((BOTTOM-TOP+28)*S))

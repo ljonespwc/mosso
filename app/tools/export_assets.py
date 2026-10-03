@@ -12,10 +12,16 @@ parser=argparse.ArgumentParser(description=__doc__)
 parser.add_argument('source',type=Path);parser.add_argument('destination',type=Path)
 parser.add_argument('prepared_audio',type=Path,nargs='?')
 parser.add_argument('--cache',type=Path,help='Reusable artwork cache outside the preview')
+parser.add_argument('--backdrop-only',action='store_true',help='Export only the fixed backdrop and transparent score furniture')
 args=parser.parse_args()
 source=args.source.resolve();destination=args.destination.resolve()
 A=destination/'assets';A.mkdir(parents=True,exist_ok=True)
-v=prepare_assets(source,args.cache or destination/'.build',scale=2)
+v=prepare_assets(source,args.cache or destination/'.build',scale=2,artwork_only=args.backdrop_only)
+v['back'].convert('RGB').save(A/'backdrop.webp',lossless=True,method=4)
+v['foreground'].save(A/'foreground.webp',lossless=True,method=4)
+if args.backdrop_only:
+ print('Exported backdrop and transparent foreground; musical assets unchanged.')
+ sys.exit(0)
 S=v['S'];scale=2;sheet=Image.new('RGBA',(2048,2048));sheet_index=0;x=y=row=0
 sprites=[];image_lookup={};sprite_lookup={};sheet_paths=[]
 def save_sheet():
@@ -48,7 +54,6 @@ for event in v['es']:
  notes.append(note)
 portrait_frames=[[sprite(im) for im in frames] for frames in v['portraits']]
 save_sheet()
-v['back'].convert('RGB').save(A/'backdrop.webp',lossless=True,method=4)
 tiles=[]
 for i in range(math.ceil(v['SW']/v['TW'])):
  im=v['gettile'](i);im=im.crop((0,round(v['SCORETOP']*S),im.width,round(v['SCORETOP']*S)+v['CH']))
@@ -68,7 +73,7 @@ data={'version':'V5 browser','piece':v['C'],'notes':sorted(notes,key=lambda n:n[
  'layout':{k:v[k] for k in ['W','H','TOP','BOTTOM','LANE','CY','K','LEFT','RIGHT','NOW','SPEED','PAD','LEAD','FINISH','DURATION','SW','TW','SCORETOP','CW','CH']},'assetScale':scale}
 data['layout']['CW']=v['CW']/S;data['layout']['CH']=v['CH']/S
 revision=hashlib.sha256(json.dumps(data,separators=(',',':')).encode())
-for filename in sheet_paths+tiles+['backdrop.webp','performance.m4a']:revision.update((A/filename).read_bytes())
+for filename in sheet_paths+tiles+['backdrop.webp','foreground.webp','performance.m4a']:revision.update((A/filename).read_bytes())
 data['assetRevision']=revision.hexdigest()[:16]
 (A/'score.json').write_text(json.dumps(data,separators=(',',':')))
 print(f'Exported {len(notes)} notes, {len(tiles)} score tiles, {len(sheet_paths)} sprite atlases; audio-only soundtrack.')

@@ -1,8 +1,10 @@
 # Next conversation
 
-Updated 2 October 2026 for the requested checkpoint of the shared visual direction, optional listening panel, and accepted homepage hero/featured-piece upgrade. Lance will provide the next direction.
+Updated 2 October 2026 for the six optional backgrounds, following the saved homepage and listening-panel checkpoint.
 
 ## Current priority
+
+Review the six backgrounds behind the moving score. The picture button next to fullscreen opens No background, all six scenes, and an Image strength slider. Lance refined the scenery to remain visible under the clefs, with a short fade to the left before it reaches the instrument names; the instrument sidebar and surrounding UI keep their dark surfaces. All six verified 4K source masters are in `source/backgrounds/`; their optimized WebP copies are loaded individually on selection. Lance liked the amber pilot and authorized the complete chooser. No deployment is authorized.
 
 Lance asked to complete the score and timing before adding more visuals. He explicitly chose the complete fourth movement first, rather than all four movements. The local player now covers all 429 bars and the full 6:17 recording. He subsequently authorized checkpointing the finale and building the preparation workflow. No specific timing correction has been supplied.
 

@@ -1,0 +1,100 @@
+{
+  "date": "2026-10-02",
+  "model": "gpt-image-2",
+  "mode": "API image edit with original file attached",
+  "quality": "high",
+  "size": "3840x2160",
+  "format": "png",
+  "assets": [
+    {
+      "id": "01-opera-amber",
+      "name": "Amber auditorium",
+      "master": "masters/01-opera-amber.png",
+      "reference": "references/01-opera-amber.png",
+      "prompt": "prompts/01-opera-amber.txt",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "bytes": 10812003,
+      "sha256": "644e9a75c7262149ab1d8a45df764dd5ee8795e023c11e3beff540edc7afdee8",
+      "reference_sha256": "ba426ed722101e90126373f6778a5c121f8570fbe457aaa5a391365116e75a04",
+      "original_prompt": "Use case: stylized-concept.\nAsset type: a standalone still background for Mosso, a sophisticated classical-music score player displayed on large Retina monitors.\nOutput: ONE full-bleed landscape image, exact 16:9 composition, request 3840 x 2160 pixels or the highest native resolution available. Not a contact sheet, not a UI mockup. No borders or letterboxing.\nStyle: original digitally generated cinematic environment art, refined physically believable lighting and materials with a subtle painterly softness. Entirely imagined, not a photograph, not a reproduction of a real venue.\nComposition: elegant broad forms and restrained fine detail, soft middle values, shadow-rich but recognizable. A moving musical score will later occupy most of the image, so the central 70 percent must remain visually quiet, with the richest detail and subdued light toward the outer sides. Leave enough spatial breathing room for wide crops. No sharp glaring white highlights. Preserve usable tonal detail rather than baking in a heavy black overlay; the app will darken it separately.\nConstraints: no text, letters, logo, watermark, music notation, instruments, people, performers, UI, particles, sparkles, lens flare, or animated-motion blur. Rich, beautiful and emotionally inviting, never gaudy.\nScene: an empty, intimate nineteenth-century European-inspired horseshoe opera house seen from the rear centre of the audience looking toward a broad empty stage. Restrained antique-gold balcony edges along the far left and right, deep burgundy velvet, warm honey light at the perimeter. The stage is empty and unlit, its deep bronze curtain gently closed, wide and softly shaded. Seating falls into the lower shadows, understated geometry without hundreds of crisp repeating highlights. Grand but welcoming, the anticipation before the first note. Symmetrical grounded perspective; balcony curves frame a spacious calm dark centre. Amber, oxblood, charcoal and warm bronze. Avoid a bright central chandelier; no bright central spotlight."
+    },
+    {
+      "id": "02-opera-midnight",
+      "name": "Midnight theatre",
+      "master": "masters/02-opera-midnight.png",
+      "reference": "references/02-opera-midnight.png",
+      "prompt": "prompts/02-opera-midnight.txt",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "bytes": 9346769,
+      "sha256": "76d09489c99256ac9e4b2c655df9cda9dc2dad9e2bbb7ffd376b5807ceeeea49",
+      "reference_sha256": "0f0096c2709b220b394e4b3f1892b5d67a3ac8aeff189cc8227e59a510476429",
+      "original_prompt": "Use case: stylized-concept.\nAsset type: a standalone still background for Mosso, a sophisticated classical-music score player displayed on large Retina monitors.\nOutput: ONE full-bleed landscape image, exact 16:9 composition, request 3840 x 2160 pixels or the highest native resolution available. Not a contact sheet, not a UI mockup. No borders or letterboxing.\nStyle: original digitally generated cinematic environment art, refined physically believable lighting and materials with a subtle painterly softness. Entirely imagined, not a photograph, not a reproduction of a real venue.\nComposition: elegant broad forms and restrained fine detail, soft middle values, shadow-rich but recognizable. A moving musical score will later occupy most of the image, so the central 70 percent must remain visually quiet, with the richest detail and subdued light toward the outer sides. Leave enough spatial breathing room for wide crops. No sharp glaring white highlights. Preserve usable tonal detail rather than baking in a heavy black overlay; the app will darken it separately.\nConstraints: no text, letters, logo, watermark, music notation, instruments, people, performers, UI, particles, sparkles, lens flare, or animated-motion blur. Rich, beautiful and emotionally inviting, never gaudy.\nScene: a distinct empty theatre interior from the rear dress circle facing a broad distant stage. Sweeping neoclassical balconies frame both sides, subdued midnight-blue velvet, aged bronze detailing, dim warm aisle lights only near the outer edges. A faint cool indigo wash reveals the empty stage and its softly folded dark blue curtain. Restrained architectural grandeur at night, contemplative and enveloping. The stage occupies a wide quiet middle and is not a bright focal point. Dark indigo, blue-black, antique brass and muted warm grey. Soft elegant atmospheric depth, no central chandelier, no spotlight, no busy decorative ceiling."
+    },
+    {
+      "id": "03-lake-blue-hour",
+      "name": "Blue-hour lake",
+      "master": "masters/03-lake-blue-hour.png",
+      "reference": "references/03-lake-blue-hour.png",
+      "prompt": "prompts/03-lake-blue-hour.txt",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "bytes": 10940849,
+      "sha256": "130a031542f0c7c0a29ad82fa3cc15100e91cbfa73d0dd8d4f48b70de9811623",
+      "reference_sha256": "a03c0535de1ea95be5b875248cf269159dcf7f683a6619059091f95075dbe1ce",
+      "original_prompt": "Use case: stylized-concept.\nAsset type: a standalone still background for Mosso, a sophisticated classical-music score player displayed on large Retina monitors.\nOutput: ONE full-bleed landscape image, exact 16:9 composition, request 3840 x 2160 pixels or the highest native resolution available. Not a contact sheet, not a UI mockup. No borders or letterboxing.\nStyle: original digitally generated cinematic environment art, refined physically believable lighting and materials with a subtle painterly softness. Entirely imagined, not a photograph, not a reproduction of a real venue.\nComposition: elegant broad forms and restrained fine detail, soft middle values, shadow-rich but recognizable. A moving musical score will later occupy most of the image, so the central 70 percent must remain visually quiet, with the richest detail and subdued light toward the outer sides. Leave enough spatial breathing room for wide crops. No sharp glaring white highlights. Preserve usable tonal detail rather than baking in a heavy black overlay; the app will darken it separately.\nConstraints: no text, letters, logo, watermark, music notation, instruments, people, performers, UI, particles, sparkles, lens flare, or animated-motion blur. Rich, beautiful and emotionally inviting, never gaudy.\nScene: an expansive still alpine lake at blue hour. Low layers of mist drift horizontally across calm slate-blue water, with distant softened mountain silhouettes and a sparse fringe of dark fir forest along the far edges. Low horizon near the upper third; mostly tranquil water and spacious atmospheric sky. A trace of muted cool silver light comes from beyond frame right, no sun or moon visible. The lake centre has broad nearly unbroken tonal transitions with almost no sharp ripples. Serene, deep, quietly majestic. Slate blue, smoky teal, desaturated pine and soft blue-grey; no saturated cyan, no foreground branches, buildings, boats, animals or rocks."
+    },
+    {
+      "id": "04-lake-first-light",
+      "name": "Lake at first light",
+      "master": "masters/04-lake-first-light.png",
+      "reference": "references/04-lake-first-light.png",
+      "prompt": "prompts/04-lake-first-light.txt",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "bytes": 11123545,
+      "sha256": "40eaa8dc92bc1db4ae27d49be7c3899007271dc0602b05b0bf7eca0719a9227e",
+      "reference_sha256": "4e4e7ac602ad54d21a28e241531d529c43a011db7dc5e25c7e83bc3dd11c8315",
+      "original_prompt": "Use case: stylized-concept.\nAsset type: a standalone still background for Mosso, a sophisticated classical-music score player displayed on large Retina monitors.\nOutput: ONE full-bleed landscape image, exact 16:9 composition, request 3840 x 2160 pixels or the highest native resolution available. Not a contact sheet, not a UI mockup. No borders or letterboxing.\nStyle: original digitally generated cinematic environment art, refined physically believable lighting and materials with a subtle painterly softness. Entirely imagined, not a photograph, not a reproduction of a real venue.\nComposition: elegant broad forms and restrained fine detail, soft middle values, shadow-rich but recognizable. A moving musical score will later occupy most of the image, so the central 70 percent must remain visually quiet, with the richest detail and subdued light toward the outer sides. Leave enough spatial breathing room for wide crops. No sharp glaring white highlights. Preserve usable tonal detail rather than baking in a heavy black overlay; the app will darken it separately.\nConstraints: no text, letters, logo, watermark, music notation, instruments, people, performers, UI, particles, sparkles, lens flare, or animated-motion blur. Rich, beautiful and emotionally inviting, never gaudy.\nScene: a wide secluded lake just before sunrise, an imagined landscape with gentle layered hills receding into pearl-grey mist and dark forested banks framing the outer edges. A subtle warm apricot and antique-gold glow touches the far right horizon, while the centre and foreground stay in cool smoky shadows. Still water carries a broad soft reflection, not a bright stripe. Low horizon near upper third, abundant calm space and smooth transitions across the centre. A feeling of hope and unhurried discovery, warm but understated. Muted mauve, warm grey, dark moss and a trace of pale amber. No visible sun, no pink postcard sky, no bright rays, foreground foliage, buildings, boats, animals or rocks."
+    },
+    {
+      "id": "05-light-velvet",
+      "name": "Velvet light",
+      "master": "masters/05-light-velvet.png",
+      "reference": "references/05-light-velvet.png",
+      "prompt": "prompts/05-light-velvet.txt",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "bytes": 10072712,
+      "sha256": "74bc686d49fb93157ce5c5200a4e0441754cb49ecc51ff583e10b24109291831",
+      "reference_sha256": "44c0e74a116b662417980eae0fe100c4aa7d58ed823ea8ef9d410fd89539d393",
+      "original_prompt": "Use case: stylized-concept.\nAsset type: a standalone still background for Mosso, a sophisticated classical-music score player displayed on large Retina monitors.\nOutput: ONE full-bleed landscape image, exact 16:9 composition, request 3840 x 2160 pixels or the highest native resolution available. Not a contact sheet, not a UI mockup. No borders or letterboxing.\nStyle: original digitally generated cinematic environment art, refined physically believable lighting and materials with a subtle painterly softness. Entirely imagined, not a photograph, not a reproduction of a real venue.\nComposition: elegant broad forms and restrained fine detail, soft middle values, shadow-rich but recognizable. A moving musical score will later occupy most of the image, so the central 70 percent must remain visually quiet, with the richest detail and subdued light toward the outer sides. Leave enough spatial breathing room for wide crops. No sharp glaring white highlights. Preserve usable tonal detail rather than baking in a heavy black overlay; the app will darken it separately.\nConstraints: no text, letters, logo, watermark, music notation, instruments, people, performers, UI, particles, sparkles, lens flare, or animated-motion blur. Rich, beautiful and emotionally inviting, never gaudy.\nScene: purely abstract luminous colour suspended in a near-black space. Two or three very broad translucent folds of light with the softness of velvet, subdued amber near upper left, deep violet at the far right, a quiet trace of dusty rose. The folds have slow spacious curvature and beautiful silky tonal gradations, with depth and translucency rather than solid ribbons. The large centre is predominantly charcoal with only the gentlest colour undertone; most light settles toward the outer edges. Warm, sensual, dignified, immersive. No recognisable objects, no literal fabric texture, no glowing thin lines, no rainbow bands, no waves with repeated sharp edges, no glitter, cosmic stars or neon. Not a flat plain gradient: an organic sculptural atmosphere with tasteful depth."
+    },
+    {
+      "id": "06-light-mint-indigo",
+      "name": "Northern light",
+      "master": "masters/06-light-mint-indigo.png",
+      "reference": "references/06-light-mint-indigo.png",
+      "prompt": "prompts/06-light-mint-indigo.txt",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "bytes": 10203255,
+      "sha256": "cf7bd6f197fdea50a3954d9b1045f401be61d389d221184fd452ee1b7fbab891",
+      "reference_sha256": "e65e619cd15dffc45549f3fcce21bbf126dd243441af405a58d61e102c63feb7",
+      "original_prompt": "Use case: stylized-concept.\nAsset type: a standalone still background for Mosso, a sophisticated classical-music score player displayed on large Retina monitors.\nOutput: ONE full-bleed landscape image, exact 16:9 composition, request 3840 x 2160 pixels or the highest native resolution available. Not a contact sheet, not a UI mockup. No borders or letterboxing.\nStyle: original digitally generated cinematic environment art, refined physically believable lighting and materials with a subtle painterly softness. Entirely imagined, not a photograph, not a reproduction of a real venue.\nComposition: elegant broad forms and restrained fine detail, soft middle values, shadow-rich but recognizable. A moving musical score will later occupy most of the image, so the central 70 percent must remain visually quiet, with the richest detail and subdued light toward the outer sides. Leave enough spatial breathing room for wide crops. No sharp glaring white highlights. Preserve usable tonal detail rather than baking in a heavy black overlay; the app will darken it separately.\nConstraints: no text, letters, logo, watermark, music notation, instruments, people, performers, UI, particles, sparkles, lens flare, or animated-motion blur. Rich, beautiful and emotionally inviting, never gaudy.\nScene: purely abstract atmospheric light in a deep graphite and indigo space. Very broad veils of muted mint and blue-green drift inward from the upper right and lower left edges, a faint lavender undertone creates depth far behind them. A spacious quiet dark centre, soft layered luminous volume, natural graceful asymmetry and fluid transitions. Ethereal and expansive, like an imagined light installation viewed in complete stillness, no literal sky or landscape. Restrained Mosso-like colour, no high-saturation cyan. No sharp ribbons, thin laser lines, rainbow spectrum, stars, particles, glitter, obvious aurora curtains or decorative patterns. Sophisticated original digital environment art with refined silky gradients and smooth tonal detail."
+    }
+  ]
+}

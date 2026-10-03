@@ -168,6 +168,7 @@ def build_preview(player, piece, about):
             shutil.copyfile(path, player/path.name)
     shutil.copyfile(APP/'serve.py', player/'serve.py')
     shutil.copytree(APP/'brand', player/'brand')
+    shutil.copytree(APP/'backgrounds', player/'backgrounds')
     page = (APP/'player.html').read_text()
     page = re.sub(r'<title>.*?</title>', lambda _: '<title>'+html.escape(piece['title'])+' — Mosso</title>', page)
     page = re.sub(r'(<canvas[^>]*aria-label=")[^"]*', r'\1Scrolling score with live note illumination.', page)

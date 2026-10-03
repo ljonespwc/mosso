@@ -4,6 +4,8 @@ A browser-based music visualization built around a real performance and its scor
 
 The current piece is the complete finale of Mendelssohn's Octet: **429 bars and 6:17 of the human performance**. It retains the accepted **V9 plus dynamics** presentation: five note effects with a broad glow following the recording's overall energy. Lance requested the full finale before further visual work, with reusable preparation for a future library of 20 pieces. **Start with [HANDOFF.md](HANDOFF.md)** when opening a new Codex chat.
 
+The player has six optional backgrounds: use the picture button beside fullscreen to choose either auditorium, either lake, or one of two abstract light scenes, then adjust **Image strength**. Scenery sits behind the notation and clefs, fading out before the instrument names. **No background** restores the accepted dark view and remains the default. Six canonical 4K background masters and their provenance are in [source/backgrounds](source/backgrounds/README.md).
+
 ## Run locally
 
 From this project folder:

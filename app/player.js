@@ -8,6 +8,7 @@ import { preparePortraitFrames } from "./portraits.mjs";
 import { ScoreTiles } from "./score-tiles.mjs";
 import { DynamicsRenderer } from "./dynamics.mjs";
 import { setupInformationPanel } from "./information-panel.mjs";
+import { setupBackground } from "./background.mjs";
 (() => {
   setupInformationPanel();
   const $ = (id) => document.getElementById(id);
@@ -37,7 +38,7 @@ import { setupInformationPanel } from "./information-panel.mjs";
     timeline,
     cancelPosition = null;
   let active, hits, instrumentActivity, portraitFrames;
-  let dynamics;
+  let dynamics, background;
   const recent = [];
   const scoreCanvas = document.createElement("canvas"),
     effectCanvas = document.createElement("canvas");
@@ -209,11 +210,13 @@ import { setupInformationPanel } from "./information-panel.mjs";
     // A fractional backing scale can leave a partially covered edge pixel.
     // Clear just that border so repeated redraws cannot accumulate its color.
     ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.clearRect(0, 0, 1, canvas.height);
+    ctx.clearRect(0, 0, canvas.width, 1);
     ctx.clearRect(canvas.width - 1, 0, 1, canvas.height);
     ctx.clearRect(0, canvas.height - 1, canvas.width, 1);
     ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
     ctx.globalAlpha = 1;
-    ctx.drawImage(back, 0, 0, L.W, L.H);
+    if (!background?.draw(ctx)) ctx.drawImage(back, 0, 0, L.W, L.H);
     dynamics.draw(ctx, time, focusedPart, reducedMotion.matches);
     instrumentActivity.at(t, active);
     hits.fill(0);
@@ -660,6 +663,9 @@ import { setupInformationPanel } from "./information-panel.mjs";
     seek.max = L.DURATION;
     $("duration").textContent = timeText(Math.ceil(L.DURATION));
     ready = true;
+    background = setupBackground({ canvas, layout: L, originalBackdrop: back,
+      loadForeground: () => image("foreground.webp"),
+      redraw: () => draw(audio.currentTime) });
     loading.hidden = true;
     createInstrumentRows();
     for (const id of ["seek", "restart"])

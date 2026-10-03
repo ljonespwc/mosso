@@ -26,7 +26,7 @@ canvas { display: block; width: 100%; height: 100%; }
 .loading { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: 14px; background: #080e15; color: var(--secondary); font-size: 14px; letter-spacing: .04em; }
 .loading[hidden] { display: none; }
 .loading span { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 15px #a5d6c599; }
-.transport { min-height: 80px; display: flex; align-items: center; gap: 16px; padding: 15px 22px; border-top: 1px solid var(--line); background: var(--surface); }
+.transport { position: relative; min-height: 80px; display: flex; align-items: center; gap: 16px; padding: 15px 22px; border-top: 1px solid var(--line); background: var(--surface); }
 button { font: inherit; cursor: pointer; color: inherit; border: 0; background: transparent; transition: background .15s, color .15s; }
 button:disabled { cursor: wait; opacity: .4; }
 button:focus-visible, input:focus-visible, summary:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
@@ -35,6 +35,21 @@ button svg { width: 21px; height: 21px; fill: currentColor; vertical-align: midd
 .play:hover:not(:disabled) { background: var(--accent-hover); }
 .icon-button { display: grid; place-items: center; width: 36px; height: 38px; border-radius: 7px; color: var(--secondary); flex-shrink: 0; }
 .icon-button:hover { color: #fff; background: var(--line); }
+.icon-button.active { color: var(--accent); background: #a5d6c514; }
+.background-options { position: absolute; z-index: 3; right: 12px; bottom: calc(100% + 8px); width: min(280px, calc(100% - 24px)); padding: 14px 18px 20px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); box-shadow: 0 12px 36px #0008; font-size: 13px; }
+.background-options[hidden] { display: none; }
+.background-options { overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--track) transparent; }
+.background-heading { display: flex; justify-content: space-between; align-items: center; font-weight: 600; margin: -4px -7px 10px 0; }
+.background-heading .icon-button { font-size: 23px; }
+.background-choices { display: grid; gap: 6px; margin-bottom: 20px; }
+.background-choices button { text-align: left; padding: 11px 12px; min-height: 44px; border: 1px solid var(--line); border-radius: 7px; color: var(--secondary); }
+.background-choices button:hover { background: #ffffff06; }
+.background-choices button[aria-pressed=true] { border-color: var(--accent); color: var(--accent); background: #a5d6c50b; }
+.background-label { display: flex; justify-content: space-between; margin-bottom: 12px; color: var(--secondary); }
+#background-value { color: var(--muted); font-variant-numeric: tabular-nums; }
+#background-strength:disabled { opacity: .35; cursor: default; }
+#background-status { margin: 12px 0 0; color: var(--secondary); line-height: 1.5; }
+#background-status:empty { display: none; }
 .timeline { flex: 1; min-width: 100px; padding-top: 4px; }
 input[type=range] { display: block; appearance: none; -webkit-appearance: none; width: 100%; height: 5px; border-radius: 4px; margin: 7px 0; background: linear-gradient(to right, var(--accent) var(--progress, 0%), var(--track) var(--progress, 0%)); cursor: pointer; }
 input[type=range]::-webkit-slider-thumb { appearance: none; -webkit-appearance: none; width: 13px; height: 13px; border-radius: 50%; background: var(--text); border: 2px solid var(--surface); box-shadow: 0 0 0 1px #a5d6c577; }
@@ -131,7 +146,7 @@ a { color: var(--accent); text-underline-offset: 3px; }
  .piece-header { flex-wrap: wrap; gap: 5px; }
  .piece-heading { flex-basis: 100%; }
  .about-toggle { padding: 8px 0 0; }
- .transport { display: grid; grid-template-columns: auto auto 1fr auto; padding: 12px; gap: 10px 8px; }
+ .transport { display: grid; grid-template-columns: auto auto 1fr auto auto; padding: 12px; gap: 10px 8px; }
  .play { min-width: 88px; padding: 10px 12px; }
  .timeline { grid-row: 2; grid-column: 1 / -1; min-width: 0; padding-top: 0; }
  .volume-control { justify-self: end; }

@@ -98,6 +98,9 @@ class Preparation(unittest.TestCase):
         self.assertNotIn('Mendelssohn', result)
         self.assertTrue((player/'patterns.mjs').exists())
         self.assertTrue((player/'information-panel.mjs').exists())
+        self.assertTrue((player/'background.mjs').exists())
+        for background in (ROOT/'app/backgrounds').glob('*.webp'):
+            self.assertEqual((player/'backgrounds'/background.name).read_bytes(), background.read_bytes())
         self.assertTrue((player/'theme.css').exists())
         self.assertNotIn('Follow the first idea', result)
         self.assertEqual(result.count('<!-- piece-information:start -->'), 1)
