@@ -101,6 +101,7 @@ class Preparation(unittest.TestCase):
         self.assertNotIn('rel="canonical"', result)
         self.assertNotIn('social-preview:', result)
         self.assertNotIn('data-assets=', result)
+        self.assertNotIn('data-default-background=', result)
         self.assertNotIn('src="../../', result)
         self.assertNotIn('href="../../', result)
         self.assertTrue((player/'patterns.mjs').exists())

@@ -201,6 +201,8 @@ def build_preview(player, piece, about):
     page = (APP/'pieces/mendelssohn-octet/index.html').read_text()
     # The hosted Octet uses shared root assets; independent previews own assets/.
     page = page.replace(' data-assets="../../assets/"', '')
+    # A new piece must not inherit the Octet's chosen atmosphere.
+    page = re.sub(r' data-default-background="[^"]*"', '', page)
     page = re.sub(r'((?:href|src)=")\.\./\.\./', r'\1', page)
     # Unpublished imports must not inherit the Octet's production URL or share card.
     page = re.sub(r'  <!-- social-preview:start -->.*?  <!-- social-preview:end -->\n', '', page, flags=re.S)

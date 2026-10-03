@@ -1,5 +1,11 @@
 # Start here: Mosso handoff
 
+## Piece background defaults, 3 October 2026
+
+Lance approved four starting backgrounds and authorized implementation, commit, push, and production verification: Wispy blue sky for Mendelssohn, Moonlit night for Beethoven, Blue-hour lake for Mozart, and Gathering storm for Vivaldi. Each hosted player declares its default in `data-default-background`. An explicit saved background, including No background, always takes precedence across pieces. Default display never writes a background preference, so changing only volume or Image strength still allows each piece’s own default. Strength remains 38% or the saved level. New preparation previews strip the Octet’s default along with its hosted asset override, avoiding an accidental atmosphere assignment to unrelated imports.
+
+Local verification covered all four defaults, 38% initial strength, saved volume/strength without a background override, a manual scene overriding a different piece, and No background surviving navigation/reload. All four pattern/runtime/dynamics checks, preference checks, nine preparation tests, share metadata checks, and the static build pass.
+
 ## Beehiiv signup, release approval, 3 October 2026
 
 Homepage and all four players now embed a branded, single-opt-in beehiiv form using shared `app/signup.css`. The signup is outside the fullscreen player. A CSS rule hides the entire block when beehiiv suppresses its iframe for a known subscriber. No extra supporting sentence or fallback link. Lance requested white email backgrounds with dark text; the welcome email is published in that style, and a reusable new-piece template is saved.

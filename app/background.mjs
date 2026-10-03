@@ -112,9 +112,11 @@ export function setupBackground({ canvas, layout: L, originalBackdrop, loadForeg
     redraw();
   });
   trigger.disabled = false;
-  // Resolve saved names against the current picker; removed scenes fall back to none.
-  const restoredChoice = choices.find(button => button.dataset.background === preferences.background);
-  if (restoredChoice && preferences.background) void choose(restoredChoice, false);
+  // An explicit choice (including No background) overrides the piece's default.
+  // Displaying a default must not save it as the visitor's global preference.
+  const initialBackground = preferences.background ?? $('player').dataset.defaultBackground;
+  const initialChoice = choices.find(button => button.dataset.background === initialBackground);
+  if (initialChoice && initialBackground) void choose(initialChoice, false);
 
   return {
     draw(context) {

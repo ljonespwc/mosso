@@ -9,7 +9,7 @@ import { preparePartBounds } from "./score-layout.mjs";
 import { ScoreTiles } from "./score-tiles.mjs";
 import { DynamicsRenderer } from "./dynamics.mjs";
 import { setupInformationPanel } from "./information-panel.mjs";
-import { setupBackground } from "./background.mjs?v=preferences-1";
+import { setupBackground } from "./background.mjs?v=piece-defaults-1";
 import { readPlayerPreferences, savePlayerPreferences } from "./player-preferences.mjs";
 (() => {
   setupInformationPanel();
