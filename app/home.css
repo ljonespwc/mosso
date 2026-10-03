@@ -1,6 +1,16 @@
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { margin: 0; min-width: 320px; }
+body {
+  margin: 0;
+  min-width: 320px;
+  /* A still, softly lit corner; scoped to the homepage stylesheet. */
+  background: radial-gradient(
+    ellipse 1100px 800px at 100% -60px,
+    rgb(165 214 197 / .08) 0%,
+    rgb(165 214 197 / .035) 42%,
+    rgb(165 214 197 / 0) 100%
+  ) var(--page);
+}
 .page { max-width: 1152px; margin-inline: auto; padding: 28px 48px 36px; }
 
 /* Approved Balanced lockup: bloom C and Chromatic's lowercase wordmark. */
@@ -64,9 +74,11 @@ main { margin-top: 28px; }
   text-decoration: none;
   transition: border-color .2s, box-shadow .2s;
 }
-.piece-preview { display: flex; flex-direction: column; justify-content: center; min-width: 0; padding: 24px 18px; background: #0f1419; }
-.piece-preview img { display: block; width: 100%; height: auto; }
-.preview-caption { margin-top: 20px; color: var(--muted); font-size: 12px; text-align: center; }
+.piece-art { position: relative; min-width: 0; overflow: hidden; background: #101211; }
+.piece-art--strings { --art-position: 15% 50%; }
+.piece-art--brass, .piece-art--piano { --art-position: 80% 50%; }
+.piece + .piece { margin-top: 24px; }
+.piece-art img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; object-position: var(--art-position, center); }
 .piece-info { min-width: 0; padding: 32px; }
 .composer { margin: 0 0 10px; color: #ddc892; font-size: 14px; line-height: 1.5; }
 .piece h3 {
@@ -76,6 +88,7 @@ main { margin-top: 28px; }
   font-size: clamp(28px, 2.8vw, 34px);
   letter-spacing: -.035em;
   line-height: 1.15;
+  text-wrap: balance;
 }
 .movement { margin: 10px 0 0; color: var(--muted); font-size: 14px; line-height: 1.5; }
 .listening-hook { margin: 22px 0 0; color: var(--secondary); font-size: 15px; line-height: 1.7; }
@@ -104,8 +117,7 @@ main { margin-top: 28px; }
   .hero-art img { height: 330px; }
   .first-listen { margin-top: 28px; }
   .piece { grid-template-columns: 1fr; }
-  .piece-preview { padding: 24px 18px 20px; }
-  .preview-caption { margin-top: 14px; }
+  .piece-art { aspect-ratio: 16 / 9; }
 }
 @media (max-width: 600px) {
   .page { padding: 20px 24px 28px; }

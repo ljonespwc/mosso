@@ -1,0 +1,1205 @@
+{
+  "source": "Mendelssohn Octet finale, Violin II, bars 21\u201332",
+  "cycle": 2730.96,
+  "height": 160,
+  "staffLines": [
+    -21.6,
+    -10.8,
+    0.0,
+    10.8,
+    21.6
+  ],
+  "noteBox": [
+    -4.8,
+    -69.0,
+    39.0,
+    138.0
+  ],
+  "headCenter": 6.8,
+  "notes": [
+    {
+      "id": "n2m21i2",
+      "measure": 21,
+      "beat": 81.0,
+      "duration": 0.5,
+      "pitch": 75,
+      "attack": true,
+      "x": 64.8,
+      "y": -16.2,
+      "sprite": [
+        0.0,
+        0.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m21i3",
+      "measure": 21,
+      "beat": 81.5,
+      "duration": 0.5,
+      "pitch": 77,
+      "attack": true,
+      "x": 91.8,
+      "y": -21.6,
+      "sprite": [
+        78.0,
+        0.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m21i4",
+      "measure": 21,
+      "beat": 82.0,
+      "duration": 0.5,
+      "pitch": 79,
+      "attack": true,
+      "x": 118.8,
+      "y": -27.0,
+      "sprite": [
+        156.0,
+        0.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m21i5",
+      "measure": 21,
+      "beat": 82.5,
+      "duration": 0.5,
+      "pitch": 75,
+      "attack": true,
+      "x": 145.8,
+      "y": -16.2,
+      "sprite": [
+        234.0,
+        0.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m21i6",
+      "measure": 21,
+      "beat": 83.0,
+      "duration": 0.5,
+      "pitch": 80,
+      "attack": true,
+      "x": 172.8,
+      "y": -32.4,
+      "sprite": [
+        312.0,
+        0.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m21i7",
+      "measure": 21,
+      "beat": 83.5,
+      "duration": 0.5,
+      "pitch": 77,
+      "attack": true,
+      "x": 199.8,
+      "y": -21.6,
+      "sprite": [
+        390.0,
+        0.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m22i1r1",
+      "measure": 22,
+      "beat": 84.0,
+      "duration": 0.5,
+      "pitch": 79,
+      "attack": true,
+      "x": 238.38,
+      "y": -27.0,
+      "sprite": [
+        468.0,
+        0.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m22i1r2",
+      "measure": 22,
+      "beat": 84.5,
+      "duration": 0.5,
+      "pitch": 79,
+      "attack": true,
+      "x": 265.38,
+      "y": -27.0,
+      "sprite": [
+        546.0,
+        0.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m22i1r3",
+      "measure": 22,
+      "beat": 85.0,
+      "duration": 0.5,
+      "pitch": 79,
+      "attack": true,
+      "x": 292.38,
+      "y": -27.0,
+      "sprite": [
+        624.0,
+        0.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m22i1r4",
+      "measure": 22,
+      "beat": 85.5,
+      "duration": 0.5,
+      "pitch": 79,
+      "attack": true,
+      "x": 319.38,
+      "y": -27.0,
+      "sprite": [
+        702.0,
+        0.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m22i2r1",
+      "measure": 22,
+      "beat": 86.0,
+      "duration": 0.5,
+      "pitch": 77,
+      "attack": true,
+      "x": 346.38,
+      "y": -21.6,
+      "sprite": [
+        0.0,
+        276.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m22i2r2",
+      "measure": 22,
+      "beat": 86.5,
+      "duration": 0.5,
+      "pitch": 77,
+      "attack": true,
+      "x": 373.38,
+      "y": -21.6,
+      "sprite": [
+        78.0,
+        276.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m22i2r3",
+      "measure": 22,
+      "beat": 87.0,
+      "duration": 0.5,
+      "pitch": 77,
+      "attack": true,
+      "x": 400.38,
+      "y": -21.6,
+      "sprite": [
+        156.0,
+        276.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m22i2r4",
+      "measure": 22,
+      "beat": 87.5,
+      "duration": 0.5,
+      "pitch": 77,
+      "attack": true,
+      "x": 427.38,
+      "y": -21.6,
+      "sprite": [
+        234.0,
+        276.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m23i1",
+      "measure": 23,
+      "beat": 88.0,
+      "duration": 1.0,
+      "pitch": 77,
+      "attack": true,
+      "x": 465.96,
+      "y": -21.6,
+      "sprite": [
+        312.0,
+        276.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m23i3",
+      "measure": 23,
+      "beat": 90.0,
+      "duration": 1.0,
+      "pitch": 80,
+      "attack": true,
+      "x": 573.96,
+      "y": -32.4,
+      "sprite": [
+        390.0,
+        276.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m24i1",
+      "measure": 24,
+      "beat": 92.0,
+      "duration": 1.0,
+      "pitch": 79,
+      "attack": true,
+      "x": 693.54,
+      "y": -27.0,
+      "sprite": [
+        468.0,
+        276.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m24i3",
+      "measure": 24,
+      "beat": 94.0,
+      "duration": 1.0,
+      "pitch": 77,
+      "attack": true,
+      "x": 801.54,
+      "y": -21.6,
+      "sprite": [
+        546.0,
+        276.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m25i1",
+      "measure": 25,
+      "beat": 96.0,
+      "duration": 0.5,
+      "pitch": 79,
+      "attack": true,
+      "x": 921.12,
+      "y": -27.0,
+      "sprite": [
+        624.0,
+        276.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m25i2",
+      "measure": 25,
+      "beat": 96.5,
+      "duration": 0.5,
+      "pitch": 82,
+      "attack": true,
+      "x": 948.12,
+      "y": -37.8,
+      "sprite": [
+        702.0,
+        276.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m25i3",
+      "measure": 25,
+      "beat": 97.0,
+      "duration": 0.5,
+      "pitch": 80,
+      "attack": true,
+      "x": 975.12,
+      "y": -32.4,
+      "sprite": [
+        0.0,
+        552.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m25i4",
+      "measure": 25,
+      "beat": 97.5,
+      "duration": 0.5,
+      "pitch": 79,
+      "attack": true,
+      "x": 1002.12,
+      "y": -27.0,
+      "sprite": [
+        78.0,
+        552.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m25i5",
+      "measure": 25,
+      "beat": 98.0,
+      "duration": 0.5,
+      "pitch": 77,
+      "attack": true,
+      "x": 1029.12,
+      "y": -21.6,
+      "sprite": [
+        156.0,
+        552.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m25i6",
+      "measure": 25,
+      "beat": 98.5,
+      "duration": 0.5,
+      "pitch": 80,
+      "attack": true,
+      "x": 1056.12,
+      "y": -32.4,
+      "sprite": [
+        234.0,
+        552.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m25i7",
+      "measure": 25,
+      "beat": 99.0,
+      "duration": 0.5,
+      "pitch": 79,
+      "attack": true,
+      "x": 1083.12,
+      "y": -27.0,
+      "sprite": [
+        312.0,
+        552.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m25i8",
+      "measure": 25,
+      "beat": 99.5,
+      "duration": 0.5,
+      "pitch": 77,
+      "attack": true,
+      "x": 1110.12,
+      "y": -21.6,
+      "sprite": [
+        390.0,
+        552.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m26i1",
+      "measure": 26,
+      "beat": 100.0,
+      "duration": 0.5,
+      "pitch": 75,
+      "attack": true,
+      "x": 1148.7,
+      "y": -16.2,
+      "sprite": [
+        468.0,
+        552.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m26i2",
+      "measure": 26,
+      "beat": 100.5,
+      "duration": 0.5,
+      "pitch": 79,
+      "attack": true,
+      "x": 1175.7,
+      "y": -27.0,
+      "sprite": [
+        546.0,
+        552.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m26i3",
+      "measure": 26,
+      "beat": 101.0,
+      "duration": 0.5,
+      "pitch": 77,
+      "attack": true,
+      "x": 1202.7,
+      "y": -21.6,
+      "sprite": [
+        624.0,
+        552.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m26i4",
+      "measure": 26,
+      "beat": 101.5,
+      "duration": 0.5,
+      "pitch": 75,
+      "attack": true,
+      "x": 1229.7,
+      "y": -16.2,
+      "sprite": [
+        702.0,
+        552.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m26i5",
+      "measure": 26,
+      "beat": 102.0,
+      "duration": 0.5,
+      "pitch": 74,
+      "attack": true,
+      "x": 1256.7,
+      "y": -10.8,
+      "sprite": [
+        0.0,
+        828.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m26i6",
+      "measure": 26,
+      "beat": 102.5,
+      "duration": 0.5,
+      "pitch": 77,
+      "attack": true,
+      "x": 1283.7,
+      "y": -21.6,
+      "sprite": [
+        78.0,
+        828.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m26i7",
+      "measure": 26,
+      "beat": 103.0,
+      "duration": 0.5,
+      "pitch": 75,
+      "attack": true,
+      "x": 1310.7,
+      "y": -16.2,
+      "sprite": [
+        156.0,
+        828.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m26i8",
+      "measure": 26,
+      "beat": 103.5,
+      "duration": 0.5,
+      "pitch": 74,
+      "attack": true,
+      "x": 1337.7,
+      "y": -10.8,
+      "sprite": [
+        234.0,
+        828.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m27i1",
+      "measure": 27,
+      "beat": 104.0,
+      "duration": 0.5,
+      "pitch": 72,
+      "attack": true,
+      "x": 1376.28,
+      "y": -5.4,
+      "sprite": [
+        312.0,
+        828.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m27i2",
+      "measure": 27,
+      "beat": 104.5,
+      "duration": 0.5,
+      "pitch": 75,
+      "attack": true,
+      "x": 1403.28,
+      "y": -16.2,
+      "sprite": [
+        390.0,
+        828.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m27i3",
+      "measure": 27,
+      "beat": 105.0,
+      "duration": 0.5,
+      "pitch": 74,
+      "attack": true,
+      "x": 1430.28,
+      "y": -10.8,
+      "sprite": [
+        468.0,
+        828.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m27i4",
+      "measure": 27,
+      "beat": 105.5,
+      "duration": 0.5,
+      "pitch": 72,
+      "attack": true,
+      "x": 1457.28,
+      "y": -5.4,
+      "sprite": [
+        546.0,
+        828.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m27i5",
+      "measure": 27,
+      "beat": 106.0,
+      "duration": 0.5,
+      "pitch": 70,
+      "attack": true,
+      "x": 1484.28,
+      "y": 0.0,
+      "sprite": [
+        624.0,
+        828.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m27i6",
+      "measure": 27,
+      "beat": 106.5,
+      "duration": 0.5,
+      "pitch": 74,
+      "attack": true,
+      "x": 1511.28,
+      "y": -10.8,
+      "sprite": [
+        702.0,
+        828.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m27i7",
+      "measure": 27,
+      "beat": 107.0,
+      "duration": 0.5,
+      "pitch": 72,
+      "attack": true,
+      "x": 1538.28,
+      "y": -5.4,
+      "sprite": [
+        0.0,
+        1104.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m27i8",
+      "measure": 27,
+      "beat": 107.5,
+      "duration": 0.5,
+      "pitch": 70,
+      "attack": true,
+      "x": 1565.28,
+      "y": 0.0,
+      "sprite": [
+        78.0,
+        1104.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m28i1",
+      "measure": 28,
+      "beat": 108.0,
+      "duration": 1.0,
+      "pitch": 68,
+      "attack": true,
+      "x": 1603.86,
+      "y": 5.4,
+      "sprite": [
+        156.0,
+        1104.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m28i2",
+      "measure": 28,
+      "beat": 109.0,
+      "duration": 1.0,
+      "pitch": 68,
+      "attack": true,
+      "x": 1657.86,
+      "y": 5.4,
+      "sprite": [
+        234.0,
+        1104.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m28i3",
+      "measure": 28,
+      "beat": 110.0,
+      "duration": 1.0,
+      "pitch": 74,
+      "attack": true,
+      "x": 1711.86,
+      "y": -10.8,
+      "sprite": [
+        312.0,
+        1104.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m28i4",
+      "measure": 28,
+      "beat": 111.0,
+      "duration": 1.0,
+      "pitch": 77,
+      "attack": true,
+      "x": 1765.86,
+      "y": -21.6,
+      "sprite": [
+        390.0,
+        1104.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m29i1",
+      "measure": 29,
+      "beat": 112.0,
+      "duration": 0.5,
+      "pitch": 79,
+      "attack": true,
+      "x": 1831.44,
+      "y": -27.0,
+      "sprite": [
+        468.0,
+        1104.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m29i2",
+      "measure": 29,
+      "beat": 112.5,
+      "duration": 0.5,
+      "pitch": 82,
+      "attack": true,
+      "x": 1858.44,
+      "y": -37.8,
+      "sprite": [
+        546.0,
+        1104.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m29i3",
+      "measure": 29,
+      "beat": 113.0,
+      "duration": 0.5,
+      "pitch": 80,
+      "attack": true,
+      "x": 1885.44,
+      "y": -32.4,
+      "sprite": [
+        624.0,
+        1104.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m29i4",
+      "measure": 29,
+      "beat": 113.5,
+      "duration": 0.5,
+      "pitch": 79,
+      "attack": true,
+      "x": 1912.44,
+      "y": -27.0,
+      "sprite": [
+        702.0,
+        1104.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m29i5",
+      "measure": 29,
+      "beat": 114.0,
+      "duration": 0.5,
+      "pitch": 77,
+      "attack": true,
+      "x": 1939.44,
+      "y": -21.6,
+      "sprite": [
+        0.0,
+        1380.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m29i6",
+      "measure": 29,
+      "beat": 114.5,
+      "duration": 0.5,
+      "pitch": 80,
+      "attack": true,
+      "x": 1966.44,
+      "y": -32.4,
+      "sprite": [
+        78.0,
+        1380.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m29i7",
+      "measure": 29,
+      "beat": 115.0,
+      "duration": 0.5,
+      "pitch": 79,
+      "attack": true,
+      "x": 1993.44,
+      "y": -27.0,
+      "sprite": [
+        156.0,
+        1380.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m29i8",
+      "measure": 29,
+      "beat": 115.5,
+      "duration": 0.5,
+      "pitch": 77,
+      "attack": true,
+      "x": 2020.44,
+      "y": -21.6,
+      "sprite": [
+        234.0,
+        1380.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m30i1",
+      "measure": 30,
+      "beat": 116.0,
+      "duration": 0.5,
+      "pitch": 75,
+      "attack": true,
+      "x": 2059.02,
+      "y": -16.2,
+      "sprite": [
+        312.0,
+        1380.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m30i2",
+      "measure": 30,
+      "beat": 116.5,
+      "duration": 0.5,
+      "pitch": 79,
+      "attack": true,
+      "x": 2086.02,
+      "y": -27.0,
+      "sprite": [
+        390.0,
+        1380.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m30i3",
+      "measure": 30,
+      "beat": 117.0,
+      "duration": 0.5,
+      "pitch": 77,
+      "attack": true,
+      "x": 2113.02,
+      "y": -21.6,
+      "sprite": [
+        468.0,
+        1380.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m30i4",
+      "measure": 30,
+      "beat": 117.5,
+      "duration": 0.5,
+      "pitch": 75,
+      "attack": true,
+      "x": 2140.02,
+      "y": -16.2,
+      "sprite": [
+        546.0,
+        1380.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m30i5",
+      "measure": 30,
+      "beat": 118.0,
+      "duration": 0.5,
+      "pitch": 74,
+      "attack": true,
+      "x": 2167.02,
+      "y": -10.8,
+      "sprite": [
+        624.0,
+        1380.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m30i6",
+      "measure": 30,
+      "beat": 118.5,
+      "duration": 0.5,
+      "pitch": 77,
+      "attack": true,
+      "x": 2194.02,
+      "y": -21.6,
+      "sprite": [
+        702.0,
+        1380.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m30i7",
+      "measure": 30,
+      "beat": 119.0,
+      "duration": 0.5,
+      "pitch": 75,
+      "attack": true,
+      "x": 2221.02,
+      "y": -16.2,
+      "sprite": [
+        0.0,
+        1656.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m30i8",
+      "measure": 30,
+      "beat": 119.5,
+      "duration": 0.5,
+      "pitch": 74,
+      "attack": true,
+      "x": 2248.02,
+      "y": -10.8,
+      "sprite": [
+        78.0,
+        1656.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m31i1",
+      "measure": 31,
+      "beat": 120.0,
+      "duration": 0.5,
+      "pitch": 72,
+      "attack": true,
+      "x": 2286.6,
+      "y": -5.4,
+      "sprite": [
+        156.0,
+        1656.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m31i2",
+      "measure": 31,
+      "beat": 120.5,
+      "duration": 0.5,
+      "pitch": 75,
+      "attack": true,
+      "x": 2313.6,
+      "y": -16.2,
+      "sprite": [
+        234.0,
+        1656.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m31i3",
+      "measure": 31,
+      "beat": 121.0,
+      "duration": 0.5,
+      "pitch": 74,
+      "attack": true,
+      "x": 2340.6,
+      "y": -10.8,
+      "sprite": [
+        312.0,
+        1656.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m31i4",
+      "measure": 31,
+      "beat": 121.5,
+      "duration": 0.5,
+      "pitch": 72,
+      "attack": true,
+      "x": 2367.6,
+      "y": -5.4,
+      "sprite": [
+        390.0,
+        1656.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m31i5",
+      "measure": 31,
+      "beat": 122.0,
+      "duration": 0.5,
+      "pitch": 70,
+      "attack": true,
+      "x": 2394.6,
+      "y": 0.0,
+      "sprite": [
+        468.0,
+        1656.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m31i6",
+      "measure": 31,
+      "beat": 122.5,
+      "duration": 0.5,
+      "pitch": 74,
+      "attack": true,
+      "x": 2421.6,
+      "y": -10.8,
+      "sprite": [
+        546.0,
+        1656.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m31i7",
+      "measure": 31,
+      "beat": 123.0,
+      "duration": 0.5,
+      "pitch": 72,
+      "attack": true,
+      "x": 2448.6,
+      "y": -5.4,
+      "sprite": [
+        624.0,
+        1656.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m31i8",
+      "measure": 31,
+      "beat": 123.5,
+      "duration": 0.5,
+      "pitch": 70,
+      "attack": true,
+      "x": 2475.6,
+      "y": 0.0,
+      "sprite": [
+        702.0,
+        1656.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m32i1",
+      "measure": 32,
+      "beat": 124.0,
+      "duration": 1.0,
+      "pitch": 68,
+      "attack": true,
+      "x": 2514.18,
+      "y": 5.4,
+      "sprite": [
+        0.0,
+        1932.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m32i2",
+      "measure": 32,
+      "beat": 125.0,
+      "duration": 1.0,
+      "pitch": 68,
+      "attack": true,
+      "x": 2568.18,
+      "y": 5.4,
+      "sprite": [
+        78.0,
+        1932.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m32i3",
+      "measure": 32,
+      "beat": 126.0,
+      "duration": 1.0,
+      "pitch": 74,
+      "attack": true,
+      "x": 2622.18,
+      "y": -10.8,
+      "sprite": [
+        156.0,
+        1932.0,
+        78.0,
+        276.0
+      ]
+    },
+    {
+      "id": "n2m32i4",
+      "measure": 32,
+      "beat": 127.0,
+      "duration": 1.0,
+      "pitch": 77,
+      "attack": true,
+      "x": 2676.18,
+      "y": -21.6,
+      "sprite": [
+        234.0,
+        1932.0,
+        78.0,
+        276.0
+      ]
+    }
+  ]
+}

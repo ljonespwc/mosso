@@ -1,0 +1,49 @@
+{
+  "style": "A \u2014 Instrument detail",
+  "approved_date": "2026-10-03",
+  "generation_tool": "Built-in Image Generation",
+  "items": [
+    {
+      "piece": "Octet in E-flat major \u2014 Finale",
+      "instrument": "Violin bridge and strings",
+      "concept_id": "a-octet",
+      "master": "masters/mendelssohn-octet.png",
+      "web_asset": "app/images/mendelssohn-octet-art.webp",
+      "dimensions": [
+        1860,
+        845
+      ],
+      "object_position": "15% 50%",
+      "sha256": "114f7bff36a1c1dad935bf6faf370472d07269b756b192808c013638e9f533c2",
+      "prompt": "Use case: ads-marketing\nAsset type: high-end modern classical music homepage artwork, Mendelssohn Octet finale.\nPrimary request: a photorealistic premium macro photograph of one elegant violin: its sculptural bridge, exactly four strings, and a warm polished amber wood curve disappearing into near-black. The crop feels graphic and lyrical, never technical or encyclopedic. One instrument only.\nComposition: extra-wide horizontal image, aspect ratio approximately 2.2:1, designed to remain beautiful at 540 by 245 pixels. One clean focal gesture occupies no more than 40 percent of the picture; approximately 60 percent dark negative space. Close diagonal curve, soft selective focus, sumptuous subtle natural grain.\nLighting and palette: very restrained warm amber side lighting with the faintest muted mint reflected edge. Dark charcoal #101211 background and dark edges merging seamlessly into charcoal. Quiet expensive editorial photography, controlled highlights, no bright white regions.\nConstraints: convey the nimble, playful energy of eight string voices through the curve and light, not literal score accuracy. No text, typography, staves, clefs, notation, UI, logos, watermarks, people, grids, collages, contact sheets, extra instruments, instrument heaps, light particles, or overpowering brightness."
+    },
+    {
+      "piece": "Symphony No. 5 \u2014 I. Allegro con brio",
+      "instrument": "French horn bell rim",
+      "concept_id": "a-beethoven",
+      "master": "masters/beethoven-symphony-5.png",
+      "web_asset": "app/images/beethoven-symphony-5-art.webp",
+      "dimensions": [
+        1881,
+        836
+      ],
+      "object_position": "80% 50%",
+      "sha256": "7f32851f50ab678604df5fbd175831fffede9af8f33a00670e88c6b2a6c1b657",
+      "prompt": "Use case: photorealistic-natural\nAsset type: premium modern classical music website thumbnail for Beethoven Symphony No. 5, first movement, on a charcoal #101211 interface.\nPrimary request: a single photorealistic extreme macro of a French horn bell rim, a sculptural bronze crescent curling into darkness, with one muted warm amber reflection.\nScene/backdrop: seamless near-black charcoal, with dark edges merging into #101211.\nStyle/medium: exceptional high-end instrument macro photography, tactile lightly brushed bronze, quiet precise editorial art direction.\nComposition/framing: very wide horizontal 2.2:1 image, around 60% pure dark negative space; the single elegant graphic circular arc is restrained and partially obscured in darkness. Strong at 540 by 245 pixels. The subject is a musical interpretation, not a performance photograph.\nLighting/mood: low-key, warm grazing light, dramatic but controlled. Keep the image predominantly dark, no big bright golden surface.\nColor palette: charcoal black, restrained bronze, dim amber highlights.\nConstraints: one instrument, one focal gesture, no typography, no staves, no clefs, no music notation, no UI, no logos, no people, no grids, no contact sheets, no instrument heaps. Do not make a collage. No smoke, no bloom overload, no overpowering bright areas."
+    },
+    {
+      "piece": "Piano Concerto No. 21 \u2014 II. Andante",
+      "instrument": "Grand piano keys",
+      "concept_id": "a-mozart",
+      "master": "masters/mozart-piano-concerto-21.png",
+      "web_asset": "app/images/mozart-piano-concerto-21-art.webp",
+      "dimensions": [
+        1871,
+        841
+      ],
+      "object_position": "80% 50%",
+      "sha256": "cfb81a7b51283ac0f744dc53c0bb673b78a8e7386d34e66dc5e7f180c7e9ee3e",
+      "prompt": "Use case: product-mockup. Create one finished high-end modern classical artwork for a Mosso homepage thumbnail representing Mozart Piano Concerto No. 21, II. Andante. This is a single image, not a layout or collage. Aspect ratio: wide horizontal approximately 2.2:1. A photorealistic extreme close-up of one short elegant diagonal section of a grand piano keyboard: only several ivory and black keys are recognizable, their tactile polished surfaces fading gently into deep charcoal shadow. One very soft mint-silver reflection traces the polished black piano edge. Composition feels calm, graceful, tender, and spacious. Restrained ivory highlights, nearly black charcoal #101211 surroundings, minimum 60% dark negative space. Keep the focal keys modest in scale within the wide frame; edges fade into charcoal so the image integrates naturally into a dark website. Lighting is precise and expensive studio photography, soft and quiet rather than dramatic spotlights. No hands, stage, people, sheet music, staves, clefs, notation, typography, logos, watermark, UI, grids, contact sheets, bright white backdrop, extra instruments, or instrument heaps. One elegant focal gesture; legible when reduced to 540 by 245 pixels."
+    }
+  ]
+}
