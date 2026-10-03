@@ -1,0 +1,327 @@
+{
+  "date": "2026-10-03",
+  "scope": "Current source recipes: Mendelssohn, Beethoven, Mozart, Vivaldi. Unique instrument types, not numbered score parts.",
+  "instrument_count": 12,
+  "existing": [
+    "flute",
+    "oboe",
+    "clarinet",
+    "violin",
+    "horn"
+  ],
+  "remaining": [
+    "bassoon",
+    "trumpet",
+    "timpani",
+    "viola",
+    "cello",
+    "double-bass",
+    "piano"
+  ],
+  "instruments": [
+    {
+      "id": "flute",
+      "image": "imagegen/flute.png",
+      "status": "approved-style-reference",
+      "source_parts": [
+        {
+          "recipe": "source/beethoven-symphony-5/recipe.json",
+          "part": "Flute I",
+          "portrait_key": "flute"
+        },
+        {
+          "recipe": "source/beethoven-symphony-5/recipe.json",
+          "part": "Flute II",
+          "portrait_key": "flute"
+        },
+        {
+          "recipe": "source/mozart-piano-concerto-21/recipe.json",
+          "part": "Flute",
+          "portrait_key": "flute"
+        }
+      ]
+    },
+    {
+      "id": "oboe",
+      "image": "imagegen/oboe.png",
+      "status": "approved-style-reference",
+      "source_parts": [
+        {
+          "recipe": "source/beethoven-symphony-5/recipe.json",
+          "part": "Oboe I",
+          "portrait_key": "oboe"
+        },
+        {
+          "recipe": "source/beethoven-symphony-5/recipe.json",
+          "part": "Oboe II",
+          "portrait_key": "oboe"
+        },
+        {
+          "recipe": "source/mozart-piano-concerto-21/recipe.json",
+          "part": "Oboe I",
+          "portrait_key": "oboe"
+        },
+        {
+          "recipe": "source/mozart-piano-concerto-21/recipe.json",
+          "part": "Oboe II",
+          "portrait_key": "oboe"
+        }
+      ]
+    },
+    {
+      "id": "clarinet",
+      "image": "imagegen/clarinet.png",
+      "status": "approved-style-reference",
+      "source_parts": [
+        {
+          "recipe": "source/beethoven-symphony-5/recipe.json",
+          "part": "Clarinet I",
+          "portrait_key": "clarinet"
+        },
+        {
+          "recipe": "source/beethoven-symphony-5/recipe.json",
+          "part": "Clarinet II",
+          "portrait_key": "clarinet"
+        }
+      ]
+    },
+    {
+      "id": "bassoon",
+      "image": "imagegen/bassoon.png",
+      "status": "generated-reviewed-awaiting-user-review",
+      "source_parts": [
+        {
+          "recipe": "source/beethoven-symphony-5/recipe.json",
+          "part": "Bassoon I",
+          "portrait_key": "bassoon"
+        },
+        {
+          "recipe": "source/beethoven-symphony-5/recipe.json",
+          "part": "Bassoon II",
+          "portrait_key": "bassoon"
+        },
+        {
+          "recipe": "source/mozart-piano-concerto-21/recipe.json",
+          "part": "Bassoon I",
+          "portrait_key": "bassoon"
+        },
+        {
+          "recipe": "source/mozart-piano-concerto-21/recipe.json",
+          "part": "Bassoon II",
+          "portrait_key": "bassoon"
+        }
+      ]
+    },
+    {
+      "id": "horn",
+      "image": "imagegen/horn.png",
+      "status": "approved-style-reference",
+      "source_parts": [
+        {
+          "recipe": "source/beethoven-symphony-5/recipe.json",
+          "part": "Horn I",
+          "portrait_key": "horn"
+        },
+        {
+          "recipe": "source/beethoven-symphony-5/recipe.json",
+          "part": "Horn II",
+          "portrait_key": "horn"
+        },
+        {
+          "recipe": "source/mozart-piano-concerto-21/recipe.json",
+          "part": "Horn I",
+          "portrait_key": "horn"
+        },
+        {
+          "recipe": "source/mozart-piano-concerto-21/recipe.json",
+          "part": "Horn II",
+          "portrait_key": "horn"
+        }
+      ]
+    },
+    {
+      "id": "trumpet",
+      "image": "imagegen/trumpet.png",
+      "status": "generated-reviewed-awaiting-user-review",
+      "source_parts": [
+        {
+          "recipe": "source/beethoven-symphony-5/recipe.json",
+          "part": "Trumpet I",
+          "portrait_key": "trumpet"
+        },
+        {
+          "recipe": "source/beethoven-symphony-5/recipe.json",
+          "part": "Trumpet II",
+          "portrait_key": "trumpet"
+        }
+      ]
+    },
+    {
+      "id": "timpani",
+      "image": "imagegen/timpani.png",
+      "status": "generated-reviewed-awaiting-user-review",
+      "source_parts": [
+        {
+          "recipe": "source/beethoven-symphony-5/recipe.json",
+          "part": "Timpani",
+          "portrait_key": "timpani"
+        }
+      ]
+    },
+    {
+      "id": "violin",
+      "image": "imagegen/violin.png",
+      "status": "approved-style-reference",
+      "source_parts": [
+        {
+          "recipe": "source/beethoven-symphony-5/recipe.json",
+          "part": "Violin I",
+          "portrait_key": "violin-1"
+        },
+        {
+          "recipe": "source/beethoven-symphony-5/recipe.json",
+          "part": "Violin II",
+          "portrait_key": "violin-2"
+        },
+        {
+          "recipe": "source/mendelssohn-octet/finale/recipe.json",
+          "part": "Violin I",
+          "portrait_key": "violin-1"
+        },
+        {
+          "recipe": "source/mendelssohn-octet/finale/recipe.json",
+          "part": "Violin II",
+          "portrait_key": "violin-2"
+        },
+        {
+          "recipe": "source/mendelssohn-octet/finale/recipe.json",
+          "part": "Violin III",
+          "portrait_key": "violin-1"
+        },
+        {
+          "recipe": "source/mendelssohn-octet/finale/recipe.json",
+          "part": "Violin IV",
+          "portrait_key": "violin-2"
+        },
+        {
+          "recipe": "source/mozart-piano-concerto-21/recipe.json",
+          "part": "Violin I",
+          "portrait_key": "violin-1"
+        },
+        {
+          "recipe": "source/mozart-piano-concerto-21/recipe.json",
+          "part": "Violin II",
+          "portrait_key": "violin-2"
+        },
+        {
+          "recipe": "source/vivaldi-summer/recipe.json",
+          "part": "Solo violin",
+          "portrait_key": "violin-1"
+        },
+        {
+          "recipe": "source/vivaldi-summer/recipe.json",
+          "part": "Violin I",
+          "portrait_key": "violin-2"
+        },
+        {
+          "recipe": "source/vivaldi-summer/recipe.json",
+          "part": "Violin II",
+          "portrait_key": "violin-1"
+        }
+      ]
+    },
+    {
+      "id": "viola",
+      "image": "imagegen/viola.png",
+      "status": "generated-reviewed-awaiting-user-review",
+      "source_parts": [
+        {
+          "recipe": "source/beethoven-symphony-5/recipe.json",
+          "part": "Viola",
+          "portrait_key": "viola"
+        },
+        {
+          "recipe": "source/mendelssohn-octet/finale/recipe.json",
+          "part": "Viola I",
+          "portrait_key": "viola"
+        },
+        {
+          "recipe": "source/mendelssohn-octet/finale/recipe.json",
+          "part": "Viola II",
+          "portrait_key": "viola"
+        },
+        {
+          "recipe": "source/mozart-piano-concerto-21/recipe.json",
+          "part": "Viola",
+          "portrait_key": "viola"
+        },
+        {
+          "recipe": "source/vivaldi-summer/recipe.json",
+          "part": "Viola",
+          "portrait_key": "viola"
+        }
+      ]
+    },
+    {
+      "id": "cello",
+      "image": "imagegen/cello.png",
+      "status": "generated-reviewed-awaiting-user-review",
+      "source_parts": [
+        {
+          "recipe": "source/beethoven-symphony-5/recipe.json",
+          "part": "Cello",
+          "portrait_key": "cello"
+        },
+        {
+          "recipe": "source/mendelssohn-octet/finale/recipe.json",
+          "part": "Cello I",
+          "portrait_key": "cello"
+        },
+        {
+          "recipe": "source/mendelssohn-octet/finale/recipe.json",
+          "part": "Cello II",
+          "portrait_key": "cello"
+        },
+        {
+          "recipe": "source/mozart-piano-concerto-21/recipe.json",
+          "part": "Cello",
+          "portrait_key": "cello"
+        },
+        {
+          "recipe": "source/vivaldi-summer/recipe.json",
+          "part": "Cello",
+          "portrait_key": "cello"
+        }
+      ]
+    },
+    {
+      "id": "double-bass",
+      "image": "imagegen/double-bass.png",
+      "status": "generated-reviewed-awaiting-user-review",
+      "source_parts": [
+        {
+          "recipe": "source/beethoven-symphony-5/recipe.json",
+          "part": "Double bass",
+          "portrait_key": "double-bass"
+        },
+        {
+          "recipe": "source/mozart-piano-concerto-21/recipe.json",
+          "part": "Double bass",
+          "portrait_key": "double-bass"
+        }
+      ]
+    },
+    {
+      "id": "piano",
+      "image": "imagegen/piano.png",
+      "status": "generated-reviewed-awaiting-user-review",
+      "source_parts": [
+        {
+          "recipe": "source/mozart-piano-concerto-21/recipe.json",
+          "part": "Piano",
+          "portrait_key": "piano"
+        }
+      ]
+    }
+  ]
+}

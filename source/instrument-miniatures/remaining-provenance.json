@@ -1,0 +1,47 @@
+{
+  "bassoon": {
+    "first_generation_path": "/Users/lancejones/.codex/generated_images/01a10229-ab70-74a1-b2ca-0a07af480787/exec-b4f8f88f-e6c1-4f83-bcf7-876a0c64f129.png",
+    "first_saved_path": "imagegen/bassoon.png",
+    "selected_path": "imagegen/bassoon.png",
+    "status": "visually-reviewed-awaiting-user-review"
+  },
+  "trumpet": {
+    "first_generation_path": "/Users/lancejones/.codex/generated_images/01a10229-ab70-74a1-b2ca-0a07af480787/exec-ff84cb8e-9122-44c5-abe7-564f19bc6d92.png",
+    "first_saved_path": "imagegen/revisions/trumpet-v1.png",
+    "refinement_generation_path": "/Users/lancejones/.codex/generated_images/01a10229-ab70-74a1-b2ca-0a07af480787/exec-65617da5-6da9-4234-8d26-0ee54b9a9c59.png",
+    "selected_path": "imagegen/trumpet.png",
+    "status": "visually-reviewed-awaiting-user-review"
+  },
+  "timpani": {
+    "first_generation_path": "/Users/lancejones/.codex/generated_images/01a10229-ab70-74a1-b2ca-0a07af480787/exec-c2b09dc5-bb9c-4b2e-914a-102f72672cf0.png",
+    "first_saved_path": "imagegen/timpani.png",
+    "selected_path": "imagegen/timpani.png",
+    "status": "visually-reviewed-awaiting-user-review"
+  },
+  "viola": {
+    "first_generation_path": "/Users/lancejones/.codex/generated_images/01a10229-ab70-74a1-b2ca-0a07af480787/exec-39b3d934-f9fe-45e6-a4e6-6b8ed79fa5c9.png",
+    "first_saved_path": "imagegen/revisions/viola-v1.png",
+    "refinement_generation_path": "/Users/lancejones/.codex/generated_images/01a10229-ab70-74a1-b2ca-0a07af480787/exec-128c8a74-854c-42a6-9620-9cb5898f69bc.png",
+    "selected_path": "imagegen/viola.png",
+    "status": "visually-reviewed-awaiting-user-review"
+  },
+  "cello": {
+    "first_generation_path": "/Users/lancejones/.codex/generated_images/01a10229-ab70-74a1-b2ca-0a07af480787/exec-4608532d-d6ad-459b-a7b4-ead29b3ab344.png",
+    "first_saved_path": "imagegen/revisions/cello-v1.png",
+    "refinement_generation_path": "/Users/lancejones/.codex/generated_images/01a10229-ab70-74a1-b2ca-0a07af480787/exec-c70d50b2-7b13-40cf-bb22-dcc61218560f.png",
+    "selected_path": "imagegen/cello.png",
+    "status": "visually-reviewed-awaiting-user-review"
+  },
+  "double-bass": {
+    "first_generation_path": "/Users/lancejones/.codex/generated_images/01a10229-ab70-74a1-b2ca-0a07af480787/exec-40cabd97-7b2e-401e-a9c7-aaaa53dbbe33.png",
+    "first_saved_path": "imagegen/double-bass.png",
+    "selected_path": "imagegen/double-bass.png",
+    "status": "visually-reviewed-awaiting-user-review"
+  },
+  "piano": {
+    "first_generation_path": "/Users/lancejones/.codex/generated_images/01a10229-ab70-74a1-b2ca-0a07af480787/exec-14a2aea3-91e4-4bb9-8e5b-bee02a6461b3.png",
+    "first_saved_path": "imagegen/piano.png",
+    "selected_path": "imagegen/piano.png",
+    "status": "visually-reviewed-awaiting-user-review"
+  }
+}

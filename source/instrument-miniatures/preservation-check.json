@@ -1,0 +1,14 @@
+{
+  "scratch/instrument-miniatures-v1/imagegen/flute.png": true,
+  "scratch/instrument-miniatures-v1/imagegen/oboe.png": true,
+  "scratch/instrument-miniatures-v1/imagegen/clarinet.png": true,
+  "scratch/instrument-miniatures-v1/imagegen/violin.png": true,
+  "scratch/instrument-miniatures-v1/imagegen/horn.png": true,
+  "scratch/instrument-miniatures-v1/prompts.json": true,
+  "scratch/instrument-miniatures-v1/index.html": true,
+  "scratch/instrument-miniatures-v1/assets.json": true,
+  "scratch/instrument-miniatures-v1/assets.js": true,
+  "app/player.html": true,
+  "app/player.js": true,
+  "app/portraits.mjs": true
+}

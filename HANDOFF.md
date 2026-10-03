@@ -1,5 +1,9 @@
 # Start here: Mosso handoff
 
+## Unwired design and audience checkpoint, 3 October 2026
+
+Player and repertoire changes are saved in `80b67fd`, after the homepage checkpoint `03dc025`. Lance also authorized preserving the other agents' design and audience work. Start with [design continuation](docs/design-continuation.md): the complete 12-instrument miniature study is now in `source/instrument-miniatures/`, the three atmospheric player mockups and their layout caveat are in `source/backgrounds/atmosphere-study/`, and the beehiiv direction is in `docs/new-piece-email-signup-spec.md`. Selected images were copied byte for byte from the original studies; prompts, hashes, revisions, and review galleries are retained. Original scratch material remains intact. These are saved assets and proposals, not new player integrations, account changes, or email sends.
+
 ## Player and repertoire checkpoint, 3 October 2026
 
 Lance requested local commits of the accumulated player changes and new pieces after the homepage checkpoint `03dc025`. This supersedes earlier instructions in these notes to leave the player/repertoire work uncommitted. The checkpoint includes the shared MusicXML preparation, repeat and grand-staff support, active instrument labels and portraits, border cleanup, complete Beethoven I / Mozart II / Vivaldi Summer III source inputs, recipes, provenance, checks, and the movement completion list. Musical review caveats in each source README still apply; committing does not establish publication rights or perfect alignment.

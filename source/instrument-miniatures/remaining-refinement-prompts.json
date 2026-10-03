@@ -1,0 +1,27 @@
+{
+  "method": "Built-in image_gen",
+  "reason": "Targeted corrections after visual review",
+  "instruments": {
+    "trumpet": {
+      "prompt": "Use case: background-extraction. EDIT the attached trumpet image only. Preserve the exact trumpet geometry, golden material, highlights on its surfaces, three valves, perspective and pose. Remove ALL of the amber/gray atmospheric background, glow, haze, shadows and halo surrounding the instrument AND inside the open spaces between its tubing. Only the physical solid trumpet should remain visible and opaque, with a clean tight antialiased boundary and a GENUINELY TRANSPARENT alpha background everywhere else. Do not merely turn the glow dark or gray. Do not add any new shadow, scenery or backdrop. Preserve the dark interior of the bell as part of the instrument. Place the complete unchanged trumpet comfortably within a square transparent canvas with 6 percent empty margin on every side, no clipping. This is a reusable UI cutout, not a product photo on a lit background. No text or extra elements.",
+      "referenced_image_paths": [
+        "/Users/lancejones/projects/scorelight/scratch/instrument-miniatures-v1/imagegen/revisions/trumpet-v1.png"
+      ],
+      "transparent_background": true
+    },
+    "viola": {
+      "prompt": "Use case: precise-object-edit. EDIT the attached miniature VIOLA image. Change only the string assembly: there must be EXACTLY FOUR distinct strings, each separately visible from the nut at the top of the black fingerboard, along the fingerboard, over the bridge, and ending at its own tailpiece attachment. Replace the current three-string layout with FOUR evenly spaced strings and FOUR small separate attachment fittings on the tailpiece. Count four parallel lines across the bridge. Adjust bridge notches only as needed. Preserve everything else exactly: viola body shape, scroll, tuning pegs, wood finish, f-holes, lighting, viewing angle, warm color, compact proportions, position and size. Preserve transparent alpha everywhere outside the instrument, with no halo or background. Keep a complete unclipped isolated instrument, no bow, text or extra objects.",
+      "referenced_image_paths": [
+        "/Users/lancejones/projects/scorelight/scratch/instrument-miniatures-v1/imagegen/revisions/viola-v1.png"
+      ],
+      "transparent_background": true
+    },
+    "cello": {
+      "prompt": "Use case: precise-object-edit. EDIT the attached miniature CELLO image. Change only the string assembly: there must be EXACTLY FOUR distinct strings, each separately visible from the nut at the top of the black fingerboard, along the fingerboard, over the bridge, and ending at its own tailpiece attachment. Replace the current three-string layout with FOUR evenly spaced strings and FOUR small separate attachment fittings on the tailpiece. Count four parallel lines across the bridge. Adjust bridge notches only as needed. Preserve everything else exactly: cello body shape, scroll, tuning pegs, wood finish, f-holes, endpin, lighting, viewing angle, warm color, compact proportions, position and size. Preserve transparent alpha everywhere outside the instrument, with no halo or background. Keep a complete unclipped isolated instrument, no bow, text or extra objects.",
+      "referenced_image_paths": [
+        "/Users/lancejones/projects/scorelight/scratch/instrument-miniatures-v1/imagegen/revisions/cello-v1.png"
+      ],
+      "transparent_background": true
+    }
+  }
+}

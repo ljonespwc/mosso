@@ -6,6 +6,8 @@ The current piece is the complete finale of Mendelssohn's Octet: **429 bars and 
 
 The player has six optional backgrounds: use the picture button beside fullscreen to choose either auditorium, either lake, or one of two abstract light scenes, then adjust **Image strength**. Scenery sits behind the notation and clefs, fading out before the instrument names. **No background** restores the accepted dark view and remains the default. Six canonical 4K background masters and their provenance are in [source/backgrounds](source/backgrounds/README.md).
 
+Unwired instrument artwork, atmospheric background studies, and the email signup plan are indexed in [design continuation](docs/design-continuation.md).
+
 Three additional complete movements have separate local players and durable source recipes:
 
 | Movement | Presentation | Source and review |

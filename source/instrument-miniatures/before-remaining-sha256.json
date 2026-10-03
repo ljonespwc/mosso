@@ -1,0 +1,14 @@
+{
+  "scratch/instrument-miniatures-v1/imagegen/flute.png": "d82340f230c31e6388a5b98991848d07c3ba3b1aaa41a043613f79c2d28455c6",
+  "scratch/instrument-miniatures-v1/imagegen/oboe.png": "be5971ee8e52d85a9972b860ee59c3640a6b7ede2684b1da149970c3e15f711f",
+  "scratch/instrument-miniatures-v1/imagegen/clarinet.png": "facddcca69ec0de5c6576da21d6dc19d2738000fedd1e98852d510b345dbcdc3",
+  "scratch/instrument-miniatures-v1/imagegen/violin.png": "a55e8cd093e778dcfd2c8797bfd2235e90f623d6eaa851afc673d2c1b0052597",
+  "scratch/instrument-miniatures-v1/imagegen/horn.png": "6064afd9ca5494dd50a629120522b6d1ac3736a6c72a377694ba960da7e1fbba",
+  "scratch/instrument-miniatures-v1/prompts.json": "deb2c70c7bc886e6bf1c4e38fb131c73322b230f3e2856c47ab69d109c4b9cf1",
+  "scratch/instrument-miniatures-v1/index.html": "b8115d9e0347ac6f550555c4d98f61bdddc93a4ea0c42d56771ff27a44b80b20",
+  "scratch/instrument-miniatures-v1/assets.json": "d4822f197d5eb80a8118d3e7172405b55e94c1bfb1e1ce418efc6c914deb423a",
+  "scratch/instrument-miniatures-v1/assets.js": "d601da14b682b032fbf240882742c93ec9f509d28469d17523f602e73dffc005",
+  "app/player.html": "0e5ca54f0a1df2bc5c85cfb63fb48e08e4db909ca24163c185e4544960344d37",
+  "app/player.js": "822dc7ae5a035d75a9d0f71f35f9ca35fdb381fafed8cdc966a20c5a5eaf237f",
+  "app/portraits.mjs": "286e04e77734b47848187be9ac014f853c36d9ffbfea4743895ce7905cc2e815"
+}
