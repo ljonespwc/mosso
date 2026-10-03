@@ -1,5 +1,11 @@
 # Start here: Mosso handoff
 
+## Approved player navigation, 3 October 2026
+
+Lance approved “All pieces” beneath Play/Pause and explicitly requested committing, pushing, and deploying it on 3 October. All four player pages now use a small left-arrow link to `/`; the other controls stay aligned with Play/Pause. The transport is 24px taller. The shared desktop and fullscreen size budgets include the extra controls and page padding, fixing the cutoff Lance noticed at 1440 × 900. The score scales proportionally where viewport height limits it. Homepage files, musical assets, and playback logic are unchanged. Use the hosting runbook to verify the resulting production revision.
+
+Browser verification covers all four home links and complete frames at 1440 × 900, keyboard activation, playback/pause, fullscreen, and the open information panel. The earlier 390px layout check passed; a subsequent 320px check was interrupted by browser tooling and is not verified. Temporary viewport overrides were reset. Pattern, runtime, and dynamics checks pass for all four pieces, the nine preparation tests pass, and the static-site build succeeds. Screenshot: ignored `scratch/all-pieces-nav/player-1440x900.png`. Review locally at `http://127.0.0.1:8051/player.html`.
+
 ## GitHub and production hosting, 3 October 2026
 
 Lance authorized a private Mosso GitHub repository, automatic Vercel deployments, and all four existing players at playmosso.com. This supersedes earlier no-deployment notes for this setup. Start with `docs/hosting.md` for configuration and verification. All four prepared players now live in `app/`; homepage links use permanent same-site paths. Only browser files are packaged into `dist/`. Shared runtime and musical assets are preserved. No backend or environment variables are required. Lance explicitly confirmed clearance to publish the Mozart recording and separate wind parts in this chat; original provenance statements remain historical source evidence. This records his clearance, not new legal research or musical listening acceptance.
