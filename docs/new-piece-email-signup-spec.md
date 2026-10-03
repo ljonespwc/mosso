@@ -1,6 +1,6 @@
 # Mosso: new-piece email signup
 
-3 October 2026. Agreed direction; implementation is a separate task.
+Updated 3 October 2026. Implementation and local review complete; Lance authorized the production release through GitHub and Vercel. Check Vercel's deployment state against the release commit rather than treating this document as a deployment receipt.
 
 ## Goal
 
@@ -8,10 +8,10 @@ Let visitors subscribe to occasional emails announcing newly released pieces, wi
 
 ## Scope
 
-- Create a separate **Mosso** publication in the existing beehiiv account. Keep The Abundance Trap publication and its subscribers separate.
+- Repurpose The Abundance Trap as **Mosso**. Lance explicitly authorized deleting its five subscribers and disconnecting the old sending domain. No paid upgrade.
 - Add an inline signup immediately below the homepage piece list in `app/index.html`.
-- Add a quieter version below the player in `app/player.html`, outside the score and transport. It must not interrupt playback or occupy fullscreen score space.
-- Prepare one reusable announcement email. Send manually for public releases; combine additions released close together.
+- Add a quieter version below the player on all four `app/pieces/*/index.html` routes, outside the score, transport, and fullscreen element. The Octet page remains the preparation template.
+- Publish one welcome email and prepare one reusable announcement template. Send announcements manually for public releases; combine additions released close together.
 - Defer end-of-performance prompts, popups, referral rewards, playlists, accounts, and automated release emails.
 
 ## Signup behavior and copy
@@ -24,33 +24,38 @@ Collect only an email address. Keep submission and feedback on the current page.
 | --- | --- |
 | Heading | More music is on the way. |
 | Description | Get an email when new pieces are ready to watch and hear. |
-| Field label | Email address |
+| Email placeholder | Enter your email |
 | Button | Keep me posted |
-| Supporting text | New pieces. Unsubscribe anytime. |
 | Submitting | Signing you up… |
 | Success | You're in. I'll email you when new pieces are ready. |
-| Invalid email | Please enter a valid email address. |
-| Service error | Couldn't sign you up. Please try again. |
 
-Validate email addresses and retain beehiiv's built-in bot protection. Show success only after provider acceptance; preserve the address on failure. Repeated submissions must not create duplicate contacts. No welcome-email sequence.
+Beehiiv supplies email validation, bot protection, submitting state, and success feedback. Default validation/error wording remains provider-controlled. Repeated submissions must not create duplicate contacts. No welcome-email sequence beyond the single welcome message.
+
+No additional supporting sentence or “Form not loading?” link. Beehiiv omits its iframe on later visits after a successful signup. Shared `app/signup.css` hides the entire signup section when the iframe is absent, including during initial loading or a failed configuration request. A successful inline submission shows beehiiv's toast; the section disappears on subsequent page loads. No additional script or storage is needed.
 
 ## Appearance
 
 Match `app/theme.css` and existing controls:
 
-- Avenir-based `--ui-font`, off-white `--text`, and muted supporting text.
-- Dark or transparent background; subtle `--line` borders.
-- Mint `--accent` button with `--on-accent` text and existing hover/focus treatment.
-- Match spacing, control heights, and corner radii; keep the player version quieter.
-- Field and button side by side on desktop, stacked on mobile. Include accessible labels and status messages.
+- Page-dark card with white text, a complete 1px mint border (`#A5D6C5`), and 14px rounded corners. The card has no contrasting fill.
+- White email field, dark input text, readable grey-green placeholder (`#596E62`), and `#6D8377` input border.
+- Mint button (`#A5D6C5`, matching the existing site accent) with black, semibold text.
+- Homepage: two balanced columns, copy left and form right, stacked below 760px. Player: centered 720px card with 28px padding and the form filling its inner width. Phone padding is 24px by 20px.
+- Field and button stacked at all widths. This departs from the original desktop-inline proposal because beehiiv's compact layout cramped the button on phones. Provider input uses its email placeholder as the accessible name; feedback is provider-owned.
 
-Prefer a compact beehiiv inline embed using its styling controls, with surrounding copy in Mosso HTML. Avoid a contrasting provider panel or promotional content. Site CSS cannot be assumed to style a provider iframe. Document any unavoidable branding; no paid upgrade without approval.
+Use the beehiiv inline embed with surrounding copy in Mosso HTML. Its Helvetica is a close system-font alternative to the site's Avenir. Site CSS cannot style the iframe contents; provider settings supply the matching page background (`#101211`), white input, and mint button. The iframe uses `color-scheme: normal`. Free-plan beehiiv branding remains in emails.
 
-If the embed cannot closely match Mosso or support single-step signup, use a custom form and one small server endpoint calling beehiiv. Keep credentials server-side. No new framework, subscriber database, or Resend synchronization.
+The public embed requires no secret, environment variable, server endpoint, new dependency, subscriber database, or Resend synchronization.
 
 ## Announcement email
 
-Use Mosso branding and a verified sending identity. Subject: **New on Mosso: {composer} — {piece}**. Include one image, two sentences about what to notice, duration, a **Watch & listen** button linking to the public player, and beehiiv's unsubscribe link.
+Both email designs use white backgrounds, dark text (`#202721`), dark green links (`#24634E`), and mint accents (`#A5D6C5`). Retain the required unsubscribe/footer controls; omit “New pieces. Unsubscribe anytime.” from the body.
+
+Both have a small, left-aligned Mosso bloom and dark wordmark near the top of the content, linking to `https://playmosso.com/`. The image displays at about 157px wide, with alt text “Mosso.” Its corrected export includes room after the final “o.” Source: `source/email/mosso-logo.html`; asset: `app/brand/mosso-email-logo.png`, uploaded to beehiiv's media library. The announcement logo follows beehiiv's title/subtitle header and precedes the artwork.
+
+Saved template: **Mosso — new piece announcement**, in the [template library](https://app.beehiiv.com/posts/template-library?tab=my_templates). Replace its Vivaldi example before each release: title/subject, preview, artwork, two sentences about what to notice, movement details, duration, and **Watch & listen** player URL. Subject pattern: **New on Mosso: {composer} — {piece}**. Preview before a separately authorized send; saving a template does not broadcast it.
+
+The [welcome email](https://app.beehiiv.com/settings/publication/emails/welcome_email/edit) is enabled and published. Subject: **You’re on the list. Back to the music.** Preview: **I’ll let you know when new pieces are ready on Mosso.** It thanks the reader, explains what to expect, links to Mosso, and invites piece suggestions by reply. Signed Lance.
 
 ## Acceptance checks
 
@@ -63,7 +68,19 @@ Use Mosso branding and a verified sending identity. Subject: **New on Mosso: {co
 
 ## Handoff references
 
-Earlier investigation confirmed The Abundance Trap's live beehiiv setup. Billing was not verified. Recheck access and settings before configuration.
+Live configuration:
+
+- Publication **Mosso**, UUID `3340ae59-bdad-44ce-a3d7-5333a6b116a7`, hosted at `https://playmosso.beehiiv.com`.
+- Sender **Lance at Mosso**, `playmosso@mail.beehiiv.com`; replies go to the existing account address.
+- [Form builder](https://app.beehiiv.com/subscribe_form_builder/7bcd361d-3b12-4b79-bc29-ffe21901ae16): **Mosso — new pieces**, ID `7bcd361d-3b12-4b79-bc29-ffe21901ae16`.
+- Double opt-in off at publication and form levels; custom success message; no redirect. Mosso logo, description, and UTM source configured.
+- The single old Abundance Trap post is archived, with its content and reporting retained.
+
+Verification: the authorized live signup became active immediately; repeated submissions retain exactly one subscriber. Lance supplied a screenshot of the delivered welcome email; the subsequent white design is verified in the published provider preview. Browser checks cover invalid input, loading, keyboard success, 320/390px widths, subscriber suppression, playback, seeking, focus, the information panel, and fullscreen. Pattern/runtime checks, nine preparation tests, site packaging, metadata checks, and whitespace checks pass. Evidence is in ignored `scratch/email-signup/`.
+
+An attempted offline simulation did not reliably isolate the provider iframe. Forced service-error/retry behavior and a real unsubscribe round trip remain unverified. Beehiiv owns those behaviors.
+
+The old domain's DNS records were not changed. The separate Abundance Trap site still references this repurposed publication; retiring that old signup integration remains a separate follow-up outside this Mosso release. No credentials were copied into Mosso.
 
 - Code reference: `../the-abundance-trap/src/lib/beehiiv.ts` (relative to this repository root). Its broader signup stack is unnecessary here.
 - [beehiiv embedded forms](https://www.beehiiv.com/support/article/12977090590487-creating-an-embedded-subscribe-form)

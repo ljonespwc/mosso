@@ -1,0 +1,45 @@
+.music-signup {
+  margin-top: 40px;
+  padding: 32px;
+  border: 1px solid var(--accent);
+  border-radius: 14px;
+  background: transparent;
+  color: #fff;
+}
+/* beehiiv omits the iframe for visitors who have already subscribed. */
+.music-signup:not(:has(iframe)) { display: none; }
+.music-signup--home {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 40px;
+}
+.music-signup--home .music-signup-description { margin-bottom: 0; }
+.music-signup h2 {
+  margin: 0;
+  font-size: clamp(24px, 3vw, 30px);
+  font-weight: 550;
+  line-height: 1.2;
+  letter-spacing: -.035em;
+}
+.music-signup-description {
+  margin: 12px 0 22px;
+  color: inherit;
+  font-size: 16px;
+  line-height: 1.6;
+}
+.music-signup-form { min-width: 0; min-height: 64px; }
+.music-signup-form iframe { display: block; width: 100%; border: 0; color-scheme: normal; }
+.music-signup--player {
+  max-width: 720px;
+  margin: 32px auto 8px;
+  padding: 28px;
+}
+.music-signup--player h2 { font-size: 22px; }
+.music-signup--player .music-signup-description { margin: 8px 0 18px; font-size: 14px; }
+@media (max-width: 600px) {
+  .music-signup { padding: 24px 20px; }
+}
+@media (max-width: 760px) {
+  .music-signup--home { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+}

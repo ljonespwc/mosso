@@ -109,6 +109,9 @@ class Preparation(unittest.TestCase):
         for background in (ROOT/'app/backgrounds').glob('*.webp'):
             self.assertEqual((player/'backgrounds'/background.name).read_bytes(), background.read_bytes())
         self.assertTrue((player/'theme.css').exists())
+        self.assertTrue((player/'signup.css').exists())
+        self.assertIn('href="signup.css?', result)
+        self.assertIn('data-beehiiv-form=', result)
         self.assertNotIn('Follow the first idea', result)
         self.assertEqual(result.count('<!-- piece-information:start -->'), 1)
         self.assertIn('id="stage"', result)

@@ -1,5 +1,13 @@
 # Start here: Mosso handoff
 
+## Beehiiv signup, release approval, 3 October 2026
+
+Homepage and all four players now embed a branded, single-opt-in beehiiv form using shared `app/signup.css`. The signup is outside the fullscreen player. A CSS rule hides the entire block when beehiiv suppresses its iframe for a known subscriber. No extra supporting sentence or fallback link. Lance requested white email backgrounds with dark text; the welcome email is published in that style, and a reusable new-piece template is saved.
+
+The latest review uses the page's dark background, white text, a complete 1px mint border with rounded corners, white fields, and mint buttons with black text. The homepage uses two columns on desktop; player cards stay compact and centered. Both emails have a small linked Mosso logo, with corrected spacing after the final “o.” Browser checks cover desktop and 320/390px layouts; the source logo export is in `source/email/`.
+
+Lance explicitly authorized repurposing The Abundance Trap, deleting its five subscribers, disconnecting its sending domain, and a live test using his account email. The test became active immediately and duplicate submissions retained one contact. No paid upgrade. After reviewing the final styling, Lance authorized committing and pushing this work to `main` for Vercel production. Preflight checks passed for all four players, preparation, metadata, and site packaging; verify the resulting deployment independently against its Git SHA. See [the updated spec and operating notes](docs/new-piece-email-signup-spec.md) for provider links, verification, and remaining checks.
+
 ## Sculpted instrument portraits, release approval, 3 October 2026
 
 Lance reviewed the local integration, accepted the result, and explicitly requested a commit and push to trigger Vercel production. This approval supersedes the local-only status in the integration checkpoint below. Release scope is the twelve selected miniature portraits across the four existing players, recipe selections, and the portrait-only exporter. Pattern/runtime checks passed across all four pieces during local review; all four dynamics checks and the production site build also pass. Verify Vercel's Ready state and matching Git SHA, then the public players and asset bytes, following `docs/hosting.md`.
