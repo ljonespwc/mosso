@@ -1,0 +1,48 @@
+# Mosso share cards
+
+Approved homepage/Vivaldi design, extended to all four current movements on 3 October 2026. The shipped files are `app/images/share/*-v1.png`; all are genuine 1200 × 630 PNGs, under 500 KB each. They use the real Mosso mark, existing typography, and prepared score engraving. No runtime card rendering or external service is needed.
+
+`cards.json` is the small source of truth for artwork, routes, preview copy, and alt text. `cards.mjs` / `cards.css` reproduce the artwork in a browser. `scripts/share-metadata.mjs` writes the initial HTML metadata and checks the exported files. Production serves the static images; this authoring gallery stays outside the site build.
+
+## Review or update
+
+Serve the repository root (the existing local review server uses port 8057):
+
+```sh
+python3 -m http.server 8057 --bind 127.0.0.1
+```
+
+Open `/source/share-cards/` for the exported images and accompanying descriptions. Open `?card=home`, `mendelssohn`, `beethoven`, `mozart`, or `vivaldi` to render the exact-size artboard. Wait for `document.body.dataset.ready === 'true'`; font and image loading are included. Export the rectangle at x=0, y=0, width=1200, height=630 with browser tooling. Browser screenshot tools may return JPEG bytes despite a `.png` filename: convert to PNG if needed (for example `sips -s format png capture --out app/images/share/name-v2.png`) and run the check below.
+
+Use a new image filename when revising a published card to avoid stale image caches. Update its manifest entry, then:
+
+```sh
+node scripts/share-metadata.mjs
+node scripts/share-metadata.mjs --check
+node scripts/build-site.mjs
+node scripts/share-metadata.mjs --check dist
+```
+
+The checker verifies unique image URLs, exact static metadata, no duplicated principal tags, real PNG signatures, dimensions, and file sizes in the source or packaged site. For a new movement, add one manifest entry and image before publishing. Independent preparation previews intentionally inherit neither the Octet's hosted URL nor its social metadata.
+
+## Musical provenance
+
+| Card | Prepared score | Time | Staves shown (1-based) |
+| --- | --- | --- | --- |
+| Homepage | Mendelssohn Octet IV | 176 s | All 8 |
+| Mendelssohn | Mendelssohn Octet IV | 176 s | All 8 |
+| Beethoven | Symphony No. 5 I | 205 s | 11–18: trumpets, timpani, strings |
+| Mozart | Piano Concerto No. 21 II | 199 s | 8–14: both piano staves and strings |
+| Vivaldi | Summer III | 103 s | All 5 |
+
+The manifest pins each prepared score's asset revision. Renderer output uses original note glyphs, beams, rests, accidentals, timing, and relative geometry, with uniform scaling and vertical cropping. Mozart retains the same lilac across both piano staves. This is a **still-poster colour treatment**: notes retain their instrument colours across a passage, with a few deterministic glows. It does not claim all those notes are sounding simultaneously. Source editions, original authors, recording credits, and licenses remain in each piece's source README and player credits. The homepage and Vivaldi exports retain the approved study artwork.
+
+## Link-preview behavior
+
+Each initial HTML head includes a canonical URL, Open Graph image/title/description, image size/type/alt, and explicit X `summary_large_image` metadata. The logo also serves as an Apple touch icon. Crawlers don't need to run JavaScript, load the score, or start audio to find the card.
+
+The Octet's canonical route is `/pieces/mendelssohn-octet/`. Its homepage links and social metadata use that route; Vercel is configured to redirect `/player.html`, `/player`, and `/player/` there. The old HTML has a browser fallback retaining query/hash on static hosts.
+
+Platforms choose their own crops, title/description visibility, and cache lifetimes. This gallery is illustrative, not a platform simulator. Local rendering, metadata, packaging, and player-route checks are complete; actual Facebook, Slack, Apple Messages, and X unfurls require a public deployment and remain unverified. No messages or social posts were sent.
+
+References: [Open Graph](https://ogp.me/), [Slack link expansion](https://api.slack.com/robots), [Apple rich previews](https://developer.apple.com/documentation/technotes/tn3156-create-rich-previews-for-messages/), [Vercel redirects](https://vercel.com/docs/project-configuration/vercel-json#redirects).

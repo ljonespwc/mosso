@@ -24,7 +24,7 @@ From this project folder:
 
     python3 app/serve.py
 
-The homepage opens at http://127.0.0.1:8050/. Mendelssohn opens at `/player.html`; the other three cards open prepared players under `/pieces/` on the same server. All four prepared players are committed and work from a clean checkout. For the main app's usual local port, use:
+The homepage opens at http://127.0.0.1:8050/. Mendelssohn opens at `/pieces/mendelssohn-octet/`; all four cards open prepared players under `/pieces/` on the same server. The old `/player.html` link forwards to the Octet. All four prepared players work from a clean checkout. For the main app's usual local port, use:
 
     python3 app/serve.py --port 8051
 
@@ -37,6 +37,7 @@ With Node.js and Python available:
     node app/verify_patterns.mjs
     node app/verify_runtime.mjs
     node app/verify_dynamics.mjs
+    node scripts/share-metadata.mjs --check
 
 The optional source-interpretation tests need the source-stage Python dependencies, including NumPy. Create a local environment before running them:
 

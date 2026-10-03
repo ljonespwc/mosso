@@ -47,8 +47,9 @@ import { setupBackground } from "./background.mjs";
   const readMask = document.createElement("canvas"),
     edgeMask = document.createElement("canvas");
   let sc, fx, tileCache;
+  const assetBase = new URL($("player").dataset.assets || "assets/", location.href);
   const assetURL = (src) => {
-    const url = new URL("assets/" + src, location.href);
+    const url = new URL(src, assetBase);
     if (data?.assetRevision) url.searchParams.set("v", data.assetRevision);
     return url.href;
   };
@@ -602,7 +603,7 @@ import { setupBackground } from "./background.mjs";
   });
 
   async function init() {
-    const response = await fetch("assets/score.json", { cache: "no-cache" });
+    const response = await fetch(assetURL("score.json"), { cache: "no-cache" });
     if (!response.ok) throw new Error("Could not load the musical score.");
     data = await response.json();
     validateScore(data);

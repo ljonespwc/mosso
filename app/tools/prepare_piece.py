@@ -198,7 +198,12 @@ def build_preview(player, piece, about):
     shutil.copyfile(APP/'serve.py', player/'serve.py')
     shutil.copytree(APP/'brand', player/'brand')
     shutil.copytree(APP/'backgrounds', player/'backgrounds')
-    page = (APP/'player.html').read_text()
+    page = (APP/'pieces/mendelssohn-octet/index.html').read_text()
+    # The hosted Octet uses shared root assets; independent previews own assets/.
+    page = page.replace(' data-assets="../../assets/"', '')
+    page = re.sub(r'((?:href|src)=")\.\./\.\./', r'\1', page)
+    # Unpublished imports must not inherit the Octet's production URL or share card.
+    page = re.sub(r'  <!-- social-preview:start -->.*?  <!-- social-preview:end -->\n', '', page, flags=re.S)
     page = re.sub(r'<title>.*?</title>', lambda _: '<title>'+html.escape(piece['title'])+' — Mosso</title>', page)
     page = re.sub(r'(<canvas[^>]*aria-label=")[^"]*', r'\1Scrolling score with live note illumination.', page)
     page, count = re.subn(r'<!-- piece-information:start -->.*?<!-- piece-information:end -->',

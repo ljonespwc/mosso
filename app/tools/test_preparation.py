@@ -90,12 +90,19 @@ class Preparation(unittest.TestCase):
     def test_preview_uses_piece_metadata_and_copies_runtime_without_touching_app(self):
         player = self.root/'player'; player.mkdir()
         about = self.root/'about.html'; about.write_text('<details class="credits"><summary>Other performance</summary></details>')
-        before = {name: (ROOT/'app'/name).read_bytes() for name in ('index.html', 'player.html')}
+        before = {name: (ROOT/'app'/name).read_bytes() for name in ('index.html', 'player.html', 'pieces/mendelssohn-octet/index.html')}
         build_preview(player, dict(title='Another <piece>', composer='Another composer'), about)
         result = (player/'index.html').read_text()
         self.assertIn('Another &lt;piece&gt;', result)
         self.assertIn('Other performance', result)
         self.assertNotIn('Mendelssohn', result)
+        self.assertNotIn('og:image', result)
+        self.assertNotIn('twitter:image', result)
+        self.assertNotIn('rel="canonical"', result)
+        self.assertNotIn('social-preview:', result)
+        self.assertNotIn('data-assets=', result)
+        self.assertNotIn('src="../../', result)
+        self.assertNotIn('href="../../', result)
         self.assertTrue((player/'patterns.mjs').exists())
         self.assertTrue((player/'information-panel.mjs').exists())
         self.assertTrue((player/'background.mjs').exists())

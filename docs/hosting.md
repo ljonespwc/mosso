@@ -27,14 +27,20 @@ Verification covered all four live routes, byte-for-byte matches for score JSON,
 | Route | Prepared assets |
 | --- | --- |
 | `/` | Homepage |
-| `/player.html` | `app/assets/` — Mendelssohn Octet finale |
+| `/pieces/mendelssohn-octet/` | `app/assets/` — Mendelssohn Octet finale |
 | `/pieces/beethoven-symphony-5/` | `app/pieces/beethoven-symphony-5/assets/` |
 | `/pieces/mozart-piano-concerto-21/` | `app/pieces/mozart-piano-concerto-21/assets/` |
 | `/pieces/vivaldi-summer/` | `app/pieces/vivaldi-summer/assets/` |
 
+The old `/player.html`, `/player`, and `/player/` routes have permanent Vercel redirects to the Octet. `app/player.html` also supplies a static-host fallback redirect. Query parameters are retained. Verify the hosted redirects after deployment; local static hosting exercises the HTML fallback.
+
 All four players use the shared runtime and styles in `app/`. Prepared score/audio/artwork are committed. Initial additional assets were copied byte for byte from checked Beethoven v4, Mozart v5, and Vivaldi v7 previews. Source preparation remains offline; Vercel does not regenerate music or require macOS fonts, Python packages, FFmpeg, or Verovio.
 
 To update a movement, prepare and review a new scratch output using its source README, copy the approved `player/assets/` into its committed asset directory, and update its HTML if the template or credits changed. Keep nested players' shared resource URLs prefixed with `../../`. Preserve complete recordings, attribution, and musical checks. Lance confirmed Mozart distribution clearance on 3 October 2026; original source notes retain the earlier uncertainty.
+
+The Octet retains its existing root `app/assets/` via `data-assets="../../assets/"`; other players default to their adjacent `assets/`. Its nested HTML is the preparation template; independent previews strip its hosted asset override and social metadata.
+
+Static social metadata and the card update/check workflow are documented in [share cards](../source/share-cards/README.md). Every public page has a distinct card and canonical URL, with movement-specific copy.
 
 ## Everyday workflow for Codex
 

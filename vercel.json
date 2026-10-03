@@ -4,5 +4,22 @@
   "buildCommand": "node scripts/build-site.mjs",
   "outputDirectory": "dist",
   "installCommand": "",
-  "trailingSlash": true
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/player.html",
+      "destination": "/pieces/mendelssohn-octet/",
+      "permanent": true
+    },
+    {
+      "source": "/player",
+      "destination": "/pieces/mendelssohn-octet/",
+      "permanent": true
+    },
+    {
+      "source": "/player/",
+      "destination": "/pieces/mendelssohn-octet/",
+      "permanent": true
+    }
+  ]
 }
