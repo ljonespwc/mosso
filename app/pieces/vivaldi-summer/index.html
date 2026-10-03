@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101211">
+  <title>The Four Seasons: Summer — Mosso</title>
+  <link rel="icon" href="../../brand/mosso-bloom.png" type="image/png">
+  <link rel="stylesheet" href="../../theme.css?v=mosso-1">
+  <link rel="stylesheet" href="../../style.css?v=player-borders-1">
+  <script src="../../player.js?v=grand-staff-1" type="module"></script>
+</head>
+<body>
+<main>
+  <section class="player" id="player" aria-label="Mosso music player">
+    <div class="performance">
+      <header class="piece-header">
+        <div class="piece-heading"><p id="piece-composer" class="piece-composer"></p><h1 id="piece-title">Preparing the music</h1></div>
+        <button id="about-toggle" class="about-toggle" type="button" aria-expanded="false" aria-controls="piece-panel">About the piece <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+      </header>
+      <div class="score-window">
+    <div class="stage-wrap">
+      <canvas id="stage" width="1920" height="1080" role="img" aria-label="Scrolling score with live note illumination."></canvas>
+      <div id="instrument-rows" class="instrument-rows" role="group" aria-label="Focus an instrument"></div>
+      <div id="loading" class="loading" role="status">Preparing the score<span></span></div>
+    </div>
+      </div>
+    <div class="transport">
+      <button id="play" class="play" disabled aria-label="Play" title="Play or pause (Space)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path id="play-icon" d="M8 5v14l11-7z"/></svg><span id="play-label">Play</span>
+      </button>
+      <button id="restart" class="icon-button" disabled aria-label="Restart" title="Restart">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h2v16H5zm4 8 11-8v16z"/></svg>
+      </button>
+      <div class="timeline">
+        <label class="sr-only" for="seek">Playback position</label>
+        <input id="seek" type="range" min="0" max="1" value="0" step="0.01" disabled aria-valuetext="Preparing the recording">
+        <div class="timeline-labels"><span id="elapsed">0:00</span><span id="bar">Preparing score</span><span id="duration">—</span></div>
+      </div>
+      <div class="volume-control">
+        <button id="mute" class="icon-button" aria-label="Mute" title="Mute">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><path id="sound-waves" d="M15 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </button>
+        <label class="sr-only" for="volume">Volume</label><input id="volume" type="range" min="0" max="1" step="0.01" value="1">
+      </div>
+      <button id="background-toggle" class="icon-button" type="button" disabled aria-label="Background" title="Background" aria-expanded="false" aria-controls="background-options">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="9" r="1.5"/><path d="m4 17 5-5 4 4 3-3 5 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+      </button>
+      <div id="background-options" class="background-options" role="group" aria-label="Background settings" hidden>
+        <div class="background-heading"><span>Background</span><button id="background-close" class="icon-button" type="button" aria-label="Close background settings">×</button></div>
+        <div class="background-choices">
+          <button id="background-original" type="button" data-background="" aria-pressed="true">No background</button>
+          <button id="background-amber" type="button" data-background="amber-auditorium" aria-pressed="false">Amber auditorium</button>
+          <button type="button" data-background="midnight-theatre" aria-pressed="false">Midnight theatre</button>
+          <button type="button" data-background="blue-hour-lake" aria-pressed="false">Blue-hour lake</button>
+          <button type="button" data-background="lake-at-first-light" aria-pressed="false">Lake at first light</button>
+          <button type="button" data-background="velvet-light" aria-pressed="false">Velvet light</button>
+          <button type="button" data-background="northern-light" aria-pressed="false">Northern light</button>
+        </div>
+        <label class="background-label" for="background-strength">Image strength <output id="background-value" for="background-strength">38%</output></label>
+        <input id="background-strength" type="range" min="15" max="65" step="1" value="38" disabled style="--progress:46%">
+        <p id="background-status" role="status"></p>
+      </div>
+      <button id="fullscreen" class="icon-button" aria-label="Enter fullscreen" title="Fullscreen">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+      </button>
+    </div>
+    <audio id="audio" preload="auto"></audio>
+    </div>
+    <aside id="piece-panel" class="information-panel" aria-label="About the piece" aria-hidden="true" inert>
+      <div id="piece-reading" class="panel-reading" role="region" aria-label="Piece information" tabindex="-1">
+        <div class="panel-top"><p>While you listen</p><button id="about-close" class="panel-close" type="button" aria-label="Close information panel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button></div>
+        <!-- piece-information:start -->
+<div class="piece-information">
+  <section aria-labelledby="listening-title">
+    <h2 id="listening-title">The storm breaks.</h2>
+    <p class="listening-intro">Summer ends in a rush of wind, thunder, and flying notes. Follow the solo violin as it cuts through the restless strings.</p>
+    <dl class="listening-guide">
+      <div><dt>Feel the first downpour</dt><dd>The strings begin together, then leave a sudden space before the storm returns.</dd></div>
+      <div><dt>Follow the soloist</dt><dd>The top row belongs to the solo violin. The two orchestral violin parts have their own rows below it.</dd></div>
+      <div><dt>Watch the ensemble gather</dt><dd>Solo passages give way to the force of the whole group. The cello anchors the motion beneath them.</dd></div>
+    </dl>
+  </section>
+  <section class="music-background" aria-labelledby="background-title">
+    <h2 id="background-title">Behind the music</h2>
+    <p>Antonio Vivaldi was a Venetian violinist, composer, and ordained priest. In The Four Seasons, he turned familiar scenes from nature into music: birdsong, oppressive heat, storms, and winter cold.</p>
+    <p>Published in 1725, the four concertos came with descriptive sonnets. This is the complete third movement of Summer, where the gathering storm finally breaks.</p>
+  </section>
+  <details class="credits">
+    <summary>Recording, score &amp; sources</summary>
+    <p>Antonio Vivaldi · The Four Seasons · Concerto in G minor, Op. 8, No. 2, RV 315, “Summer” · III. Presto.</p>
+    <p>John Harrison, violin; the Wichita State University Chamber Players, conducted by Robert Turizziani. Recorded live at Wiedemann Recital Hall on 6 February 2000. The complete recording is used without musical edits; its browser copy is transcoded to AAC.</p>
+    <p>Recording © John Harrison, used under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>. See <a href="https://johnharrison.cc/the-four-seasons/" target="_blank" rel="noreferrer">the performer’s page</a> and <a href="https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_2_Summer_mvt_3_Presto_-_John_Harrison_violin.oga" target="_blank" rel="noreferrer">the original recording</a>.</p>
+    <p>MusicXML: <a href="https://musescore.com/bach2practice/scores/5573287" target="_blank" rel="noreferrer">bach2practice’s transcription</a>, distributed in <a href="https://zenodo.org/records/15571083" target="_blank" rel="noreferrer">PDMX</a> with a CC0 dedication. The original file is preserved. All 130 bars and all five notated string parts are included; the score does not supply a separate keyboard realization.</p>
+    <p>The viewing edition corrects ten pitches, restores nine notes to the solo violin’s double-stops, and restores two tie chains using <a href="https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=336" target="_blank" rel="noreferrer">Mutopia’s Summer edition</a>, licensed <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noreferrer">CC BY-SA 3.0</a>. The correction map and original sources remain alongside this preview. The derived viewing score is shared under CC BY-SA 3.0.</p>
+    <p>This local preview is prepared for listening and score review. The visual effects follow the notation and recording timeline; the soundtrack is the human performance.</p>
+    <p>Background reading: <a href="https://www.laphil.com/works/the-four-seasons" target="_blank" rel="noreferrer">LA Phil on The Four Seasons</a> and <a href="https://www.laphil.com/works/spring-and-summer-from-the-four-seasons-op-8-nos-1-and-2" target="_blank" rel="noreferrer">Spring and Summer</a>.</p>
+    <p class="keyboard-help">Space: play/pause · Left/right arrows: seek five seconds · Home: restart. Tab to an instrument and press Enter or Space to focus it. The complete ensemble keeps playing.</p>
+  </details>
+</div>
+<!-- piece-information:end -->
+      </div>
+      <button id="panel-scroll-cue" class="panel-scroll-cue" type="button" aria-controls="piece-reading" hidden>More <span aria-hidden="true">↓</span></button>
+    </aside>
+  </section>
+  <p id="message" role="status" aria-live="polite"></p>
+  <p id="focus-status" class="sr-only" role="status"></p>
+  <p id="focus-help" class="sr-only">Visual focus keeps the full ensemble playing. Select a row to highlight its notes and effects and dim the others. Select it again to restore all instruments.</p>
+
+  <noscript>This player needs JavaScript to animate the score. Enable JavaScript and reload.</noscript>
+</main>
+</body>
+</html>

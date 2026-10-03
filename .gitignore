@@ -9,6 +9,7 @@ venv/
 __pycache__/
 *.py[cod]
 .build/
+dist/
 scratch/
 archive/
 source/**/assets/tiles-*/

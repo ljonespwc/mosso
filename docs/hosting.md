@@ -1,0 +1,58 @@
+# Mosso hosting runbook
+
+Lance authorized this setup on 3 October 2026. Product and infrastructure names are **Mosso** / `mosso`; the local `scorelight` folder is retained for workspace continuity.
+
+## Configuration
+
+- Private repository: https://github.com/ljonespwc/mosso
+- Vercel project: `mosso`, scope `lances-projects-6d1c03d4` (Lance's projects).
+- Production branch: `main`.
+- Primary domain: https://playmosso.com; `www.playmosso.com` redirects to it.
+- Registrar and DNS provider: GoDaddy. Keep existing nameservers and unrelated DNS records.
+- Framework: Other / none. Repository root is the project root.
+- Build: `node scripts/build-site.mjs`. Output: `dist`. Install command: empty.
+- Runtime environment variables: **none**. No Supabase or database. Beehiiv integration remains separate work.
+- Deployment mechanism: Vercel's native GitHub integration. No GitHub Actions deployment token or local push hook is needed.
+
+Setup is being verified in this chat; the final verification entry below records completion.
+
+## Files and public routes
+
+`app/` is the editable browser app. `source/` preserves original scores, recordings, recipes, and provenance. `scripts/build-site.mjs` copies only browser files into ignored `dist/`; preparation tools, Python servers, reports, docs, source masters, scratch data, and archives are not published.
+
+| Route | Prepared assets |
+| --- | --- |
+| `/` | Homepage |
+| `/player.html` | `app/assets/` — Mendelssohn Octet finale |
+| `/pieces/beethoven-symphony-5/` | `app/pieces/beethoven-symphony-5/assets/` |
+| `/pieces/mozart-piano-concerto-21/` | `app/pieces/mozart-piano-concerto-21/assets/` |
+| `/pieces/vivaldi-summer/` | `app/pieces/vivaldi-summer/assets/` |
+
+All four players use the shared runtime and styles in `app/`. Prepared score/audio/artwork are committed. Initial additional assets were copied byte for byte from checked Beethoven v4, Mozart v5, and Vivaldi v7 previews. Source preparation remains offline; Vercel does not regenerate music or require macOS fonts, Python packages, FFmpeg, or Verovio.
+
+To update a movement, prepare and review a new scratch output using its source README, copy the approved `player/assets/` into its committed asset directory, and update its HTML if the template or credits changed. Keep nested players' shared resource URLs prefixed with `../../`. Preserve complete recordings, attribution, and musical checks. Lance confirmed Mozart distribution clearance on 3 October 2026; original source notes retain the earlier uncertainty.
+
+## Everyday workflow for Codex
+
+1. Read `AGENTS.md`, `README.md`, and `HANDOFF.md`; inspect Git status and the requested change.
+2. Make and review the change. Keep investigation output in ignored `scratch/`.
+3. Run relevant checks and `node scripts/build-site.mjs`. Check affected browser routes. For player changes, run patterns, runtime, and dynamics checks against each affected `assets/score.json` (dynamics takes the assets directory).
+4. Review `git diff --check` and the exact staged files, then commit.
+5. When publication is authorized, `git push origin main` triggers production. A local commit alone stays local. Use a `codex/` feature branch for preview work.
+6. Verify Vercel is Ready and its Git SHA matches the pushed commit. Check the public domain, affected routes, playback, and HTTP byte-range seeking. A successful push is not proof of a successful deployment.
+
+```sh
+git status --short --branch
+git remote -v
+node app/verify_patterns.mjs
+node app/verify_runtime.mjs
+node app/verify_dynamics.mjs
+node scripts/build-site.mjs
+git diff --check
+git push origin main
+vercel list mosso --scope lances-projects-6d1c03d4
+```
+
+For API operations, installed Vercel 48 lacks `api`; use `npx --yes vercel@62.2.0 api ... --scope lances-projects-6d1c03d4`. Use existing CLI authentication; never print or commit tokens. `.vercel/`, `.env*`, and `dist/` are ignored.
+
+To undo an authorized release, prefer reverting its commit and pushing the revert so Git and production agree. Vercel rollback is available for urgent recovery; reconcile Git afterward. Do not rewrite shared history.

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101211">
+  <title>Symphony No. 5 in C minor, Op. 67 — Mosso</title>
+  <link rel="icon" href="../../brand/mosso-bloom.png" type="image/png">
+  <link rel="stylesheet" href="../../theme.css?v=mosso-1">
+  <link rel="stylesheet" href="../../style.css?v=player-borders-1">
+  <script src="../../player.js?v=active-labels-2" type="module"></script>
+</head>
+<body>
+<main>
+  <section class="player" id="player" aria-label="Mosso music player">
+    <div class="performance">
+      <header class="piece-header">
+        <div class="piece-heading"><p id="piece-composer" class="piece-composer"></p><h1 id="piece-title">Preparing the music</h1></div>
+        <button id="about-toggle" class="about-toggle" type="button" aria-expanded="false" aria-controls="piece-panel">About the piece <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+      </header>
+      <div class="score-window">
+    <div class="stage-wrap">
+      <canvas id="stage" width="1920" height="1080" role="img" aria-label="Scrolling score with live note illumination."></canvas>
+      <div id="instrument-rows" class="instrument-rows" role="group" aria-label="Focus an instrument"></div>
+      <div id="loading" class="loading" role="status">Preparing the score<span></span></div>
+    </div>
+      </div>
+    <div class="transport">
+      <button id="play" class="play" disabled aria-label="Play" title="Play or pause (Space)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path id="play-icon" d="M8 5v14l11-7z"/></svg><span id="play-label">Play</span>
+      </button>
+      <button id="restart" class="icon-button" disabled aria-label="Restart" title="Restart">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h2v16H5zm4 8 11-8v16z"/></svg>
+      </button>
+      <div class="timeline">
+        <label class="sr-only" for="seek">Playback position</label>
+        <input id="seek" type="range" min="0" max="1" value="0" step="0.01" disabled aria-valuetext="Preparing the recording">
+        <div class="timeline-labels"><span id="elapsed">0:00</span><span id="bar">Preparing score</span><span id="duration">—</span></div>
+      </div>
+      <div class="volume-control">
+        <button id="mute" class="icon-button" aria-label="Mute" title="Mute">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><path id="sound-waves" d="M15 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </button>
+        <label class="sr-only" for="volume">Volume</label><input id="volume" type="range" min="0" max="1" step="0.01" value="1">
+      </div>
+      <button id="background-toggle" class="icon-button" type="button" disabled aria-label="Background" title="Background" aria-expanded="false" aria-controls="background-options">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="9" r="1.5"/><path d="m4 17 5-5 4 4 3-3 5 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+      </button>
+      <div id="background-options" class="background-options" role="group" aria-label="Background settings" hidden>
+        <div class="background-heading"><span>Background</span><button id="background-close" class="icon-button" type="button" aria-label="Close background settings">×</button></div>
+        <div class="background-choices">
+          <button id="background-original" type="button" data-background="" aria-pressed="true">No background</button>
+          <button id="background-amber" type="button" data-background="amber-auditorium" aria-pressed="false">Amber auditorium</button>
+          <button type="button" data-background="midnight-theatre" aria-pressed="false">Midnight theatre</button>
+          <button type="button" data-background="blue-hour-lake" aria-pressed="false">Blue-hour lake</button>
+          <button type="button" data-background="lake-at-first-light" aria-pressed="false">Lake at first light</button>
+          <button type="button" data-background="velvet-light" aria-pressed="false">Velvet light</button>
+          <button type="button" data-background="northern-light" aria-pressed="false">Northern light</button>
+        </div>
+        <label class="background-label" for="background-strength">Image strength <output id="background-value" for="background-strength">38%</output></label>
+        <input id="background-strength" type="range" min="15" max="65" step="1" value="38" disabled style="--progress:46%">
+        <p id="background-status" role="status"></p>
+      </div>
+      <button id="fullscreen" class="icon-button" aria-label="Enter fullscreen" title="Fullscreen">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+      </button>
+    </div>
+    <audio id="audio" preload="auto"></audio>
+    </div>
+    <aside id="piece-panel" class="information-panel" aria-label="About the piece" aria-hidden="true" inert>
+      <div id="piece-reading" class="panel-reading" role="region" aria-label="Piece information" tabindex="-1">
+        <div class="panel-top"><p>While you listen</p><button id="about-close" class="panel-close" type="button" aria-label="Close information panel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button></div>
+        <!-- piece-information:start -->
+<div class="piece-information">
+  <section aria-labelledby="listening-title">
+    <h2 id="listening-title">Four notes. A whole orchestra.</h2>
+    <p class="listening-intro">Follow the short opening rhythm as it travels through the orchestra. The pauses are part of the drama: watch the instruments fall quiet before the music surges back.</p>
+    <dl class="listening-guide">
+      <div><dt>Recognize the rhythm</dt><dd>Three short notes lead into a longer one. Listen for its returns in different parts.</dd></div>
+      <div><dt>Follow the changing colours</dt><dd>Woodwinds, horns, trumpets, timpani, and strings each have their own lanes.</dd></div>
+      <div><dt>Notice the breathing space</dt><dd>The first oboe briefly takes the spotlight in a free, unhurried solo.</dd></div>
+    </dl>
+  </section>
+  <section class="music-background" aria-labelledby="background-title">
+    <h2 id="background-title">Behind the music</h2>
+    <p>Beethoven had already been struggling with his hearing for years when he completed the Fifth in 1808. He worked on it alongside the very different, pastoral Sixth Symphony. Both were first performed at the same Vienna concert that December.</p>
+  </section>
+  <details class="credits">
+    <summary>Recording, score &amp; sources</summary>
+    <p>Ludwig van Beethoven · Symphony No. 5 in C minor, Op. 67 · I. Allegro con brio.</p>
+    <p>This performance includes the exposition repeat. The bar counter follows the written score, returning to bar 1 for the repeat. Eighteen lanes represent orchestral parts; a string lane can stand for a whole section of players.</p>
+    <p>Recording: <a href="https://commons.wikimedia.org/wiki/File:Ludwig_van_Beethoven_-_Symphonie_5_c-moll_-_1._Allegro_con_brio.ogg" target="_blank" rel="noreferrer">Fulda Symphonic Orchestra, conducted by Simon Schindler</a>, 10 March 2002, Orangerie, Fulda. Released under the EFF Open Audio License, version 1, as documented on the original recording page. The complete recording is retained and transcoded for browser playback.</p>
+    <p>Score: <a href="https://github.com/MarkGotham/Hauptstimme/tree/main/data/Beethoven%2C_Ludwig_van/Symphony_No.5%2C_Op.67/1" target="_blank" rel="noreferrer">OpenScore Orchestra / Hauptstimme</a>. The source declares the score CC0 1.0 Universal and analytical annotations CC BY-SA. The original archive and its revision are preserved. Analytical lyric labels are omitted from the viewing score. Written transpositions, ties, rests, fermatas, and the oboe cadenza remain traceable to their original notes.</p>
+    <p>This is a preparation preview. Timing is estimated from the full recording and constrained at reviewed acoustic landmarks; it is not independent tracking of each player. Explicitly measured repetitions are written out, including chords and tied continuations. Free rolls and trills retain their notation without invented individual attacks.</p>
+    <p>Instrument portraits turn from grayscale to colour while their score part plays. Select a row to focus its notation and effects; the full ensemble continues playing. The optional dynamics glow follows the overall recording.</p>
+    <p class="keyboard-help">Space: play/pause · Left/right arrows: seek five seconds · Home: restart. Tab to an instrument and press Enter or Space to focus it.</p>
+    <p>Composer background: Beethoven-Haus Bonn on <a href="https://www.beethoven.de/en/work/view/6260401733894144/Sinfonie%2BNr.%2B5%2B%28c-Moll%29%2Bop.%2B67" target="_blank" rel="noreferrer">the Fifth Symphony</a> and <a href="https://www.beethoven.de/en/media/view/6728307215171584" target="_blank" rel="noreferrer">Beethoven’s 1801 letter about his hearing</a>.</p>
+  </details>
+</div>
+<!-- piece-information:end -->
+      </div>
+      <button id="panel-scroll-cue" class="panel-scroll-cue" type="button" aria-controls="piece-reading" hidden>More <span aria-hidden="true">↓</span></button>
+    </aside>
+  </section>
+  <p id="message" role="status" aria-live="polite"></p>
+  <p id="focus-status" class="sr-only" role="status"></p>
+  <p id="focus-help" class="sr-only">Visual focus keeps the full ensemble playing. Select a row to highlight its notes and effects and dim the others. Select it again to restore all instruments.</p>
+
+  <noscript>This player needs JavaScript to animate the score. Enable JavaScript and reload.</noscript>
+</main>
+</body>
+</html>

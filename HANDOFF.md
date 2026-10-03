@@ -1,5 +1,9 @@
 # Start here: Mosso handoff
 
+## GitHub and production hosting, 3 October 2026
+
+Lance authorized a private Mosso GitHub repository, automatic Vercel deployments, and all four existing players at playmosso.com. This supersedes earlier no-deployment notes for this setup. Start with `docs/hosting.md` for configuration and verification. All four prepared players now live in `app/`; homepage links use permanent same-site paths. Only browser files are packaged into `dist/`. Shared runtime and musical assets are preserved. No backend or environment variables are required. Lance explicitly confirmed clearance to publish the Mozart recording and separate wind parts in this chat; original provenance statements remain historical source evidence. This records his clearance, not new legal research or musical listening acceptance.
+
 ## Unwired design and audience checkpoint, 3 October 2026
 
 Player and repertoire changes are saved in `80b67fd`, after the homepage checkpoint `03dc025`. Lance also authorized preserving the other agents' design and audience work. Start with [design continuation](docs/design-continuation.md): the complete 12-instrument miniature study is now in `source/instrument-miniatures/`, the three atmospheric player mockups and their layout caveat are in `source/backgrounds/atmosphere-study/`, and the beehiiv direction is in `docs/new-piece-email-signup-spec.md`. Selected images were copied byte for byte from the original studies; prompts, hashes, revisions, and review galleries are retained. Original scratch material remains intact. These are saved assets and proposals, not new player integrations, account changes, or email sends.

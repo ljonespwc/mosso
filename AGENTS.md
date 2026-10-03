@@ -10,7 +10,7 @@ Read `README.md` and `HANDOFF.md` first. The current app is `app/`; the source m
 - Preserve user changes and approved results. Verify operational claims against current files/runtime.
 - Ask before destructive actions, external sends, spend, production deployment, or changes to live integrations. Ordinary reversible work inside an authorized task can proceed.
 - Keep new visual work in the existing browser app. Do not resume the old video-production approach as the runtime.
-- Keep GitHub and Vercel setup separate until requested. Do not infer deployment authorization from the existence of this project.
+- Hosting is documented in `docs/hosting.md`. Use Mosso / `mosso` for GitHub and Vercel. A push to `main` deploys production, so treat it as a production action and follow the current request. Never add automatic local Git hooks that push on commit.
 
 ## Musical and visual principles
 

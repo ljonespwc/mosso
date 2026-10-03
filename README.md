@@ -24,7 +24,7 @@ From this project folder:
 
     python3 app/serve.py
 
-The homepage opens at http://127.0.0.1:8050/. Mendelssohn opens at `/player.html`; the other three cards currently link to separate local servers on ports 8054–8056. Their source READMEs describe preparing and serving those outputs. A clean checkout preserves the inputs and recipes, but those ignored scratch builds need regenerating. For the main app's usual local port, use:
+The homepage opens at http://127.0.0.1:8050/. Mendelssohn opens at `/player.html`; the other three cards open prepared players under `/pieces/` on the same server. All four prepared players are committed and work from a clean checkout. For the main app's usual local port, use:
 
     python3 app/serve.py --port 8051
 
@@ -68,13 +68,13 @@ The prepared complete-finale assets are already in `app/assets/`, ready for list
 
 This offline command needs NumPy, Pillow, CairoSVG, and FFmpeg, and currently uses macOS fonts. Source-stage requirements are recorded in `source/mendelssohn-octet/requirements.txt`. The recipe command in [adding a piece](docs/adding-a-piece.md) produces a separate runnable preview, musical review report, and verification results from the preserved sources. It keeps the active player unchanged. Alignment and export are reusable; the LilyPond importer remains a checked adapter for this edition, not an arbitrary-score importer.
 
-## Git and future hosting
+## Git and hosting
 
-The product, Codex project label, and local Git description are **Mosso**. The checkout remains at `/Users/lancejones/projects/scorelight` by Lance's choice so this Codex workspace continues working. There is no remote repository to rename.
+The product is **Mosso**. The private repository is [ljonespwc/mosso](https://github.com/ljonespwc/mosso). The checkout remains at `/Users/lancejones/projects/scorelight` so this Codex workspace continues working.
 
-The accepted excerpt player is saved in baseline commit `a67f5a7` on `main`, including the application, prepared playback assets, original score source, and documentation. The complete-finale implementation is saved in milestone commit `7fc4e30`. Local archives, scratch files, caches, and the Python environment are intentionally ignored. No remote is configured, and nothing has been pushed or deployed.
+The full Git history is retained, including excerpt baseline `a67f5a7` and complete-finale milestone `7fc4e30`. Original sources, recipes, and prepared assets for all four players are versioned. Local archives, scratch files, caches, and the Python environment remain ignored.
 
-The browser is static HTML, CSS, JavaScript modules, images, JSON, and audio. `app/` is the intended site directory for eventual Vercel hosting. The Python server is only a local preview tool. No Vercel project has been linked or configured; deployment is separate work.
+See [the hosting runbook](docs/hosting.md) for Vercel setup and verification. The Vercel project is `mosso`; pushes to `main` deploy to **playmosso.com**, while other branches receive previews. Local commits alone do not deploy. `node scripts/build-site.mjs` copies browser files from `app/` into ignored `dist/`, excluding source material, tools, and reports. Prepared music remains committed; hosting needs no offline engraving toolchain, runtime environment variables, Supabase, or database. Email signup is separate work.
 
 ## Continue next session
 
