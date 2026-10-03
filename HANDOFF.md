@@ -1,5 +1,11 @@
 # Start here: Mosso handoff
 
+## Share-card readability refinement, 3 October 2026
+
+After testing the deployed cards in Slack, Apple Messages, and X, Lance approved a cleaner small-preview treatment and requested commit, push, and deployment. All five v2 cards remove the image-baked CTA and tiny domain; the homepage also drops its subtitle. Piece cards have short composer surnames, larger/brighter composer and movement labels, and no catalogue numbers. Beethoven's engraving has a modest brightness lift. Existing preview titles/descriptions, score passages, notation, and player behaviour stay unchanged. The original v1 images remain available; metadata uses new v2 image URLs.
+
+Verification covers all five 1200 × 630 PNGs, 350px-wide browser previews, static metadata, and the exact staged site build. Evidence is in ignored `scratch/share-card-refinement/`. Actual v2 platform presentation is still a user check. The five pending sky backgrounds and their local integration remain excluded from this release. Follow the hosting runbook to verify the resulting production revision.
+
 ## Share cards and Octet URL, release checkpoint, 3 October 2026
 
 Lance approved the homepage/Vivaldi card study and requested wiring it across the site. Five 1200 × 630 static PNG cards now live in `app/images/share/`; every public page has its own initial-HTML Open Graph and X large-image metadata, descriptive copy, alt text, and canonical URL. The real logo and each movement's prepared notation supply the artwork. Start with [the share-card source and update workflow](source/share-cards/README.md); `source/share-cards/` provides the manifest, reproducible renderer, and gallery. Local gallery: `http://127.0.0.1:8057/source/share-cards/`. There is no added page-runtime dependency or hosted card service.

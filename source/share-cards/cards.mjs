@@ -13,9 +13,7 @@ for (const c of cards) {
       <canvas width="2400" height="1260" id="${c.id}-score"></canvas>
       <div class="brand"><img src="../../app/brand/mosso-bloom.png" alt=""><p class="brand-name">mosso</p></div>
       <div class="copy">${c.composer ? `<p class="composer">${escape(c.composer)}</p>` : ''}<h2>${escape(c.heading)}</h2>
-      ${c.movement ? `<p class="movement">${escape(c.movement)}</p>` : `<p>${escape(c.subtitle)}</p>`}</div>
-      <div class="signature">Watch &amp; listen <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-      <span class="url">playmosso.com</span>
+      ${c.movement ? `<p class="movement">${escape(c.movement)}</p>` : ''}</div>
     </article>` : `<img class="exported" src="../../app/images/share/${escape(c.image)}" alt="${escape(c.alt)}" width="1200" height="630">`}</div>
     <div class="preview"><small>PLAYMOSSO.COM</small><h3>${escape(c.title)}</h3><p>${escape(c.description)}</p></div>
     <p class="notes"><a href="../../app/images/share/${escape(c.image)}" target="_blank">Exported image ↗</a> · <a href="?card=${c.id}" target="_blank">Artwork source ↗</a><br>Score passage begins at ${c.start} seconds. Staff ${c.staffRange[0]+1}–${c.staffRange[1]+1} from the prepared score.</p>`;
@@ -38,6 +36,8 @@ async function paint(c) {
   const atlases=new Map(await Promise.all(sheets.map(async s=>[s,await loadImage(root+data.atlases[s])])));
   const tiles=await Promise.all(Array.from({length:last-first+1},(_,n)=>loadImage(root+data.tiles[first+n])));
   ctx.scale(2,2); ctx.fillStyle='#101211'; ctx.fillRect(0,0,1200,630);
+  // Lift only the engraving; preserve the dark background and all musical data.
+  ctx.filter=`brightness(${c.notationBrightness || 1})`;
   // Crop between complete staves, retaining original spacing and uniform scale.
   const y=(value)=>y0+(value-centres[lo])*scale;
   const cropTop=lo===0 ? 0 : y((centres[lo-1]+centres[lo])/2);
