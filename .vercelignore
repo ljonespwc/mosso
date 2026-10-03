@@ -1,0 +1,13 @@
+archive/
+scratch/
+source/
+.venv/
+venv/
+node_modules/
+dist/
+.env
+.env.*
+docs/
+app/tools/
+app/verify_*
+__pycache__/
