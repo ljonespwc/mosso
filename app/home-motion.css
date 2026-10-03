@@ -43,7 +43,8 @@
 .quiet-accent { color: var(--accent); }
 .gather-accent { color: #eab25d; }
 .new-accent { color: #b4b8e5; }
-.quiet-accent, .gather-accent, .new-accent {
+.quiet-accent, .gather-accent, .new-accent,
+.hero-link, .choose-music {
   text-shadow:
     0 0 .2em color-mix(in srgb, currentColor 50%, transparent),
     0 0 .5em color-mix(in srgb, currentColor 28%, transparent),
