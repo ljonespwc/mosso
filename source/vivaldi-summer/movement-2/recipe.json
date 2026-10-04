@@ -1,0 +1,78 @@
+{
+  "id": "vivaldi-summer-2",
+  "source": {
+    "adapter": "vivaldi-summer-remaining",
+    "directory": ".."
+  },
+  "recording": "harrison-summer-2.oga",
+  "portraits": "../../instrument-miniatures/imagegen",
+  "reviewed_anchors": "timing.json",
+  "about": "about.html",
+  "piece": {
+    "title": "The Four Seasons: Summer",
+    "composer": "ANTONIO VIVALDI",
+    "work": "The Four Seasons: Summer, RV 315",
+    "movement": "II. Adagio \u2014 Presto",
+    "performer": "John Harrison \u00b7 Wichita State University Chamber Players \u00b7 Robert Turizziani",
+    "credit_line": "Recording: John Harrison \u00b7 CC BY-SA 4.0 \u00b7 Score: Mutopia \u00b7 CC BY-SA 3.0",
+    "bars": 22,
+    "beats_per_bar": 4,
+    "bar_beats": [
+      0.0,
+      4.0,
+      8.0,
+      12.0,
+      16.0,
+      20.0,
+      24.0,
+      28.0,
+      32.0,
+      36.0,
+      40.0,
+      44.0,
+      48.0,
+      52.0,
+      56.0,
+      60.0,
+      64.0,
+      68.0,
+      72.0,
+      76.0,
+      80.0,
+      84.0,
+      88.0
+    ],
+    "parts": [
+      {
+        "name": "Solo violin",
+        "clef": "G",
+        "color": "#ffd477",
+        "portrait": "violin"
+      },
+      {
+        "name": "Violin I",
+        "clef": "G",
+        "color": "#ffad65",
+        "portrait": "violin"
+      },
+      {
+        "name": "Violin II",
+        "clef": "G",
+        "color": "#f2779c",
+        "portrait": "violin"
+      },
+      {
+        "name": "Viola",
+        "clef": "C",
+        "color": "#afa0ff",
+        "portrait": "viola"
+      },
+      {
+        "name": "Cello",
+        "clef": "F",
+        "color": "#66eadb",
+        "portrait": "cello"
+      }
+    ]
+  }
+}

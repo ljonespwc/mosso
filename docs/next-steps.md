@@ -1,14 +1,14 @@
 # Next conversation
 
-Updated 3 October 2026 for the completion-first repertoire direction.
+Updated 4 October 2026 for the Four Seasons source checkpoint and approved collection-page direction.
 
 Hosting update, 3 October 2026: Lance subsequently authorized and completed private GitHub/Vercel setup at playmosso.com. See `hosting.md`. This supersedes the older no-deployment statements below for that setup; future publication still follows the current request. All four existing players are now committed under `app/` and served from one origin.
 
 ## Current priority
 
-**Complete the works already started before adding new compositions.** Lance's durable checklist is [the movement completion plan](movement-completion-plan.md): every movement of the Mendelssohn Octet, Beethoven's Fifth, Mozart K.467, and the complete Four Seasons cycle, with built/missing status and continuation links. Four complete movements are built; 19 remain. Summer I and II are the recommended next milestone. This documentation request does not start those builds. Moonlight, Berlioz, and other new-work candidates are deferred unless Lance changes direction.
+**Complete the works already started before adding new compositions.** Lance's durable checklist is [the movement completion plan](movement-completion-plan.md). Fifteen complete movements are built; eight remain across Mendelssohn, Beethoven, and Mozart. All twelve Four Seasons movements are built, with eleven new local players awaiting listening acceptance and public promotion. Use [the local review guide](four-seasons-local-review.md) and `source/four-seasons-review.json` for the final builds. Moonlight, Berlioz, and other new-work candidates remain deferred unless Lance changes direction.
 
-Summer III is built in `scratch/vivaldi-preview-v7/`; read [its review](../source/vivaldi-summer/REVIEW.md) and collect Lance's listening feedback. “Preview” describes development review, not an excerpt or limited recording.
+Lance approved checkpointing the existing UI and Four Seasons source preparation in separate commits, then returning to the dedicated collection-page design. Keep one homepage card for The Four Seasons and group its twelve movements under four seasons on an intermediary page. Mockups are in ignored `scratch/mosso-design/library-architecture/`; the new page is not implemented yet. Preserve the current homepage logo/hero and player sharing controls. The local review hub is http://127.0.0.1:8060/; “preview” means development review of complete movements.
 
 ## Existing movement and UI review notes
 
@@ -24,7 +24,7 @@ The accepted 46-second player remains preserved in Git baseline `a67f5a7`. The f
 
 ## Resume here
 
-1. Check Git status and the local homepage at http://127.0.0.1:8051/, then follow its listing to `/player.html`. Continue player work in `app/player.html`; `app/index.html` and `app/home.css` now own the separately requested entry page. The recipe command creates a separate preview on port 8054 when started; verify current process and Git state before assuming a preview is still running.
+1. Check Git status, `HANDOFF.md`, and the current runtime. Homepage files are `app/index.html`, `app/home.css`, and `app/home-motion.css`; existing players are `app/pieces/*/index.html`, sharing the root app runtime/styles. The old `/player.html` is a redirect. Use `node scripts/serve.mjs --port 8057` for the full app and the review guide for the separate Four Seasons hub. Verify listeners before starting another server. Prepared previews are UI snapshots; use the documented `--refresh-player` option when bringing later UI changes into them.
 2. Review timing and notation across the whole movement, especially grace notes, trills, alternating tremolos, sparse passages, and the natural ending. Automated alignment and independent acoustic checks are evidence, not exact tracking of every instrument. Keep reviewed timing corrections in the alignment inputs rather than hard-coding visual triggers.
 3. Use the movement completion plan to choose the next missing movement within the existing works. Reuse preparation and verification, improving import support only when the selected score requires it. Update the checklist after each completed build and listening review. Do not treat the older library-size target as permission to add unchosen works or redesign library navigation.
 4. Preserve the accepted UI, note effects, grayscale/colour portrait activity, and visual-only focus. Review the new information panel and shared typography/colours with Lance. Instrument-specific styling remains a discussion topic.
@@ -33,4 +33,4 @@ The accepted 46-second player remains preserved in Git baseline `a67f5a7`. The f
 
 V9's five note effects plus dynamics. Ensemble texture, theme handoffs, and phrase arcs were reviewed and rejected; their experiment remains archived. Keep the human recording, readable scrolling notation, fixed portraits, volume, fullscreen, one timeline/bar counter, and the complete source/recording disclosure inside About the piece. No new visual effects were introduced for the complete finale.
 
-The 12/15-part benchmarks remain synthetic. This new eight-part, full-recording test adds real duration evidence but does not prove arbitrary-score ingestion, arbitrary instrument support, or performance on every device. No deployment, external publication, or scheduled continuation is authorized.
+The 12/15-part benchmarks remain synthetic; use the concrete prepared scores and their review evidence for current coverage. The 4 October request authorizes the existing UI release and a separate source checkpoint. Publication of the eleven new movements and collection-page implementation remain separate from that release; no scheduled continuation is authorized.

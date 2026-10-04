@@ -1,0 +1,40 @@
+{
+  "score": {
+    "original": "reference/summer-lys.zip",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=336",
+    "download": "https://www.mutopiaproject.org/ftp/VivaldiA/O8/summer/summer-lys.zip",
+    "edition": "Mutopia-2010/02/08-336",
+    "license": "CC BY-SA 3.0",
+    "source": "Performers\u2019 Facsimiles",
+    "typesetter": "smailliw (at) gmail.com",
+    "preservation": "Original archive and extracted LilyPond unchanged; checked derived MusicXML with source file/line addresses."
+  },
+  "sha256": {
+    "reference/summer-lys.zip": "dfd47c6ea01078ec8828e51f55011441af87fec0ae48d708e22003f320e4c044",
+    "lilypond/summer3d.ly": "219945520043d07e6712f6947cbd32f28084aa1b9bbc6814b5fae2e18e366036",
+    "lilypond/summer2d.ly": "92e7e0a9000fd895438c74d9333259a447410f9491d97b9f04bf1c5872d9dff5",
+    "lilypond/summer-violin2.ly": "cf5ba220866153ae046810eef8ebbb7c7da1a70fe08221eb0503f941fb492820",
+    "lilypond/summer2.ly": "27c006ef013d3ba9c3027d72d6402776961f4b6b9bd1b4aa6296bffe18bfb197",
+    "lilypond/summer1d.ly": "42329d5fd94c6a7f2b54de420cf1f2725897518611d49c41a7a1ea6fe607ad62",
+    "lilypond/summer3a.ly": "2941df50917d8e00f4cb74613dabd2778a786b333acea3844384227cff3eeb7a",
+    "lilypond/summer-header.ly": "cd909844b53a1eed64338a6511ec4b8c013e409d3c5c1bc99ce6a0dd68802a64",
+    "lilypond/summer3.ly": "86c5523503c93534a7932450b039743d6d52848cf79d88a03e3294e1528a260d",
+    "lilypond/summer2a.ly": "2fbfe6f947860e204710d7eefe976a9df1913fc7cc6e0cf4002d9344863994ff",
+    "lilypond/summer-viola.ly": "1b719a81b0f14ae4dd667f56e910377c8fb98fba1da6fd3ae11f2763ade9aa6d",
+    "lilypond/summer1a.ly": "15fa54a36bc5bf6ef0de1e65d9468392664ce2dcb1d7693e09cef80812069631",
+    "lilypond/summer3b.ly": "f4189814e3c420380496d4c748fa709fbe0fb3e8a6a2ed7f8618f738357ec0af",
+    "lilypond/summer-sonnet.ly": "a72ea0c6f961c1fb6f64dff0a5416041e81fd63eea3343a359c9e38ed0ba955d",
+    "lilypond/summer2b.ly": "77ec51f50f98e6cb49498290aed9faccac6d69dcc15e3d050f859af3ee935cbc",
+    "lilypond/summer1f.ly": "f561cec7e5fb97e53ac53e2dcfb64ddaa1c1389b8e8650f4a362e0db6578937a",
+    "lilypond/summer-score.ly": "998efe5801fb12e6f500a7e5356e40fdcdd70f43c490fa14f18e6b23b28d777a",
+    "lilypond/summer3f.ly": "ca1d5a2a0dcaa462275b727e94b55619fba0d41319d0a2240c1145e081ee66fc",
+    "lilypond/summer1b.ly": "4dcc4d04f519fdeaead75bdc27b40848892c0087573db0954fde833dd35d216d",
+    "lilypond/summer-cello.ly": "e2a63dfe917b525f09ab9581a8a44a961af34e88bffbabb9d3f7757a87d9fc31",
+    "lilypond/summer1c.ly": "6cd3912a7f368c44e0a6263750fa8b3b5f3596769f9bcc5f7bbcb24e8a531411",
+    "lilypond/summer3c.ly": "53cf7c454e9e4a81d3796e22f6a73f7a364b600c035d00458d1a81e252169d0e",
+    "lilypond/summer-violin1.ly": "dfee991076080fa8ee680c6a1b70c155fc4f033aa3258ce01476fbf9c476d706",
+    "lilypond/summer1.ly": "af1b955c9adef94c7824874f3e228821a8ee0958120601b4cbaae7b31f3dcd50",
+    "lilypond/summer2c.ly": "48ca68911b6b568a30412a9dc6434dbd333fd042300b93f6c646da5a7436a82a",
+    "lilypond/summer-solo.ly": "472a5e3d35cd7d9edffe93c283dd19b651088252b641716f612aafbd3e4c448a"
+  }
+}

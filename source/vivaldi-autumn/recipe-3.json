@@ -1,0 +1,53 @@
+{
+  "id": "vivaldi-autumn-3",
+  "source": {
+    "adapter": "vivaldi-autumn",
+    "directory": "."
+  },
+  "recording": "harrison-autumn-3.oga",
+  "portraits": "../instrument-miniatures/imagegen",
+  "reviewed_anchors": "timing-3.json",
+  "about": "about-3.html",
+  "piece": {
+    "title": "The Four Seasons: Autumn",
+    "composer": "ANTONIO VIVALDI",
+    "work": "The Four Seasons: Autumn, RV 293",
+    "movement": "III. Allegro",
+    "performer": "John Harrison \u00b7 Wichita State University Chamber Players \u00b7 Robert Turizziani",
+    "credit_line": "Recording: John Harrison \u00b7 CC BY-SA 4.0 \u00b7 Score: Mutopia \u00b7 CC BY-SA 3.0",
+    "bars": 157,
+    "beats_per_bar": 1.5,
+    "parts": [
+      {
+        "name": "Solo violin",
+        "clef": "G",
+        "color": "#ffd477",
+        "portrait": "violin"
+      },
+      {
+        "name": "Violin I",
+        "clef": "G",
+        "color": "#ffad65",
+        "portrait": "violin"
+      },
+      {
+        "name": "Violin II",
+        "clef": "G",
+        "color": "#f2779c",
+        "portrait": "violin"
+      },
+      {
+        "name": "Viola",
+        "clef": "C",
+        "color": "#afa0ff",
+        "portrait": "viola"
+      },
+      {
+        "name": "Cello",
+        "clef": "F",
+        "color": "#66eadb",
+        "portrait": "cello"
+      }
+    ]
+  }
+}

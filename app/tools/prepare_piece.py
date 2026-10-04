@@ -28,7 +28,13 @@ APP = ROOT/'app'
 ADAPTERS = {'mendelssohn-octet-finale': ('source/mendelssohn-octet', 'adapter_finale'),
             'beethoven-symphony-5-first': ('source/beethoven-symphony-5', 'adapter_beethoven'),
             'mozart-piano-concerto-21-andante': ('source/mozart-piano-concerto-21', 'adapter_mozart'),
-            'vivaldi-summer-presto': ('source/vivaldi-summer', 'adapter_vivaldi')}
+            'vivaldi-summer-presto': ('source/vivaldi-summer', 'adapter_vivaldi'),
+            'vivaldi-spring': ('source/vivaldi-spring', 'adapter_spring'),
+            'vivaldi-summer-remaining': ('source/vivaldi-summer', 'adapter_summer_movements'),
+            'vivaldi-autumn': ('source/vivaldi-autumn', 'adapter_autumn'),
+            'vivaldi-winter-1': ('source/vivaldi-winter', 'adapter_winter'),
+            'vivaldi-winter-2': ('source/vivaldi-winter', 'adapter_winter'),
+            'vivaldi-winter-3': ('source/vivaldi-winter', 'adapter_winter')}
 FONTS = ['/System/Library/Fonts/Supplemental/Baskerville.ttc',
          '/System/Library/Fonts/HelveticaNeue.ttc',
          '/System/Library/Fonts/Supplemental/Arial Bold.ttf']
@@ -196,8 +202,8 @@ def build_preview(player, piece, about):
         if path.suffix in ('.js', '.mjs', '.css') and not path.name.startswith('verify_'):
             shutil.copyfile(path, player/path.name)
     shutil.copyfile(APP/'serve.py', player/'serve.py')
-    shutil.copytree(APP/'brand', player/'brand')
-    shutil.copytree(APP/'backgrounds', player/'backgrounds')
+    shutil.copytree(APP/'brand', player/'brand', dirs_exist_ok=True)
+    shutil.copytree(APP/'backgrounds', player/'backgrounds', dirs_exist_ok=True)
     page = (APP/'pieces/mendelssohn-octet/index.html').read_text()
     # The hosted Octet uses shared root assets; independent previews own assets/.
     page = page.replace(' data-assets="../../assets/"', '')
@@ -206,6 +212,9 @@ def build_preview(player, piece, about):
     page = re.sub(r'((?:href|src)=")\.\./\.\./', r'\1', page)
     # Unpublished imports must not inherit the Octet's production URL or share card.
     page = re.sub(r'  <!-- social-preview:start -->.*?  <!-- social-preview:end -->\n', '', page, flags=re.S)
+    page = page.replace('<body>', '<body data-local-preview>')
+    # Standalone review servers do not host the feedback API/page.
+    page = page.replace('href="/feedback/"', 'href="https://playmosso.com/feedback/"')
     page = re.sub(r'<title>.*?</title>', lambda _: '<title>'+html.escape(piece['title'])+' — Mosso</title>', page)
     page = re.sub(r'(<canvas[^>]*aria-label=")[^"]*', r'\1Scrolling score with live note illumination.', page)
     page, count = re.subn(r'<!-- piece-information:start -->.*?<!-- piece-information:end -->',
@@ -213,6 +222,23 @@ def build_preview(player, piece, about):
                          page, flags=re.S)
     require(count == 1, 'Player template needs one piece-information slot')
     (player/'index.html').write_text(page)
+
+
+def refresh_preview(recipe_path, output):
+    """Update an existing local player's UI without regenerating musical assets."""
+    recipe_path, output = recipe_path.resolve(), output.resolve()
+    require(output.is_relative_to(ROOT/'scratch'), 'Refresh is limited to scratch previews')
+    report = read(output/'review.json')
+    require((ROOT/report['recipe']).resolve() == recipe_path, 'Recipe does not match this preview')
+    require(report['status'] == 'ready-for-review', 'Refresh needs a successfully prepared preview')
+    player = output/'player'
+    require(not player.is_symlink(), 'Refresh cannot follow a player symlink')
+    require((player/'assets/score.json').is_file(), 'Preview score is missing')
+    recipe = read(recipe_path)
+    about = recipe_path.parent/recipe['about']
+    require(about.is_file(), 'Preview information is missing')
+    build_preview(player, recipe['piece'], about)
+    print(f'Refreshed player UI: {player}; musical assets unchanged')
 
 
 def stamp(seconds):
@@ -362,9 +388,13 @@ if __name__ == '__main__':
     parser.add_argument('--output', type=Path, required=True)
     parser.add_argument('--cache', type=Path, default=ROOT/'scratch/preparation-cache')
     parser.add_argument('--port', type=int, default=8054, help='Port shown in the preview instructions; does not start a server')
+    parser.add_argument('--refresh-player', action='store_true', help='Refresh only the UI in an existing scratch preview')
     args = parser.parse_args()
     try:
-        prepare(args.recipe, args.output, args.cache, args.port)
+        if args.refresh_player:
+            refresh_preview(args.recipe, args.output)
+        else:
+            prepare(args.recipe, args.output, args.cache, args.port)
     except Exception as error:
         print(f'Preparation stopped: {error}', file=sys.stderr)
         sys.exit(1)

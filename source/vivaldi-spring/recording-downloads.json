@@ -1,0 +1,25 @@
+[
+  {
+    "file": "harrison-spring-1.oga",
+    "page": "https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_1_Spring_mvt_1_Allegro_-_John_Harrison_violin.oga",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Vivaldi_-_Four_Seasons_1_Spring_mvt_1_Allegro_-_John_Harrison_violin.oga?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "sha256": "67ada06f97697196d67ce26c06e5c61700e7b79b0321b7f04571a4eb7435d4d3",
+    "duration": 215.28
+  },
+  {
+    "file": "harrison-spring-2.oga",
+    "page": "https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_1_Spring_mvt_2_Largo_-_John_Harrison_violin.oga",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Vivaldi_-_Four_Seasons_1_Spring_mvt_2_Largo_-_John_Harrison_violin.oga?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "sha256": "6cbca92e88c875f5ad1fa49480d83dac44138538a2c1f565462609f0cc071bc7",
+    "duration": 171.64
+  },
+  {
+    "file": "harrison-spring-3.mp3",
+    "page": "https://freemusicarchive.org/music/John_Harrison_with_the_Wichita_State_University_Chamber_Players/The_Four_Seasons_Vivaldi/03_-_Vivaldi_Spring_mvt_3_Allegro_-_John_Harrison_violin/",
+    "download": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Oddio_Overplay/John_Harrison_with_the_Wichita_State_University_Chamber_Players/The_Four_Seasons_Vivaldi/John_Harrison_with_the_Wichita_State_University_Chamber_Players_-_03_-_Spring_Mvt_3_Allegro_pastorale.mp3",
+    "sha256": "b798318f991e1d3838481c5302ee144e3e90721221962adace705b8c586bac32",
+    "mirror": "FMA mirror of the same John Harrison/Wichita State performance; includes complete original 4:14 file, not the later Commons trimmed revision.",
+    "license": "CC BY-SA 3.0 (FMA); performer also licenses WSU recording CC BY-SA4.0",
+    "duration": 254.16
+  }
+]

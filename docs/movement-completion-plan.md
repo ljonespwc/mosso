@@ -1,10 +1,10 @@
 # Complete the existing works
 
-Updated 3 October 2026. This is the canonical movement checklist for the next repertoire sessions.
+Updated 4 October 2026. This is the canonical movement checklist for the next repertoire sessions.
 
 **Lance's direction:** finish the works already started before adding more symphonies, concertos, or other compositions with only one movement available. Moonlight Sonata, Symphonie fantastique, and other new-work candidates are deferred unless Lance changes that priority.
 
-For Vivaldi, this plan treats the existing Four Seasons selection as the **entire four-concerto cycle**. Completing Summer is the first, smaller milestone; completing Summer alone does not complete The Four Seasons.
+For Vivaldi, this plan treats the existing Four Seasons selection as the **entire four-concerto cycle**. All twelve movements are now built, with eleven new local preparations awaiting listening review. Coverage is complete; acceptance and release remain separate.
 
 ## Progress at a glance
 
@@ -13,10 +13,10 @@ For Vivaldi, this plan treats the existing Four Seasons selection as the **entir
 | Mendelssohn: Octet in E-flat major, Op. 20 | 1 | 3 | 4 |
 | Beethoven: Symphony No. 5 in C minor, Op. 67 | 1 | 3 | 4 |
 | Mozart: Piano Concerto No. 21 in C major, K. 467 | 1 | 2 | 3 |
-| Vivaldi: The Four Seasons, Op. 8, Nos. 1–4 | 1 | 11 | 12 |
-| **Total** | **4** | **19** | **23** |
+| Vivaldi: The Four Seasons, Op. 8, Nos. 1–4 | 12 | 0 | 12 |
+| **Total** | **15** | **8** | **23** |
 
-Within the Vivaldi total, Summer has **one of three movements built, with two missing**. The other nine missing movements belong to Spring, Autumn, and Winter. They are not additional items beyond the 19 above.
+The eleven new Vivaldi movements are available together at **http://127.0.0.1:8060/** for local review. Source recipes, exact build paths, revisions, and listening priorities are in [the Four Seasons review handoff](four-seasons-local-review.md).
 
 A checked box below means a **complete movement has been built**, not that its timing, edition, or release status has been accepted. Mendelssohn's finale is the accepted baseline. Beethoven I, Mozart II, and Summer III are built for review. “Preview” has meant development status, never shortened musical content. Durations refer to our selected recordings, not a fixed duration prescribed by the composition.
 
@@ -56,44 +56,40 @@ Retain one piano identity across its two staves, with individual orchestral play
 
 ### Spring — Concerto in E major, Op. 8, No. 1, RV 269
 
-- [ ] I. Allegro — missing.
-- [ ] II. Largo e pianissimo sempre — missing.
-- [ ] III. Allegro pastorale — missing.
+- [x] I. Allegro — complete local build, **3:35**; listening review pending.
+- [x] II. Largo e pianissimo sempre — complete local build, **2:52**; listening review pending.
+- [x] III. Allegro pastorale — complete local build, **4:14**; listening review pending.
 
 ### Summer — Concerto in G minor, Op. 8, No. 2, RV 315
 
-- [ ] I. Allegro non molto — missing; recommended next build.
-- [ ] II. Adagio e piano – Presto e forte — missing; completes Summer after I.
-- [x] III. Presto — built, **2:39**; ready for Lance's listening review.
+- [x] I. Allegro non molto — complete local build, **5:02**; listening review pending.
+- [x] II. Adagio — Presto — complete local build, **1:48**; listening review pending.
+- [x] III. Presto — existing complete **2:39** player; preserved unchanged.
 
 ### Autumn — Concerto in F major, Op. 8, No. 3, RV 293
 
-- [ ] I. Allegro — missing.
-- [ ] II. Adagio molto — missing.
-- [ ] III. Allegro — missing.
+- [x] I. Allegro — complete local build, **5:04**; listening review pending.
+- [x] II. Adagio molto — complete local build, **2:33**; listening review pending.
+- [x] III. Allegro — complete local build, **3:21**; listening review pending.
 
 ### Winter — Concerto in F minor, Op. 8, No. 4, RV 297
 
-- [ ] I. Allegro non molto — missing.
-- [ ] II. Largo — missing.
-- [ ] III. Allegro — missing.
+- [x] I. Allegro non molto — complete local build, **3:29**; listening review pending.
+- [x] II. Largo — complete local build, **2:12**; listening review pending.
+- [x] III. Allegro — complete local build, **3:13**; listening review pending.
 
-Movement order and titles: [Four Seasons structure reference](https://en.wikipedia.org/wiki/The_Four_Seasons#Structure).
-
-Existing source, recipe, correction map, and review: [Summer finale preparation](../source/vivaldi-summer/README.md). Current build: `scratch/vivaldi-preview-v7/player/assets/score.json`.
-
-Start recording research with the existing John Harrison / Wichita State University Chamber Players performance cycle. [Harrison's page](https://johnharrison.cc/the-four-seasons/) identifies the recording and its license. Each remaining audio file and score still needs its own coverage and provenance check. Summer's retained Mutopia reference archive covers the whole concerto, but a reference score alone is not a prepared, aligned movement. Do not apply the finale's correction map to other movements.
+All twelve use the John Harrison / Wichita State University Chamber Players performance cycle. The new movements retain complete Mutopia editions, five separate notated parts, full audio, source addresses, and credits. The existing Summer III source and correction map remain separate. [Exact source/review links and final build revisions](four-seasons-local-review.md).
 
 ## Where to resume
 
 1. Read this checklist and the chosen work's source README. Check current files and any listening feedback before proceeding.
-2. Recommended immediate sequence: Summer I, then Summer II, making one complete concerto. This is a recommendation for the next session, not a build started by this documentation task. The other work groups remain queued; no order between them has been committed.
+2. Review the eleven new Vivaldi movements locally, especially the timing checkpoints in the handoff. Apply concrete listening feedback before any promotion into the hosted library. Mendelssohn I–III, Beethoven II–IV, and Mozart I/III remain the eight unbuilt movements; no new import or ordering among those groups is authorized by this task.
 3. For each missing movement, select the complete score and human recording, verify all independent parts and performance order, then use the [existing preparation workflow](adding-a-piece.md). Missing-source rows above do not imply that MusicXML, audio, or reuse permissions have already been verified.
 4. Keep the existing built movements intact. Review the new movement's notation, timing, opening, ending, and any transition to the next movement before acceptance. Do not shorten a movement to work around an import problem.
 5. Update this file in the same session: check the built movement, record its actual recording duration and durable recipe/review links, update totals, and state whether listening acceptance is pending. Only call a whole work complete once every listed movement is built and reviewed.
 
-The original task created the backlog only; Lance subsequently authorized committing it with the player/repertoire checkpoint. It does not authorize automatic ingestion of all 19 movements, a library/navigation redesign, homepage label edits, or deployment. The completion-first priority replaces the older “choose another contrasting piece” direction.
+Lance subsequently authorized agents to prepare the remaining Four Seasons movements and bring local previews. That preparation is complete, with listening review pending. This does not authorize homepage/library promotion, committing other agents’ work, new-work ingestion, or deployment.
 
 ## Verification snapshot
 
-The four built statuses and durations above were checked against their generated `score.json` files on 3 October 2026. Revisions: Mendelssohn `a83f972cdced056a`; Beethoven `166e350786bf6c66`; Mozart `a2c5bfed75bb16e0`; Vivaldi `dbaef6b5864bc329`. Scratch builds and running ports are replaceable local outputs; source recipes and this checklist are the durable continuation points. Recheck files and server availability before claiming a link is live.
+The original four built statuses and durations were checked on 3 October 2026. The eleven new Vivaldi builds were checked against their final `score.json` and preparation reports on 4 October; exact revisions are in `source/four-seasons-review.json`. Revisions: Mendelssohn `a83f972cdced056a`; Beethoven `166e350786bf6c66`; Mozart `a2c5bfed75bb16e0`; Vivaldi `dbaef6b5864bc329`. Scratch builds and running ports are replaceable local outputs; source recipes and this checklist are the durable continuation points. Recheck files and server availability before claiming a link is live.

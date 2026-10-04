@@ -1,0 +1,193 @@
+{
+  "updated": "2026-10-04",
+  "status": "local-review",
+  "entries": [
+    {
+      "slug": "spring-1",
+      "season": "spring",
+      "movement": "I. Allegro",
+      "bars": 83,
+      "duration": 215.28,
+      "path": "scratch/four-seasons/spring/movement-1-v5/player",
+      "assetRevision": "1b0931336b8c9c13",
+      "automatedStatus": "ready-for-review",
+      "notes": 3200,
+      "alignmentEnd": 211.62,
+      "onsetAudit": {
+        "count": 127,
+        "medianAbsoluteMs": 32.7,
+        "p90AbsoluteMs": 60.78000000000001
+      }
+    },
+    {
+      "slug": "spring-2",
+      "season": "spring",
+      "movement": "II. Largo e pianissimo sempre",
+      "bars": 39,
+      "duration": 171.64,
+      "path": "scratch/four-seasons/spring/movement-2-v3/player",
+      "assetRevision": "3be65b4f571d38f7",
+      "automatedStatus": "ready-for-review",
+      "notes": 1046,
+      "alignmentEnd": 169.32,
+      "onsetAudit": {
+        "count": 14,
+        "medianAbsoluteMs": 18.6,
+        "p90AbsoluteMs": 66.43
+      }
+    },
+    {
+      "slug": "spring-3",
+      "season": "spring",
+      "movement": "III. Allegro pastorale",
+      "bars": 89,
+      "duration": 254.16,
+      "path": "scratch/four-seasons/spring/movement-3-v3/player",
+      "assetRevision": "07881c259b01bb6b",
+      "automatedStatus": "ready-for-review",
+      "notes": 2160,
+      "alignmentEnd": 240.84,
+      "onsetAudit": {
+        "count": 123,
+        "medianAbsoluteMs": 34.7,
+        "p90AbsoluteMs": 72.38000000000001
+      }
+    },
+    {
+      "slug": "summer-1",
+      "season": "summer",
+      "movement": "I. Allegro non molto",
+      "bars": 173,
+      "duration": 302.093333,
+      "path": "scratch/four-seasons/summer/preview-1-final/player",
+      "assetRevision": "5b2a6eb1e6665178",
+      "automatedStatus": "ready-for-review",
+      "notes": 3654,
+      "alignmentEnd": 297.5,
+      "onsetAudit": {
+        "count": 12,
+        "medianAbsoluteMs": 34.85,
+        "p90AbsoluteMs": 77.43
+      }
+    },
+    {
+      "slug": "summer-2",
+      "season": "summer",
+      "movement": "II. Adagio \u2014 Presto",
+      "bars": 22,
+      "duration": 107.72,
+      "path": "scratch/four-seasons/summer/preview-2-final/player",
+      "assetRevision": "b1f8eca5c206c444",
+      "automatedStatus": "ready-for-review",
+      "notes": 634,
+      "alignmentEnd": 104.10000000000001,
+      "onsetAudit": {
+        "count": 4,
+        "medianAbsoluteMs": 27.75,
+        "p90AbsoluteMs": 36.59
+      }
+    },
+    {
+      "slug": "autumn-1",
+      "season": "autumn",
+      "movement": "I. Allegro",
+      "bars": 115,
+      "duration": 304.226644,
+      "path": "scratch/four-seasons/autumn/preview-1-v2/player",
+      "assetRevision": "90b9b2aaddaf23c5",
+      "automatedStatus": "ready-for-review",
+      "notes": 3129,
+      "alignmentEnd": 299.26,
+      "onsetAudit": {
+        "count": 267,
+        "medianAbsoluteMs": 24.0,
+        "p90AbsoluteMs": 48.76000000000001
+      }
+    },
+    {
+      "slug": "autumn-2",
+      "season": "autumn",
+      "movement": "II. Adagio molto",
+      "bars": 45,
+      "duration": 152.693333,
+      "path": "scratch/four-seasons/autumn/preview-2-v3/player",
+      "assetRevision": "4a7649762ae5f850",
+      "automatedStatus": "ready-for-review",
+      "notes": 276,
+      "alignmentEnd": 150.36,
+      "onsetAudit": {
+        "count": 2,
+        "medianAbsoluteMs": 23.8,
+        "p90AbsoluteMs": 33.720000000000006
+      }
+    },
+    {
+      "slug": "autumn-3",
+      "season": "autumn",
+      "movement": "III. Allegro",
+      "bars": 157,
+      "duration": 201.16,
+      "path": "scratch/four-seasons/autumn/preview-3-v2/player",
+      "assetRevision": "5ec03e012e86ccbf",
+      "automatedStatus": "ready-for-review",
+      "notes": 3000,
+      "alignmentEnd": 197.42000000000002,
+      "onsetAudit": {
+        "count": 168,
+        "medianAbsoluteMs": 26.95,
+        "p90AbsoluteMs": 62.51000000000003
+      }
+    },
+    {
+      "slug": "winter-1",
+      "season": "winter",
+      "movement": "I. Allegro non molto",
+      "bars": 63,
+      "duration": 208.84,
+      "path": "scratch/four-seasons/winter/final-beamed-1/player",
+      "assetRevision": "b83849ac12d33ac9",
+      "automatedStatus": "ready-for-review",
+      "notes": 3728,
+      "alignmentEnd": 204.82,
+      "onsetAudit": {
+        "count": 187,
+        "medianAbsoluteMs": 49.8,
+        "p90AbsoluteMs": 88.56
+      }
+    },
+    {
+      "slug": "winter-2",
+      "season": "winter",
+      "movement": "II. Largo",
+      "bars": 18,
+      "duration": 132.333333,
+      "path": "scratch/four-seasons/winter/final-beamed-2/player",
+      "assetRevision": "e432188266a982f6",
+      "automatedStatus": "ready-for-review",
+      "notes": 868,
+      "alignmentEnd": 128.0,
+      "onsetAudit": {
+        "count": 98,
+        "medianAbsoluteMs": 25.05,
+        "p90AbsoluteMs": 64.99
+      }
+    },
+    {
+      "slug": "winter-3",
+      "season": "winter",
+      "movement": "III. Allegro",
+      "bars": 153,
+      "duration": 193.0,
+      "path": "scratch/four-seasons/winter/final-beamed-3/player",
+      "assetRevision": "749b108f5a4df020",
+      "automatedStatus": "ready-for-review",
+      "notes": 2792,
+      "alignmentEnd": 190.84,
+      "onsetAudit": {
+        "count": 34,
+        "medianAbsoluteMs": 45.7,
+        "p90AbsoluteMs": 86.54
+      }
+    }
+  ]
+}

@@ -1,5 +1,15 @@
 # Start here: Mosso handoff
 
+## Four Seasons source checkpoint and refreshed local players, 4 October 2026
+
+All twelve Four Seasons movements are built: Summer III remains the existing hosted player, and eleven new full movements remain local for Lance's listening review at http://127.0.0.1:8060/. Canonical source, recipe, provenance, original recording, timing corrections, and per-movement information are preserved under `source/vivaldi-{spring,summer,autumn,winter}/`. The exact final builds are listed in `source/four-seasons-review.json`; use [the review guide](docs/four-seasons-local-review.md) and [movement coverage](docs/movement-completion-plan.md).
+
+Lance authorized a separate source/preparation commit and push alongside UI release `9218ceb`; this does not publish the eleven players or add homepage cards. Shared preparation changes cover meter-aware beams, visible accidentals/tuplets, changing meters, and supported source ornaments. All 44 preparation regression tests, ten Octet interpretation tests, and all four concerto source suites pass. On macOS, the broad preparation suite needs `DYLD_FALLBACK_LIBRARY_PATH=/opt/homebrew/opt/cairo/lib` with this machine's Homebrew Cairo.
+
+The eleven final preview players were refreshed from the current app using the new `--refresh-player` preparation option. Their musical assets and revision IDs are unchanged. This is a UI-only refresh, documented in `docs/adding-a-piece.md`, and preserves each movement's information panel. Browser checks confirmed the current logo, Copy local link, and all five instrument rows in every preview; production sharing retains canonical URLs. Fullscreen entry was exercised, but the in-app browser returned from fullscreen before a stable capture, so this is not a sustained fullscreen visual review.
+
+Lance selected the dedicated collection-page direction: one homepage card for The Four Seasons, then four season groups containing three movement links each. The mockups and recommendation are in ignored `scratch/mosso-design/library-architecture/`. Collection-page implementation and public promotion remain the next task after this checkpoint; preserve the latest homepage hero/logo changes and the released player controls.
+
 ## Homepage and player UI release checkpoint, 4 October 2026
 
 Lance approved committing and pushing the accumulated homepage and player improvements before building the new collection page. This release includes the smaller homepage logo, centred hero copy, player home logo, Copy link invitation with clipboard fallbacks, first-play musical-note celebration, and per-piece background persistence. Hosted players copy their canonical public URLs. Explicit loopback review players show Copy local link and copy their own review URL; they never advertise an invented public movement route.

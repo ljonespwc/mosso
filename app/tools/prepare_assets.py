@@ -63,6 +63,10 @@ def prepare_assets(source, cache_dir, scale=2, artwork_only=False):
  COLORS=[p['color'] for p in PARTS];RGB=[tuple(bytes.fromhex(c[1:])) for c in COLORS]
  NS='http://www.w3.org/2000/svg';N={'s':NS};E.register_namespace('',NS);E.register_namespace('xlink','http://www.w3.org/1999/xlink')
  root=E.parse(R/'continuous.svg').getroot();mei=E.parse(R/'continuous.mei').getroot()
+ # Changing meters belong beside the moving notation. A single fixed opening
+ # meter would become misleading after a change (for example Summer I).
+ score_xml=E.parse(R/'display.musicxml').getroot()
+ inline_meter=len({(t.findtext('beats'),t.findtext('beat-type')) for t in score_xml.findall('.//attributes/time')})>1
  ids={el.get('{http://www.w3.org/XML/1998/namespace}id'):el for el in mei.iter()}
  es=json.load(open(R/'timed-notes.json'));rests=json.load(open(R/'rests.json'));anchors=json.load(open(R/'alignment.json'))
  bb=np.array([a['beat'] for a in anchors]);tt=np.array([a['time'] for a in anchors]);FINISH=float(tt[-1]);DURATION=C.get('audio_duration',FINISH+LEAD+.7)
@@ -138,6 +142,10 @@ def prepare_assets(source, cache_dir, scale=2, artwork_only=False):
      ng.set('transform',f'translate({warp(ax)-ax},0)');lanes[p].append(ng)
     elif cl=='tupletBracket':
      lanes[p].append(transform_geom(copy.deepcopy(r)))
+    elif cl=='meterSig' and inline_meter:
+     ng=copy.deepcopy(r);use=ng.find('.//s:use',N)
+     if use is not None:
+      ax,_=xyof(use);ng.set('transform',f'translate({warp(ax)-ax},0)');lanes[p].append(ng)
     elif cl=='bTrem':
      ev=byid[r.find('.//s:g[@class="note"]',N).get('id')]
      for use in r.findall('s:use',N):
@@ -182,7 +190,7 @@ def prepare_assets(source, cache_dir, scale=2, artwork_only=False):
     # MEI tstamp uses half-note beats in cut time; infer position from engraving instead.
     tx=warp(ax)
     ng.set('transform',f'translate({tx},{(centers[p]+64)*10}) scale(.62) translate({-ax},{-ay})');ng.set('fill','#899da3');ng.set('color','#899da3')
-   elif cl.split()[0] in ['dir','trill','turn','fermata','tempo']:
+   elif cl.split()[0] in ['dir','trill','turn','mordent','fermata','tempo']:
     use=ng.find('.//s:use',N);txt=ng.find('.//s:text',N)
     if use is not None:ax,ay=xyof(use)
     elif txt is not None:ax=float(txt.get('x'));ay=float(txt.get('y'))
@@ -252,7 +260,7 @@ def prepare_assets(source, cache_dir, scale=2, artwork_only=False):
    clef=st.find('s:g[@class="clef"]',N);cx,_=xyof(clef.find('s:use',N))
    gg=E.SubElement(inn2,'{'+NS+'}g',{'transform':f'translate({279-K*cx/10},{SCY[p]-K*centers[p]}) scale({K/10})','fill':'#899da8','color':'#899da8'})
    for g in st:
-    if g.get('class') in ['clef','keySig','meterSig']:gg.append(copy.deepcopy(g))
+    if g.get('class') in (['clef','keySig'] if inline_meter else ['clef','keySig','meterSig']):gg.append(copy.deepcopy(g))
   for p,part in enumerate(PARTS):
    if len(part.get('staff_clefs',[part['clef']]))>1:
     a=SCY[staff_index[(p,1)]]-36*K;b=SCY[staff_index[(p,2)]]+36*K;c=(a+b)/2

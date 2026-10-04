@@ -48,3 +48,7 @@ python3 scratch/vivaldi-preview-v7/player/serve.py --port 8056 --no-open
 Open <http://127.0.0.1:8056/>. The generated `review.md` and `review.json` contain stage results, input hashes, weak-match passages, and audit details. A successful preparation is ready for review, not automatically accepted.
 
 The accepted app assets, other prepared performances, and homepage are separate from this output. No commit, deployment, or homepage listing is part of this preview.
+
+## Complete first and second movements
+
+The new full Summer I and II preparations are documented in [REMAINING-MOVEMENTS.md](REMAINING-MOVEMENTS.md). They are local review builds; this existing finale source and player remain separate.

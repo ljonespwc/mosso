@@ -1,0 +1,54 @@
+{
+  "id": "vivaldi-winter-2",
+  "source": {
+    "adapter": "vivaldi-winter-2",
+    "directory": ".."
+  },
+  "recording": "../harrison-winter-2.ogg",
+  "portraits": "../../instrument-miniatures/imagegen",
+  "reviewed_anchors": "timing-corrections.json",
+  "about": "about.html",
+  "piece": {
+    "title": "The Four Seasons: Winter",
+    "composer": "ANTONIO VIVALDI",
+    "work": "The Four Seasons: Winter, RV 297",
+    "movement": "II. Largo",
+    "performer": "John Harrison \u00b7 Wichita State University Chamber Players \u00b7 Robert Turizziani",
+    "credit_line": "Recording: John Harrison \u00b7 CC BY-SA 4.0 \u00b7 Score: Mutopia \u00b7 CC BY-SA 3.0",
+    "bars": 18,
+    "beats_per_bar": 4,
+    "preserve_beams": false,
+    "parts": [
+      {
+        "name": "Solo violin",
+        "clef": "G",
+        "color": "#ffd477",
+        "portrait": "violin"
+      },
+      {
+        "name": "Violin I",
+        "clef": "G",
+        "color": "#ffad65",
+        "portrait": "violin"
+      },
+      {
+        "name": "Violin II",
+        "clef": "G",
+        "color": "#f2779c",
+        "portrait": "violin"
+      },
+      {
+        "name": "Viola",
+        "clef": "C",
+        "color": "#afa0ff",
+        "portrait": "viola"
+      },
+      {
+        "name": "Cello",
+        "clef": "F",
+        "color": "#66eadb",
+        "portrait": "cello"
+      }
+    ]
+  }
+}

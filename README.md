@@ -20,6 +20,8 @@ Three additional complete movements have their own hosted player paths and durab
 
 “Preview” in the preparation notes means a development build of a complete movement, not an excerpt. Review notes preserve remaining notation, alignment, and reuse questions. The [movement completion plan](docs/movement-completion-plan.md) tracks the movements still to add.
 
+All twelve Four Seasons movements are now prepared: eleven additional full movements join the existing Summer finale in a local review hub at http://127.0.0.1:8060/. Their source preparations are checkpointed separately from the player UI release. They are not yet public catalogue entries. See [the review guide](docs/four-seasons-local-review.md), [exact build manifest](source/four-seasons-review.json), and `--refresh-player` in [the preparation workflow](docs/adding-a-piece.md) to bring current UI changes into a local player without rebuilding music.
+
 ## Run locally
 
 From this project folder, with Node.js 22.16 or newer:

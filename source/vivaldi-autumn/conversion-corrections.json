@@ -1,0 +1,441 @@
+{
+  "reason": "Restore old-relative octave semantics verified against Mutopia solo PDF page 1 bars 24-27 and independently compiled MIDI.",
+  "sourceUntouched": true,
+  "movement": 1,
+  "referencePdf": "reference/autumn-a4-pdfs.zip:autumn-solo-a4.pdf page 1",
+  "referenceMidi": "reference/autumn-mids.zip:autumn-score.mid",
+  "notes": [
+    {
+      "id": "n1m24i1",
+      "source_file": "autumn1.ly",
+      "source_line": 56,
+      "beat": 92.0,
+      "voice": 2,
+      "fromPitch": 65,
+      "toPitch": 77
+    },
+    {
+      "id": "n1m24i2",
+      "source_file": "autumn1.ly",
+      "source_line": 56,
+      "beat": 92.5,
+      "voice": 2,
+      "fromPitch": 60,
+      "toPitch": 72
+    },
+    {
+      "id": "n1m24i3",
+      "source_file": "autumn1.ly",
+      "source_line": 56,
+      "beat": 93.0,
+      "voice": 2,
+      "fromPitch": 60,
+      "toPitch": 72
+    },
+    {
+      "id": "n1m24i4",
+      "source_file": "autumn1.ly",
+      "source_line": 56,
+      "beat": 93.5,
+      "voice": 2,
+      "fromPitch": 60,
+      "toPitch": 72
+    },
+    {
+      "id": "n1m24i5",
+      "source_file": "autumn1.ly",
+      "source_line": 56,
+      "beat": 94.0,
+      "voice": 2,
+      "fromPitch": 62,
+      "toPitch": 74
+    },
+    {
+      "id": "n1m24i6",
+      "source_file": "autumn1.ly",
+      "source_line": 56,
+      "beat": 95.0,
+      "voice": 2,
+      "fromPitch": 60,
+      "toPitch": 72
+    },
+    {
+      "id": "n1m24i7",
+      "source_file": "autumn1.ly",
+      "source_line": 56,
+      "beat": 95.5,
+      "voice": 2,
+      "fromPitch": 60,
+      "toPitch": 72
+    },
+    {
+      "id": "n1m24i8",
+      "source_file": "autumn1.ly",
+      "source_line": 61,
+      "beat": 92.0,
+      "voice": 4,
+      "fromPitch": 57,
+      "toPitch": 69
+    },
+    {
+      "id": "n1m24i9",
+      "source_file": "autumn1.ly",
+      "source_line": 61,
+      "beat": 92.5,
+      "voice": 4,
+      "fromPitch": 57,
+      "toPitch": 69
+    },
+    {
+      "id": "n1m24i10",
+      "source_file": "autumn1.ly",
+      "source_line": 61,
+      "beat": 93.0,
+      "voice": 4,
+      "fromPitch": 57,
+      "toPitch": 69
+    },
+    {
+      "id": "n1m24i11",
+      "source_file": "autumn1.ly",
+      "source_line": 61,
+      "beat": 93.5,
+      "voice": 4,
+      "fromPitch": 57,
+      "toPitch": 69
+    },
+    {
+      "id": "n1m24i12",
+      "source_file": "autumn1.ly",
+      "source_line": 61,
+      "beat": 94.0,
+      "voice": 4,
+      "fromPitch": 58,
+      "toPitch": 70
+    },
+    {
+      "id": "n1m24i13",
+      "source_file": "autumn1.ly",
+      "source_line": 61,
+      "beat": 95.0,
+      "voice": 4,
+      "fromPitch": 57,
+      "toPitch": 69
+    },
+    {
+      "id": "n1m24i14",
+      "source_file": "autumn1.ly",
+      "source_line": 61,
+      "beat": 95.5,
+      "voice": 4,
+      "fromPitch": 57,
+      "toPitch": 69
+    },
+    {
+      "id": "n1m25i1",
+      "source_file": "autumn1.ly",
+      "source_line": 57,
+      "beat": 96.0,
+      "voice": 2,
+      "fromPitch": 65,
+      "toPitch": 77
+    },
+    {
+      "id": "n1m25i2",
+      "source_file": "autumn1.ly",
+      "source_line": 57,
+      "beat": 96.5,
+      "voice": 2,
+      "fromPitch": 60,
+      "toPitch": 72
+    },
+    {
+      "id": "n1m25i3",
+      "source_file": "autumn1.ly",
+      "source_line": 57,
+      "beat": 97.0,
+      "voice": 2,
+      "fromPitch": 60,
+      "toPitch": 72
+    },
+    {
+      "id": "n1m25i4",
+      "source_file": "autumn1.ly",
+      "source_line": 57,
+      "beat": 97.5,
+      "voice": 2,
+      "fromPitch": 60,
+      "toPitch": 72
+    },
+    {
+      "id": "n1m25i5",
+      "source_file": "autumn1.ly",
+      "source_line": 57,
+      "beat": 98.0,
+      "voice": 2,
+      "fromPitch": 62,
+      "toPitch": 74
+    },
+    {
+      "id": "n1m25i6",
+      "source_file": "autumn1.ly",
+      "source_line": 57,
+      "beat": 99.0,
+      "voice": 2,
+      "fromPitch": 60,
+      "toPitch": 72
+    },
+    {
+      "id": "n1m25i7",
+      "source_file": "autumn1.ly",
+      "source_line": 57,
+      "beat": 99.5,
+      "voice": 2,
+      "fromPitch": 60,
+      "toPitch": 72
+    },
+    {
+      "id": "n1m25i8",
+      "source_file": "autumn1.ly",
+      "source_line": 62,
+      "beat": 96.0,
+      "voice": 4,
+      "fromPitch": 57,
+      "toPitch": 69
+    },
+    {
+      "id": "n1m25i9",
+      "source_file": "autumn1.ly",
+      "source_line": 62,
+      "beat": 96.5,
+      "voice": 4,
+      "fromPitch": 57,
+      "toPitch": 69
+    },
+    {
+      "id": "n1m25i10",
+      "source_file": "autumn1.ly",
+      "source_line": 62,
+      "beat": 97.0,
+      "voice": 4,
+      "fromPitch": 57,
+      "toPitch": 69
+    },
+    {
+      "id": "n1m25i11",
+      "source_file": "autumn1.ly",
+      "source_line": 62,
+      "beat": 97.5,
+      "voice": 4,
+      "fromPitch": 57,
+      "toPitch": 69
+    },
+    {
+      "id": "n1m25i12",
+      "source_file": "autumn1.ly",
+      "source_line": 62,
+      "beat": 98.0,
+      "voice": 4,
+      "fromPitch": 58,
+      "toPitch": 70
+    },
+    {
+      "id": "n1m25i13",
+      "source_file": "autumn1.ly",
+      "source_line": 62,
+      "beat": 99.0,
+      "voice": 4,
+      "fromPitch": 57,
+      "toPitch": 69
+    },
+    {
+      "id": "n1m25i14",
+      "source_file": "autumn1.ly",
+      "source_line": 62,
+      "beat": 99.5,
+      "voice": 4,
+      "fromPitch": 57,
+      "toPitch": 69
+    },
+    {
+      "id": "n1m26i1",
+      "source_file": "autumn1.ly",
+      "source_line": 58,
+      "beat": 100.0,
+      "voice": 2,
+      "fromPitch": 62,
+      "toPitch": 74
+    },
+    {
+      "id": "n1m26i2",
+      "source_file": "autumn1.ly",
+      "source_line": 58,
+      "beat": 101.0,
+      "voice": 2,
+      "fromPitch": 60,
+      "toPitch": 72
+    },
+    {
+      "id": "n1m26i3",
+      "source_file": "autumn1.ly",
+      "source_line": 58,
+      "beat": 101.5,
+      "voice": 2,
+      "fromPitch": 60,
+      "toPitch": 72
+    },
+    {
+      "id": "n1m26i4",
+      "source_file": "autumn1.ly",
+      "source_line": 63,
+      "beat": 100.0,
+      "voice": 4,
+      "fromPitch": 58,
+      "toPitch": 70
+    },
+    {
+      "id": "n1m26i5",
+      "source_file": "autumn1.ly",
+      "source_line": 63,
+      "beat": 101.0,
+      "voice": 4,
+      "fromPitch": 57,
+      "toPitch": 69
+    },
+    {
+      "id": "n1m26i6",
+      "source_file": "autumn1.ly",
+      "source_line": 63,
+      "beat": 101.5,
+      "voice": 4,
+      "fromPitch": 57,
+      "toPitch": 69
+    },
+    {
+      "id": "n1m26i7",
+      "source_file": "autumn1.ly",
+      "source_line": 63,
+      "beat": 102.0,
+      "voice": 4,
+      "fromPitch": 65,
+      "toPitch": 77
+    },
+    {
+      "id": "n1m26i8",
+      "source_file": "autumn1.ly",
+      "source_line": 63,
+      "beat": 102.5,
+      "voice": 4,
+      "fromPitch": 64,
+      "toPitch": 76
+    },
+    {
+      "id": "n1m26i9",
+      "source_file": "autumn1.ly",
+      "source_line": 63,
+      "beat": 102.75,
+      "voice": 4,
+      "fromPitch": 62,
+      "toPitch": 74
+    },
+    {
+      "id": "n1m26i10",
+      "source_file": "autumn1.ly",
+      "source_line": 63,
+      "beat": 103.0,
+      "voice": 4,
+      "fromPitch": 60,
+      "toPitch": 72
+    },
+    {
+      "id": "n1m26i11",
+      "source_file": "autumn1.ly",
+      "source_line": 63,
+      "beat": 103.5,
+      "voice": 4,
+      "fromPitch": 58,
+      "toPitch": 70
+    },
+    {
+      "id": "n1m27i1",
+      "source_file": "autumn1.ly",
+      "source_line": 59,
+      "beat": 104.0,
+      "voice": 2,
+      "fromPitch": 60,
+      "toPitch": 72
+    },
+    {
+      "id": "n1m27i2",
+      "source_file": "autumn1.ly",
+      "source_line": 59,
+      "beat": 105.0,
+      "voice": 2,
+      "fromPitch": 58,
+      "toPitch": 70
+    },
+    {
+      "id": "n1m27i3",
+      "source_file": "autumn1.ly",
+      "source_line": 59,
+      "beat": 106.0,
+      "voice": 2,
+      "fromPitch": 57,
+      "toPitch": 69
+    },
+    {
+      "id": "n1m27i4",
+      "source_file": "autumn1.ly",
+      "source_line": 64,
+      "beat": 104.0,
+      "voice": 4,
+      "fromPitch": 57,
+      "toPitch": 69
+    },
+    {
+      "id": "n1m27i5",
+      "source_file": "autumn1.ly",
+      "source_line": 64,
+      "beat": 105.0,
+      "voice": 4,
+      "fromPitch": 55,
+      "toPitch": 67
+    },
+    {
+      "id": "n1m27i6",
+      "source_file": "autumn1.ly",
+      "source_line": 64,
+      "beat": 106.0,
+      "voice": 4,
+      "fromPitch": 53,
+      "toPitch": 65
+    },
+    {
+      "id": "n1m27i7",
+      "source_file": "autumn1.ly",
+      "source_line": 64,
+      "beat": 106.5,
+      "voice": 4,
+      "fromPitch": 69,
+      "toPitch": 81
+    },
+    {
+      "id": "n1m27i8",
+      "source_file": "autumn1.ly",
+      "source_line": 64,
+      "beat": 107.0,
+      "voice": 4,
+      "fromPitch": 69,
+      "toPitch": 81
+    },
+    {
+      "id": "n1m27i9",
+      "source_file": "autumn1.ly",
+      "source_line": 64,
+      "beat": 107.5,
+      "voice": 4,
+      "fromPitch": 70,
+      "toPitch": 82
+    }
+  ]
+}

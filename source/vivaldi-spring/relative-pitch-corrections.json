@@ -1,0 +1,4136 @@
+{
+  "reason": "python-ly relative pitch conversion does not follow this old-relative simultaneous-voice edition. Restore octave only, checked against independent published Mutopia MIDI and printed solo part.",
+  "movement": 3,
+  "repairs": [
+    {
+      "id": "n1m22i5",
+      "source_file": "spring3.ly",
+      "source_line": 36,
+      "from_pitch": 64,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m22i6",
+      "source_file": "spring3.ly",
+      "source_line": 36,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m22i7",
+      "source_file": "spring3.ly",
+      "source_line": 37,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m22i8",
+      "source_file": "spring3.ly",
+      "source_line": 37,
+      "from_pitch": 68,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m22i9",
+      "source_file": "spring3.ly",
+      "source_line": 37,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m23i1",
+      "source_file": "spring3.ly",
+      "source_line": 38,
+      "from_pitch": 64,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m23i2",
+      "source_file": "spring3.ly",
+      "source_line": 38,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m23i3",
+      "source_file": "spring3.ly",
+      "source_line": 38,
+      "from_pitch": 64,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m23i4",
+      "source_file": "spring3.ly",
+      "source_line": 38,
+      "from_pitch": 64,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m23i5",
+      "source_file": "spring3.ly",
+      "source_line": 38,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m23i6",
+      "source_file": "spring3.ly",
+      "source_line": 38,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m23i7",
+      "source_file": "spring3.ly",
+      "source_line": 38,
+      "from_pitch": 68,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m23i8",
+      "source_file": "spring3.ly",
+      "source_line": 38,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m24i1",
+      "source_file": "spring3.ly",
+      "source_line": 39,
+      "from_pitch": 64,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m24i2",
+      "source_file": "spring3.ly",
+      "source_line": 39,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m24i3",
+      "source_file": "spring3.ly",
+      "source_line": 39,
+      "from_pitch": 68,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m24i4",
+      "source_file": "spring3.ly",
+      "source_line": 39,
+      "from_pitch": 68,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m24i5",
+      "source_file": "spring3.ly",
+      "source_line": 39,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m24i6",
+      "source_file": "spring3.ly",
+      "source_line": 39,
+      "from_pitch": 64,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m24i7",
+      "source_file": "spring3.ly",
+      "source_line": 39,
+      "from_pitch": 64,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m24i8",
+      "source_file": "spring3.ly",
+      "source_line": 39,
+      "from_pitch": 63,
+      "to_pitch": 75
+    },
+    {
+      "id": "n1m25i1",
+      "source_file": "spring3.ly",
+      "source_line": 41,
+      "from_pitch": 68,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m25i2",
+      "source_file": "spring3.ly",
+      "source_line": 41,
+      "from_pitch": 69,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m25i3",
+      "source_file": "spring3.ly",
+      "source_line": 41,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m25i4",
+      "source_file": "spring3.ly",
+      "source_line": 41,
+      "from_pitch": 68,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m26i1",
+      "source_file": "spring3.ly",
+      "source_line": 42,
+      "from_pitch": 64,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m26i2",
+      "source_file": "spring3.ly",
+      "source_line": 42,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m26i3",
+      "source_file": "spring3.ly",
+      "source_line": 42,
+      "from_pitch": 63,
+      "to_pitch": 75
+    },
+    {
+      "id": "n1m27i1",
+      "source_file": "spring3.ly",
+      "source_line": 43,
+      "from_pitch": 68,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m27i2",
+      "source_file": "spring3.ly",
+      "source_line": 43,
+      "from_pitch": 69,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m27i3",
+      "source_file": "spring3.ly",
+      "source_line": 43,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m27i4",
+      "source_file": "spring3.ly",
+      "source_line": 43,
+      "from_pitch": 68,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m28i1",
+      "source_file": "spring3.ly",
+      "source_line": 44,
+      "from_pitch": 64,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m28i2",
+      "source_file": "spring3.ly",
+      "source_line": 44,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m28i3",
+      "source_file": "spring3.ly",
+      "source_line": 44,
+      "from_pitch": 63,
+      "to_pitch": 75
+    },
+    {
+      "id": "n1m29i1",
+      "source_file": "spring3.ly",
+      "source_line": 45,
+      "from_pitch": 68,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m29i2",
+      "source_file": "spring3.ly",
+      "source_line": 45,
+      "from_pitch": 69,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m29i3",
+      "source_file": "spring3.ly",
+      "source_line": 45,
+      "from_pitch": 71,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m29i4",
+      "source_file": "spring3.ly",
+      "source_line": 45,
+      "from_pitch": 71,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m29i5",
+      "source_file": "spring3.ly",
+      "source_line": 45,
+      "from_pitch": 69,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m29i6",
+      "source_file": "spring3.ly",
+      "source_line": 45,
+      "from_pitch": 68,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m29i7",
+      "source_file": "spring3.ly",
+      "source_line": 45,
+      "from_pitch": 69,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m30i1",
+      "source_file": "spring3.ly",
+      "source_line": 47,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m30i2",
+      "source_file": "spring3.ly",
+      "source_line": 47,
+      "from_pitch": 68,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m30i3",
+      "source_file": "spring3.ly",
+      "source_line": 47,
+      "from_pitch": 69,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m30i4",
+      "source_file": "spring3.ly",
+      "source_line": 47,
+      "from_pitch": 69,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m30i5",
+      "source_file": "spring3.ly",
+      "source_line": 47,
+      "from_pitch": 68,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m30i6",
+      "source_file": "spring3.ly",
+      "source_line": 47,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m30i7",
+      "source_file": "spring3.ly",
+      "source_line": 47,
+      "from_pitch": 68,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m31i1",
+      "source_file": "spring3.ly",
+      "source_line": 48,
+      "from_pitch": 71,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m31i2",
+      "source_file": "spring3.ly",
+      "source_line": 48,
+      "from_pitch": 69,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m31i3",
+      "source_file": "spring3.ly",
+      "source_line": 48,
+      "from_pitch": 68,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m31i4",
+      "source_file": "spring3.ly",
+      "source_line": 48,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m31i5",
+      "source_file": "spring3.ly",
+      "source_line": 48,
+      "from_pitch": 64,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m31i6",
+      "source_file": "spring3.ly",
+      "source_line": 48,
+      "from_pitch": 64,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m31i7",
+      "source_file": "spring3.ly",
+      "source_line": 48,
+      "from_pitch": 68,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m32i1",
+      "source_file": "spring3.ly",
+      "source_line": 49,
+      "from_pitch": 71,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m32i2",
+      "source_file": "spring3.ly",
+      "source_line": 49,
+      "from_pitch": 69,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m32i3",
+      "source_file": "spring3.ly",
+      "source_line": 49,
+      "from_pitch": 68,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m32i4",
+      "source_file": "spring3.ly",
+      "source_line": 49,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m32i5",
+      "source_file": "spring3.ly",
+      "source_line": 49,
+      "from_pitch": 64,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m32i6",
+      "source_file": "spring3.ly",
+      "source_line": 49,
+      "from_pitch": 64,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m32i7",
+      "source_file": "spring3.ly",
+      "source_line": 49,
+      "from_pitch": 68,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m33i1",
+      "source_file": "spring3.ly",
+      "source_line": 50,
+      "from_pitch": 73,
+      "to_pitch": 85
+    },
+    {
+      "id": "n1m33i2",
+      "source_file": "spring3.ly",
+      "source_line": 50,
+      "from_pitch": 71,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m33i3",
+      "source_file": "spring3.ly",
+      "source_line": 50,
+      "from_pitch": 70,
+      "to_pitch": 82
+    },
+    {
+      "id": "n1m33i4",
+      "source_file": "spring3.ly",
+      "source_line": 50,
+      "from_pitch": 73,
+      "to_pitch": 85
+    },
+    {
+      "id": "n1m33i5",
+      "source_file": "spring3.ly",
+      "source_line": 50,
+      "from_pitch": 71,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m33i6",
+      "source_file": "spring3.ly",
+      "source_line": 50,
+      "from_pitch": 70,
+      "to_pitch": 82
+    },
+    {
+      "id": "n1m33i7",
+      "source_file": "spring3.ly",
+      "source_line": 50,
+      "from_pitch": 71,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m34i1",
+      "source_file": "spring3.ly",
+      "source_line": 51,
+      "from_pitch": 71,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m34i2",
+      "source_file": "spring3.ly",
+      "source_line": 51,
+      "from_pitch": 70,
+      "to_pitch": 82
+    },
+    {
+      "id": "n1m34i3",
+      "source_file": "spring3.ly",
+      "source_line": 51,
+      "from_pitch": 71,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m34i4",
+      "source_file": "spring3.ly",
+      "source_line": 51,
+      "from_pitch": 75,
+      "to_pitch": 87
+    },
+    {
+      "id": "n1m34i5",
+      "source_file": "spring3.ly",
+      "source_line": 51,
+      "from_pitch": 73,
+      "to_pitch": 85
+    },
+    {
+      "id": "n1m34i6",
+      "source_file": "spring3.ly",
+      "source_line": 51,
+      "from_pitch": 71,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m34i7",
+      "source_file": "spring3.ly",
+      "source_line": 51,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m34i8",
+      "source_file": "spring3.ly",
+      "source_line": 51,
+      "from_pitch": 71,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m34i9",
+      "source_file": "spring3.ly",
+      "source_line": 51,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m35i1",
+      "source_file": "spring3.ly",
+      "source_line": 53,
+      "from_pitch": 63,
+      "to_pitch": 75
+    },
+    {
+      "id": "n1m35i2",
+      "source_file": "spring3.ly",
+      "source_line": 53,
+      "from_pitch": 75,
+      "to_pitch": 87
+    },
+    {
+      "id": "n1m35i3",
+      "source_file": "spring3.ly",
+      "source_line": 53,
+      "from_pitch": 73,
+      "to_pitch": 85
+    },
+    {
+      "id": "n1m35i4",
+      "source_file": "spring3.ly",
+      "source_line": 53,
+      "from_pitch": 71,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m35i5",
+      "source_file": "spring3.ly",
+      "source_line": 53,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m35i6",
+      "source_file": "spring3.ly",
+      "source_line": 53,
+      "from_pitch": 71,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m35i7",
+      "source_file": "spring3.ly",
+      "source_line": 53,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m35i8",
+      "source_file": "spring3.ly",
+      "source_line": 53,
+      "from_pitch": 63,
+      "to_pitch": 75
+    },
+    {
+      "id": "n1m35i9",
+      "source_file": "spring3.ly",
+      "source_line": 53,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m35i10",
+      "source_file": "spring3.ly",
+      "source_line": 53,
+      "from_pitch": 64,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m35i11",
+      "source_file": "spring3.ly",
+      "source_line": 53,
+      "from_pitch": 63,
+      "to_pitch": 75
+    },
+    {
+      "id": "n1m35i12",
+      "source_file": "spring3.ly",
+      "source_line": 53,
+      "from_pitch": 59,
+      "to_pitch": 71
+    },
+    {
+      "id": "n1m35i13",
+      "source_file": "spring3.ly",
+      "source_line": 53,
+      "from_pitch": 63,
+      "to_pitch": 75
+    },
+    {
+      "id": "n1m35i14",
+      "source_file": "spring3.ly",
+      "source_line": 53,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m36i1",
+      "source_file": "spring3.ly",
+      "source_line": 54,
+      "from_pitch": 71,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m36i2",
+      "source_file": "spring3.ly",
+      "source_line": 54,
+      "from_pitch": 59,
+      "to_pitch": 71
+    },
+    {
+      "id": "n1m36i3",
+      "source_file": "spring3.ly",
+      "source_line": 54,
+      "from_pitch": 61,
+      "to_pitch": 73
+    },
+    {
+      "id": "n1m36i4",
+      "source_file": "spring3.ly",
+      "source_line": 54,
+      "from_pitch": 63,
+      "to_pitch": 75
+    },
+    {
+      "id": "n1m36i5",
+      "source_file": "spring3.ly",
+      "source_line": 54,
+      "from_pitch": 64,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m36i6",
+      "source_file": "spring3.ly",
+      "source_line": 54,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m36i7",
+      "source_file": "spring3.ly",
+      "source_line": 54,
+      "from_pitch": 68,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m36i8",
+      "source_file": "spring3.ly",
+      "source_line": 54,
+      "from_pitch": 69,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m36i9",
+      "source_file": "spring3.ly",
+      "source_line": 56,
+      "from_pitch": 69,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m36i15",
+      "source_file": "spring3.ly",
+      "source_line": 72,
+      "from_pitch": 59,
+      "to_pitch": 71
+    },
+    {
+      "id": "n1m36i10",
+      "source_file": "spring3.ly",
+      "source_line": 56,
+      "from_pitch": 68,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m36i11",
+      "source_file": "spring3.ly",
+      "source_line": 56,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m36i12",
+      "source_file": "spring3.ly",
+      "source_line": 56,
+      "from_pitch": 69,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m36i13",
+      "source_file": "spring3.ly",
+      "source_line": 56,
+      "from_pitch": 68,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m36i14",
+      "source_file": "spring3.ly",
+      "source_line": 56,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m37i1",
+      "source_file": "spring3.ly",
+      "source_line": 57,
+      "from_pitch": 68,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m37i15",
+      "source_file": "spring3.ly",
+      "source_line": 73,
+      "from_pitch": 59,
+      "to_pitch": 71
+    },
+    {
+      "id": "n1m37i2",
+      "source_file": "spring3.ly",
+      "source_line": 57,
+      "from_pitch": 52,
+      "to_pitch": 64
+    },
+    {
+      "id": "n1m37i3",
+      "source_file": "spring3.ly",
+      "source_line": 57,
+      "from_pitch": 54,
+      "to_pitch": 66
+    },
+    {
+      "id": "n1m37i4",
+      "source_file": "spring3.ly",
+      "source_line": 57,
+      "from_pitch": 56,
+      "to_pitch": 68
+    },
+    {
+      "id": "n1m37i5",
+      "source_file": "spring3.ly",
+      "source_line": 57,
+      "from_pitch": 57,
+      "to_pitch": 69
+    },
+    {
+      "id": "n1m37i6",
+      "source_file": "spring3.ly",
+      "source_line": 57,
+      "from_pitch": 59,
+      "to_pitch": 71
+    },
+    {
+      "id": "n1m37i7",
+      "source_file": "spring3.ly",
+      "source_line": 57,
+      "from_pitch": 61,
+      "to_pitch": 73
+    },
+    {
+      "id": "n1m37i8",
+      "source_file": "spring3.ly",
+      "source_line": 57,
+      "from_pitch": 62,
+      "to_pitch": 74
+    },
+    {
+      "id": "n1m37i9",
+      "source_file": "spring3.ly",
+      "source_line": 57,
+      "from_pitch": 62,
+      "to_pitch": 74
+    },
+    {
+      "id": "n1m37i16",
+      "source_file": "spring3.ly",
+      "source_line": 73,
+      "from_pitch": 52,
+      "to_pitch": 64
+    },
+    {
+      "id": "n1m37i10",
+      "source_file": "spring3.ly",
+      "source_line": 57,
+      "from_pitch": 61,
+      "to_pitch": 73
+    },
+    {
+      "id": "n1m37i11",
+      "source_file": "spring3.ly",
+      "source_line": 57,
+      "from_pitch": 59,
+      "to_pitch": 71
+    },
+    {
+      "id": "n1m37i12",
+      "source_file": "spring3.ly",
+      "source_line": 57,
+      "from_pitch": 62,
+      "to_pitch": 74
+    },
+    {
+      "id": "n1m37i13",
+      "source_file": "spring3.ly",
+      "source_line": 57,
+      "from_pitch": 61,
+      "to_pitch": 73
+    },
+    {
+      "id": "n1m37i14",
+      "source_file": "spring3.ly",
+      "source_line": 57,
+      "from_pitch": 59,
+      "to_pitch": 71
+    },
+    {
+      "id": "n1m38i1",
+      "source_file": "spring3.ly",
+      "source_line": 58,
+      "from_pitch": 61,
+      "to_pitch": 73
+    },
+    {
+      "id": "n1m38i15",
+      "source_file": "spring3.ly",
+      "source_line": 74,
+      "from_pitch": 52,
+      "to_pitch": 64
+    },
+    {
+      "id": "n1m38i2",
+      "source_file": "spring3.ly",
+      "source_line": 58,
+      "from_pitch": 57,
+      "to_pitch": 69
+    },
+    {
+      "id": "n1m38i3",
+      "source_file": "spring3.ly",
+      "source_line": 58,
+      "from_pitch": 59,
+      "to_pitch": 71
+    },
+    {
+      "id": "n1m38i4",
+      "source_file": "spring3.ly",
+      "source_line": 58,
+      "from_pitch": 61,
+      "to_pitch": 73
+    },
+    {
+      "id": "n1m38i5",
+      "source_file": "spring3.ly",
+      "source_line": 58,
+      "from_pitch": 62,
+      "to_pitch": 74
+    },
+    {
+      "id": "n1m38i6",
+      "source_file": "spring3.ly",
+      "source_line": 58,
+      "from_pitch": 64,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m38i7",
+      "source_file": "spring3.ly",
+      "source_line": 58,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m38i8",
+      "source_file": "spring3.ly",
+      "source_line": 58,
+      "from_pitch": 67,
+      "to_pitch": 79
+    },
+    {
+      "id": "n1m38i9",
+      "source_file": "spring3.ly",
+      "source_line": 58,
+      "from_pitch": 67,
+      "to_pitch": 79
+    },
+    {
+      "id": "n1m38i16",
+      "source_file": "spring3.ly",
+      "source_line": 74,
+      "from_pitch": 57,
+      "to_pitch": 69
+    },
+    {
+      "id": "n1m38i10",
+      "source_file": "spring3.ly",
+      "source_line": 58,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m38i11",
+      "source_file": "spring3.ly",
+      "source_line": 58,
+      "from_pitch": 64,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m38i12",
+      "source_file": "spring3.ly",
+      "source_line": 58,
+      "from_pitch": 67,
+      "to_pitch": 79
+    },
+    {
+      "id": "n1m38i13",
+      "source_file": "spring3.ly",
+      "source_line": 58,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m38i14",
+      "source_file": "spring3.ly",
+      "source_line": 58,
+      "from_pitch": 64,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m39i1",
+      "source_file": "spring3.ly",
+      "source_line": 59,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m39i15",
+      "source_file": "spring3.ly",
+      "source_line": 75,
+      "from_pitch": 57,
+      "to_pitch": 69
+    },
+    {
+      "id": "n1m39i2",
+      "source_file": "spring3.ly",
+      "source_line": 59,
+      "from_pitch": 59,
+      "to_pitch": 71
+    },
+    {
+      "id": "n1m39i3",
+      "source_file": "spring3.ly",
+      "source_line": 59,
+      "from_pitch": 61,
+      "to_pitch": 73
+    },
+    {
+      "id": "n1m39i4",
+      "source_file": "spring3.ly",
+      "source_line": 59,
+      "from_pitch": 62,
+      "to_pitch": 74
+    },
+    {
+      "id": "n1m39i5",
+      "source_file": "spring3.ly",
+      "source_line": 59,
+      "from_pitch": 64,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m39i6",
+      "source_file": "spring3.ly",
+      "source_line": 59,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m39i7",
+      "source_file": "spring3.ly",
+      "source_line": 59,
+      "from_pitch": 68,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m39i8",
+      "source_file": "spring3.ly",
+      "source_line": 59,
+      "from_pitch": 69,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m39i9",
+      "source_file": "spring3.ly",
+      "source_line": 59,
+      "from_pitch": 69,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m39i16",
+      "source_file": "spring3.ly",
+      "source_line": 75,
+      "from_pitch": 59,
+      "to_pitch": 71
+    },
+    {
+      "id": "n1m39i10",
+      "source_file": "spring3.ly",
+      "source_line": 59,
+      "from_pitch": 68,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m39i11",
+      "source_file": "spring3.ly",
+      "source_line": 59,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m39i12",
+      "source_file": "spring3.ly",
+      "source_line": 59,
+      "from_pitch": 69,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m39i13",
+      "source_file": "spring3.ly",
+      "source_line": 59,
+      "from_pitch": 68,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m39i14",
+      "source_file": "spring3.ly",
+      "source_line": 59,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m40i5",
+      "source_file": "spring3.ly",
+      "source_line": 77,
+      "from_pitch": 59,
+      "to_pitch": 71
+    },
+    {
+      "id": "n1m40i1",
+      "source_file": "spring3.ly",
+      "source_line": 61,
+      "from_pitch": 68,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m40i6",
+      "source_file": "spring3.ly",
+      "source_line": 77,
+      "from_pitch": 59,
+      "to_pitch": 71
+    },
+    {
+      "id": "n1m40i2",
+      "source_file": "spring3.ly",
+      "source_line": 61,
+      "from_pitch": 71,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m40i3",
+      "source_file": "spring3.ly",
+      "source_line": 61,
+      "from_pitch": 69,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m40i7",
+      "source_file": "spring3.ly",
+      "source_line": 77,
+      "from_pitch": 59,
+      "to_pitch": 71
+    },
+    {
+      "id": "n1m41i5",
+      "source_file": "spring3.ly",
+      "source_line": 78,
+      "from_pitch": 59,
+      "to_pitch": 71
+    },
+    {
+      "id": "n1m40i4",
+      "source_file": "spring3.ly",
+      "source_line": 61,
+      "from_pitch": 68,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m41i1",
+      "source_file": "spring3.ly",
+      "source_line": 62,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m41i2",
+      "source_file": "spring3.ly",
+      "source_line": 62,
+      "from_pitch": 71,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m41i3",
+      "source_file": "spring3.ly",
+      "source_line": 62,
+      "from_pitch": 69,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m41i4",
+      "source_file": "spring3.ly",
+      "source_line": 62,
+      "from_pitch": 68,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m42i1",
+      "source_file": "spring3.ly",
+      "source_line": 63,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m42i5",
+      "source_file": "spring3.ly",
+      "source_line": 79,
+      "from_pitch": 59,
+      "to_pitch": 71
+    },
+    {
+      "id": "n1m43i7",
+      "source_file": "spring3.ly",
+      "source_line": 80,
+      "from_pitch": 59,
+      "to_pitch": 71
+    },
+    {
+      "id": "n1m42i2",
+      "source_file": "spring3.ly",
+      "source_line": 63,
+      "from_pitch": 71,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m42i3",
+      "source_file": "spring3.ly",
+      "source_line": 63,
+      "from_pitch": 69,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m42i4",
+      "source_file": "spring3.ly",
+      "source_line": 63,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m43i1",
+      "source_file": "spring3.ly",
+      "source_line": 64,
+      "from_pitch": 68,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m43i2",
+      "source_file": "spring3.ly",
+      "source_line": 64,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m43i3",
+      "source_file": "spring3.ly",
+      "source_line": 64,
+      "from_pitch": 64,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m43i4",
+      "source_file": "spring3.ly",
+      "source_line": 64,
+      "from_pitch": 76,
+      "to_pitch": 88
+    },
+    {
+      "id": "n1m43i5",
+      "source_file": "spring3.ly",
+      "source_line": 64,
+      "from_pitch": 75,
+      "to_pitch": 87
+    },
+    {
+      "id": "n1m43i6",
+      "source_file": "spring3.ly",
+      "source_line": 64,
+      "from_pitch": 73,
+      "to_pitch": 85
+    },
+    {
+      "id": "n1m44i1",
+      "source_file": "spring3.ly",
+      "source_line": 65,
+      "from_pitch": 71,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m44i2",
+      "source_file": "spring3.ly",
+      "source_line": 65,
+      "from_pitch": 76,
+      "to_pitch": 88
+    },
+    {
+      "id": "n1m44i5",
+      "source_file": "spring3.ly",
+      "source_line": 81,
+      "from_pitch": 64,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m44i6",
+      "source_file": "spring3.ly",
+      "source_line": 81,
+      "from_pitch": 64,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m45i5",
+      "source_file": "spring3.ly",
+      "source_line": 83,
+      "from_pitch": 64,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m44i3",
+      "source_file": "spring3.ly",
+      "source_line": 65,
+      "from_pitch": 75,
+      "to_pitch": 87
+    },
+    {
+      "id": "n1m44i4",
+      "source_file": "spring3.ly",
+      "source_line": 65,
+      "from_pitch": 73,
+      "to_pitch": 85
+    },
+    {
+      "id": "n1m45i1",
+      "source_file": "spring3.ly",
+      "source_line": 67,
+      "from_pitch": 71,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m45i6",
+      "source_file": "spring3.ly",
+      "source_line": 83,
+      "from_pitch": 69,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m45i2",
+      "source_file": "spring3.ly",
+      "source_line": 67,
+      "from_pitch": 73,
+      "to_pitch": 85
+    },
+    {
+      "id": "n1m45i7",
+      "source_file": "spring3.ly",
+      "source_line": 83,
+      "from_pitch": 68,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m45i3",
+      "source_file": "spring3.ly",
+      "source_line": 67,
+      "from_pitch": 71,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m45i8",
+      "source_file": "spring3.ly",
+      "source_line": 83,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m45i4",
+      "source_file": "spring3.ly",
+      "source_line": 67,
+      "from_pitch": 71,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m46i1",
+      "source_file": "spring3.ly",
+      "source_line": 68,
+      "from_pitch": 71,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m46i5",
+      "source_file": "spring3.ly",
+      "source_line": 84,
+      "from_pitch": 68,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m46i6",
+      "source_file": "spring3.ly",
+      "source_line": 84,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m46i7",
+      "source_file": "spring3.ly",
+      "source_line": 84,
+      "from_pitch": 64,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m46i2",
+      "source_file": "spring3.ly",
+      "source_line": 68,
+      "from_pitch": 76,
+      "to_pitch": 88
+    },
+    {
+      "id": "n1m46i8",
+      "source_file": "spring3.ly",
+      "source_line": 84,
+      "from_pitch": 64,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m46i9",
+      "source_file": "spring3.ly",
+      "source_line": 84,
+      "from_pitch": 64,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m47i5",
+      "source_file": "spring3.ly",
+      "source_line": 85,
+      "from_pitch": 64,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m46i3",
+      "source_file": "spring3.ly",
+      "source_line": 68,
+      "from_pitch": 75,
+      "to_pitch": 87
+    },
+    {
+      "id": "n1m46i4",
+      "source_file": "spring3.ly",
+      "source_line": 68,
+      "from_pitch": 73,
+      "to_pitch": 85
+    },
+    {
+      "id": "n1m47i1",
+      "source_file": "spring3.ly",
+      "source_line": 69,
+      "from_pitch": 71,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m47i6",
+      "source_file": "spring3.ly",
+      "source_line": 85,
+      "from_pitch": 69,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m47i2",
+      "source_file": "spring3.ly",
+      "source_line": 69,
+      "from_pitch": 73,
+      "to_pitch": 85
+    },
+    {
+      "id": "n1m47i7",
+      "source_file": "spring3.ly",
+      "source_line": 85,
+      "from_pitch": 68,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m47i3",
+      "source_file": "spring3.ly",
+      "source_line": 69,
+      "from_pitch": 71,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m47i8",
+      "source_file": "spring3.ly",
+      "source_line": 85,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m47i4",
+      "source_file": "spring3.ly",
+      "source_line": 69,
+      "from_pitch": 71,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m48i1",
+      "source_file": "spring3.ly",
+      "source_line": 70,
+      "from_pitch": 71,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m48i3",
+      "source_file": "spring3.ly",
+      "source_line": 86,
+      "from_pitch": 68,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m48i4",
+      "source_file": "spring3.ly",
+      "source_line": 86,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m48i5",
+      "source_file": "spring3.ly",
+      "source_line": 86,
+      "from_pitch": 64,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m48i2",
+      "source_file": "spring3.ly",
+      "source_line": 70,
+      "from_pitch": 71,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m48i6",
+      "source_file": "spring3.ly",
+      "source_line": 86,
+      "from_pitch": 68,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m48i7",
+      "source_file": "spring3.ly",
+      "source_line": 86,
+      "from_pitch": 66,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m48i8",
+      "source_file": "spring3.ly",
+      "source_line": 86,
+      "from_pitch": 64,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m48i9",
+      "source_file": "spring3.ly",
+      "source_line": 88,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m48i10",
+      "source_file": "spring3.ly",
+      "source_line": 88,
+      "from_pitch": 56,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m48i11",
+      "source_file": "spring3.ly",
+      "source_line": 88,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m48i12",
+      "source_file": "spring3.ly",
+      "source_line": 88,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m48i13",
+      "source_file": "spring3.ly",
+      "source_line": 88,
+      "from_pitch": 61,
+      "to_pitch": 85
+    },
+    {
+      "id": "n1m48i14",
+      "source_file": "spring3.ly",
+      "source_line": 88,
+      "from_pitch": 63,
+      "to_pitch": 87
+    },
+    {
+      "id": "n1m48i15",
+      "source_file": "spring3.ly",
+      "source_line": 88,
+      "from_pitch": 64,
+      "to_pitch": 88
+    },
+    {
+      "id": "n1m49i1",
+      "source_file": "spring3.ly",
+      "source_line": 89,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m49i2",
+      "source_file": "spring3.ly",
+      "source_line": 89,
+      "from_pitch": 56,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m49i3",
+      "source_file": "spring3.ly",
+      "source_line": 89,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m49i4",
+      "source_file": "spring3.ly",
+      "source_line": 89,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m49i5",
+      "source_file": "spring3.ly",
+      "source_line": 89,
+      "from_pitch": 61,
+      "to_pitch": 85
+    },
+    {
+      "id": "n1m49i6",
+      "source_file": "spring3.ly",
+      "source_line": 89,
+      "from_pitch": 63,
+      "to_pitch": 87
+    },
+    {
+      "id": "n1m49i7",
+      "source_file": "spring3.ly",
+      "source_line": 89,
+      "from_pitch": 64,
+      "to_pitch": 88
+    },
+    {
+      "id": "n1m49i8",
+      "source_file": "spring3.ly",
+      "source_line": 89,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m49i9",
+      "source_file": "spring3.ly",
+      "source_line": 89,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m49i10",
+      "source_file": "spring3.ly",
+      "source_line": 89,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m49i11",
+      "source_file": "spring3.ly",
+      "source_line": 89,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m49i12",
+      "source_file": "spring3.ly",
+      "source_line": 89,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m49i13",
+      "source_file": "spring3.ly",
+      "source_line": 89,
+      "from_pitch": 61,
+      "to_pitch": 85
+    },
+    {
+      "id": "n1m49i14",
+      "source_file": "spring3.ly",
+      "source_line": 89,
+      "from_pitch": 63,
+      "to_pitch": 87
+    },
+    {
+      "id": "n1m50i1",
+      "source_file": "spring3.ly",
+      "source_line": 91,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m50i2",
+      "source_file": "spring3.ly",
+      "source_line": 91,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m50i3",
+      "source_file": "spring3.ly",
+      "source_line": 91,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m50i4",
+      "source_file": "spring3.ly",
+      "source_line": 91,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m50i5",
+      "source_file": "spring3.ly",
+      "source_line": 91,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m50i6",
+      "source_file": "spring3.ly",
+      "source_line": 91,
+      "from_pitch": 61,
+      "to_pitch": 85
+    },
+    {
+      "id": "n1m50i7",
+      "source_file": "spring3.ly",
+      "source_line": 91,
+      "from_pitch": 63,
+      "to_pitch": 87
+    },
+    {
+      "id": "n1m50i8",
+      "source_file": "spring3.ly",
+      "source_line": 91,
+      "from_pitch": 56,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m50i9",
+      "source_file": "spring3.ly",
+      "source_line": 91,
+      "from_pitch": 52,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m50i10",
+      "source_file": "spring3.ly",
+      "source_line": 91,
+      "from_pitch": 56,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m50i11",
+      "source_file": "spring3.ly",
+      "source_line": 91,
+      "from_pitch": 56,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m50i12",
+      "source_file": "spring3.ly",
+      "source_line": 91,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m50i13",
+      "source_file": "spring3.ly",
+      "source_line": 91,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m50i14",
+      "source_file": "spring3.ly",
+      "source_line": 91,
+      "from_pitch": 61,
+      "to_pitch": 85
+    },
+    {
+      "id": "n1m51i1",
+      "source_file": "spring3.ly",
+      "source_line": 92,
+      "from_pitch": 56,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m51i2",
+      "source_file": "spring3.ly",
+      "source_line": 92,
+      "from_pitch": 52,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m51i3",
+      "source_file": "spring3.ly",
+      "source_line": 92,
+      "from_pitch": 56,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m51i4",
+      "source_file": "spring3.ly",
+      "source_line": 92,
+      "from_pitch": 56,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m51i5",
+      "source_file": "spring3.ly",
+      "source_line": 92,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m51i6",
+      "source_file": "spring3.ly",
+      "source_line": 92,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m51i7",
+      "source_file": "spring3.ly",
+      "source_line": 92,
+      "from_pitch": 61,
+      "to_pitch": 85
+    },
+    {
+      "id": "n1m51i8",
+      "source_file": "spring3.ly",
+      "source_line": 92,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m51i9",
+      "source_file": "spring3.ly",
+      "source_line": 92,
+      "from_pitch": 51,
+      "to_pitch": 75
+    },
+    {
+      "id": "n1m51i10",
+      "source_file": "spring3.ly",
+      "source_line": 92,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m51i11",
+      "source_file": "spring3.ly",
+      "source_line": 92,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m51i12",
+      "source_file": "spring3.ly",
+      "source_line": 92,
+      "from_pitch": 56,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m51i13",
+      "source_file": "spring3.ly",
+      "source_line": 92,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m51i14",
+      "source_file": "spring3.ly",
+      "source_line": 92,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m52i1",
+      "source_file": "spring3.ly",
+      "source_line": 93,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m52i2",
+      "source_file": "spring3.ly",
+      "source_line": 93,
+      "from_pitch": 51,
+      "to_pitch": 75
+    },
+    {
+      "id": "n1m52i3",
+      "source_file": "spring3.ly",
+      "source_line": 93,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m52i4",
+      "source_file": "spring3.ly",
+      "source_line": 93,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m52i5",
+      "source_file": "spring3.ly",
+      "source_line": 93,
+      "from_pitch": 56,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m52i6",
+      "source_file": "spring3.ly",
+      "source_line": 93,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m52i7",
+      "source_file": "spring3.ly",
+      "source_line": 93,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m52i8",
+      "source_file": "spring3.ly",
+      "source_line": 93,
+      "from_pitch": 56,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m52i9",
+      "source_file": "spring3.ly",
+      "source_line": 93,
+      "from_pitch": 52,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m52i10",
+      "source_file": "spring3.ly",
+      "source_line": 93,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m52i11",
+      "source_file": "spring3.ly",
+      "source_line": 93,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m52i12",
+      "source_file": "spring3.ly",
+      "source_line": 93,
+      "from_pitch": 61,
+      "to_pitch": 85
+    },
+    {
+      "id": "n1m52i13",
+      "source_file": "spring3.ly",
+      "source_line": 93,
+      "from_pitch": 63,
+      "to_pitch": 87
+    },
+    {
+      "id": "n1m52i14",
+      "source_file": "spring3.ly",
+      "source_line": 93,
+      "from_pitch": 64,
+      "to_pitch": 88
+    },
+    {
+      "id": "n1m53i1",
+      "source_file": "spring3.ly",
+      "source_line": 94,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m53i2",
+      "source_file": "spring3.ly",
+      "source_line": 94,
+      "from_pitch": 56,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m53i3",
+      "source_file": "spring3.ly",
+      "source_line": 94,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m53i4",
+      "source_file": "spring3.ly",
+      "source_line": 94,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m53i5",
+      "source_file": "spring3.ly",
+      "source_line": 94,
+      "from_pitch": 61,
+      "to_pitch": 85
+    },
+    {
+      "id": "n1m53i6",
+      "source_file": "spring3.ly",
+      "source_line": 94,
+      "from_pitch": 63,
+      "to_pitch": 87
+    },
+    {
+      "id": "n1m53i7",
+      "source_file": "spring3.ly",
+      "source_line": 94,
+      "from_pitch": 64,
+      "to_pitch": 88
+    },
+    {
+      "id": "n1m53i8",
+      "source_file": "spring3.ly",
+      "source_line": 94,
+      "from_pitch": 58,
+      "to_pitch": 82
+    },
+    {
+      "id": "n1m53i9",
+      "source_file": "spring3.ly",
+      "source_line": 94,
+      "from_pitch": 52,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m53i10",
+      "source_file": "spring3.ly",
+      "source_line": 94,
+      "from_pitch": 58,
+      "to_pitch": 82
+    },
+    {
+      "id": "n1m53i11",
+      "source_file": "spring3.ly",
+      "source_line": 94,
+      "from_pitch": 58,
+      "to_pitch": 82
+    },
+    {
+      "id": "n1m53i12",
+      "source_file": "spring3.ly",
+      "source_line": 94,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m53i13",
+      "source_file": "spring3.ly",
+      "source_line": 94,
+      "from_pitch": 61,
+      "to_pitch": 85
+    },
+    {
+      "id": "n1m53i14",
+      "source_file": "spring3.ly",
+      "source_line": 94,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m54i1",
+      "source_file": "spring3.ly",
+      "source_line": 95,
+      "from_pitch": 58,
+      "to_pitch": 82
+    },
+    {
+      "id": "n1m54i2",
+      "source_file": "spring3.ly",
+      "source_line": 95,
+      "from_pitch": 52,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m54i3",
+      "source_file": "spring3.ly",
+      "source_line": 95,
+      "from_pitch": 58,
+      "to_pitch": 82
+    },
+    {
+      "id": "n1m54i4",
+      "source_file": "spring3.ly",
+      "source_line": 95,
+      "from_pitch": 58,
+      "to_pitch": 82
+    },
+    {
+      "id": "n1m54i5",
+      "source_file": "spring3.ly",
+      "source_line": 95,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m54i6",
+      "source_file": "spring3.ly",
+      "source_line": 95,
+      "from_pitch": 61,
+      "to_pitch": 85
+    },
+    {
+      "id": "n1m54i7",
+      "source_file": "spring3.ly",
+      "source_line": 95,
+      "from_pitch": 52,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m54i8",
+      "source_file": "spring3.ly",
+      "source_line": 95,
+      "from_pitch": 51,
+      "to_pitch": 75
+    },
+    {
+      "id": "n1m54i9",
+      "source_file": "spring3.ly",
+      "source_line": 95,
+      "from_pitch": 47,
+      "to_pitch": 71
+    },
+    {
+      "id": "n1m54i10",
+      "source_file": "spring3.ly",
+      "source_line": 95,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m54i11",
+      "source_file": "spring3.ly",
+      "source_line": 95,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m54i12",
+      "source_file": "spring3.ly",
+      "source_line": 95,
+      "from_pitch": 56,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m54i13",
+      "source_file": "spring3.ly",
+      "source_line": 95,
+      "from_pitch": 58,
+      "to_pitch": 82
+    },
+    {
+      "id": "n1m54i14",
+      "source_file": "spring3.ly",
+      "source_line": 95,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m55i1",
+      "source_file": "spring3.ly",
+      "source_line": 97,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m55i2",
+      "source_file": "spring3.ly",
+      "source_line": 97,
+      "from_pitch": 51,
+      "to_pitch": 75
+    },
+    {
+      "id": "n1m55i3",
+      "source_file": "spring3.ly",
+      "source_line": 97,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m55i4",
+      "source_file": "spring3.ly",
+      "source_line": 97,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m55i5",
+      "source_file": "spring3.ly",
+      "source_line": 97,
+      "from_pitch": 56,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m55i6",
+      "source_file": "spring3.ly",
+      "source_line": 97,
+      "from_pitch": 58,
+      "to_pitch": 82
+    },
+    {
+      "id": "n1m55i7",
+      "source_file": "spring3.ly",
+      "source_line": 97,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m55i8",
+      "source_file": "spring3.ly",
+      "source_line": 97,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m55i9",
+      "source_file": "spring3.ly",
+      "source_line": 97,
+      "from_pitch": 49,
+      "to_pitch": 73
+    },
+    {
+      "id": "n1m55i10",
+      "source_file": "spring3.ly",
+      "source_line": 97,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m55i11",
+      "source_file": "spring3.ly",
+      "source_line": 97,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m55i12",
+      "source_file": "spring3.ly",
+      "source_line": 97,
+      "from_pitch": 56,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m55i13",
+      "source_file": "spring3.ly",
+      "source_line": 97,
+      "from_pitch": 58,
+      "to_pitch": 82
+    },
+    {
+      "id": "n1m55i14",
+      "source_file": "spring3.ly",
+      "source_line": 97,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m56i1",
+      "source_file": "spring3.ly",
+      "source_line": 98,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m56i2",
+      "source_file": "spring3.ly",
+      "source_line": 98,
+      "from_pitch": 49,
+      "to_pitch": 73
+    },
+    {
+      "id": "n1m56i3",
+      "source_file": "spring3.ly",
+      "source_line": 98,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m56i4",
+      "source_file": "spring3.ly",
+      "source_line": 98,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m56i5",
+      "source_file": "spring3.ly",
+      "source_line": 98,
+      "from_pitch": 56,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m56i6",
+      "source_file": "spring3.ly",
+      "source_line": 98,
+      "from_pitch": 58,
+      "to_pitch": 82
+    },
+    {
+      "id": "n1m56i7",
+      "source_file": "spring3.ly",
+      "source_line": 98,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m56i8",
+      "source_file": "spring3.ly",
+      "source_line": 98,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m56i9",
+      "source_file": "spring3.ly",
+      "source_line": 98,
+      "from_pitch": 49,
+      "to_pitch": 73
+    },
+    {
+      "id": "n1m56i10",
+      "source_file": "spring3.ly",
+      "source_line": 98,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m56i11",
+      "source_file": "spring3.ly",
+      "source_line": 98,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m56i12",
+      "source_file": "spring3.ly",
+      "source_line": 98,
+      "from_pitch": 56,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m56i13",
+      "source_file": "spring3.ly",
+      "source_line": 98,
+      "from_pitch": 58,
+      "to_pitch": 82
+    },
+    {
+      "id": "n1m56i14",
+      "source_file": "spring3.ly",
+      "source_line": 98,
+      "from_pitch": 56,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m57i1",
+      "source_file": "spring3.ly",
+      "source_line": 99,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m57i2",
+      "source_file": "spring3.ly",
+      "source_line": 99,
+      "from_pitch": 49,
+      "to_pitch": 73
+    },
+    {
+      "id": "n1m57i3",
+      "source_file": "spring3.ly",
+      "source_line": 99,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m57i4",
+      "source_file": "spring3.ly",
+      "source_line": 99,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m57i5",
+      "source_file": "spring3.ly",
+      "source_line": 99,
+      "from_pitch": 56,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m57i6",
+      "source_file": "spring3.ly",
+      "source_line": 99,
+      "from_pitch": 58,
+      "to_pitch": 82
+    },
+    {
+      "id": "n1m57i7",
+      "source_file": "spring3.ly",
+      "source_line": 99,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m57i8",
+      "source_file": "spring3.ly",
+      "source_line": 99,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m57i9",
+      "source_file": "spring3.ly",
+      "source_line": 99,
+      "from_pitch": 58,
+      "to_pitch": 82
+    },
+    {
+      "id": "n1m57i10",
+      "source_file": "spring3.ly",
+      "source_line": 99,
+      "from_pitch": 56,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m57i11",
+      "source_file": "spring3.ly",
+      "source_line": 99,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m57i12",
+      "source_file": "spring3.ly",
+      "source_line": 99,
+      "from_pitch": 52,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m57i13",
+      "source_file": "spring3.ly",
+      "source_line": 99,
+      "from_pitch": 51,
+      "to_pitch": 75
+    },
+    {
+      "id": "n1m57i14",
+      "source_file": "spring3.ly",
+      "source_line": 99,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m57i15",
+      "source_file": "spring3.ly",
+      "source_line": 99,
+      "from_pitch": 51,
+      "to_pitch": 75
+    },
+    {
+      "id": "n1m58i1",
+      "source_file": "spring3.ly",
+      "source_line": 100,
+      "from_pitch": 47,
+      "to_pitch": 71
+    },
+    {
+      "id": "n1m58i2",
+      "source_file": "spring3.ly",
+      "source_line": 100,
+      "from_pitch": 42,
+      "to_pitch": 66
+    },
+    {
+      "id": "n1m58i3",
+      "source_file": "spring3.ly",
+      "source_line": 100,
+      "from_pitch": 39,
+      "to_pitch": 63
+    },
+    {
+      "id": "n1m58i4",
+      "source_file": "spring3.ly",
+      "source_line": 100,
+      "from_pitch": 35,
+      "to_pitch": 59
+    },
+    {
+      "id": "n1m58i6",
+      "source_file": "spring3.ly",
+      "source_line": 100,
+      "from_pitch": 56,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m58i7",
+      "source_file": "spring3.ly",
+      "source_line": 100,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m58i8",
+      "source_file": "spring3.ly",
+      "source_line": 100,
+      "from_pitch": 56,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m58i9",
+      "source_file": "spring3.ly",
+      "source_line": 100,
+      "from_pitch": 56,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m58i10",
+      "source_file": "spring3.ly",
+      "source_line": 100,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m59i1",
+      "source_file": "spring3.ly",
+      "source_line": 101,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m59i2",
+      "source_file": "spring3.ly",
+      "source_line": 101,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m59i3",
+      "source_file": "spring3.ly",
+      "source_line": 101,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m59i4",
+      "source_file": "spring3.ly",
+      "source_line": 101,
+      "from_pitch": 56,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m59i5",
+      "source_file": "spring3.ly",
+      "source_line": 101,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m59i6",
+      "source_file": "spring3.ly",
+      "source_line": 101,
+      "from_pitch": 56,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m59i7",
+      "source_file": "spring3.ly",
+      "source_line": 101,
+      "from_pitch": 56,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m59i8",
+      "source_file": "spring3.ly",
+      "source_line": 101,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m60i1",
+      "source_file": "spring3.ly",
+      "source_line": 103,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m60i2",
+      "source_file": "spring3.ly",
+      "source_line": 103,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m60i3",
+      "source_file": "spring3.ly",
+      "source_line": 103,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m60i4",
+      "source_file": "spring3.ly",
+      "source_line": 103,
+      "from_pitch": 56,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m60i5",
+      "source_file": "spring3.ly",
+      "source_line": 103,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m60i6",
+      "source_file": "spring3.ly",
+      "source_line": 103,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m60i7",
+      "source_file": "spring3.ly",
+      "source_line": 103,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m60i8",
+      "source_file": "spring3.ly",
+      "source_line": 103,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m60i9",
+      "source_file": "spring3.ly",
+      "source_line": 103,
+      "from_pitch": 56,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m61i1",
+      "source_file": "spring3.ly",
+      "source_line": 104,
+      "from_pitch": 56,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m61i2",
+      "source_file": "spring3.ly",
+      "source_line": 104,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m61i3",
+      "source_file": "spring3.ly",
+      "source_line": 104,
+      "from_pitch": 55,
+      "to_pitch": 79
+    },
+    {
+      "id": "n1m61i4",
+      "source_file": "spring3.ly",
+      "source_line": 104,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m61i5",
+      "source_file": "spring3.ly",
+      "source_line": 104,
+      "from_pitch": 55,
+      "to_pitch": 79
+    },
+    {
+      "id": "n1m61i6",
+      "source_file": "spring3.ly",
+      "source_line": 104,
+      "from_pitch": 55,
+      "to_pitch": 79
+    },
+    {
+      "id": "n1m61i7",
+      "source_file": "spring3.ly",
+      "source_line": 104,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m62i1",
+      "source_file": "spring3.ly",
+      "source_line": 105,
+      "from_pitch": 55,
+      "to_pitch": 79
+    },
+    {
+      "id": "n1m62i2",
+      "source_file": "spring3.ly",
+      "source_line": 105,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m62i3",
+      "source_file": "spring3.ly",
+      "source_line": 105,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m62i4",
+      "source_file": "spring3.ly",
+      "source_line": 105,
+      "from_pitch": 55,
+      "to_pitch": 79
+    },
+    {
+      "id": "n1m62i5",
+      "source_file": "spring3.ly",
+      "source_line": 105,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m62i6",
+      "source_file": "spring3.ly",
+      "source_line": 105,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m62i7",
+      "source_file": "spring3.ly",
+      "source_line": 105,
+      "from_pitch": 55,
+      "to_pitch": 79
+    },
+    {
+      "id": "n1m63i1",
+      "source_file": "spring3.ly",
+      "source_line": 106,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m63i2",
+      "source_file": "spring3.ly",
+      "source_line": 106,
+      "from_pitch": 52,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m63i3",
+      "source_file": "spring3.ly",
+      "source_line": 106,
+      "from_pitch": 52,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m63i4",
+      "source_file": "spring3.ly",
+      "source_line": 106,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m63i5",
+      "source_file": "spring3.ly",
+      "source_line": 106,
+      "from_pitch": 52,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m63i6",
+      "source_file": "spring3.ly",
+      "source_line": 106,
+      "from_pitch": 52,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m63i7",
+      "source_file": "spring3.ly",
+      "source_line": 106,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m64i1",
+      "source_file": "spring3.ly",
+      "source_line": 107,
+      "from_pitch": 52,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m64i2",
+      "source_file": "spring3.ly",
+      "source_line": 107,
+      "from_pitch": 51,
+      "to_pitch": 75
+    },
+    {
+      "id": "n1m64i3",
+      "source_file": "spring3.ly",
+      "source_line": 107,
+      "from_pitch": 56,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m65i1",
+      "source_file": "spring3.ly",
+      "source_line": 109,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m65i2",
+      "source_file": "spring3.ly",
+      "source_line": 109,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m66i1",
+      "source_file": "spring3.ly",
+      "source_line": 110,
+      "from_pitch": 55,
+      "to_pitch": 79
+    },
+    {
+      "id": "n1m66i2",
+      "source_file": "spring3.ly",
+      "source_line": 110,
+      "from_pitch": 52,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m67i1",
+      "source_file": "spring3.ly",
+      "source_line": 111,
+      "from_pitch": 53,
+      "to_pitch": 77
+    },
+    {
+      "id": "n1m67i2",
+      "source_file": "spring3.ly",
+      "source_line": 111,
+      "from_pitch": 56,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m67i3",
+      "source_file": "spring3.ly",
+      "source_line": 111,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m68i1",
+      "source_file": "spring3.ly",
+      "source_line": 112,
+      "from_pitch": 55,
+      "to_pitch": 79
+    },
+    {
+      "id": "n1m68i2",
+      "source_file": "spring3.ly",
+      "source_line": 112,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m68i3",
+      "source_file": "spring3.ly",
+      "source_line": 112,
+      "from_pitch": 52,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m68i4",
+      "source_file": "spring3.ly",
+      "source_line": 112,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m68i5",
+      "source_file": "spring3.ly",
+      "source_line": 112,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m68i6",
+      "source_file": "spring3.ly",
+      "source_line": 112,
+      "from_pitch": 55,
+      "to_pitch": 79
+    },
+    {
+      "id": "n1m68i7",
+      "source_file": "spring3.ly",
+      "source_line": 112,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m68i8",
+      "source_file": "spring3.ly",
+      "source_line": 112,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m69i1",
+      "source_file": "spring3.ly",
+      "source_line": 113,
+      "from_pitch": 52,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m69i2",
+      "source_file": "spring3.ly",
+      "source_line": 113,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m69i3",
+      "source_file": "spring3.ly",
+      "source_line": 113,
+      "from_pitch": 55,
+      "to_pitch": 79
+    },
+    {
+      "id": "n1m69i4",
+      "source_file": "spring3.ly",
+      "source_line": 113,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m69i5",
+      "source_file": "spring3.ly",
+      "source_line": 113,
+      "from_pitch": 51,
+      "to_pitch": 75
+    },
+    {
+      "id": "n1m69i6",
+      "source_file": "spring3.ly",
+      "source_line": 113,
+      "from_pitch": 48,
+      "to_pitch": 72
+    },
+    {
+      "id": "n1m69i7",
+      "source_file": "spring3.ly",
+      "source_line": 113,
+      "from_pitch": 47,
+      "to_pitch": 71
+    },
+    {
+      "id": "n1m69i8",
+      "source_file": "spring3.ly",
+      "source_line": 113,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m70i1",
+      "source_file": "spring3.ly",
+      "source_line": 115,
+      "from_pitch": 55,
+      "to_pitch": 79
+    },
+    {
+      "id": "n1m70i2",
+      "source_file": "spring3.ly",
+      "source_line": 115,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m70i3",
+      "source_file": "spring3.ly",
+      "source_line": 115,
+      "from_pitch": 52,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m70i4",
+      "source_file": "spring3.ly",
+      "source_line": 115,
+      "from_pitch": 60,
+      "to_pitch": 84
+    },
+    {
+      "id": "n1m70i5",
+      "source_file": "spring3.ly",
+      "source_line": 115,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m71i1",
+      "source_file": "spring3.ly",
+      "source_line": 116,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m71i2",
+      "source_file": "spring3.ly",
+      "source_line": 116,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m71i3",
+      "source_file": "spring3.ly",
+      "source_line": 116,
+      "from_pitch": 47,
+      "to_pitch": 71
+    },
+    {
+      "id": "n1m71i4",
+      "source_file": "spring3.ly",
+      "source_line": 116,
+      "from_pitch": 48,
+      "to_pitch": 72
+    },
+    {
+      "id": "n1m71i5",
+      "source_file": "spring3.ly",
+      "source_line": 116,
+      "from_pitch": 49,
+      "to_pitch": 73
+    },
+    {
+      "id": "n1m72i1",
+      "source_file": "spring3.ly",
+      "source_line": 117,
+      "from_pitch": 50,
+      "to_pitch": 74
+    },
+    {
+      "id": "n1m72i2",
+      "source_file": "spring3.ly",
+      "source_line": 117,
+      "from_pitch": 51,
+      "to_pitch": 75
+    },
+    {
+      "id": "n1m72i3",
+      "source_file": "spring3.ly",
+      "source_line": 117,
+      "from_pitch": 52,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m72i4",
+      "source_file": "spring3.ly",
+      "source_line": 117,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m72i5",
+      "source_file": "spring3.ly",
+      "source_line": 117,
+      "from_pitch": 55,
+      "to_pitch": 79
+    },
+    {
+      "id": "n1m72i6",
+      "source_file": "spring3.ly",
+      "source_line": 117,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m72i7",
+      "source_file": "spring3.ly",
+      "source_line": 117,
+      "from_pitch": 47,
+      "to_pitch": 71
+    },
+    {
+      "id": "n1m72i8",
+      "source_file": "spring3.ly",
+      "source_line": 117,
+      "from_pitch": 47,
+      "to_pitch": 71
+    },
+    {
+      "id": "n1m72i9",
+      "source_file": "spring3.ly",
+      "source_line": 117,
+      "from_pitch": 48,
+      "to_pitch": 72
+    },
+    {
+      "id": "n1m72i10",
+      "source_file": "spring3.ly",
+      "source_line": 117,
+      "from_pitch": 49,
+      "to_pitch": 73
+    },
+    {
+      "id": "n1m73i1",
+      "source_file": "spring3.ly",
+      "source_line": 118,
+      "from_pitch": 50,
+      "to_pitch": 74
+    },
+    {
+      "id": "n1m73i2",
+      "source_file": "spring3.ly",
+      "source_line": 118,
+      "from_pitch": 51,
+      "to_pitch": 75
+    },
+    {
+      "id": "n1m73i3",
+      "source_file": "spring3.ly",
+      "source_line": 118,
+      "from_pitch": 52,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m73i4",
+      "source_file": "spring3.ly",
+      "source_line": 118,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m73i5",
+      "source_file": "spring3.ly",
+      "source_line": 118,
+      "from_pitch": 55,
+      "to_pitch": 79
+    },
+    {
+      "id": "n1m73i6",
+      "source_file": "spring3.ly",
+      "source_line": 118,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m73i7",
+      "source_file": "spring3.ly",
+      "source_line": 118,
+      "from_pitch": 47,
+      "to_pitch": 71
+    },
+    {
+      "id": "n1m73i8",
+      "source_file": "spring3.ly",
+      "source_line": 118,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m73i9",
+      "source_file": "spring3.ly",
+      "source_line": 118,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m73i10",
+      "source_file": "spring3.ly",
+      "source_line": 118,
+      "from_pitch": 55,
+      "to_pitch": 79
+    },
+    {
+      "id": "n1m74i1",
+      "source_file": "spring3.ly",
+      "source_line": 119,
+      "from_pitch": 53,
+      "to_pitch": 77
+    },
+    {
+      "id": "n1m74i2",
+      "source_file": "spring3.ly",
+      "source_line": 119,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m74i3",
+      "source_file": "spring3.ly",
+      "source_line": 119,
+      "from_pitch": 55,
+      "to_pitch": 79
+    },
+    {
+      "id": "n1m74i4",
+      "source_file": "spring3.ly",
+      "source_line": 119,
+      "from_pitch": 53,
+      "to_pitch": 77
+    },
+    {
+      "id": "n1m74i5",
+      "source_file": "spring3.ly",
+      "source_line": 119,
+      "from_pitch": 52,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m74i6",
+      "source_file": "spring3.ly",
+      "source_line": 119,
+      "from_pitch": 55,
+      "to_pitch": 79
+    },
+    {
+      "id": "n1m74i7",
+      "source_file": "spring3.ly",
+      "source_line": 119,
+      "from_pitch": 53,
+      "to_pitch": 77
+    },
+    {
+      "id": "n1m74i8",
+      "source_file": "spring3.ly",
+      "source_line": 119,
+      "from_pitch": 52,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m75i1",
+      "source_file": "spring3.ly",
+      "source_line": 121,
+      "from_pitch": 63,
+      "to_pitch": 87
+    },
+    {
+      "id": "n1m75i2",
+      "source_file": "spring3.ly",
+      "source_line": 121,
+      "from_pitch": 64,
+      "to_pitch": 88
+    },
+    {
+      "id": "n1m75i3",
+      "source_file": "spring3.ly",
+      "source_line": 121,
+      "from_pitch": 63,
+      "to_pitch": 87
+    },
+    {
+      "id": "n1m75i4",
+      "source_file": "spring3.ly",
+      "source_line": 121,
+      "from_pitch": 60,
+      "to_pitch": 84
+    },
+    {
+      "id": "n1m75i5",
+      "source_file": "spring3.ly",
+      "source_line": 121,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m75i6",
+      "source_file": "spring3.ly",
+      "source_line": 121,
+      "from_pitch": 58,
+      "to_pitch": 82
+    },
+    {
+      "id": "n1m76i1",
+      "source_file": "spring3.ly",
+      "source_line": 122,
+      "from_pitch": 47,
+      "to_pitch": 71
+    },
+    {
+      "id": "n1m76i2",
+      "source_file": "spring3.ly",
+      "source_line": 122,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m76i3",
+      "source_file": "spring3.ly",
+      "source_line": 122,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m76i4",
+      "source_file": "spring3.ly",
+      "source_line": 122,
+      "from_pitch": 47,
+      "to_pitch": 71
+    },
+    {
+      "id": "n1m76i5",
+      "source_file": "spring3.ly",
+      "source_line": 122,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m76i6",
+      "source_file": "spring3.ly",
+      "source_line": 122,
+      "from_pitch": 55,
+      "to_pitch": 79
+    },
+    {
+      "id": "n1m76i7",
+      "source_file": "spring3.ly",
+      "source_line": 122,
+      "from_pitch": 47,
+      "to_pitch": 71
+    },
+    {
+      "id": "n1m76i8",
+      "source_file": "spring3.ly",
+      "source_line": 122,
+      "from_pitch": 55,
+      "to_pitch": 79
+    },
+    {
+      "id": "n1m76i9",
+      "source_file": "spring3.ly",
+      "source_line": 122,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m76i10",
+      "source_file": "spring3.ly",
+      "source_line": 122,
+      "from_pitch": 47,
+      "to_pitch": 71
+    },
+    {
+      "id": "n1m76i11",
+      "source_file": "spring3.ly",
+      "source_line": 122,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m76i12",
+      "source_file": "spring3.ly",
+      "source_line": 122,
+      "from_pitch": 52,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m77i1",
+      "source_file": "spring3.ly",
+      "source_line": 123,
+      "from_pitch": 47,
+      "to_pitch": 71
+    },
+    {
+      "id": "n1m77i2",
+      "source_file": "spring3.ly",
+      "source_line": 123,
+      "from_pitch": 59,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m77i3",
+      "source_file": "spring3.ly",
+      "source_line": 123,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m77i4",
+      "source_file": "spring3.ly",
+      "source_line": 123,
+      "from_pitch": 47,
+      "to_pitch": 71
+    },
+    {
+      "id": "n1m77i5",
+      "source_file": "spring3.ly",
+      "source_line": 123,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m77i6",
+      "source_file": "spring3.ly",
+      "source_line": 123,
+      "from_pitch": 55,
+      "to_pitch": 79
+    },
+    {
+      "id": "n1m77i7",
+      "source_file": "spring3.ly",
+      "source_line": 123,
+      "from_pitch": 47,
+      "to_pitch": 71
+    },
+    {
+      "id": "n1m77i8",
+      "source_file": "spring3.ly",
+      "source_line": 123,
+      "from_pitch": 55,
+      "to_pitch": 79
+    },
+    {
+      "id": "n1m77i9",
+      "source_file": "spring3.ly",
+      "source_line": 123,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m77i10",
+      "source_file": "spring3.ly",
+      "source_line": 123,
+      "from_pitch": 47,
+      "to_pitch": 71
+    },
+    {
+      "id": "n1m77i11",
+      "source_file": "spring3.ly",
+      "source_line": 123,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m77i12",
+      "source_file": "spring3.ly",
+      "source_line": 123,
+      "from_pitch": 52,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m78i1",
+      "source_file": "spring3.ly",
+      "source_line": 124,
+      "from_pitch": 47,
+      "to_pitch": 71
+    },
+    {
+      "id": "n1m78i2",
+      "source_file": "spring3.ly",
+      "source_line": 124,
+      "from_pitch": 45,
+      "to_pitch": 69
+    },
+    {
+      "id": "n1m78i3",
+      "source_file": "spring3.ly",
+      "source_line": 124,
+      "from_pitch": 47,
+      "to_pitch": 71
+    },
+    {
+      "id": "n1m78i4",
+      "source_file": "spring3.ly",
+      "source_line": 124,
+      "from_pitch": 48,
+      "to_pitch": 72
+    },
+    {
+      "id": "n1m78i5",
+      "source_file": "spring3.ly",
+      "source_line": 124,
+      "from_pitch": 50,
+      "to_pitch": 74
+    },
+    {
+      "id": "n1m78i6",
+      "source_file": "spring3.ly",
+      "source_line": 124,
+      "from_pitch": 48,
+      "to_pitch": 72
+    },
+    {
+      "id": "n1m78i7",
+      "source_file": "spring3.ly",
+      "source_line": 124,
+      "from_pitch": 50,
+      "to_pitch": 74
+    },
+    {
+      "id": "n1m78i8",
+      "source_file": "spring3.ly",
+      "source_line": 124,
+      "from_pitch": 52,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m78i9",
+      "source_file": "spring3.ly",
+      "source_line": 124,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m78i10",
+      "source_file": "spring3.ly",
+      "source_line": 124,
+      "from_pitch": 52,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m78i11",
+      "source_file": "spring3.ly",
+      "source_line": 124,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m78i12",
+      "source_file": "spring3.ly",
+      "source_line": 124,
+      "from_pitch": 55,
+      "to_pitch": 79
+    },
+    {
+      "id": "n1m78i13",
+      "source_file": "spring3.ly",
+      "source_line": 124,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m78i14",
+      "source_file": "spring3.ly",
+      "source_line": 124,
+      "from_pitch": 55,
+      "to_pitch": 79
+    },
+    {
+      "id": "n1m78i15",
+      "source_file": "spring3.ly",
+      "source_line": 124,
+      "from_pitch": 57,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m78i16",
+      "source_file": "spring3.ly",
+      "source_line": 124,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m79i1",
+      "source_file": "spring3.ly",
+      "source_line": 125,
+      "from_pitch": 55,
+      "to_pitch": 79
+    },
+    {
+      "id": "n1m79i2",
+      "source_file": "spring3.ly",
+      "source_line": 125,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m79i3",
+      "source_file": "spring3.ly",
+      "source_line": 125,
+      "from_pitch": 52,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m79i5",
+      "source_file": "spring3.ly",
+      "source_line": 126,
+      "from_pitch": 47,
+      "to_pitch": 71
+    },
+    {
+      "id": "n1m79i4",
+      "source_file": "spring3.ly",
+      "source_line": 125,
+      "from_pitch": 54,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m79i6",
+      "source_file": "spring3.ly",
+      "source_line": 128,
+      "from_pitch": 44,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m79i7",
+      "source_file": "spring3.ly",
+      "source_line": 128,
+      "from_pitch": 45,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m79i8",
+      "source_file": "spring3.ly",
+      "source_line": 128,
+      "from_pitch": 44,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m79i9",
+      "source_file": "spring3.ly",
+      "source_line": 128,
+      "from_pitch": 44,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m79i10",
+      "source_file": "spring3.ly",
+      "source_line": 128,
+      "from_pitch": 45,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m80i1",
+      "source_file": "spring3.ly",
+      "source_line": 130,
+      "from_pitch": 45,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m80i2",
+      "source_file": "spring3.ly",
+      "source_line": 130,
+      "from_pitch": 47,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m80i3",
+      "source_file": "spring3.ly",
+      "source_line": 130,
+      "from_pitch": 45,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m80i4",
+      "source_file": "spring3.ly",
+      "source_line": 130,
+      "from_pitch": 44,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m80i5",
+      "source_file": "spring3.ly",
+      "source_line": 130,
+      "from_pitch": 45,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m80i6",
+      "source_file": "spring3.ly",
+      "source_line": 130,
+      "from_pitch": 44,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m80i7",
+      "source_file": "spring3.ly",
+      "source_line": 130,
+      "from_pitch": 44,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m80i8",
+      "source_file": "spring3.ly",
+      "source_line": 130,
+      "from_pitch": 45,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m81i1",
+      "source_file": "spring3.ly",
+      "source_line": 131,
+      "from_pitch": 45,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m81i2",
+      "source_file": "spring3.ly",
+      "source_line": 131,
+      "from_pitch": 47,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m81i3",
+      "source_file": "spring3.ly",
+      "source_line": 131,
+      "from_pitch": 45,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m81i4",
+      "source_file": "spring3.ly",
+      "source_line": 131,
+      "from_pitch": 44,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m81i5",
+      "source_file": "spring3.ly",
+      "source_line": 131,
+      "from_pitch": 45,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m81i6",
+      "source_file": "spring3.ly",
+      "source_line": 131,
+      "from_pitch": 47,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m81i7",
+      "source_file": "spring3.ly",
+      "source_line": 131,
+      "from_pitch": 47,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m81i8",
+      "source_file": "spring3.ly",
+      "source_line": 131,
+      "from_pitch": 45,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m81i9",
+      "source_file": "spring3.ly",
+      "source_line": 131,
+      "from_pitch": 44,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m82i1",
+      "source_file": "spring3.ly",
+      "source_line": 132,
+      "from_pitch": 42,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m82i2",
+      "source_file": "spring3.ly",
+      "source_line": 132,
+      "from_pitch": 40,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m82i3",
+      "source_file": "spring3.ly",
+      "source_line": 132,
+      "from_pitch": 39,
+      "to_pitch": 75
+    },
+    {
+      "id": "n1m82i4",
+      "source_file": "spring3.ly",
+      "source_line": 132,
+      "from_pitch": 39,
+      "to_pitch": 75
+    },
+    {
+      "id": "n1m82i5",
+      "source_file": "spring3.ly",
+      "source_line": 132,
+      "from_pitch": 40,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m82i6",
+      "source_file": "spring3.ly",
+      "source_line": 132,
+      "from_pitch": 42,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m82i7",
+      "source_file": "spring3.ly",
+      "source_line": 132,
+      "from_pitch": 42,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m82i8",
+      "source_file": "spring3.ly",
+      "source_line": 132,
+      "from_pitch": 44,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m82i9",
+      "source_file": "spring3.ly",
+      "source_line": 132,
+      "from_pitch": 45,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m82i10",
+      "source_file": "spring3.ly",
+      "source_line": 132,
+      "from_pitch": 45,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m82i11",
+      "source_file": "spring3.ly",
+      "source_line": 132,
+      "from_pitch": 44,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m82i12",
+      "source_file": "spring3.ly",
+      "source_line": 132,
+      "from_pitch": 42,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m83i1",
+      "source_file": "spring3.ly",
+      "source_line": 133,
+      "from_pitch": 42,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m83i2",
+      "source_file": "spring3.ly",
+      "source_line": 133,
+      "from_pitch": 40,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m83i3",
+      "source_file": "spring3.ly",
+      "source_line": 133,
+      "from_pitch": 39,
+      "to_pitch": 75
+    },
+    {
+      "id": "n1m83i4",
+      "source_file": "spring3.ly",
+      "source_line": 133,
+      "from_pitch": 39,
+      "to_pitch": 75
+    },
+    {
+      "id": "n1m83i5",
+      "source_file": "spring3.ly",
+      "source_line": 133,
+      "from_pitch": 40,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m83i6",
+      "source_file": "spring3.ly",
+      "source_line": 133,
+      "from_pitch": 42,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m83i7",
+      "source_file": "spring3.ly",
+      "source_line": 133,
+      "from_pitch": 42,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m83i8",
+      "source_file": "spring3.ly",
+      "source_line": 133,
+      "from_pitch": 44,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m83i9",
+      "source_file": "spring3.ly",
+      "source_line": 133,
+      "from_pitch": 45,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m83i10",
+      "source_file": "spring3.ly",
+      "source_line": 133,
+      "from_pitch": 45,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m83i11",
+      "source_file": "spring3.ly",
+      "source_line": 133,
+      "from_pitch": 44,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m83i12",
+      "source_file": "spring3.ly",
+      "source_line": 133,
+      "from_pitch": 42,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m84i1",
+      "source_file": "spring3.ly",
+      "source_line": 134,
+      "from_pitch": 44,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m84i2",
+      "source_file": "spring3.ly",
+      "source_line": 134,
+      "from_pitch": 49,
+      "to_pitch": 85
+    },
+    {
+      "id": "n1m84i3",
+      "source_file": "spring3.ly",
+      "source_line": 134,
+      "from_pitch": 47,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m84i4",
+      "source_file": "spring3.ly",
+      "source_line": 134,
+      "from_pitch": 45,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m85i1",
+      "source_file": "spring3.ly",
+      "source_line": 136,
+      "from_pitch": 44,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m85i2",
+      "source_file": "spring3.ly",
+      "source_line": 136,
+      "from_pitch": 45,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m85i3",
+      "source_file": "spring3.ly",
+      "source_line": 136,
+      "from_pitch": 44,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m85i4",
+      "source_file": "spring3.ly",
+      "source_line": 136,
+      "from_pitch": 49,
+      "to_pitch": 85
+    },
+    {
+      "id": "n1m85i5",
+      "source_file": "spring3.ly",
+      "source_line": 136,
+      "from_pitch": 47,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m85i6",
+      "source_file": "spring3.ly",
+      "source_line": 136,
+      "from_pitch": 45,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m86i1",
+      "source_file": "spring3.ly",
+      "source_line": 137,
+      "from_pitch": 44,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m86i2",
+      "source_file": "spring3.ly",
+      "source_line": 137,
+      "from_pitch": 42,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m86i3",
+      "source_file": "spring3.ly",
+      "source_line": 137,
+      "from_pitch": 40,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m86i4",
+      "source_file": "spring3.ly",
+      "source_line": 137,
+      "from_pitch": 42,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m86i5",
+      "source_file": "spring3.ly",
+      "source_line": 137,
+      "from_pitch": 40,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m86i6",
+      "source_file": "spring3.ly",
+      "source_line": 137,
+      "from_pitch": 49,
+      "to_pitch": 85
+    },
+    {
+      "id": "n1m87i1",
+      "source_file": "spring3.ly",
+      "source_line": 138,
+      "from_pitch": 47,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m87i2",
+      "source_file": "spring3.ly",
+      "source_line": 138,
+      "from_pitch": 45,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m87i3",
+      "source_file": "spring3.ly",
+      "source_line": 138,
+      "from_pitch": 44,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m87i4",
+      "source_file": "spring3.ly",
+      "source_line": 138,
+      "from_pitch": 45,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m87i5",
+      "source_file": "spring3.ly",
+      "source_line": 138,
+      "from_pitch": 44,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m87i6",
+      "source_file": "spring3.ly",
+      "source_line": 138,
+      "from_pitch": 49,
+      "to_pitch": 85
+    },
+    {
+      "id": "n1m88i1",
+      "source_file": "spring3.ly",
+      "source_line": 139,
+      "from_pitch": 47,
+      "to_pitch": 83
+    },
+    {
+      "id": "n1m88i2",
+      "source_file": "spring3.ly",
+      "source_line": 139,
+      "from_pitch": 45,
+      "to_pitch": 81
+    },
+    {
+      "id": "n1m88i3",
+      "source_file": "spring3.ly",
+      "source_line": 139,
+      "from_pitch": 44,
+      "to_pitch": 80
+    },
+    {
+      "id": "n1m88i4",
+      "source_file": "spring3.ly",
+      "source_line": 139,
+      "from_pitch": 42,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m88i5",
+      "source_file": "spring3.ly",
+      "source_line": 139,
+      "from_pitch": 40,
+      "to_pitch": 76
+    },
+    {
+      "id": "n1m88i6",
+      "source_file": "spring3.ly",
+      "source_line": 139,
+      "from_pitch": 42,
+      "to_pitch": 78
+    },
+    {
+      "id": "n1m89i1",
+      "source_file": "spring3.ly",
+      "source_line": 140,
+      "from_pitch": 40,
+      "to_pitch": 76
+    }
+  ]
+}

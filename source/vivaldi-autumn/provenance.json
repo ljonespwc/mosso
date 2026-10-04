@@ -1,0 +1,179 @@
+{
+  "status": "Local preparation for review; not published or accepted.",
+  "score": {
+    "archive": "reference/autumn-lys.zip",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=350",
+    "download": "https://www.mutopiaproject.org/ftp/VivaldiA/O8/autumn/autumn-lys.zip",
+    "edition": "Mutopia-2010/02/08-350",
+    "maintainer": "smailliw (anonymous in source header)",
+    "sourceEdition": "Performers Facsimiles",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "originalFiles": "lilypond/",
+    "changes": "Derived MusicXML conversion; original source retained byte-for-byte. No composition or pitch changes requested.",
+    "conversionCorrections": "conversion-corrections.json"
+  },
+  "referenceMidi": {
+    "archive": "reference/autumn-mids.zip",
+    "download": "https://www.mutopiaproject.org/ftp/VivaldiA/O8/autumn/autumn-mids.zip",
+    "purpose": "Independent published MIDI pitch/onset coverage check, never used as soundtrack."
+  },
+  "recordings": [
+    {
+      "original": "harrison-autumn-1.oga",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Vivaldi_-_Four_Seasons_3_Autumn_mvt_1_Allegro_-_John_Harrison_violin.oga",
+      "performer": "John Harrison, violin; Wichita State University Chamber Players; Robert Turizziani, conductor",
+      "recorded": "2000-02-06",
+      "venue": "Wiedemann Recital Hall, Wichita State University",
+      "license": "CC BY-SA 4.0",
+      "licenseSource": "https://johnharrison.cc/the-four-seasons/",
+      "duration": 304.226644,
+      "changes": "Complete human performance transcoded to AAC; no cuts or synthesized additions."
+    },
+    {
+      "original": "harrison-autumn-2.oga",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Vivaldi_-_Four_Seasons_3_Autumn_mvt_2_Adagio_molto_-_John_Harrison_violin.oga",
+      "performer": "John Harrison, violin; Wichita State University Chamber Players; Robert Turizziani, conductor",
+      "recorded": "2000-02-06",
+      "venue": "Wiedemann Recital Hall, Wichita State University",
+      "license": "CC BY-SA 4.0",
+      "licenseSource": "https://johnharrison.cc/the-four-seasons/",
+      "duration": 152.693333,
+      "changes": "Complete human performance transcoded to AAC; no cuts or synthesized additions."
+    },
+    {
+      "original": "harrison-autumn-3.oga",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Vivaldi_-_Four_Seasons_3_Autumn_mvt_3_Allegro_-_John_Harrison_violin.oga",
+      "performer": "John Harrison, violin; Wichita State University Chamber Players; Robert Turizziani, conductor",
+      "recorded": "2000-02-06",
+      "venue": "Wiedemann Recital Hall, Wichita State University",
+      "license": "CC BY-SA 4.0",
+      "licenseSource": "https://johnharrison.cc/the-four-seasons/",
+      "duration": 201.16,
+      "changes": "Complete human performance transcoded to AAC; no cuts or synthesized additions."
+    }
+  ],
+  "portraits": {
+    "source": "../instrument-miniatures/imagegen",
+    "newImagesGenerated": false
+  },
+  "review": {
+    "browser": "pending parent review",
+    "timing": "Acoustic RMS, harmonic-pitch and onset inspection; saved half-beat anchors. Estimates for listening review, not performer-labelled timing.",
+    "licensing": "Mutopia CC BY-SA 3.0; recording copyright holder explicitly offers CC BY-SA 4.0; primary pages verified during preparation.",
+    "source": "All fifteen converted parts match published Mutopia MIDI pitch/onset/duration with ties merged. Immutable hashes and XML/event agreement verified."
+  },
+  "sha256": {
+    "harrison-autumn-1.oga": "a738f094e85e47927319a45401c0a2faa4b1ef763ce5abae5d4616d6fc45b774",
+    "harrison-autumn-3.oga": "a3267b1dac66706def17def9d1aefe01e949b5527153d7a018d02e23e06257a1",
+    "harrison-autumn-2.oga": "46e7ea1b408cd753e55e88d08835d77c24af3a33c5ede297dc5baf5e8e092fe5",
+    "lilypond/autumn-sonnet.ly": "0412e41785a98d25ae1e96daa625a0f8d6fdc77bfeb7ecbf33f9e73141129250",
+    "lilypond/autumn-violin2.ly": "65f0496bef98b2f96dac73a8c54e94da4debd6b2a4446a2d7199ed15fccb3247",
+    "lilypond/autumn2c.ly": "f91f99dd29779c1889169adfb1286556d8c1f27ae916134aca39b9b6ca7fc376",
+    "lilypond/autumn3c.ly": "f0e99d4923348932359d7cefecf6ecda95dabdee14685052f17d856cdb23c7aa",
+    "lilypond/autumn1c.ly": "ceb2164ffcf962847a548b4c5f0577779813db8add48d55115b90771f028da38",
+    "lilypond/autumn-score.ly": "9816a4d27a4896f9dd1b8e4f4906584f27c0215b9651f40c9ec65a589a5ea067",
+    "lilypond/autumn2f.ly": "2581d900f6ac4917571ccb6fabb7e73ee238cf6d38101897b67b725bf668afd4",
+    "lilypond/autumn1b.ly": "c8149bfc602295931a5ede213bab581e66fe91b7b173369555ebc43659567bff",
+    "lilypond/autumn3f.ly": "8c1af881f21c73a97c49b154e3992b73e84cb8e05b1a767665e6b2b701fee5f7",
+    "lilypond/autumn-cello.ly": "49f90f3569ee2f5b1356714d61d5fa19dae5e749d9de1a681b8babc61c5d09d6",
+    "lilypond/autumn1f.ly": "eca1fa8c8a2f53e4e442c701a556a0b3d13d1f4e18dc0ffc76248a4aed7ebc65",
+    "lilypond/autumn2b.ly": "fbb791c9e8e60a923319104b7b1c7227fd88ab4b9e69ef5e60c089e31f2d82cb",
+    "lilypond/autumn1.ly": "9fae132cd4e301f8ec8f791a011e6d6114f38c99c958ee7627e87f1dabe37789",
+    "lilypond/autumn3b.ly": "691d75332f18981bbe9bdddf161cf7ea9599fc25fd98f1d22e722cd9c28e4f01",
+    "lilypond/autumn-solo.ly": "c292b734d227982eef0c49b1c5bd33e9561289687a8147ee6a6130eebd40e4cf",
+    "lilypond/autumn1a.ly": "ac42e5944f266cf3a8251cbcc82fdb6544d2134a132d6ce70fa27ebc51686f67",
+    "lilypond/autumn2a.ly": "7e743316858717eb41063da644d312495f3c121fcf36c3a77555d9f06239be73",
+    "lilypond/autumn3a.ly": "be2daa718ae16a0dcfd819c955510823b1a7e64ea70c8650181b66cafcd9ec66",
+    "lilypond/autumn2.ly": "d4772ee07bff080ba99d316d41b2690daf44edf0fc2aa2b8d762de0adccf8a9a",
+    "lilypond/autumn1d.ly": "41fde29c3aa09265e5720f6e9864635e02c2b142b278ecad8db6a691ef5e1bd3",
+    "lilypond/autumn-viola.ly": "d17424d42fff9fc7a2cff3a5ed6bc79418bb5641c59062cbc727804a46deec39",
+    "lilypond/autumn3.ly": "c1637a9a0552ce4c83a15914e6472e277b13efcaa4cdbd9532b1c5f42a1b1be5",
+    "lilypond/autumn2d.ly": "508004b2f0d077fc24c911d33ed9eabe5418ca696d51f8c23466240f687efaf6",
+    "lilypond/autumn3d.ly": "9eb2ad7c743c5742e829a944a46f4f096a96c99b829ec5b6ab64f74cb29d1f36",
+    "lilypond/autumn-violin1.ly": "abf436674ae3990ae660d3a5e7a095c71e7a303d17e100e217faf410f34420bd",
+    "lilypond/autumn-header.ly": "3a56d0a132a25fd7afc307084441a416ad45828f3e7cc11fd5c23aeebb2e9005",
+    "reference/autumn-mids.zip": "df11044ca3013943f017dea1c5c8a20b5d0aad7d700710928bde9a136239ef09",
+    "reference/autumn-lys.zip": "5cbf89fc9bb7a7139c869a72d6f8e8b7e44135bbc7c744ed38cdc4ec2ba2527d",
+    "reference/autumn-a4-pdfs.zip": "3967b214734948b66d3c9f8cedd29e582e41073f17595356f8b1ce8f8c2a25ef",
+    "conversion-corrections.json": "57b27dd986bb08bc528d6a6204c339450202783427bae54119b1d76d80d7200d"
+  },
+  "referencePdf": {
+    "archive": "reference/autumn-a4-pdfs.zip",
+    "download": "https://www.mutopiaproject.org/ftp/VivaldiA/O8/autumn/autumn-a4-pdfs.zip",
+    "reviewed": "Solo PDF page 1, bars 24-27 for old-relative octave semantics"
+  },
+  "timing": {
+    "1": {
+      "anchors": [
+        {
+          "beat": 0,
+          "time": 0.64
+        },
+        {
+          "beat": 352,
+          "time": 203.46
+        },
+        {
+          "beat": 420,
+          "time": 278.18
+        },
+        {
+          "beat": 458,
+          "time": 297.76
+        },
+        {
+          "beat": 460,
+          "time": 299.26
+        }
+      ],
+      "basis": "Opening; bar89 Larghetto; bar106 Allegro return; final chord and release."
+    },
+    "2": {
+      "anchors": [
+        {
+          "beat": 0,
+          "time": 1.34
+        },
+        {
+          "beat": 3,
+          "time": 4.64
+        },
+        {
+          "beat": 9,
+          "time": 11.7
+        },
+        {
+          "beat": 120,
+          "time": 133.74
+        },
+        {
+          "beat": 126,
+          "time": 140.1
+        },
+        {
+          "beat": 135,
+          "time": 150.36
+        }
+      ],
+      "basis": "Opening; viola and solo entries; late chord changes; final release. Sparse muted sustained strings require listening review."
+    },
+    "3": {
+      "anchors": [
+        {
+          "beat": 0,
+          "time": 1.94
+        },
+        {
+          "beat": 234,
+          "time": 195.02
+        },
+        {
+          "beat": 235.5,
+          "time": 197.42
+        }
+      ],
+      "basis": "Opening; final chord; bow release before room decay."
+    }
+  }
+}

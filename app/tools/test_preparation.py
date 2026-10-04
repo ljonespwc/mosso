@@ -9,7 +9,7 @@ import unittest
 from unittest.mock import patch
 
 from prepare_piece import (ROOT, load_recipe, claim_output, validate_anchors,
-                           validate_source, build_preview, prepare)
+                           validate_source, build_preview, refresh_preview, prepare)
 
 
 class Preparation(unittest.TestCase):
@@ -102,6 +102,8 @@ class Preparation(unittest.TestCase):
         self.assertNotIn('social-preview:', result)
         self.assertNotIn('data-assets=', result)
         self.assertNotIn('data-default-background=', result)
+        self.assertIn('<body data-local-preview>', result)
+        self.assertIn('href="https://playmosso.com/feedback/"', result)
         self.assertNotIn('src="../../', result)
         self.assertNotIn('href="../../', result)
         self.assertTrue((player/'patterns.mjs').exists())
@@ -121,6 +123,24 @@ class Preparation(unittest.TestCase):
                          (ROOT/'app/brand/mosso-bloom.png').read_bytes())
         for name, contents in before.items():
             self.assertEqual((ROOT/'app'/name).read_bytes(), contents)
+
+    def test_refresh_preserves_assets_and_rejects_the_wrong_recipe(self):
+        output = self.root/'scratch/preview'; player = output/'player'
+        (player/'assets').mkdir(parents=True)
+        score = player/'assets/score.json'; score.write_text('{"assetRevision":"keep"}')
+        recording = player/'assets/performance.m4a'; recording.write_bytes(b'original recording')
+        recipe = self.write('recipe.json', {'piece': {'title':'Review piece'}, 'about':'about.html'})
+        (self.root/'about.html').write_text('<p>Correct performance credits</p>')
+        (output/'review.json').write_text(json.dumps({'recipe':'recipe.json','status':'ready-for-review'}))
+        with patch('prepare_piece.ROOT', self.root), contextlib.redirect_stdout(io.StringIO()):
+            refresh_preview(recipe, output)
+            refresh_preview(recipe, output)
+            with self.assertRaises(ValueError): refresh_preview(self.root/'wrong.json', output)
+            with self.assertRaises(ValueError): refresh_preview(recipe, self.root/'app')
+        self.assertEqual(score.read_text(), '{"assetRevision":"keep"}')
+        self.assertEqual(recording.read_bytes(), b'original recording')
+        self.assertIn('Correct performance credits', (player/'index.html').read_text())
+        self.assertEqual((player/'player-sharing.mjs').read_bytes(), (ROOT/'app/player-sharing.mjs').read_bytes())
 
 
 if __name__ == '__main__': unittest.main(verbosity=2)

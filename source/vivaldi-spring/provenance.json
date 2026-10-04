@@ -1,0 +1,124 @@
+{
+  "score": {
+    "edition": "Mutopia-2010/02/08-301",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=301",
+    "license": "CC BY-SA 3.0",
+    "source": "Performers' Facsimiles",
+    "changes": "Checked conversion to MusicXML; source bytes unchanged. Five independent notated parts."
+  },
+  "sourceSha256": {
+    "reference/spring-lys.zip": "3a87fa93faace5b2d6689fe6d39b3ee32dde6649d924a394f6b05239b22cbab9",
+    "reference/spring-a4-pdfs.zip": "41f7831b965e8697f919df2a881dcdecf9fa832e17636069de4e3407cde0f5c2",
+    "reference/spring-mids.zip": "1e3d57ffee2dc77a4d06d777f01633d3726c57221b35661d6093095ca8cef3fd",
+    "lilypond/spring1a.ly": "85a13422f89ea3edba39ee84076588c9b05b34c833fc3a99f1a222b10c3a9271",
+    "lilypond/spring3.ly": "7754000e9ae9ad391ca05de57063e40ab662de86b5a74ab09cfb5152cbe6e8a2",
+    "lilypond/spring-viola.ly": "34ddc30ac341325721698ea127a062d33a1e16acdc5c0d47cbd0c6ff6f64d9a9",
+    "lilypond/spring2a.ly": "8b9d808d9840d6467e75a69bdddd6d18facea01925efd447dedf804219d39ad9",
+    "lilypond/spring3a.ly": "d9d3781224b4441627333607a07b632050772a5cfb24654a583f78d1bc0ab28d",
+    "lilypond/spring1d.ly": "21b6ca9cd81bfa53006e4299f34e9c229bac40445f31df0a66df46af91a570a2",
+    "lilypond/spring2.ly": "2f95410b99bb88975fc1fe34e7e754df3d54d8b91d496fad2cc84094cc7be7d5",
+    "lilypond/spring-sonnet.ly": "31efd5eef319d8fe40a5b50372c5dd54fc36a8e8edfe7c9997474400107d4ad1",
+    "lilypond/spring2d.ly": "517869e2dfd5a1d0ff3545eaa4e6180b8a41f517f101ca7386cfb1354f241575",
+    "lilypond/spring3d.ly": "7ea8ba9f0dd81636f39798893dba321b23c4034afd4784cba5693f3ff8ac8919",
+    "lilypond/spring-violin1.ly": "f238027872b1eeec4a58252e20132448411043c7a1e1710f275c1c583aa1c6ed",
+    "lilypond/spring-violin2.ly": "23556a0d5ae4f73eca054d21ff925ae6861b0749ed06e588237dfe3b0d09dadc",
+    "lilypond/spring2c.ly": "bbcc012fbdcebaedaae0c54afb068ad4d9bfd8b245ed2eb6785d1d2d691e8935",
+    "lilypond/spring3c.ly": "3b45738254c878125156de94602105158e3b11a020d6e6dacf92b0ed33e2b577",
+    "lilypond/spring-cello.ly": "88eb0a5f74043e6c186d6f142a9c92a10d3a26bb9167ee59b3d1569ffd98bef8",
+    "lilypond/spring-header.ly": "e597d7c794c345a1ce645354d9a7051ac2741839227c9a202e6acb5f78e0d9dc",
+    "lilypond/spring1c.ly": "bd1cb46276e8b0f5020a0d0701d7b464f126686f9dc7e12a49334cb0b42336bf",
+    "lilypond/spring1.ly": "6f949898b73cad9b3eb815c03507bbb2090f4bd598d15bc041a4ff9e3077a28d",
+    "lilypond/spring-solo.ly": "d98666f3f58361cbab7fc49178ba521d6f89427ed7ebfe622ad6dcbc0a5e61c6",
+    "lilypond/spring1b.ly": "807acc2cb88208b1a8af4c6460feebc53e696ac97b56e5dd0129586f8d567291",
+    "lilypond/spring3f.ly": "eaaf029ae3018c1be42c6e02048e33f3bb6d7aa561965f983a386f9d4221d78d",
+    "lilypond/spring2b.ly": "0a6b155684491437a5c8d601bb1910ebcc38c5e84504e5813346bfb7e7efd847",
+    "lilypond/spring1f.ly": "6a31de6f971d876024fb6dbe55ce3eab510fd9f77debd88e15752c9fa0884bfe",
+    "lilypond/spring-score.ly": "fbb8be5879aaf75f2341820dd55dcfe50d865a35121e3939952703e5a084822c",
+    "lilypond/spring3b.ly": "e224a7a04da671268681aebbe8c96a37d3afab172eccebec767e030a304604a0",
+    "relative-pitch-corrections.json": "9f3b981367e50dc4f33a9a98a545eddc9f712a8154c44b480594068905be4db0"
+  },
+  "recordings": [
+    {
+      "file": "harrison-spring-1.oga",
+      "page": "https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_1_Spring_mvt_1_Allegro_-_John_Harrison_violin.oga",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Vivaldi_-_Four_Seasons_1_Spring_mvt_1_Allegro_-_John_Harrison_violin.oga?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "sha256": "67ada06f97697196d67ce26c06e5c61700e7b79b0321b7f04571a4eb7435d4d3",
+      "duration": 215.28
+    },
+    {
+      "file": "harrison-spring-2.oga",
+      "page": "https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_1_Spring_mvt_2_Largo_-_John_Harrison_violin.oga",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Vivaldi_-_Four_Seasons_1_Spring_mvt_2_Largo_-_John_Harrison_violin.oga?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "sha256": "6cbca92e88c875f5ad1fa49480d83dac44138538a2c1f565462609f0cc071bc7",
+      "duration": 171.64
+    },
+    {
+      "file": "harrison-spring-3.mp3",
+      "page": "https://freemusicarchive.org/music/John_Harrison_with_the_Wichita_State_University_Chamber_Players/The_Four_Seasons_Vivaldi/03_-_Vivaldi_Spring_mvt_3_Allegro_-_John_Harrison_violin/",
+      "download": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Oddio_Overplay/John_Harrison_with_the_Wichita_State_University_Chamber_Players/The_Four_Seasons_Vivaldi/John_Harrison_with_the_Wichita_State_University_Chamber_Players_-_03_-_Spring_Mvt_3_Allegro_pastorale.mp3",
+      "sha256": "b798318f991e1d3838481c5302ee144e3e90721221962adace705b8c586bac32",
+      "mirror": "FMA mirror of the same John Harrison/Wichita State performance; includes complete original 4:14 file, not the later Commons trimmed revision.",
+      "license": "CC BY-SA 3.0 (FMA); performer also licenses WSU recording CC BY-SA4.0",
+      "duration": 254.16
+    }
+  ],
+  "licenseSource": "https://johnharrison.cc/the-four-seasons/",
+  "conversionReview": {
+    "independentReference": "Published Mutopia MIDI, never used as audio",
+    "springThreeOctaveRepairs": 590,
+    "printedReference": "spring-solo-a4.pdf pages 4\u20136; parallel voices in bars22,36\u201347,79; all post-parallel octaves checked by MIDI",
+    "reason": "python-ly old-relative parallel-voice compatibility, not changes to the musical edition"
+  },
+  "timingReview": {
+    "basis": "Opening/final pitch-feature inspection, independent short-window spectral-flux and RMS-envelope review. Estimates for listening review, not performer-labelled ground truth.",
+    "anchors": {
+      "1": [
+        {
+          "beat": 0,
+          "time": 0.72
+        },
+        {
+          "beat": 0.5,
+          "time": 1.08
+        },
+        {
+          "beat": 326.5,
+          "time": 208.46
+        },
+        {
+          "beat": 328.5,
+          "time": 211.62
+        }
+      ],
+      "2": [
+        {
+          "beat": 0,
+          "time": 1.22
+        },
+        {
+          "beat": 114,
+          "time": 167.1
+        },
+        {
+          "beat": 117,
+          "time": 169.32
+        }
+      ],
+      "3": [
+        {
+          "beat": 0,
+          "time": 2.32
+        },
+        {
+          "beat": 528,
+          "time": 237.02
+        },
+        {
+          "beat": 534,
+          "time": 240.84
+        }
+      ]
+    },
+    "springFinaleTail": "Music ends near240.84s; original recording continues through room decay and applause to254.16s. No sound is cut; no applause is assigned score attacks."
+  }
+}

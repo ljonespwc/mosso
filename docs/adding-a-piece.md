@@ -33,6 +33,16 @@ Output contains `review.md`, detailed `review.json`, `prepared/assets/`, and a c
 python3 scratch/prepared-octet/player/serve.py --port 8054 --no-open
 ```
 
+Player files are a snapshot of the app at preparation time. To bring later UI changes into an already prepared preview without rerunning notation, alignment, or audio export:
+
+```sh
+.venv/bin/python app/tools/prepare_piece.py \
+  source/mendelssohn-octet/finale/recipe.json \
+  --output scratch/prepared-octet --refresh-player
+```
+
+Refresh requires a successful matching recipe/report under `scratch/` and updates the UI, brand assets, and backgrounds only. It preserves the movement's information panel and every file in `player/assets/`. Review players carry an explicit local-preview marker: sharing on loopback copies the current local URL and says **Copy local link**; hosted players continue copying their canonical public URLs. Previews never inherit the Octet's public URL or share card. Their feedback link opens the real Mosso feedback page.
+
 Visit http://127.0.0.1:8054/. The player on port 8051 continues independently. Serve only the generated `player` folder. Its runtime is copied automatically. Status `ready-for-review` means automated preparation passed; listening and browser acceptance remain separate.
 
 ## Recipe and timing corrections
@@ -42,7 +52,7 @@ All paths resolve relative to the recipe, regardless of the process's working di
 | Field | Purpose |
 | --- | --- |
 | `id` | Stable name for this prepared performance. |
-| `source.adapter` | Checked edition reader: `mendelssohn-octet-finale`, `beethoven-symphony-5-first`, `mozart-piano-concerto-21-andante`, or `vivaldi-summer-presto`. |
+| `source.adapter` | Checked edition reader selected from `app/tools/prepare_piece.py`. Existing player readers and the complete Four Seasons readers are explicit registry entries. |
 | `source.directory` | Preserved files required by that reader. |
 | `recording` | Exact human recording to align. |
 | `portraits` | Folder of existing PNG instrument portraits. |
@@ -113,3 +123,15 @@ For concurrent previews, pass `--port 8055` (or another available local port) to
 The [Summer finale](../source/vivaldi-summer/README.md) uses the same five-part preparation path with an explicit edition correction map. Original MusicXML remains unchanged. A derived score corrects verified pitches, restores solo double-stops to their actual player, and preserves missing tie chains. Moved notes retain the original part/bar/note address through `data-source-part` and `data-source-note`. Regression coverage verifies every pitched event against that original address, including the exact set of repaired pitches.
 
 The player still derives effects from musical data. Corrections belong in the edition adapter and timing anchors, never in per-piece animation rules. The metronome glyph is outlined from the bundled notation font during artwork export because Cairo does not render SVG-embedded text fonts. No font installation is needed.
+
+## Complete Four Seasons preparation
+
+The eleven additional movements use the preserved Mutopia LilyPond editions and complete recordings from the Harrison performance cycle. See [local review and exact recipes](four-seasons-local-review.md). Summer III retains its existing MusicXML adapter and accepted assets.
+
+`source/vivaldi-spring/import_mutopia.py` is the shared, checked edition reader. It never executes LilyPond or Scheme. Its derived MusicXML/events retain source file and line references. The source checks compare every instrumental stream against independently published Mutopia MIDI, used only as a notation fixture. Two documented old-relative octave maps are checked against MIDI and the printed edition. Written grace notes remain separate from MIDI's performed grace timing.
+
+This path covers the actual editions' pickups, changing meters, explicitly delimited final cadenzas, overlapping voices, tie chains, and compound-meter tuplets. It does not establish arbitrary LilyPond or changing-meter MusicXML ingestion. Precisely specified LilyPond numeric tremolo subdivisions expand; unsupported ornament attacks are not invented.
+
+These converted sources do not contain prebuilt beams: their recipes must use `preserve_beams: false`. Shared engraving groups notes by the notated beat and measure, preserves tuplet numbers, and prints required accidentals explicitly. As with fixed clefs, later key changes are re-engraved under the fixed opening signature without changing pitches; original key changes remain in source MusicXML. Changing meters appear beside the moving score rather than leaving a misleading fixed opening meter.
+
+Run `app/tools/test_notation.py` for meter, rest-led beaming, tuplets, accidental state, ties, and actual rendered accidental glyph coverage, plus each concerto's source tests. A valid pitch event alone does not prove that the printed notation is correct. Browser review must inspect the actual glyphs as well as playback, seeking, focus, and score coverage.

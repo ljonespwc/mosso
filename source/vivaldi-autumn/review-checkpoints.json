@@ -1,0 +1,500 @@
+[
+  {
+    "movement": 1,
+    "player": "scratch/four-seasons/autumn/preview-1-v2/player",
+    "status": "ready-for-review",
+    "assetRevision": "90b9b2aaddaf23c5",
+    "duration": 304.226644,
+    "notes": 3129,
+    "bars": 115,
+    "checkpoints": [
+      {
+        "beat": 0,
+        "time": 0.64,
+        "label": "opening"
+      },
+      {
+        "beat": 52,
+        "time": 27.76,
+        "label": "solo double stops begin"
+      },
+      {
+        "beat": 92,
+        "time": 49.28,
+        "label": "octave-normalized double stops"
+      },
+      {
+        "beat": 124,
+        "time": 66.38,
+        "label": "drunken solo passage"
+      },
+      {
+        "beat": 352,
+        "time": 203.46,
+        "label": "Larghetto transition"
+      },
+      {
+        "beat": 420,
+        "time": 278.18,
+        "label": "Allegro return"
+      },
+      {
+        "beat": 458,
+        "time": 297.76,
+        "label": "final chord"
+      }
+    ],
+    "checks": {
+      "patterns": {
+        "passed": true,
+        "partCounts": [
+          1,
+          4,
+          6,
+          8,
+          10,
+          12,
+          15,
+          16,
+          18
+        ],
+        "sourceUnchanged": true,
+        "tiesExcluded": true,
+        "chordsGrouped": true,
+        "tempoInvariant": true,
+        "stableReplay": true,
+        "focusRespected": true,
+        "reducedMotionRespected": true,
+        "noTruncatedRepeatRelease": true,
+        "directionalRunsRespectPitch": true,
+        "restsChordsAndOverlapsExcluded": true,
+        "tiedHaloContinuous": true,
+        "consecutiveHeldNotesConsistent": true,
+        "softGlowWithoutOutline": true,
+        "promptHeldRelease": true,
+        "densityResponsiveTails": true,
+        "entranceEmphasisRespectsSilence": true,
+        "distinctCompactRepeatEndings": true,
+        "simultaneousEnsemblePulse": true,
+        "selectiveEnsembleBlooms": true,
+        "longRepeatReleaseFans": true,
+        "ensembleBlooms": 9,
+        "enhancedRepeatReleases": 14,
+        "sourceNotes": 3129,
+        "events": 866,
+        "entrances": 28,
+        "repeatRuns": 53,
+        "repeatReleases": 53,
+        "ensembleArrivals": 16,
+        "directionalRuns": 87,
+        "directionalAttacks": 483,
+        "sustainedNotes": 41,
+        "examples": {
+          "entrance": 82.44,
+          "repeat": 3.54,
+          "ensemble": 0.64,
+          "direction": 45.96,
+          "sustain": 94.22
+        },
+        "rules": {
+          "restBeats": 2,
+          "repeatMinAttacks": 4,
+          "repeatMaxInterval": 1,
+          "ensembleFraction": 0.75,
+          "ensembleCooldownBeats": 8,
+          "bloomContrast": 0.4,
+          "bloomCooldownBeats": 16,
+          "directionMinAttacks": 4,
+          "directionMaxInterval": 1,
+          "directionMaxSemitones": 12,
+          "sustainMinBeats": 2,
+          "sustainReleaseSeconds": 0.06
+        }
+      },
+      "runtime": {
+        "passed": true,
+        "sourceNoteQueries": 1298,
+        "longHeldFixtureNotes": 120000,
+        "timelineMatchesFullScan": true,
+        "invalidDataRejected": true,
+        "tileConcurrencyBound": 3,
+        "staleLoadsDiscarded": true,
+        "sameWindowNoAsyncWork": true,
+        "effectCacheBound": 256,
+        "cacheEvictionDeterministic": true,
+        "portraitActivityBridgesBriefGaps": true,
+        "portraitActivityPreservesTiesAndRests": true,
+        "portraitActivitySeekDeterministic": true,
+        "activityLabelsReadableAndBalanced": true,
+        "portraitActivityPartCounts": [
+          1,
+          8,
+          12,
+          15,
+          16,
+          18
+        ]
+      },
+      "dynamics": {
+        "passed": true,
+        "recordingHashMatches": true,
+        "invalidDataRejected": true,
+        "missingDataSilent": true,
+        "boundsSafe": true,
+        "interpolationCorrect": true,
+        "seekingDeterministic": true
+      }
+    },
+    "onsetAudit": {
+      "matched": {
+        "count": 328,
+        "medianAbsoluteMs": 24.9,
+        "p90AbsoluteMs": 50.220000000000006
+      },
+      "isolated": {
+        "count": 267,
+        "medianAbsoluteMs": 24.0,
+        "p90AbsoluteMs": 48.76000000000001
+      },
+      "unmatched": 19
+    },
+    "engravingReview": {
+      "visibleAccidentals": 165,
+      "visibleTupletNumbers": 28,
+      "allExplicitSignsAndTupletsExported": true,
+      "meterAwareBeaming": true
+    }
+  },
+  {
+    "movement": 2,
+    "player": "scratch/four-seasons/autumn/preview-2-v3/player",
+    "status": "ready-for-review",
+    "assetRevision": "4a7649762ae5f850",
+    "duration": 152.693333,
+    "notes": 276,
+    "bars": 45,
+    "checkpoints": [
+      {
+        "beat": 0,
+        "time": 1.34,
+        "label": "bass entry"
+      },
+      {
+        "beat": 3,
+        "time": 4.64,
+        "label": "viola entry"
+      },
+      {
+        "beat": 6,
+        "time": 8.22,
+        "label": "Violin II entry"
+      },
+      {
+        "beat": 9,
+        "time": 11.7,
+        "label": "solo/Violin I entry"
+      },
+      {
+        "beat": 120,
+        "time": 133.74,
+        "label": "held harmony changes"
+      },
+      {
+        "beat": 126,
+        "time": 140.1,
+        "label": "late chord"
+      },
+      {
+        "beat": 135,
+        "time": 150.36,
+        "label": "release"
+      }
+    ],
+    "checks": {
+      "patterns": {
+        "passed": true,
+        "partCounts": [
+          1,
+          4,
+          6,
+          8,
+          10,
+          12,
+          15,
+          16,
+          18
+        ],
+        "sourceUnchanged": true,
+        "tiesExcluded": true,
+        "chordsGrouped": true,
+        "tempoInvariant": true,
+        "stableReplay": true,
+        "focusRespected": true,
+        "reducedMotionRespected": true,
+        "noTruncatedRepeatRelease": true,
+        "directionalRunsRespectPitch": true,
+        "restsChordsAndOverlapsExcluded": true,
+        "tiedHaloContinuous": true,
+        "consecutiveHeldNotesConsistent": true,
+        "softGlowWithoutOutline": true,
+        "promptHeldRelease": true,
+        "densityResponsiveTails": true,
+        "entranceEmphasisRespectsSilence": true,
+        "distinctCompactRepeatEndings": true,
+        "simultaneousEnsemblePulse": true,
+        "selectiveEnsembleBlooms": true,
+        "longRepeatReleaseFans": true,
+        "ensembleBlooms": 5,
+        "enhancedRepeatReleases": 0,
+        "sourceNotes": 276,
+        "events": 74,
+        "entrances": 5,
+        "repeatRuns": 0,
+        "repeatReleases": 0,
+        "ensembleArrivals": 10,
+        "directionalRuns": 6,
+        "directionalAttacks": 21,
+        "sustainedNotes": 117,
+        "examples": {
+          "entrance": 1.34,
+          "repeat": null,
+          "ensemble": 17.88,
+          "direction": 61.18,
+          "sustain": 1.34
+        },
+        "rules": {
+          "restBeats": 2,
+          "repeatMinAttacks": 4,
+          "repeatMaxInterval": 1,
+          "ensembleFraction": 0.75,
+          "ensembleCooldownBeats": 6,
+          "bloomContrast": 0.4,
+          "bloomCooldownBeats": 12,
+          "directionMinAttacks": 4,
+          "directionMaxInterval": 1,
+          "directionMaxSemitones": 12,
+          "sustainMinBeats": 2,
+          "sustainReleaseSeconds": 0.06
+        }
+      },
+      "runtime": {
+        "passed": true,
+        "sourceNoteQueries": 1298,
+        "longHeldFixtureNotes": 120000,
+        "timelineMatchesFullScan": true,
+        "invalidDataRejected": true,
+        "tileConcurrencyBound": 3,
+        "staleLoadsDiscarded": true,
+        "sameWindowNoAsyncWork": true,
+        "effectCacheBound": 256,
+        "cacheEvictionDeterministic": true,
+        "portraitActivityBridgesBriefGaps": true,
+        "portraitActivityPreservesTiesAndRests": true,
+        "portraitActivitySeekDeterministic": true,
+        "activityLabelsReadableAndBalanced": true,
+        "portraitActivityPartCounts": [
+          1,
+          8,
+          12,
+          15,
+          16,
+          18
+        ]
+      },
+      "dynamics": {
+        "passed": true,
+        "recordingHashMatches": true,
+        "invalidDataRejected": true,
+        "missingDataSilent": true,
+        "boundsSafe": true,
+        "interpolationCorrect": true,
+        "seekingDeterministic": true
+      }
+    },
+    "onsetAudit": {
+      "matched": {
+        "count": 2,
+        "medianAbsoluteMs": 23.8,
+        "p90AbsoluteMs": 33.720000000000006
+      },
+      "isolated": {
+        "count": 2,
+        "medianAbsoluteMs": 23.8,
+        "p90AbsoluteMs": 33.720000000000006
+      },
+      "unmatched": 19
+    },
+    "engravingReview": {
+      "visibleAccidentals": 51,
+      "visibleTupletNumbers": 0,
+      "allExplicitSignsAndTupletsExported": true,
+      "meterAwareBeaming": true
+    }
+  },
+  {
+    "movement": 3,
+    "player": "scratch/four-seasons/autumn/preview-3-v2/player",
+    "status": "ready-for-review",
+    "assetRevision": "5ec03e012e86ccbf",
+    "duration": 201.16,
+    "notes": 3000,
+    "bars": 157,
+    "checkpoints": [
+      {
+        "beat": 0,
+        "time": 1.94,
+        "label": "opening"
+      },
+      {
+        "beat": 73.5,
+        "time": 66.08,
+        "label": "solo double-stop voices"
+      },
+      {
+        "beat": 88.5,
+        "time": 78.4,
+        "label": "measured32nd repetition"
+      },
+      {
+        "beat": 112.5,
+        "time": 98.44,
+        "label": "solo chase"
+      },
+      {
+        "beat": 232.5,
+        "time": 193.72,
+        "label": "approach to ending"
+      },
+      {
+        "beat": 234,
+        "time": 195.02,
+        "label": "final chord"
+      },
+      {
+        "beat": 235.5,
+        "time": 197.42,
+        "label": "release"
+      }
+    ],
+    "checks": {
+      "patterns": {
+        "passed": true,
+        "partCounts": [
+          1,
+          4,
+          6,
+          8,
+          10,
+          12,
+          15,
+          16,
+          18
+        ],
+        "sourceUnchanged": true,
+        "tiesExcluded": true,
+        "chordsGrouped": true,
+        "tempoInvariant": true,
+        "stableReplay": true,
+        "focusRespected": true,
+        "reducedMotionRespected": true,
+        "noTruncatedRepeatRelease": true,
+        "directionalRunsRespectPitch": true,
+        "restsChordsAndOverlapsExcluded": true,
+        "tiedHaloContinuous": true,
+        "consecutiveHeldNotesConsistent": true,
+        "softGlowWithoutOutline": true,
+        "promptHeldRelease": true,
+        "densityResponsiveTails": true,
+        "entranceEmphasisRespectsSilence": true,
+        "distinctCompactRepeatEndings": true,
+        "simultaneousEnsemblePulse": true,
+        "selectiveEnsembleBlooms": true,
+        "longRepeatReleaseFans": true,
+        "ensembleBlooms": 10,
+        "enhancedRepeatReleases": 9,
+        "sourceNotes": 3000,
+        "events": 688,
+        "entrances": 20,
+        "repeatRuns": 38,
+        "repeatReleases": 38,
+        "ensembleArrivals": 15,
+        "directionalRuns": 74,
+        "directionalAttacks": 369,
+        "sustainedNotes": 1,
+        "examples": {
+          "entrance": 41.08,
+          "repeat": 21.13,
+          "ensemble": 1.94,
+          "direction": 4.87,
+          "sustain": 166.68
+        },
+        "rules": {
+          "restBeats": 2,
+          "repeatMinAttacks": 4,
+          "repeatMaxInterval": 1,
+          "ensembleFraction": 0.75,
+          "ensembleCooldownBeats": 4,
+          "bloomContrast": 0.4,
+          "bloomCooldownBeats": 8,
+          "directionMinAttacks": 4,
+          "directionMaxInterval": 1,
+          "directionMaxSemitones": 12,
+          "sustainMinBeats": 2,
+          "sustainReleaseSeconds": 0.06
+        }
+      },
+      "runtime": {
+        "passed": true,
+        "sourceNoteQueries": 1298,
+        "longHeldFixtureNotes": 120000,
+        "timelineMatchesFullScan": true,
+        "invalidDataRejected": true,
+        "tileConcurrencyBound": 3,
+        "staleLoadsDiscarded": true,
+        "sameWindowNoAsyncWork": true,
+        "effectCacheBound": 256,
+        "cacheEvictionDeterministic": true,
+        "portraitActivityBridgesBriefGaps": true,
+        "portraitActivityPreservesTiesAndRests": true,
+        "portraitActivitySeekDeterministic": true,
+        "activityLabelsReadableAndBalanced": true,
+        "portraitActivityPartCounts": [
+          1,
+          8,
+          12,
+          15,
+          16,
+          18
+        ]
+      },
+      "dynamics": {
+        "passed": true,
+        "recordingHashMatches": true,
+        "invalidDataRejected": true,
+        "missingDataSilent": true,
+        "boundsSafe": true,
+        "interpolationCorrect": true,
+        "seekingDeterministic": true
+      }
+    },
+    "onsetAudit": {
+      "matched": {
+        "count": 347,
+        "medianAbsoluteMs": 33.5,
+        "p90AbsoluteMs": 90.7
+      },
+      "isolated": {
+        "count": 168,
+        "medianAbsoluteMs": 26.95,
+        "p90AbsoluteMs": 62.51000000000003
+      },
+      "unmatched": 7
+    },
+    "engravingReview": {
+      "visibleAccidentals": 83,
+      "visibleTupletNumbers": 84,
+      "allExplicitSignsAndTupletsExported": true,
+      "meterAwareBeaming": true
+    }
+  }
+]
