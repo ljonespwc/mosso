@@ -1,5 +1,16 @@
 # Start here: Mosso handoff
 
+
+## Feedback board, production release approved, 3 October 2026
+
+Lance approved using the existing SweatReceipts Supabase project for the accepted feedback design. The real page is now `app/feedback/` at `/feedback/`; a shared invitation sits beneath the newsletter section on the homepage and all four players and stays visible for existing subscribers. The prototype remains archived in ignored `scratch/feedback-v1/`. Its fake entries and test newsletter form are not in the app.
+
+`api/feedback.js` and `server/feedback.cjs` provide persistent notes, one active vote per browser/note, safe retries, filtering/sorting, pagination, validation, and basic submission limits. Two new Mosso tables and four functions are installed in SweatReceipts (`wdfgcnrnmrlthmbnkmga`); no existing app tables or migration history were changed. Details, moderation, credentials, and rollback-only SQL tests are in [feedback setup](docs/feedback.md). Use `node scripts/serve.mjs --port 8057` for the complete local app; Python remains static-only.
+
+Three server-only production variables have been saved in Vercel. After reviewing the connected local board, Lance authorized committing and pushing this implementation to GitHub for Vercel production. Verify the resulting deployment against its Git SHA and the public feedback endpoint. Local testing uses the same real Mosso tables. Lance will add his own starter entries in production; do not seed them automatically.
+
+Verification: seven API test groups, rollback-only database assertions, live concurrent duplicate submissions/votes, independent browser votes, and audio ranges passed. Browser checks cover saved notes/votes after refresh, filtering, failed-request retry with input preservation, 320/390px layouts, desktop layout, homepage/player links, all player initialization, and Vivaldi playback. Pattern/runtime/dynamics checks pass for all four scores; metadata and the local Vercel production build pass. Four exact QA entries and their votes were removed; both Mosso tables are empty for review. Screenshots and local integration evidence are in ignored `scratch/feedback-integration/`.
+
 ## Piece background defaults, 3 October 2026
 
 Lance approved four starting backgrounds and authorized implementation, commit, push, and production verification: Wispy blue sky for Mendelssohn, Moonlit night for Beethoven, Blue-hour lake for Mozart, and Gathering storm for Vivaldi. Each hosted player declares its default in `data-default-background`. An explicit saved background, including No background, always takes precedence across pieces. Default display never writes a background preference, so changing only volume or Image strength still allows each piece’s own default. Strength remains 38% or the saved level. New preparation previews strip the Octet’s default along with its hosted asset override, avoiding an accidental atmosphere assignment to unrelated imports.

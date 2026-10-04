@@ -1,0 +1,51 @@
+.stay-in-touch {
+  margin-top: 40px;
+  border: 1px solid var(--accent);
+  border-radius: 14px;
+  overflow: hidden;
+  scroll-margin-top: 32px;
+}
+.stay-in-touch .music-signup {
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+}
+.stay-in-touch--player {
+  max-width: 720px;
+  margin: 32px auto 8px;
+}
+.feedback-invitation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 28px;
+  padding: 21px 32px;
+  color: var(--text);
+  text-decoration: none;
+}
+.stay-in-touch:has(.music-signup iframe) .feedback-invitation {
+  border-top: 1px solid var(--line);
+}
+.feedback-invitation-prompt {
+  color: var(--secondary);
+  font-size: 15px;
+  line-height: 1.5;
+}
+.feedback-invitation-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  color: var(--accent);
+  font-size: 15px;
+  font-weight: 550;
+  line-height: 1.5;
+}
+.feedback-invitation-action svg { width: 20px; height: 20px; }
+.stay-in-touch--player .feedback-invitation { padding-inline: 28px; }
+.feedback-invitation:hover .feedback-invitation-action { color: var(--accent-hover); }
+.feedback-invitation:focus-visible { outline: 2px solid var(--accent); outline-offset: -6px; border-radius: 10px; }
+@media (max-width: 600px) {
+  .feedback-invitation { align-items: flex-start; flex-direction: column; padding: 20px; gap: 8px; }
+  .stay-in-touch--player .feedback-invitation { padding-inline: 20px; }
+}

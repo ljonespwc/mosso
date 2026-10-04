@@ -11,7 +11,7 @@ Lance authorized this setup on 3 October 2026. Product and infrastructure names 
 - Registrar and DNS provider: GoDaddy. Keep existing nameservers and unrelated DNS records.
 - Framework: Other / none. Repository root is the project root.
 - Build: `node scripts/build-site.mjs`. Output: `dist`. Install command: empty.
-- Runtime environment variables: **none**. No Supabase or database. Beehiiv integration remains separate work.
+- Feedback runtime variables: `MOSSO_SUPABASE_URL`, `MOSSO_SUPABASE_SERVICE_ROLE_KEY`, and `MOSSO_FEEDBACK_SECRET`, server-only. See [feedback setup](feedback.md). Music stays static; Beehiiv handles newsletter signup separately.
 - Deployment mechanism: Vercel's native GitHub integration. No GitHub Actions deployment token or local push hook is needed.
 
 Verified live on 3 October 2026. GitHub push `52614f6` created production deployment `dpl_4yQUSnfZy1MQPYdyZpRpWV4mynmk` with source `git` and status `READY`. Both custom domains are verified with no DNS misconfiguration. Subsequent pushes should be checked independently.
@@ -22,11 +22,13 @@ Verification covered all four live routes, byte-for-byte matches for score JSON,
 
 ## Files and public routes
 
-`app/` is the editable browser app. `source/` preserves original scores, recordings, recipes, and provenance. `scripts/build-site.mjs` copies only browser files into ignored `dist/`; preparation tools, Python servers, reports, docs, source masters, scratch data, and archives are not published.
+`app/` is the editable browser app. `api/feedback.js` is the Vercel Node function; it imports `server/feedback.cjs`. These server files are bundled separately, never copied into `dist/`. `source/` preserves original scores, recordings, recipes, and provenance. `scripts/build-site.mjs` copies only browser files into ignored `dist/`; preparation tools, Python servers, reports, docs, source masters, scratch data, and archives are not published.
 
 | Route | Prepared assets |
 | --- | --- |
 | `/` | Homepage |
+| `/feedback/` | Listener feedback board |
+| `/api/feedback/` | Node function; shared SweatReceipts database |
 | `/pieces/mendelssohn-octet/` | `app/assets/` — Mendelssohn Octet finale |
 | `/pieces/beethoven-symphony-5/` | `app/pieces/beethoven-symphony-5/assets/` |
 | `/pieces/mozart-piano-concerto-21/` | `app/pieces/mozart-piano-concerto-21/assets/` |

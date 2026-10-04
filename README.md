@@ -22,15 +22,13 @@ Three additional complete movements have their own hosted player paths and durab
 
 ## Run locally
 
-From this project folder:
+From this project folder, with Node.js 22.16 or newer:
 
-    python3 app/serve.py
+    node scripts/serve.mjs --port 8057
 
-The homepage opens at http://127.0.0.1:8050/. Mendelssohn opens at `/pieces/mendelssohn-octet/`; all four cards open prepared players under `/pieces/` on the same server. The old `/player.html` link forwards to the Octet. All four prepared players work from a clean checkout. For the main app's usual local port, use:
+Open http://127.0.0.1:8057/. All four players are under `/pieces/`; the feedback board is at `/feedback/`. The server supports audio byte ranges and uses the same feedback handler as Vercel. No package installation or frontend build is needed.
 
-    python3 app/serve.py --port 8051
-
-No JavaScript installation or build step is required. Python's standard library serves the static player with byte-range audio support.
+Feedback needs the three server variables in ignored `.env.local`; see [.env.example](.env.example) and [feedback setup](docs/feedback.md). Without them the music still works and feedback shows an unavailable message. The Python server (`python3 app/serve.py --port 8051`) remains available for static music-only work; it does not serve the feedback API.
 
 ## Check the current code
 
@@ -41,6 +39,7 @@ With Node.js and Python available:
     node app/verify_dynamics.mjs
     node app/verify_preferences.mjs
     node scripts/share-metadata.mjs --check
+    node --test tests/feedback-api.test.cjs
 
 The optional source-interpretation tests need the source-stage Python dependencies, including NumPy. Create a local environment before running them:
 
@@ -78,7 +77,7 @@ The product is **Mosso**. The private repository is [ljonespwc/mosso](https://gi
 
 The full Git history is retained, including excerpt baseline `a67f5a7` and complete-finale milestone `7fc4e30`. Original sources, recipes, and prepared assets for all four players are versioned. Local archives, scratch files, caches, and the Python environment remain ignored.
 
-See [the hosting runbook](docs/hosting.md) for Vercel setup and verification. The Vercel project is `mosso`; pushes to `main` deploy to **playmosso.com**, while other branches receive previews. Local commits alone do not deploy. `node scripts/build-site.mjs` copies browser files from `app/` into ignored `dist/`, excluding source material, tools, and reports. Prepared music remains committed; hosting needs no offline engraving toolchain, runtime environment variables, Supabase, or database. Email signup is separate work.
+See [the hosting runbook](docs/hosting.md) for Vercel setup and verification. The Vercel project is `mosso`; pushes to `main` deploy to **playmosso.com**, while other branches receive previews. Local commits alone do not deploy. `node scripts/build-site.mjs` copies browser files from `app/` into ignored `dist/`, excluding source material, tools, and reports. Prepared music remains committed; hosting needs no offline engraving toolchain. The feedback board uses one Vercel Function and two Mosso-specific tables in the shared SweatReceipts Supabase project. Three server-only environment variables connect them; see [feedback setup](docs/feedback.md). Beehiiv handles newsletter signup separately.
 
 ## Continue next session
 
