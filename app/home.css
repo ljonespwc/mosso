@@ -16,8 +16,8 @@ body {
 /* Approved Balanced lockup: bloom C and Chromatic's lowercase wordmark. */
 .brand {
   --brand-scale: .64;
-  --mark-size: calc(150px * var(--brand-scale));
-  --name-size: calc(91px * var(--brand-scale));
+  --mark-size: calc(150px * var(--brand-scale) * .8);
+  --name-size: calc(91px * var(--brand-scale) * .8);
   --tag-size: calc(19px * var(--brand-scale));
   display: flex;
   align-items: center;

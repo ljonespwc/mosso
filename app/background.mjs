@@ -1,6 +1,6 @@
 // Optional still artwork. Composite only on selection, intensity, or size changes;
 // playback reuses one frame and keeps the score and effects on their existing clock.
-import { readPlayerPreferences, savePlayerPreferences } from './player-preferences.mjs';
+import { readPlayerPreferences, savePlayerPreferences, readPieceBackground, savePieceBackground } from './player-preferences.mjs';
 
 export function setupBackground({ canvas, layout: L, originalBackdrop, loadForeground, redraw }) {
   const $ = id => document.getElementById(id);
@@ -12,6 +12,7 @@ export function setupBackground({ canvas, layout: L, originalBackdrop, loadForeg
   const frame = document.createElement('canvas');
   let selected = '', pendingForeground, artwork, foreground, dirty = true, selection = 0;
   const preferences = readPlayerPreferences();
+  const piecePath = location.pathname;
   strength.value = preferences.imageStrength ?? strength.value;
 
   function updateStrength() {
@@ -69,7 +70,7 @@ export function setupBackground({ canvas, layout: L, originalBackdrop, loadForeg
       selected = next;
       if (!next) artwork = null;
       status.textContent = '';
-      if (persist) savePlayerPreferences({ background: next });
+      if (persist) savePieceBackground(piecePath, next);
       update();
       return;
     }
@@ -95,7 +96,7 @@ export function setupBackground({ canvas, layout: L, originalBackdrop, loadForeg
       foreground = nextForeground;
       selected = next;
       status.textContent = '';
-      if (persist) savePlayerPreferences({ background: next });
+      if (persist) savePieceBackground(piecePath, next);
       update();
     } catch {
       if (token !== selection) return;
@@ -112,11 +113,13 @@ export function setupBackground({ canvas, layout: L, originalBackdrop, loadForeg
     redraw();
   });
   trigger.disabled = false;
-  // An explicit choice (including No background) overrides the piece's default.
-  // Displaying a default must not save it as the visitor's global preference.
-  const initialBackground = preferences.background ?? $('player').dataset.defaultBackground;
-  const initialChoice = choices.find(button => button.dataset.background === initialBackground);
-  if (initialChoice && initialBackground) void choose(initialChoice, false);
+  // An explicit choice applies only to this piece. Defaults are never saved.
+  // A removed or invalid saved scene falls back to the piece's current default.
+  const defaultBackground = $('player').dataset.defaultBackground;
+  const initialBackground = readPieceBackground(piecePath) ?? defaultBackground;
+  const initialChoice = choices.find(button => button.dataset.background === initialBackground)
+    || choices.find(button => button.dataset.background === defaultBackground);
+  if (initialChoice?.dataset.background) void choose(initialChoice, false);
 
   return {
     draw(context) {

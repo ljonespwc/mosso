@@ -1,8 +1,8 @@
 /* Homepage motion and the selected Type and Colour layout. */
-.hero { display: block; min-height: 0; padding-top: 76px; }
-.hero-copy { width: 100%; padding: 0; }
-.hero h1 { max-width: 1000px; text-wrap: balance; }
-.hero-description { max-width: 780px; font-size: 20px; line-height: 1.65; text-wrap: balance; }
+.hero { display: block; min-height: 0; padding-top: 28px; }
+.hero-copy { width: 100%; padding: 0; text-align: center; }
+.hero h1 { max-width: 1000px; margin-inline: auto; }
+.hero-description { max-width: 780px; margin-inline: auto; font-size: 20px; line-height: 1.65; }
 .hero-link { gap: 10px; font-size: 18px; }
 .hero-link svg { width: 22px; height: 22px; }
 .note-band { position: relative; height: 190px; margin-top: 22px; }
@@ -80,12 +80,12 @@
 .choose-music:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; border-radius: 3px; }
 .site-footer { margin-top: 48px; }
 @media (max-width: 900px) {
-  .hero { padding-top: 54px; }
+  .hero { padding-top: 24px; }
   .listening-story h2 { font-size: 36px; }
   .evening-story h2 { font-size: 30px; }
 }
 @media (max-width: 600px) {
-  .hero { padding-top: 32px; }
+  .hero { padding-top: 16px; }
   .hero-description { font-size: 18px; }
   .hero-link, .choose-music { font-size: 17px; }
   .note-band { height: 172px; margin-top: 18px; margin-inline: -12px; }

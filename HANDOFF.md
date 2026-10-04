@@ -1,5 +1,19 @@
 # Start here: Mosso handoff
 
+## Homepage and player UI release checkpoint, 4 October 2026
+
+Lance approved committing and pushing the accumulated homepage and player improvements before building the new collection page. This release includes the smaller homepage logo, centred hero copy, player home logo, Copy link invitation with clipboard fallbacks, first-play musical-note celebration, and per-piece background persistence. Hosted players copy their canonical public URLs. Explicit loopback review players show Copy local link and copy their own review URL; they never advertise an invented public movement route.
+
+The UI and the Four Seasons source preparation are separate commits. Production packaging still includes only the four existing players; source recipes, preparation tools, scratch previews, and the collection-page design study are excluded. All fifteen current scores passed pattern/runtime/dynamics checks; preferences, static share metadata, and feedback API tests passed. Browser checks covered all eleven refreshed review players and all four existing players, correct copied URLs, denied-clipboard fallback, playback celebration/reduced motion, information panels, and 320/390px and 1440px layouts. Local evidence is in ignored `scratch/release-2026-10-04/`. Verify the pushed SHA against Vercel Ready and the public routes before claiming the release is live.
+
+## Per-piece background choices, local implementation, 4 October 2026
+
+Lance changed the preference behavior: selecting a background now applies only to the current piece and remains saved in that browser. `player-preferences.mjs` stores each selection under `mosso-piece-background:<normalized pathname>`; directory, trailing-slash-free, and `index.html` URLs share the same key. “No background” is an explicit empty value, while no record means use the piece’s existing default. Unknown saved scenes also fall back to that default. Backgrounds are still saved only after successful image loading; merely displaying a default creates no saved override.
+
+The legacy shared `background` field is ignored, restoring the four defaults until individual choices are made. Volume/mute and image strength retain their existing shared settings. This supersedes the cross-piece background behavior in the 3 October checkpoints below. The change remains local and uncommitted alongside the sharing and first-play confetti work; no production release is authorized by this request.
+
+Verified with `node app/verify_preferences.mjs`, `node app/verify_patterns.mjs`, `node app/verify_runtime.mjs`, and `node scripts/build-site.mjs`. In the in-app browser, Beethoven retained Amber auditorium across navigation/reload while Vivaldi retained No background; untouched Mendelssohn and Mozart kept their defaults without saved overrides. An unknown saved scene fell back to Mozart's default. Shared audio/strength values stayed unchanged, no console warnings/errors appeared, and temporary QA preferences were restored. Evidence is in ignored `scratch/piece-backgrounds/`.
+
 
 ## Feedback board, production release approved, 3 October 2026
 

@@ -11,8 +11,12 @@ import { DynamicsRenderer } from "./dynamics.mjs";
 import { setupInformationPanel } from "./information-panel.mjs";
 import { setupBackground } from "./background.mjs?v=piece-defaults-1";
 import { readPlayerPreferences, savePlayerPreferences } from "./player-preferences.mjs";
+import { setupPlayerSharing } from "./player-sharing.mjs";
+import { setupPlayCelebration } from "./play-celebration.mjs";
 (() => {
   setupInformationPanel();
+  setupPlayerSharing();
+  setupPlayCelebration();
   const $ = (id) => document.getElementById(id);
   const audio = $("audio"),
     canvas = $("stage"),
