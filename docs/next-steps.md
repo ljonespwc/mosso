@@ -1,14 +1,16 @@
 # Next conversation
 
-Updated 4 October 2026 for the Four Seasons source checkpoint and approved collection-page direction.
+Updated 4 October 2026 for the authorized Four Seasons collection release.
 
 Hosting update, 3 October 2026: Lance subsequently authorized and completed private GitHub/Vercel setup at playmosso.com. See `hosting.md`. This supersedes the older no-deployment statements below for that setup; future publication still follows the current request. All four existing players are now committed under `app/` and served from one origin.
 
 ## Current priority
 
-**Complete the works already started before adding new compositions.** Lance's durable checklist is [the movement completion plan](movement-completion-plan.md). Fifteen complete movements are built; eight remain across Mendelssohn, Beethoven, and Mozart. All twelve Four Seasons movements are built, with eleven new local players awaiting listening acceptance and public promotion. Use [the local review guide](four-seasons-local-review.md) and `source/four-seasons-review.json` for the final builds. Moonlight, Berlioz, and other new-work candidates remain deferred unless Lance changes direction.
+**Complete the works already started before adding new compositions.** Lance's durable checklist is [the movement completion plan](movement-completion-plan.md). Fifteen complete movements are built; eight remain across Mendelssohn, Beethoven, and Mozart. All twelve Four Seasons movements are built, with eleven new players approved for public release and remaining listening feedback. Use [the local review guide](four-seasons-local-review.md) and `source/four-seasons-review.json` for the final builds. Moonlight, Berlioz, and other new-work candidates remain deferred unless Lance changes direction.
 
-Lance approved checkpointing the existing UI and Four Seasons source preparation in separate commits, then returning to the dedicated collection-page design. Keep one homepage card for The Four Seasons and group its twelve movements under four seasons on an intermediary page. Mockups are in ignored `scratch/mosso-design/library-architecture/`; the new page is not implemented yet. Preserve the current homepage logo/hero and player sharing controls. The local review hub is http://127.0.0.1:8060/; “preview” means development review of complete movements.
+The UI and source checkpoints are committed and pushed. The selected collection page is implemented with one homepage card and all twelve movements grouped by season. Lance subsequently authorized committing, pushing, deploying, and verifying it on Vercel. Canonical URLs and share cards are prepared for the new public routes. The current homepage logo/hero and shared player controls are preserved. See [the implementation and release checklist](four-seasons-collection.md), root `design-qa.md`, and evidence in ignored `scratch/collection-build/` and `scratch/collection-release/`. Public entry: https://playmosso.com/collections/vivaldi-four-seasons/. Verify current deployment status before describing it as live. The original listening-review hub on 8060 remains available.
+
+Older movement/UI notes below are historical checkpoints; the current release authorization above supersedes their local-only boundaries.
 
 ## Existing movement and UI review notes
 
@@ -33,4 +35,4 @@ The accepted 46-second player remains preserved in Git baseline `a67f5a7`. The f
 
 V9's five note effects plus dynamics. Ensemble texture, theme handoffs, and phrase arcs were reviewed and rejected; their experiment remains archived. Keep the human recording, readable scrolling notation, fixed portraits, volume, fullscreen, one timeline/bar counter, and the complete source/recording disclosure inside About the piece. No new visual effects were introduced for the complete finale.
 
-The 12/15-part benchmarks remain synthetic; use the concrete prepared scores and their review evidence for current coverage. The 4 October request authorizes the existing UI release and a separate source checkpoint. Publication of the eleven new movements and collection-page implementation remain separate from that release; no scheduled continuation is authorized.
+The 12/15-part benchmarks remain synthetic; use the concrete prepared scores and their review evidence for current coverage. The latest 4 October request authorizes the complete Four Seasons collection release. No scheduled continuation or additional repertoire import is authorized.

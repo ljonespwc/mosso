@@ -1,5 +1,21 @@
 # Start here: Mosso handoff
 
+## Four Seasons collection, production release approval, 4 October 2026
+
+Lance explicitly requested committing, pushing, deploying, and verifying the collection on Vercel. This supersedes the local-only release boundaries in the historical entries below. Release scope: the collection page and homepage Vivaldi card, eleven complete prepared players, all twelve public movement links, and canonical/social metadata with distinct cards for the new routes. Summer III keeps `/pieces/vivaldi-summer/`. Recordings, score timing, source recipes, shared player controls, and the existing homepage hero/logo are preserved.
+
+All fifteen players pass pattern, runtime, and dynamics checks. Preferences and feedback API tests pass. All seventeen share targets have static canonical/Open Graph/X metadata and verified 1200 × 630 PNGs; the twelve new cards were inspected at 350px wide. Local-preview/noindex markers and obsolete review-only copy are removed from promoted players. These technical checks do not claim that the remaining musical listening review is complete.
+
+See [collection implementation](docs/four-seasons-collection.md), [hosting](docs/hosting.md), and [design QA](design-qa.md). Intended public entry: https://playmosso.com/collections/vivaldi-four-seasons/. Verify the release SHA against Vercel READY, public routes, playback, and audio byte ranges after pushing; do not infer success from this commit. Local release evidence is kept in ignored `scratch/collection-release/`. The original 8060 preparation-review hub remains available.
+
+## Four Seasons collection page, local implementation, 4 October 2026
+
+Lance requested the selected collection page locally, with screenshots while away from his computer. It is implemented at `app/collections/vivaldi-four-seasons/` and linked from the updated Vivaldi homepage card. The existing homepage hero/logo and four published player pages are unchanged. All twelve full movements are linked, with source-derived seasonal notation accents and durations matching the actual transport.
+
+The eleven new players are now staged locally under `app/pieces/vivaldi-{season}-{movement}/`, with their exact prepared musical assets and current shared player code. Summer III keeps `/pieces/vivaldi-summer/`. These additions remain uncommitted/unpublished, retain local-preview sharing/noindex, and still require listening/design acceptance plus canonical/social metadata before a production release. No commit, push, or deployment was authorized for this task. The build script now includes `collections`, so normal packaging includes these staged additions.
+
+Preview: http://127.0.0.1:8057/collections/vivaldi-four-seasons/. The older 8060 review hub remains available. Details and boundaries: [collection implementation](docs/four-seasons-collection.md). QA: [design-qa.md](design-qa.md). Final screenshots and browser evidence: ignored `scratch/collection-build/`. All twelve player destinations initialize; Spring playback and return navigation work; five responsive widths pass; copied musical assets are byte-identical to the prepared originals.
+
 ## Four Seasons source checkpoint and refreshed local players, 4 October 2026
 
 All twelve Four Seasons movements are built: Summer III remains the existing hosted player, and eleven new full movements remain local for Lance's listening review at http://127.0.0.1:8060/. Canonical source, recipe, provenance, original recording, timing corrections, and per-movement information are preserved under `source/vivaldi-{spring,summer,autumn,winter}/`. The exact final builds are listed in `source/four-seasons-review.json`; use [the review guide](docs/four-seasons-local-review.md) and [movement coverage](docs/movement-completion-plan.md).

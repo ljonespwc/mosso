@@ -4,12 +4,18 @@ Approved homepage/Vivaldi design, extended to all four current movements on 3 Oc
 
 `cards.json` is the small source of truth for artwork, routes, preview copy, and alt text. `cards.mjs` / `cards.css` reproduce the artwork in a browser. `scripts/share-metadata.mjs` writes the initial HTML metadata and checks the exported files. Production serves the static images; this authoring gallery stays outside the site build.
 
+## Four Seasons extension, 4 October 2026
+
+The manifest now contains seventeen share targets: the five existing pages, eleven new complete Vivaldi movement players, and the Four Seasons collection. The twelve additional `vivaldi-*-v1.png` files reuse the accepted v2 composition and typography; each movement uses an actual passage from its own prepared score. Quiet movements retain their sparse notation rather than inventing notes. All twelve new exports were inspected at 350px wide and remain under 500 KB. Existing v2 exports are unchanged. Exact passages and revisions are recorded in `cards.json`.
+
+For an individual export, use its exact manifest `id`, for example `?card=vivaldi-spring-2` or `?card=vivaldi-four-seasons`. The old preparation manifest remains a historical local-review audit; public routes and sharing are defined here.
+
 ## Review or update
 
-Serve the repository root (the existing local review server uses port 8057):
+Serve the repository root on an unused loopback port (the normal app server serves only `app/`, so it cannot open this authoring gallery):
 
 ```sh
-python3 -m http.server 8057 --bind 127.0.0.1
+python3 -m http.server 8058 --bind 127.0.0.1
 ```
 
 Open `/source/share-cards/` for the exported images and accompanying descriptions. Open `?card=home`, `mendelssohn`, `beethoven`, `mozart`, or `vivaldi` to render the exact-size artboard. Wait for `document.body.dataset.ready === 'true'`; font and image loading are included. Export the rectangle at x=0, y=0, width=1200, height=630 with browser tooling. Browser screenshot tools may return JPEG bytes despite a `.png` filename: convert to PNG if needed (for example `sips -s format png capture --out app/images/share/name-v2.png`) and run the check below.

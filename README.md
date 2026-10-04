@@ -2,13 +2,13 @@
 
 A browser-based music visualization built around a real performance and its score. Instrument lanes scroll continuously, notes illuminate as they sound, and five score-derived effects reveal patterns in the music. Selecting an instrument focuses its visuals while the full ensemble recording continues.
 
-The current piece is the complete finale of Mendelssohn's Octet: **429 bars and 6:17 of the human performance**. It retains the accepted **V9 plus dynamics** presentation: five note effects with a broad glow following the recording's overall energy. Lance requested the full finale before further visual work, with reusable preparation for a future library of 20 pieces. **Start with [HANDOFF.md](HANDOFF.md)** when opening a new Codex chat.
+The original baseline piece is the complete finale of Mendelssohn's Octet: **429 bars and 6:17 of the human performance**. It retains the accepted **V9 plus dynamics** presentation: five note effects with a broad glow following the recording's overall energy. Lance requested the full finale before further visual work, with reusable preparation for a future library of 20 pieces. **Start with [HANDOFF.md](HANDOFF.md)** when opening a new Codex chat.
 
-The player has eleven optional backgrounds: use the picture button beside fullscreen to choose a sky, lake, theatre, or abstract light scene, then adjust **Image strength**. Scenery sits behind the notation and clefs, fading out before the instrument names. **No background** restores the accepted dark view. Until a visitor chooses a background, each piece uses its own default: Wispy blue sky for Mendelssohn, Moonlit night for Beethoven, Blue-hour lake for Mozart, and Gathering storm for Vivaldi. Eleven canonical 4K background masters and their provenance are in [source/backgrounds](source/backgrounds/README.md).
+The player has eleven optional backgrounds: use the picture button beside fullscreen to choose a sky, lake, theatre, or abstract light scene, then adjust **Image strength**. Scenery sits behind the notation and clefs, fading out before the instrument names. **No background** restores the accepted dark view. Until a visitor chooses a background, each piece uses its own default: Wispy blue sky for Mendelssohn, Moonlit night for Beethoven, Blue-hour lake for Mozart, and Gathering storm for the original Vivaldi Summer finale. The eleven newly added Vivaldi movements start with No background; visitors can select any scene. Eleven canonical 4K background masters and their provenance are in [source/backgrounds](source/backgrounds/README.md).
 
 The browser remembers each piece’s background choice separately across reloads and later visits. An explicit choice, including No background, overrides only that piece’s default; pieces without a saved choice keep their own defaults. The previous shared background choice is ignored because it cannot be assigned to a particular piece. Volume (including mute and the level to restore on unmute) and Image strength remain shared across pieces. Displaying a default does not save it as a preference; Image strength starts at 38% unless the visitor has saved another level. New pieces start paused at the beginning with no instrument focused. These preferences stay in browser storage; blocked storage or invalid saved values leave the normal controls and defaults usable.
 
-The approved sculpted instrument portraits are wired into all four players. Atmospheric background studies and the email signup plan are indexed alongside them in [design continuation](docs/design-continuation.md).
+The approved sculpted instrument portraits are wired into all fifteen players. Atmospheric background studies and the email signup plan are indexed alongside them in [design continuation](docs/design-continuation.md).
 
 Three additional complete movements have their own hosted player paths and durable source recipes:
 
@@ -20,7 +20,9 @@ Three additional complete movements have their own hosted player paths and durab
 
 “Preview” in the preparation notes means a development build of a complete movement, not an excerpt. Review notes preserve remaining notation, alignment, and reuse questions. The [movement completion plan](docs/movement-completion-plan.md) tracks the movements still to add.
 
-All twelve Four Seasons movements are now prepared: eleven additional full movements join the existing Summer finale in a local review hub at http://127.0.0.1:8060/. Their source preparations are checkpointed separately from the player UI release. They are not yet public catalogue entries. See [the review guide](docs/four-seasons-local-review.md), [exact build manifest](source/four-seasons-review.json), and `--refresh-player` in [the preparation workflow](docs/adding-a-piece.md) to bring current UI changes into a local player without rebuilding music.
+All twelve Four Seasons movements are prepared and packaged for the authorized production release: eleven additional full movements join the existing Summer finale, bringing the library to fifteen complete movements. Their source preparations are checkpointed separately from the player UI release; musical assets are unchanged. See [the review guide](docs/four-seasons-local-review.md), [exact build manifest](source/four-seasons-review.json), and `--refresh-player` in [the preparation workflow](docs/adding-a-piece.md) to bring current UI changes into a scratch player without rebuilding music. The original review hub at http://127.0.0.1:8060/ remains available.
+
+The [Four Seasons collection page](docs/four-seasons-collection.md) is implemented at `/collections/vivaldi-four-seasons/`, with one homepage card and all twelve movement links. Each public player has its own canonical URL and share card, and uses the current shared player UI. Lance authorized commit, push, deployment, and live verification; use [the hosting runbook](docs/hosting.md) to verify the latest release independently. Technical release checks do not replace remaining listening feedback.
 
 ## Run locally
 
@@ -28,7 +30,7 @@ From this project folder, with Node.js 22.16 or newer:
 
     node scripts/serve.mjs --port 8057
 
-Open http://127.0.0.1:8057/. All four players are under `/pieces/`; the feedback board is at `/feedback/`. The server supports audio byte ranges and uses the same feedback handler as Vercel. No package installation or frontend build is needed.
+Open http://127.0.0.1:8057/. All fifteen players are under `/pieces/`; the feedback board is at `/feedback/`. The server supports audio byte ranges and uses the same feedback handler as Vercel. No package installation or frontend build is needed.
 
 Feedback needs the three server variables in ignored `.env.local`; see [.env.example](.env.example) and [feedback setup](docs/feedback.md). Without them the music still works and feedback shows an unavailable message. The Python server (`python3 app/serve.py --port 8051`) remains available for static music-only work; it does not serve the feedback API.
 

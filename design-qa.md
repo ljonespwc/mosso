@@ -1,59 +1,59 @@
-# Homepage visual QA — 2 October 2026
+# Four Seasons collection design QA
 
-**Final result: passed**
+Date: 4 October 2026. Initial local implementation followed by explicitly authorized production release.
 
-## Latest hero refinement
+## Visual evidence
 
-Final accepted copy: “Watch the music move you.” and “Choose a piece to experience:”. The card CTA remains “Watch & listen”. Both headings were verified in the browser; the latest native-viewport capture is `scratch/homepage-hero-refinement/approved-copy.png` (1532 × 1588 pixels).
+- Selected visual truth: `scratch/mosso-design/library-architecture/01-collection-page.png`, 1070 × 1470 pixels.
+- Final implementation: `scratch/collection-build/collection-desktop.jpg`, 1070 × 1470 pixels, CSS viewport 1070 × 1470, density 1. No density resizing. Actual document height is 1511 px; the capture includes all twelve rows and footer text, with the remaining bottom padding below the viewport.
+- State: collection page at the top, credits collapsed, no hovered/focused row, default dark theme.
+- The reference and final implementation were opened together in one image comparison input. The source and implementation were both readable at their native width; individual row titles, time labels, arrows, score glyphs, and section rules could be checked directly.
+- Focused supporting evidence: `scratch/collection-build/homepage-card.jpg` (1280 × 396, actual browser crop), `collection-mobile.jpg` (390 × 844). The homepage capture isolates the complete updated card; the mobile capture verifies hero wrapping, art contrast, and complete first-season rows.
+- Local route: `http://127.0.0.1:8057/collections/vivaldi-four-seasons/`.
 
-Lance accepted the feature card and requested more expansive copy, natural heading wrapping, removal of the music-reading disclaimer, clearer collection wording, and darkened instruments behind the text. This supersedes the original two-column hero described below.
+## Findings and comparison history
 
-- Compared `scratch/homepage-upgrade/homepage-final.png` and `scratch/homepage-hero-refinement/desktop.png` together: both 1532 × 1085 pixels, top of page, one image pixel per CSS pixel. Header and feature-card geometry remain identical. The hero text now extends over softly darkened artwork; the heading wraps naturally with no `<br>`. Copy and collection heading follow the requested direction.
-- Typography, spacing, shared colours, retained artwork quality, and copy were checked in that comparison. The intentional overlap is readable and the illustration is less prominent. No new P0/P1/P2 findings.
-- Browser width checks at 1280, 900, 768, 390, and 320 CSS pixels found no horizontal overflow and all images loaded. The 390px hero was visually inspected; its screenshot has a browser capture artifact below y=720 and is not treated as full-page evidence. The DOM contains one logo. The temporary viewport override was cleared and test tab closed.
-- “Explore the music” reaches the collection section. No console warnings/errors observed. `git diff --check` passed. No player runtime changes or new tests were needed for this HTML/CSS refinement.
+1. **P2, resolved: artwork had a visible rectangular boundary.** The initial hero's isolated blend group did not include its surrounding background. Moved the blend boundary to the existing page surface; the final capture shows the violin fading into the page without a rectangle. Mobile artwork is clipped at the hero boundary so it does not intrude on Spring.
+2. **P2, resolved: season sections were too loose vertically.** The first implementation was 1615 px tall at the reference width; excessive group padding pushed the last season unnecessarily far down. Reduced desktop section padding and footer spacing. The final 1511 px document follows the reference rhythm while retaining the current approved brand lockup and 60 px movement targets.
+3. **P2, resolved: tablet arrow exceeded its row by one pixel.** At 768 px, an unnecessary 6 px icon margin exceeded the row's 5 px right padding. Removed that margin, retained the grid gap, and repeated all five responsive checks. No row or document overflow remains.
+4. **Resolved content discrepancy:** original mockup durations rounded to the nearest second. The actual player rounds duration upward. Collection labels and accessible names now match all twelve actual player transport values exactly, including Spring I 3:36 and Winter II 2:13.
 
-## Findings
+The final captures were taken after these fixes and compared again with the selected reference. No actionable P0/P1/P2 findings remain.
 
-No actionable P0/P1/P2 findings remain in the reviewed homepage. The body is an authorized redesign; fidelity applies to the accepted header, shared palette, and instrument art direction, not the replaced body layout.
+## Required fidelity surfaces
 
-## Visual truth and comparison
+- **Typography:** existing Mosso Avenir Next/Avenir/Segoe UI stack and current Helvetica Neue logo retained. Clear composer → work → season → movement hierarchy. Full movement names wrap naturally; no truncation. The current approved logo is intentionally larger than the old mockup's logo.
+- **Spacing/layout:** same dedicated page, left season introductions, right three-row lists, full-width separators, one hero action. Mobile stacks each introduction above its rows. Existing homepage hero/layout remains unchanged; only its Vivaldi card changes.
+- **Colours:** shared `theme.css` colours, warm composer ink, mint actions, restrained mint/rose/amber/lavender score excerpts. Hover and keyboard focus are distinct. No new palette system.
+- **Imagery:** accepted generated violin-scroll art reused. Seasonal motifs use extracted staff groups and glyph definitions from the actual prepared scores, not the mockup's invented notation. Winter's opening cello notation intentionally replaces the mockup's treble-clef motif. The hero omits the mockup's decorative invented floating notes. Existing brand and navigation assets retained.
+- **Copy/content:** all four seasons, twelve exact musical titles, full recording lengths, and the agreed short listening descriptions. No excerpt/preview labels on the collection. A collapsed source-credit disclosure preserves attribution. Start with Spring opens the full first movement, initially paused like other players; it does not promise a continuous playlist.
 
-- Source capture: `scratch/homepage-upgrade/before-build.png` (1280 × 720 pixels, desktop page at the top). Accepted brief and hierarchy review: `scratch/homepage-upgrade/REVIEW.md`.
-- Instrument style references: `source/mendelssohn-octet/assets/violin-1.png` and `cello.png`. Generated composition and prompt: `app/images/README.md`.
-- Final implementation: `http://127.0.0.1:8051/`, captured in `scratch/homepage-upgrade/homepage-final.png` (1532 × 1085 pixels, full content crop from the native desktop viewport).
-- Source and final were opened together in one comparison input, alongside `mobile-hero.png` and `mobile-feature.png` (390 × 844 each). Screenshots use one image pixel per CSS pixel. The desktop captures have different viewport widths; no pixel-perfect whole-page match is claimed. Both use the same capped content width; the preserved header has the same size and internal alignment, with its horizontal position following the centered page.
-- State: dark theme, homepage loaded, no playback. The mobile feature capture is scrolled to the feature and shows its full content and footer. Desktop text and logo are readable at full size; the separate mobile feature capture supplies a focused check of card typography, image crop, spacing, and CTA.
+## Interaction and technical verification
 
-## Required surfaces
+- Homepage card opens the collection; Start with Spring opens Spring I.
+- Browser Back returns from the player to the collection. Existing All pieces returns to the actual homepage.
+- All twelve destinations initialized with five instrument rows and enabled transport; the eleven new local players show Copy local link, while existing Summer III retains its public Copy link.
+- Spring I playback advanced to 26.5 seconds/bar 11 before pausing. Audio was temporarily muted for QA, then navigation discarded that temporary state. No saved preference changed.
+- Keyboard Tab from Start with Spring reaches the first movement with a visible outline. Credits disclosure expands/collapses and exposes the correct source/license links.
+- 320, 390, 768, 1440, and 1920 px widths: no horizontal document or row overflow, twelve rows retained, minimum movement target 60 px. `scratch/collection-build/responsive.json`.
+- All internal references in the homepage, collection, and eleven new player shells resolve. Every copied musical asset is byte-identical to its pinned prepared build. All eleven recordings return HTTP 206 to byte-range requests.
+- Browser console warning/error check: none. `movement-browser.json` records all twelve ready players and their displayed durations.
+- Pattern and runtime checks passed for staged Spring I. No runtime algorithm or musical asset was modified. Static share metadata checks passed for the existing five public share targets. Build packaging passed with the collection included.
+- Full-page capture in this IAB session did not reliably paint content below the viewport. Invalid early captures are not QA evidence. The final desktop uses the reference's exact 1070 × 1470 viewport and a normal browser screenshot.
 
-- **Typography:** accepted Helvetica Neue wordmark and Avenir-based system text remain. New sans-serif hero and piece headings establish clear hierarchy without a decorative serif. Desktop and 390px wrapping is deliberate; no clipped text appeared in the checked widths.
-- **Layout:** centered 1152px outer page, two-column desktop hero and feature, stacked phone layouts. Header spacing and proportions remain. Card padding, restrained radius, and a small footer replace the old sparse listing. Five viewport checks (1280, 900, 768, 390, 320 CSS pixels) found no horizontal document overflow; evidence is in `responsive-checks.json`.
-- **Colour:** existing neutral dark theme, off-white text, mint actions, and subdued gold composer credit. The original colourful logo remains unchanged. The illustration supplies warm wood and brass rather than introducing bright page backgrounds.
-- **Images:** generated transparent cello/violin/horn/clarinet artwork follows the existing rendered-instrument style. It is decorative and separate from the Octet feature. The real player preview includes all eight staves. Both WebP images load correctly and total 276,220 bytes. The source logo was retained rather than recreated.
-- **Copy:** the hero explains the moving score and welcomes listeners who do not read music. The feature clearly identifies Mendelssohn, the Octet finale, duration, and eight string parts. No fictitious library entries or unavailable actions appear. Copyright is concise.
+## Release follow-up
 
-## Comparison history
-
-1. Initial desktop rendering: the score capture clipped the bottom staff (P2, preview completeness). The page structure and illustration were retained.
-2. Fixed by exporting the actual renderer's complete staff region at the same musical position, including all eight rows. The final desktop and focused mobile feature screenshots show the corrected image. No remaining crop or responsive issue was observed.
-
-## Interaction and implementation checks
-
-- Hero anchor reaches the featured work; one link covers the entire card.
-- Keyboard Tab displays a 2px focus outline. Enter opens the player with Play enabled, paused at bar 1 of 429 and the full 6:17 duration. Browser Back returns home.
-- Reduced-motion mode uses instant anchor scrolling and removes link transitions.
-- No browser console warnings or errors observed during navigation.
-- All nine preparation tests passed; `git diff --check` passed. Homepage work does not change player runtime or musical data.
+Lance subsequently authorized commit, push, deployment, and live verification. New players now carry public canonical/share metadata and no local-preview/noindex markers. All fifteen score packages passed patterns/runtime/dynamics checks; preferences and feedback API tests passed. All seventeen share targets passed PNG and static metadata checks. Twelve new cards retain the accepted composition and were inspected at 350px wide; evidence: `scratch/collection-release/cards-small-*.jpg`. The release preserves the local collection design and all musical assets. Verify the pushed SHA and public deployment after release; these local checks do not assert production success or complete listening acceptance.
 
 ## Implementation checklist
 
-- [x] Preserve approved header and shared identity.
-- [x] Add compact hero and consistent generated instrument artwork.
-- [x] Present one complete, accessible featured-piece link with a real score preview.
-- [x] Check desktop and narrow browser layouts, navigation, focus, and reduced motion.
-- [x] Retain asset provenance and record local evidence.
+- [x] Match the selected collection layout within current Mosso branding.
+- [x] Wire the homepage card and every movement.
+- [x] Preserve all current music, source provenance, and player UI.
+- [x] Verify responsive layouts, keyboard navigation, credits, and player loading.
+- [x] Save and inspect final screenshots.
+- [x] Prepare the subsequently authorized production release with canonical URLs and share cards.
 
-## Open questions and follow-up polish
+Follow-up polish: none required for local review.
 
-Lance accepted the refined homepage and requested a clean commit checkpoint. No additional polish is required for this handoff. Physical-device and assistive-technology testing were not performed; viewport and keyboard checks are desktop-browser evidence. No publication or deployment occurred.
+final result: passed

@@ -14,7 +14,7 @@ for (const entry of readdirSync(app, { withFileTypes: true })) {
     cpSync(resolve(app, entry.name), resolve(output, entry.name));
   }
 }
-for (const directory of ['assets', 'brand', 'backgrounds', 'images', 'pieces', 'feedback']) {
+for (const directory of ['assets', 'brand', 'backgrounds', 'images', 'pieces', 'collections', 'feedback']) {
   cpSync(resolve(app, directory), resolve(output, directory), {
     recursive: true,
     filter: (path) => !extname(path) || publicExtensions.has(extname(path)),

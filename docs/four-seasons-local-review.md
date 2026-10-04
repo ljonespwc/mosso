@@ -1,6 +1,6 @@
 # Four Seasons: complete local review
 
-Updated 4 October 2026. Eleven new complete movements are prepared locally; the existing Summer III remains separate and unchanged musically. Listening acceptance and publication of the new movements are pending. Lance authorized a source/preparation checkpoint and push separately from the current homepage/player UI release; the eleven new players are excluded from production packaging.
+Updated 4 October 2026. Eleven new complete movements are prepared; the existing Summer III remains separate and unchanged musically. This document preserves the original preparation audit. Lance subsequently approved the collection page and authorized publishing all eleven new players alongside the existing Summer finale. They are now included in production packaging; see [the collection release](four-seasons-collection.md). Listening feedback remains welcome and is separate from technical deployment verification.
 
 Open **http://127.0.0.1:8060/**. It groups all twelve movements by concerto, including a link to the existing Summer finale through the same local server. The other eight missing movements across Mendelssohn, Beethoven, and Mozart remain in [the canonical completion checklist](movement-completion-plan.md).
 

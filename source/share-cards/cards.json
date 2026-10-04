@@ -106,6 +106,258 @@
         4
       ],
       "assetRevision": "d82c64932bae7817"
+    },
+    {
+      "id": "vivaldi-spring-1",
+      "label": "Vivaldi · Spring · I. Allegro",
+      "page": "pieces/vivaldi-spring-1/index.html",
+      "route": "/pieces/vivaldi-spring-1/",
+      "title": "Vivaldi — Spring: I. Allegro",
+      "description": "Follow the complete first movement of Vivaldi’s Spring, brought to life through a moving score. A real performance by John Harrison and the Wichita State University Chamber Players.",
+      "composer": "Vivaldi",
+      "heading": "The Four Seasons: Spring",
+      "movement": "I. Allegro",
+      "image": "vivaldi-spring-1-v1.png",
+      "alt": "Mosso — Vivaldi, The Four Seasons: Spring, I. Allegro. Coloured string notation from the prepared score.",
+      "assets": "pieces/vivaldi-spring-1/assets",
+      "start": 132,
+      "scale": 0.64,
+      "staffRange": [
+        0,
+        4
+      ],
+      "assetRevision": "1b0931336b8c9c13"
+    },
+    {
+      "id": "vivaldi-spring-2",
+      "label": "Vivaldi · Spring · II. Largo e pianissimo sempre",
+      "page": "pieces/vivaldi-spring-2/index.html",
+      "route": "/pieces/vivaldi-spring-2/",
+      "title": "Vivaldi — Spring: II. Largo e pianissimo sempre",
+      "description": "Follow the complete second movement of Vivaldi’s Spring, brought to life through a moving score. A real performance by John Harrison and the Wichita State University Chamber Players.",
+      "composer": "Vivaldi",
+      "heading": "The Four Seasons: Spring",
+      "movement": "II. Largo e pianissimo sempre",
+      "image": "vivaldi-spring-2-v1.png",
+      "alt": "Mosso — Vivaldi, The Four Seasons: Spring, II. Largo e pianissimo sempre. Coloured string notation from the prepared score.",
+      "assets": "pieces/vivaldi-spring-2/assets",
+      "start": 89,
+      "scale": 0.64,
+      "staffRange": [
+        0,
+        4
+      ],
+      "assetRevision": "3be65b4f571d38f7"
+    },
+    {
+      "id": "vivaldi-spring-3",
+      "label": "Vivaldi · Spring · III. Allegro pastorale",
+      "page": "pieces/vivaldi-spring-3/index.html",
+      "route": "/pieces/vivaldi-spring-3/",
+      "title": "Vivaldi — Spring: III. Allegro pastorale",
+      "description": "Follow the complete third movement of Vivaldi’s Spring, brought to life through a moving score. A real performance by John Harrison and the Wichita State University Chamber Players.",
+      "composer": "Vivaldi",
+      "heading": "The Four Seasons: Spring",
+      "movement": "III. Allegro pastorale",
+      "image": "vivaldi-spring-3-v1.png",
+      "alt": "Mosso — Vivaldi, The Four Seasons: Spring, III. Allegro pastorale. Coloured string notation from the prepared score.",
+      "assets": "pieces/vivaldi-spring-3/assets",
+      "start": 83,
+      "scale": 0.64,
+      "staffRange": [
+        0,
+        4
+      ],
+      "assetRevision": "07881c259b01bb6b"
+    },
+    {
+      "id": "vivaldi-summer-1",
+      "label": "Vivaldi · Summer · I. Allegro non molto",
+      "page": "pieces/vivaldi-summer-1/index.html",
+      "route": "/pieces/vivaldi-summer-1/",
+      "title": "Vivaldi — Summer: I. Allegro non molto",
+      "description": "Follow the complete first movement of Vivaldi’s Summer, brought to life through a moving score. A real performance by John Harrison and the Wichita State University Chamber Players.",
+      "composer": "Vivaldi",
+      "heading": "The Four Seasons: Summer",
+      "movement": "I. Allegro non molto",
+      "image": "vivaldi-summer-1-v1.png",
+      "alt": "Mosso — Vivaldi, The Four Seasons: Summer, I. Allegro non molto. Coloured string notation from the prepared score.",
+      "assets": "pieces/vivaldi-summer-1/assets",
+      "start": 96,
+      "scale": 0.64,
+      "staffRange": [
+        0,
+        4
+      ],
+      "assetRevision": "5b2a6eb1e6665178"
+    },
+    {
+      "id": "vivaldi-summer-2",
+      "label": "Vivaldi · Summer · II. Adagio — Presto",
+      "page": "pieces/vivaldi-summer-2/index.html",
+      "route": "/pieces/vivaldi-summer-2/",
+      "title": "Vivaldi — Summer: II. Adagio — Presto",
+      "description": "Follow the complete second movement of Vivaldi’s Summer, brought to life through a moving score. A real performance by John Harrison and the Wichita State University Chamber Players.",
+      "composer": "Vivaldi",
+      "heading": "The Four Seasons: Summer",
+      "movement": "II. Adagio — Presto",
+      "image": "vivaldi-summer-2-v1.png",
+      "alt": "Mosso — Vivaldi, The Four Seasons: Summer, II. Adagio — Presto. Coloured string notation from the prepared score.",
+      "assets": "pieces/vivaldi-summer-2/assets",
+      "start": 94,
+      "scale": 0.64,
+      "staffRange": [
+        0,
+        4
+      ],
+      "assetRevision": "b1f8eca5c206c444"
+    },
+    {
+      "id": "vivaldi-autumn-1",
+      "label": "Vivaldi · Autumn · I. Allegro",
+      "page": "pieces/vivaldi-autumn-1/index.html",
+      "route": "/pieces/vivaldi-autumn-1/",
+      "title": "Vivaldi — Autumn: I. Allegro",
+      "description": "Follow the complete first movement of Vivaldi’s Autumn, brought to life through a moving score. A real performance by John Harrison and the Wichita State University Chamber Players.",
+      "composer": "Vivaldi",
+      "heading": "The Four Seasons: Autumn",
+      "movement": "I. Allegro",
+      "image": "vivaldi-autumn-1-v1.png",
+      "alt": "Mosso — Vivaldi, The Four Seasons: Autumn, I. Allegro. Coloured string notation from the prepared score.",
+      "assets": "pieces/vivaldi-autumn-1/assets",
+      "start": 140,
+      "scale": 0.64,
+      "staffRange": [
+        0,
+        4
+      ],
+      "assetRevision": "90b9b2aaddaf23c5"
+    },
+    {
+      "id": "vivaldi-autumn-2",
+      "label": "Vivaldi · Autumn · II. Adagio molto",
+      "page": "pieces/vivaldi-autumn-2/index.html",
+      "route": "/pieces/vivaldi-autumn-2/",
+      "title": "Vivaldi — Autumn: II. Adagio molto",
+      "description": "Follow the complete second movement of Vivaldi’s Autumn, brought to life through a moving score. A real performance by John Harrison and the Wichita State University Chamber Players.",
+      "composer": "Vivaldi",
+      "heading": "The Four Seasons: Autumn",
+      "movement": "II. Adagio molto",
+      "image": "vivaldi-autumn-2-v1.png",
+      "alt": "Mosso — Vivaldi, The Four Seasons: Autumn, II. Adagio molto. Coloured string notation from the prepared score.",
+      "assets": "pieces/vivaldi-autumn-2/assets",
+      "start": 20,
+      "scale": 0.64,
+      "staffRange": [
+        0,
+        4
+      ],
+      "assetRevision": "4a7649762ae5f850"
+    },
+    {
+      "id": "vivaldi-autumn-3",
+      "label": "Vivaldi · Autumn · III. Allegro",
+      "page": "pieces/vivaldi-autumn-3/index.html",
+      "route": "/pieces/vivaldi-autumn-3/",
+      "title": "Vivaldi — Autumn: III. Allegro",
+      "description": "Follow the complete third movement of Vivaldi’s Autumn, brought to life through a moving score. A real performance by John Harrison and the Wichita State University Chamber Players.",
+      "composer": "Vivaldi",
+      "heading": "The Four Seasons: Autumn",
+      "movement": "III. Allegro",
+      "image": "vivaldi-autumn-3-v1.png",
+      "alt": "Mosso — Vivaldi, The Four Seasons: Autumn, III. Allegro. Coloured string notation from the prepared score.",
+      "assets": "pieces/vivaldi-autumn-3/assets",
+      "start": 85,
+      "scale": 0.64,
+      "staffRange": [
+        0,
+        4
+      ],
+      "assetRevision": "5ec03e012e86ccbf"
+    },
+    {
+      "id": "vivaldi-winter-1",
+      "label": "Vivaldi · Winter · I. Allegro non molto",
+      "page": "pieces/vivaldi-winter-1/index.html",
+      "route": "/pieces/vivaldi-winter-1/",
+      "title": "Vivaldi — Winter: I. Allegro non molto",
+      "description": "Follow the complete first movement of Vivaldi’s Winter, brought to life through a moving score. A real performance by John Harrison and the Wichita State University Chamber Players.",
+      "composer": "Vivaldi",
+      "heading": "The Four Seasons: Winter",
+      "movement": "I. Allegro non molto",
+      "image": "vivaldi-winter-1-v1.png",
+      "alt": "Mosso — Vivaldi, The Four Seasons: Winter, I. Allegro non molto. Coloured string notation from the prepared score.",
+      "assets": "pieces/vivaldi-winter-1/assets",
+      "start": 116,
+      "scale": 0.64,
+      "staffRange": [
+        0,
+        4
+      ],
+      "assetRevision": "b83849ac12d33ac9"
+    },
+    {
+      "id": "vivaldi-winter-2",
+      "label": "Vivaldi · Winter · II. Largo",
+      "page": "pieces/vivaldi-winter-2/index.html",
+      "route": "/pieces/vivaldi-winter-2/",
+      "title": "Vivaldi — Winter: II. Largo",
+      "description": "Follow the complete second movement of Vivaldi’s Winter, brought to life through a moving score. A real performance by John Harrison and the Wichita State University Chamber Players.",
+      "composer": "Vivaldi",
+      "heading": "The Four Seasons: Winter",
+      "movement": "II. Largo",
+      "image": "vivaldi-winter-2-v1.png",
+      "alt": "Mosso — Vivaldi, The Four Seasons: Winter, II. Largo. Coloured string notation from the prepared score.",
+      "assets": "pieces/vivaldi-winter-2/assets",
+      "start": 33,
+      "scale": 0.64,
+      "staffRange": [
+        0,
+        4
+      ],
+      "assetRevision": "e432188266a982f6"
+    },
+    {
+      "id": "vivaldi-winter-3",
+      "label": "Vivaldi · Winter · III. Allegro",
+      "page": "pieces/vivaldi-winter-3/index.html",
+      "route": "/pieces/vivaldi-winter-3/",
+      "title": "Vivaldi — Winter: III. Allegro",
+      "description": "Follow the complete third movement of Vivaldi’s Winter, brought to life through a moving score. A real performance by John Harrison and the Wichita State University Chamber Players.",
+      "composer": "Vivaldi",
+      "heading": "The Four Seasons: Winter",
+      "movement": "III. Allegro",
+      "image": "vivaldi-winter-3-v1.png",
+      "alt": "Mosso — Vivaldi, The Four Seasons: Winter, III. Allegro. Coloured string notation from the prepared score.",
+      "assets": "pieces/vivaldi-winter-3/assets",
+      "start": 176,
+      "scale": 0.64,
+      "staffRange": [
+        0,
+        4
+      ],
+      "assetRevision": "749b108f5a4df020"
+    },
+    {
+      "id": "vivaldi-four-seasons",
+      "label": "Vivaldi · The Four Seasons collection",
+      "page": "collections/vivaldi-four-seasons/index.html",
+      "route": "/collections/vivaldi-four-seasons/",
+      "title": "Vivaldi — The Four Seasons",
+      "description": "Birdsong, summer storms, autumn dances, and winter chill. Explore all four concertos and twelve complete movements. Watch and listen on Mosso.",
+      "composer": "Vivaldi",
+      "heading": "The Four Seasons",
+      "movement": "All twelve movements",
+      "image": "vivaldi-four-seasons-v1.png",
+      "alt": "Mosso — Vivaldi, The Four Seasons. All twelve movements. Five luminous string parts from Summer’s storm finale.",
+      "assets": "pieces/vivaldi-summer/assets",
+      "start": 103,
+      "scale": 0.64,
+      "staffRange": [
+        0,
+        4
+      ],
+      "assetRevision": "f9b9f6bf0779d3e8"
     }
   ]
 }

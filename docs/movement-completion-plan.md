@@ -4,7 +4,7 @@ Updated 4 October 2026. This is the canonical movement checklist for the next re
 
 **Lance's direction:** finish the works already started before adding more symphonies, concertos, or other compositions with only one movement available. Moonlight Sonata, Symphonie fantastique, and other new-work candidates are deferred unless Lance changes that priority.
 
-For Vivaldi, this plan treats the existing Four Seasons selection as the **entire four-concerto cycle**. All twelve movements are now built, with eleven new local preparations awaiting listening review. Coverage is complete; acceptance and release remain separate.
+For Vivaldi, this plan treats the existing Four Seasons selection as the **entire four-concerto cycle**. All twelve movements are now built, with eleven new preparations approved for the collection release. Coverage is complete; remaining listening feedback is distinct from technical release verification.
 
 ## Progress at a glance
 
@@ -56,39 +56,39 @@ Retain one piano identity across its two staves, with individual orchestral play
 
 ### Spring — Concerto in E major, Op. 8, No. 1, RV 269
 
-- [x] I. Allegro — complete local build, **3:35**; listening review pending.
-- [x] II. Largo e pianissimo sempre — complete local build, **2:52**; listening review pending.
-- [x] III. Allegro pastorale — complete local build, **4:14**; listening review pending.
+- [x] I. Allegro — complete build, **3:36**; listening review pending.
+- [x] II. Largo e pianissimo sempre — complete build, **2:52**; listening review pending.
+- [x] III. Allegro pastorale — complete build, **4:15**; listening review pending.
 
 ### Summer — Concerto in G minor, Op. 8, No. 2, RV 315
 
-- [x] I. Allegro non molto — complete local build, **5:02**; listening review pending.
-- [x] II. Adagio — Presto — complete local build, **1:48**; listening review pending.
+- [x] I. Allegro non molto — complete build, **5:03**; listening review pending.
+- [x] II. Adagio — Presto — complete build, **1:48**; listening review pending.
 - [x] III. Presto — existing complete **2:39** player; preserved unchanged.
 
 ### Autumn — Concerto in F major, Op. 8, No. 3, RV 293
 
-- [x] I. Allegro — complete local build, **5:04**; listening review pending.
-- [x] II. Adagio molto — complete local build, **2:33**; listening review pending.
-- [x] III. Allegro — complete local build, **3:21**; listening review pending.
+- [x] I. Allegro — complete build, **5:05**; listening review pending.
+- [x] II. Adagio molto — complete build, **2:33**; listening review pending.
+- [x] III. Allegro — complete build, **3:22**; listening review pending.
 
 ### Winter — Concerto in F minor, Op. 8, No. 4, RV 297
 
-- [x] I. Allegro non molto — complete local build, **3:29**; listening review pending.
-- [x] II. Largo — complete local build, **2:12**; listening review pending.
-- [x] III. Allegro — complete local build, **3:13**; listening review pending.
+- [x] I. Allegro non molto — complete build, **3:29**; listening review pending.
+- [x] II. Largo — complete build, **2:13**; listening review pending.
+- [x] III. Allegro — complete build, **3:13**; listening review pending.
 
 All twelve use the John Harrison / Wichita State University Chamber Players performance cycle. The new movements retain complete Mutopia editions, five separate notated parts, full audio, source addresses, and credits. The existing Summer III source and correction map remain separate. [Exact source/review links and final build revisions](four-seasons-local-review.md).
 
 ## Where to resume
 
 1. Read this checklist and the chosen work's source README. Check current files and any listening feedback before proceeding.
-2. Review the eleven new Vivaldi movements locally, especially the timing checkpoints in the handoff. Apply concrete listening feedback before any promotion into the hosted library. Mendelssohn I–III, Beethoven II–IV, and Mozart I/III remain the eight unbuilt movements; no new import or ordering among those groups is authorized by this task.
+2. Review the eleven new Vivaldi movements locally, especially the timing checkpoints in the handoff. The collection release is now authorized; apply concrete listening feedback through the existing preparation workflow. Mendelssohn I–III, Beethoven II–IV, and Mozart I/III remain the eight unbuilt movements; no new import or ordering among those groups is authorized by this task.
 3. For each missing movement, select the complete score and human recording, verify all independent parts and performance order, then use the [existing preparation workflow](adding-a-piece.md). Missing-source rows above do not imply that MusicXML, audio, or reuse permissions have already been verified.
 4. Keep the existing built movements intact. Review the new movement's notation, timing, opening, ending, and any transition to the next movement before acceptance. Do not shorten a movement to work around an import problem.
 5. Update this file in the same session: check the built movement, record its actual recording duration and durable recipe/review links, update totals, and state whether listening acceptance is pending. Only call a whole work complete once every listed movement is built and reviewed.
 
-Lance subsequently authorized agents to prepare the remaining Four Seasons movements and bring local previews. That preparation is complete, with listening review pending. This does not authorize homepage/library promotion, committing other agents’ work, new-work ingestion, or deployment.
+Lance subsequently authorized agents to prepare the remaining Four Seasons movements and bring local previews. That preparation is complete, with listening feedback pending. Lance then approved the collection page and explicitly authorized its commit, push, and Vercel deployment. See the collection release document. No new-work ingestion is authorized.
 
 ## Verification snapshot
 

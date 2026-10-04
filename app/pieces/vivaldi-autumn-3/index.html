@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101211">
+  <title>Vivaldi — Autumn: III. Allegro · Mosso</title>
+  <link rel="icon" href="../../brand/mosso-bloom.png" type="image/png">
+  <link rel="stylesheet" href="../../theme.css?v=mosso-1">
+  <link rel="stylesheet" href="../../style.css?v=all-pieces-1">
+  <script src="../../player.js?v=piece-defaults-1" type="module"></script>
+  <link rel="stylesheet" href="../../signup.css?v=1">
+  <link rel="stylesheet" href="../../feedback-invitation.css?v=1">
+  <!-- social-preview:start -->
+  <meta name="description" content="Follow the complete third movement of Vivaldi’s Autumn, brought to life through a moving score. A real performance by John Harrison and the Wichita State University Chamber Players.">
+  <link rel="canonical" href="https://playmosso.com/pieces/vivaldi-autumn-3/">
+  <link rel="apple-touch-icon" href="/brand/mosso-bloom.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mosso">
+  <meta property="og:title" content="Vivaldi — Autumn: III. Allegro">
+  <meta property="og:description" content="Follow the complete third movement of Vivaldi’s Autumn, brought to life through a moving score. A real performance by John Harrison and the Wichita State University Chamber Players.">
+  <meta property="og:url" content="https://playmosso.com/pieces/vivaldi-autumn-3/">
+  <meta property="og:image" content="https://playmosso.com/images/share/vivaldi-autumn-3-v1.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mosso — Vivaldi, The Four Seasons: Autumn, III. Allegro. Coloured string notation from the prepared score.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Vivaldi — Autumn: III. Allegro">
+  <meta name="twitter:description" content="Follow the complete third movement of Vivaldi’s Autumn, brought to life through a moving score. A real performance by John Harrison and the Wichita State University Chamber Players.">
+  <meta name="twitter:image" content="https://playmosso.com/images/share/vivaldi-autumn-3-v1.png">
+  <meta name="twitter:image:alt" content="Mosso — Vivaldi, The Four Seasons: Autumn, III. Allegro. Coloured string notation from the prepared score.">
+  <!-- social-preview:end -->
+</head>
+<body>
+<main>
+  <section class="player" id="player" aria-label="Mosso music player">
+    <div class="performance">
+      <header class="piece-header">
+        <div class="piece-identity">
+          <a class="piece-home" href="/" aria-label="Mosso home" title="Back to home">
+            <img src="../../brand/mosso-bloom.png" alt="" width="52" height="52">
+          </a>
+          <div class="piece-heading"><p id="piece-composer" class="piece-composer"></p><h1 id="piece-title">Preparing the music</h1></div>
+        </div>
+        <button id="about-toggle" class="about-toggle" type="button" aria-expanded="false" aria-controls="piece-panel">About the piece <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+      </header>
+      <div class="score-window">
+    <div class="stage-wrap">
+      <canvas id="stage" width="1920" height="1080" role="img" aria-label="Scrolling score with live note illumination."></canvas>
+      <div id="instrument-rows" class="instrument-rows" role="group" aria-label="Focus an instrument"></div>
+      <div id="loading" class="loading" role="status">Preparing the score<span></span></div>
+    </div>
+      </div>
+    <div class="transport">
+      <div class="play-navigation">
+        <button id="play" class="play" disabled aria-label="Play" title="Play or pause (Space)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path id="play-icon" d="M8 5v14l11-7z"/></svg><span id="play-label">Play</span>
+        </button>
+        <a class="all-pieces" href="/" aria-label="All pieces">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>All pieces</span>
+        </a>
+      </div>
+      <button id="restart" class="icon-button" disabled aria-label="Restart" title="Restart">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h2v16H5zm4 8 11-8v16z"/></svg>
+      </button>
+      <div class="timeline">
+        <label class="sr-only" for="seek">Playback position</label>
+        <input id="seek" type="range" min="0" max="1" value="0" step="0.01" disabled aria-valuetext="Preparing the recording">
+        <div class="timeline-labels"><span id="elapsed">0:00</span><span id="bar">Preparing score</span><span id="duration">—</span></div>
+      </div>
+      <div class="volume-control">
+        <button id="mute" class="icon-button" aria-label="Mute" title="Mute">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><path id="sound-waves" d="M15 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </button>
+        <label class="sr-only" for="volume">Volume</label><input id="volume" type="range" min="0" max="1" step="0.01" value="1">
+      </div>
+      <button id="background-toggle" class="icon-button" type="button" disabled aria-label="Background" title="Background" aria-expanded="false" aria-controls="background-options">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="9" r="1.5"/><path d="m4 17 5-5 4 4 3-3 5 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+      </button>
+      <div id="background-options" class="background-options" role="group" aria-label="Background settings" hidden>
+        <div class="background-heading"><span>Background</span><button id="background-close" class="icon-button" type="button" aria-label="Close background settings">×</button></div>
+        <div class="background-choices">
+          <button id="background-original" type="button" data-background="" aria-pressed="true">No background</button>
+          <button type="button" data-background="wispy-blue-sky" aria-pressed="false">Wispy blue sky</button>
+          <button type="button" data-background="soft-cumulus" aria-pressed="false">Soft cumulus</button>
+          <button type="button" data-background="overcast" aria-pressed="false">Overcast</button>
+          <button type="button" data-background="gathering-storm" aria-pressed="false">Gathering storm</button>
+          <button type="button" data-background="moonlit-night" aria-pressed="false">Moonlit night</button>
+          <button type="button" data-background="lake-at-first-light" aria-pressed="false">Lake at first light</button>
+          <button type="button" data-background="blue-hour-lake" aria-pressed="false">Blue-hour lake</button>
+          <button id="background-amber" type="button" data-background="amber-auditorium" aria-pressed="false">Amber auditorium</button>
+          <button type="button" data-background="midnight-theatre" aria-pressed="false">Midnight theatre</button>
+          <button type="button" data-background="velvet-light" aria-pressed="false">Velvet light</button>
+          <button type="button" data-background="northern-light" aria-pressed="false">Northern light</button>
+        </div>
+        <label class="background-label" for="background-strength">Image strength <output id="background-value" for="background-strength">38%</output></label>
+        <input id="background-strength" type="range" min="15" max="65" step="1" value="38" disabled style="--progress:46%">
+        <p id="background-status" role="status"></p>
+      </div>
+      <button id="fullscreen" class="icon-button" aria-label="Enter fullscreen" title="Fullscreen">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+      </button>
+    </div>
+    <audio id="audio" preload="auto"></audio>
+    </div>
+    <aside id="piece-panel" class="information-panel" aria-label="About the piece" aria-hidden="true" inert>
+      <div id="piece-reading" class="panel-reading" role="region" aria-label="Piece information" tabindex="-1">
+        <div class="panel-top"><p>While you listen</p><button id="about-close" class="panel-close" type="button" aria-label="Close information panel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button></div>
+        <!-- piece-information:start -->
+<div class="piece-information">
+  <section aria-labelledby="listening-title">
+    <h2 id="listening-title">The hunt is on.</h2>
+    <p class="listening-intro">A bouncing rhythm sends the strings into pursuit. The solo violin races ahead while the ensemble repeatedly returns to the hunt’s familiar call.</p>
+    <dl class="listening-guide">
+      <div><dt>Catch the opening call</dt><dd>The short-long patterns make a brisk, springing rhythm across the strings.</dd></div>
+      <div><dt>Follow the chase</dt><dd>The soloist’s quick figures move through pauses in the orchestral parts. Watch the five rows trade activity.</dd></div>
+      <div><dt>Hear the return</dt><dd>The ensemble’s recurring music brings the scattered motion back together before the final chord.</dd></div>
+    </dl>
+  </section>
+  <section class="music-background" aria-labelledby="background-title">
+    <h2 id="background-title">Behind the music</h2>
+    <p>Antonio Vivaldi was a Venetian violinist, composer, and priest. His concertos set a solo instrument in conversation with an ensemble, making the violin both storyteller and virtuoso.</p>
+    <p>Published in 1725, The Four Seasons pairs four concertos with descriptive sonnets. Autumn moves from harvest celebrations to sleep and then a hunt. This is its complete third movement.</p>
+  </section>
+  <details class="credits">
+    <summary>Recording, score &amp; sources</summary>
+    <p>Antonio Vivaldi · The Four Seasons · Concerto in F major, Op. 8, No. 3, RV 293, “Autumn” · III. Allegro.</p>
+    <p>John Harrison, violin; the Wichita State University Chamber Players, conducted by Robert Turizziani. Recorded live at Wiedemann Recital Hall on 6 February 2000. The complete recording is used without musical edits; its browser copy is transcoded to AAC.</p>
+    <p>Recording © John Harrison, used under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>. See <a href="https://johnharrison.cc/the-four-seasons/" target="_blank" rel="noreferrer">the performer’s page</a> and <a href="https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_3_Autumn_mvt_3_Allegro_-_John_Harrison_violin.oga" target="_blank" rel="noreferrer">the original recording</a>.</p>
+    <p>Score: <a href="https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=350" target="_blank" rel="noreferrer">Mutopia-2010/02/08-350</a>, maintained by smailliw and based on Performers’ Facsimiles, under <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noreferrer">CC BY-SA 3.0</a>. Original LilyPond is preserved; the MusicXML viewing score is a derived conversion shared under the same license.</p>
+    <p>All 157 written bars and all five notated parts are included. Solo violin, Violin I, Violin II, viola, and the cello/continuo bass line remain separate. No independent keyboard realization or unwritten ornament attacks are added.</p>
+    <p>The visual effects follow the notation and recording timeline; the soundtrack is the human performance.</p>
+    <p>Background reading: <a href="https://www.laphil.com/works/the-four-seasons" target="_blank" rel="noreferrer">LA Phil on The Four Seasons</a>; <a href="https://www.njsymphony.org/program_notes/detail/program-notes-vivaldis-the-four-seasons" target="_blank" rel="noreferrer">New Jersey Symphony’s program notes and sonnets</a>.</p>
+    <p class="keyboard-help">Space: play/pause · Left/right arrows: seek five seconds · Home: restart. Tab to an instrument and press Enter or Space to focus it. The complete ensemble keeps playing.</p>
+  </details>
+</div>
+<!-- piece-information:end -->
+      </div>
+      <button id="panel-scroll-cue" class="panel-scroll-cue" type="button" aria-controls="piece-reading" hidden>More <span aria-hidden="true">↓</span></button>
+    </aside>
+  </section>
+  <p id="message" role="status" aria-live="polite"></p>
+  <p id="focus-status" class="sr-only" role="status"></p>
+  <p id="focus-help" class="sr-only">Visual focus keeps the full ensemble playing. Select a row to highlight its notes and effects and dim the others. Select it again to restore all instruments.</p>
+
+  <noscript>This player needs JavaScript to animate the score. Enable JavaScript and reload.</noscript>
+  <div class="stay-in-touch stay-in-touch--player" id="stay-in-touch">
+    <section class="music-signup music-signup--player" aria-labelledby="signup-heading">
+      <h2 id="signup-heading">More music is on the way.</h2>
+      <p class="music-signup-description">Get an email when new pieces are ready to watch and hear.</p>
+      <div class="music-signup-form">
+        <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="7bcd361d-3b12-4b79-bc29-ffe21901ae16"></script>
+      </div>
+    </section>
+    <a class="feedback-invitation" href="/feedback/">
+      <span class="feedback-invitation-prompt">Have a piece or an idea in mind?</span>
+      <span class="feedback-invitation-action">Help shape Mosso
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/></svg>
+      </span>
+    </a>
+  </div>
+</main>
+</body>
+</html>
