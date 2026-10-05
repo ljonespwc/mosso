@@ -9,6 +9,7 @@
   "reviewed_anchors": "timing-1.json",
   "about": "about-1.html",
   "piece": {
+    "default_background": "amber-auditorium",
     "title": "The Four Seasons: Autumn",
     "composer": "ANTONIO VIVALDI",
     "work": "The Four Seasons: Autumn, RV 293",

@@ -60,7 +60,7 @@ notes=[]
 for event in v['es']:
  glyph,pulse,off=v['glyph'](event)
  note={k:event[k] for k in ['id','source_id','part','measure','beat','duration','pitch','start','end','attack','tie_stop','repetition_index','repetition_count','chord','y']}
- note.update({k:event[k] for k in ('staff','voice','source_measure','source_part','source_note','source_notes') if k in event})
+ note.update({k:event[k] for k in ('staff','voice','source_measure','source_part','source_note','source_notes','unpitched','display_step','display_octave') if k in event})
  note['glyph']=sprite(glyph,off);note['pulse']=sprite(pulse,off)
  seed=hashlib.sha256(event['id'].encode()).digest()
  note['particles']=[[

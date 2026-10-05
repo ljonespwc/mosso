@@ -174,7 +174,7 @@ export function validateScore(data) {
     ids.add(n.id);
     if (!Number.isInteger(n.part) || !parts[n.part]) fail(`part for ${n.id}`);
     if (
-      !["start", "end", "beat", "duration", "pitch", "y"].every((k) =>
+      !["start", "end", "beat", "duration", "y"].every((k) =>
         Number.isFinite(n[k]),
       ) ||
       n.start < previous ||
@@ -182,6 +182,8 @@ export function validateScore(data) {
       n.duration <= 0
     )
       fail(`timing for ${n.id}`);
+    if (n.unpitched === true ? n.pitch !== null : !Number.isFinite(n.pitch))
+      fail(`pitch for ${n.id}`);
     if (
       !spriteOK(n.glyph) ||
       !spriteOK(n.pulse) ||

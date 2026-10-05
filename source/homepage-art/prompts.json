@@ -59,6 +59,25 @@
       "sha256": "d4e6d5523a6ae0b43d7ac320c2ad59c437cd060be534fc04900d9e611bcadc57",
       "style_reference": "masters/mendelssohn-octet.png",
       "prompt": "Use case: photorealistic-natural.\nAsset type: one finished repertoire-card image for Mosso, a premium modern classical-music website on charcoal #101211.\nPiece: Antonio Vivaldi \u2014 The Four Seasons: Summer, RV 315 \u2014 III. Presto.\nInput image: the attached approved Mendelssohn violin image is a STYLE REFERENCE ONLY for tactile realism, quiet low-key light, warm natural wood, and charcoal darkness. Create a NEW companion composition; do not reproduce the bridge-and-body composition.\nPrimary request: a photorealistic extreme close-up of the carved scroll and a small section of the pegbox of ONE beautiful violin. A single sculptural spiral of aged warm russet/amber maple, with dark ebony tuning pegs partly disappearing into shadow. Anatomically credible violin scroll, pegbox, pegs, and visible strings where relevant. It should feel taut and energetic through a strong diagonal, precise edges, and grazing light, suitable for Summer's storm finale.\nComposition: wide horizontal approximately 2.2:1, around 1860 by 845 pixels or larger. The carved scroll is the one main focal point, placed around the right-centre of the frame, with the neck receding diagonally down toward the lower left. Roughly 60% charcoal negative space overall; one instrument detail only. The main scroll remains intact within a tighter 3:2 or 16:9 card crop. No important part touches the top or right edge. Legible at 540 by 245.\nLighting and palette: restrained warm russet amber grazing light on real fine wood grain, with the faintest cool sage/mint edge reflection. Quiet near-black #101211 background and dark soft edges that merge into the website. Match the reference's exposure, premium editorial photography, material detail, and soft selective focus. Do not brighten the whole frame.\nConstraints: no typography, captions, music notation, staff lines, clefs, logos, watermarks, UI, collage, people, hands, extra instruments, stage, sheet music, smoke, storm clouds, lightning, particles, neon, exaggerated bloom, or overpowering bright areas. One clean tactile photographic image, illustrating an instrument rather than documenting the featured performance."
+    },
+    {
+      "piece": "Symphony No. 9, From the New World \u2014 IV. Allegro con fuoco",
+      "instrument": "Trombone bell and slide",
+      "concept_id": "a-dvorak",
+      "status": "Approved for release, 2026-10-05",
+      "master": "masters/dvorak-symphony-9.png",
+      "web_asset": "app/images/dvorak-symphony-9-art.webp",
+      "dimensions": [
+        1860,
+        846
+      ],
+      "object_position": "80% 50%",
+      "sha256": "1b2350d779f872e8f30ec4d63e851f4f5dde7752f9f6490c3385b0253a55a473",
+      "references": [
+        "masters/beethoven-symphony-5.png",
+        "../instrument-miniatures/imagegen/trombone.png"
+      ],
+      "prompt": "Create a new companion homepage card image for Mosso, using the first reference for its exact editorial photographic style, restrained warm brass lighting, deep near-black palette and wide composition. Transform that French horn subject into a believable orchestral TROMBONE. The second reference identifies the trombone and its long parallel slide geometry only; do not copy its miniature rendering style.\n\nUse case: photorealistic-natural instrument detail, tasteful classical music product card. Wide landscape approximately 2.2:1. One real-looking brass trombone, shown as an intimate macro detail: a gently curved bell with a beautiful thin amber rim and recognisable straight parallel slide tubes running diagonally into darkness. Correct physical construction, no French horn coils, no trumpet valves, no extra disconnected tubes. The right-center 40 percent holds the instrument detail; the left 60 percent is quiet near-black #101211 negative space, with very subtle falloff. Keep the bell and slide relationship legible in a center-right 3:2 crop. Not a full instrument cutout: a photographic close-up as in the approved first reference. Soft satin bronze, faint patina, quiet warm highlights, believable metal reflections. Understated, tactile, sophisticated. The right edge also fades into darkness. No people, words, logos, notation, musical notes, stage, spotlights, haze, smoke, particles, borders or collages. No exaggerated yellow-gold gloss. Opaque background. Generate at the largest available landscape resolution."
     }
   ]
 }

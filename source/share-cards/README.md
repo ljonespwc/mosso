@@ -10,6 +10,10 @@ The manifest now contains seventeen share targets: the five existing pages, elev
 
 For an individual export, use its exact manifest `id`, for example `?card=vivaldi-spring-2` or `?card=vivaldi-four-seasons`. The old preparation manifest remains a historical local-review audit; public routes and sharing are defined here.
 
+## Dvořák extension, 5 October 2026
+
+Eighteen targets now include the complete New World finale. `dvorak-symphony-9-v1.png` uses the real dense final passage at 647 seconds, staves 15–24 (three trombones, timpani, cymbals, and strings). The one-line cymbal staff is retained; colour and sparse rests remain faithful. The image uses the accepted composition with large composer/movement text, and was checked at 350px wide. Its revision and passage are pinned in the manifest.
+
 ## Review or update
 
 Serve the repository root on an unused loopback port (the normal app server serves only `app/`, so it cannot open this authoring gallery):

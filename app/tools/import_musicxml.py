@@ -102,13 +102,18 @@ def import_score(path, order, destination, piece):
                         rests.append(event)
                     else:
                         pitch = node.find('pitch')
-                        if pitch is None: raise ValueError(f'Unpitched percussion needs dedicated support: {nid}')
-                        written = (int(pitch.findtext('octave'))+1)*12 + dict(C=0,D=2,E=4,F=5,G=7,A=9,B=11)[pitch.findtext('step')] + int(pitch.findtext('alter','0'))
+                        unpitched = node.find('unpitched')
+                        if pitch is None and unpitched is None:
+                            raise ValueError(f'Note has neither pitch nor unpitched notation: {nid}')
+                        written = ((int(pitch.findtext('octave'))+1)*12 + dict(C=0,D=2,E=4,F=5,G=7,A=9,B=11)[pitch.findtext('step')] + int(pitch.findtext('alter','0'))) if pitch is not None else None
                         tremolo = node.find('notations/ornaments/tremolo')
-                        event.update(pitch=written+transpose, written_pitch=written, transpose=transpose,
+                        event.update(pitch=written+transpose if written is not None else None, written_pitch=written, transpose=transpose,
                                      tie_start=node.find('tie[@type="start"]') is not None,
                                      tie_stop=node.find('tie[@type="stop"]') is not None,
                                      chord=chord, tremolo=tremolo is not None)
+                        if unpitched is not None:
+                            event.update(unpitched=True, display_step=unpitched.findtext('display-step'),
+                                         display_octave=int(unpitched.findtext('display-octave')))
                         if node.find('grace') is not None: event['grace'] = True
                         if tremolo is not None:
                             # One/two explicit strokes on these unflagged notes

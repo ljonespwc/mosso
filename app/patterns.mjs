@@ -36,8 +36,8 @@ export function detectPatterns(notes, partCount, beatsPerBar = 4) {
           notes: ns,
           attacks,
           signature: ns
-            .map((n) => n.pitch)
-            .sort((a, b) => a - b)
+            .map((n) => n.unpitched ? `unpitched:${n.part}` : n.pitch)
+            .sort((a, b) => Number.isFinite(a) && Number.isFinite(b) ? a - b : String(a).localeCompare(String(b)))
             .join(","),
         };
       })
@@ -150,7 +150,7 @@ export function detectPatterns(notes, partCount, beatsPerBar = 4) {
       if (g.beat >= soundingUntil - EPS) clearLine.add(g);
       soundingUntil = Math.max(soundingUntil, g.endBeat);
     }
-    const melodicAttack = (g) => singleAttack(g) && clearLine.has(g);
+    const melodicAttack = (g) => singleAttack(g) && clearLine.has(g) && Number.isFinite(g.notes[0].pitch);
     let line = [],
       direction = 0;
     const finishLine = () => {

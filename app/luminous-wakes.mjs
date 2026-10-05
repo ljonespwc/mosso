@@ -31,7 +31,7 @@ export class LuminousWakes {
     for (const n of notes) {
       if (!n.attack || n.tie_stop) continue;
       this.lanes[n.part].push({ id: n.id, start: n.start, y: n.y,
-        seed: ((n.pitch * 13 + n.part * 17) % 31) / 31, weight: 1 });
+        seed: (((Number.isFinite(n.pitch) ? n.pitch : 0) * 13 + n.part * 17) % 31) / 31, weight: 1 });
     }
     for (const lane of this.lanes) {
       for (let i = 0; i < lane.length;) {

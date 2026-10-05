@@ -1,0 +1,169 @@
+{
+  "id": "dvorak-symphony-9-finale",
+  "source": {
+    "adapter": "dvorak-symphony-9-finale",
+    "directory": "."
+  },
+  "recording": "dupage-finale.mp3",
+  "portraits": "../instrument-miniatures/imagegen",
+  "reviewed_anchors": "timing-corrections.json",
+  "about": "about.html",
+  "piece": {
+    "default_background": "amber-auditorium",
+    "title": "From the New World",
+    "composer": "ANTON\u00cdN DVO\u0158\u00c1K",
+    "work": "Symphony No. 9 \u201cFrom the New World\u201d",
+    "movement": "IV. ALLEGRO CON FUOCO",
+    "performer": "DuPage Symphony Orchestra \u00b7 Barbara Schubert",
+    "credit_line": "Recording: Eric Pancer \u00b7 CC BY-SA 3.0 US \u00b7 Score: S3 / Simrock \u00b7 Complete finale",
+    "bars": 348,
+    "beats_per_bar": 4,
+    "preserve_beams": false,
+    "parts": [
+      {
+        "name": "Flute I",
+        "portrait": "flute",
+        "color": "#79dccc",
+        "clef": "G"
+      },
+      {
+        "name": "Flute II",
+        "portrait": "flute",
+        "color": "#79dccc",
+        "clef": "G"
+      },
+      {
+        "name": "Oboe I",
+        "portrait": "oboe",
+        "color": "#92c7ed",
+        "clef": "G"
+      },
+      {
+        "name": "Oboe II",
+        "portrait": "oboe",
+        "color": "#92c7ed",
+        "clef": "G"
+      },
+      {
+        "name": "Clarinet I",
+        "portrait": "clarinet",
+        "color": "#b9a2f0",
+        "clef": "G"
+      },
+      {
+        "name": "Clarinet II",
+        "portrait": "clarinet",
+        "color": "#b9a2f0",
+        "clef": "G"
+      },
+      {
+        "name": "Bassoon I",
+        "portrait": "bassoon",
+        "color": "#dba7c8",
+        "clef": "F"
+      },
+      {
+        "name": "Bassoon II",
+        "portrait": "bassoon",
+        "color": "#dba7c8",
+        "clef": "F"
+      },
+      {
+        "name": "Horn I",
+        "portrait": "horn",
+        "color": "#e8c778",
+        "clef": "G"
+      },
+      {
+        "name": "Horn II",
+        "portrait": "horn",
+        "color": "#e8c778",
+        "clef": "G"
+      },
+      {
+        "name": "Horn III",
+        "portrait": "horn",
+        "color": "#e8c778",
+        "clef": "G"
+      },
+      {
+        "name": "Horn IV",
+        "portrait": "horn",
+        "color": "#e8c778",
+        "clef": "G"
+      },
+      {
+        "name": "Trumpet I",
+        "portrait": "trumpet",
+        "color": "#f0a56d",
+        "clef": "G"
+      },
+      {
+        "name": "Trumpet II",
+        "portrait": "trumpet",
+        "color": "#f0a56d",
+        "clef": "G"
+      },
+      {
+        "name": "Trombone I",
+        "portrait": "trombone",
+        "color": "#e78f83",
+        "clef": "C"
+      },
+      {
+        "name": "Trombone II",
+        "portrait": "trombone",
+        "color": "#e78f83",
+        "clef": "F"
+      },
+      {
+        "name": "Bass trombone",
+        "portrait": "trombone",
+        "color": "#e78f83",
+        "clef": "F"
+      },
+      {
+        "name": "Timpani",
+        "portrait": "timpani",
+        "color": "#e5cb9a",
+        "clef": "F"
+      },
+      {
+        "name": "Cymbals",
+        "portrait": "cymbals",
+        "color": "#e5cb9a",
+        "clef": "percussion"
+      },
+      {
+        "name": "Violin I",
+        "portrait": "violin",
+        "color": "#ffd477",
+        "clef": "G"
+      },
+      {
+        "name": "Violin II",
+        "portrait": "violin",
+        "color": "#ffad65",
+        "clef": "G"
+      },
+      {
+        "name": "Viola",
+        "portrait": "viola",
+        "color": "#afa0ff",
+        "clef": "C"
+      },
+      {
+        "name": "Cello",
+        "portrait": "cello",
+        "color": "#66eadb",
+        "clef": "F"
+      },
+      {
+        "name": "Double bass",
+        "portrait": "double-bass",
+        "color": "#b7e484",
+        "clef": "F"
+      }
+    ]
+  }
+}

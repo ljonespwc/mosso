@@ -9,6 +9,7 @@
   "reviewed_anchors": "timing.json",
   "about": "about.html",
   "piece": {
+    "default_background": "overcast",
     "title": "The Four Seasons: Summer",
     "composer": "ANTONIO VIVALDI",
     "work": "The Four Seasons: Summer, RV 315",

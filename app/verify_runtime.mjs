@@ -26,6 +26,16 @@ const data = JSON.parse(
   fs.readFileSync(process.argv[2] || new URL("./assets/score.json", import.meta.url)),
 );
 validateScore(data);
+// Real unpitched percussion retains its rhythmic events without a MIDI pitch.
+const percussionFixture = structuredClone(data);
+percussionFixture.notes[0].unpitched = true;
+percussionFixture.notes[0].pitch = null;
+validateScore(percussionFixture);
+percussionFixture.notes[0].pitch = 60;
+assert.throws(() => validateScore(percussionFixture), /pitch/);
+percussionFixture.notes[0].unpitched = false;
+percussionFixture.notes[0].pitch = null;
+assert.throws(() => validateScore(percussionFixture), /pitch/);
 // Resting labels stay readable; active colours have comparable brightness,
 // including saturated palettes, and use exactly the portrait frame count.
 const labelFixture = {

@@ -9,6 +9,7 @@
   "reviewed_anchors": "timing-2.json",
   "about": "about-2.html",
   "piece": {
+    "default_background": "moonlit-night",
     "title": "The Four Seasons: Autumn",
     "composer": "ANTONIO VIVALDI",
     "work": "The Four Seasons: Autumn, RV 293",

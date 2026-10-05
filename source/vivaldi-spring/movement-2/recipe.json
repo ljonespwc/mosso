@@ -9,6 +9,7 @@
   "reviewed_anchors": "timing-corrections.json",
   "about": "about.html",
   "piece": {
+    "default_background": "lake-at-first-light",
     "title": "The Four Seasons: Spring",
     "composer": "ANTONIO VIVALDI",
     "work": "The Four Seasons: Spring, RV 269",

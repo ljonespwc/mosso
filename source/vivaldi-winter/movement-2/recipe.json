@@ -9,6 +9,7 @@
   "reviewed_anchors": "timing-corrections.json",
   "about": "about.html",
   "piece": {
+    "default_background": "velvet-light",
     "title": "The Four Seasons: Winter",
     "composer": "ANTONIO VIVALDI",
     "work": "The Four Seasons: Winter, RV 297",

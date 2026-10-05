@@ -109,8 +109,11 @@ def prepare_assets(source, cache_dir, scale=2, artwork_only=False):
    elif p.tag in ('{'+NS+'}polygon','{'+NS+'}polyline'):
     nums=list(map(float,re.findall(num,p.get('points'))));p.set('points',' '.join(f'{warp(nums[i]):.3f},{nums[i+1]}' for i in range(0,len(nums),2)))
   return g
- first=root.find('.//s:g[@class="measure"]',N);centers=[]
- for st in first.findall('s:g[@class="staff"]',N):centers.append((float(re.search(r'M[\d.]+ ([\d.]+)',st.find('s:path',N).get('d')).group(1))+360)/10)
+ first=root.find('.//s:g[@class="measure"]',N);centers=[];staff_lines=[]
+ for st in first.findall('s:g[@class="staff"]',N):
+  ys=[float(re.search(r'M[\d.]+ ([\d.]+)',p.get('d')).group(1)) for p in st.findall('s:path',N)]
+  assert len(ys) in (1,5),'Unsupported staff line count'
+  centers.append((min(ys)+max(ys))/20);staff_lines.append(len(ys))
  assert len(centers)==N_STAVES
  for e in es:
   slot=staff_index[(e['part'],e.get('staff',1))]
@@ -190,7 +193,7 @@ def prepare_assets(source, cache_dir, scale=2, artwork_only=False):
     # MEI tstamp uses half-note beats in cut time; infer position from engraving instead.
     tx=warp(ax)
     ng.set('transform',f'translate({tx},{(centers[p]+64)*10}) scale(.62) translate({-ax},{-ay})');ng.set('fill','#899da3');ng.set('color','#899da3')
-   elif cl.split()[0] in ['dir','trill','turn','mordent','fermata','tempo']:
+   elif cl.split()[0] in ['dir','trill','turn','mordent','fermata','tempo','reh']:
     use=ng.find('.//s:use',N);txt=ng.find('.//s:text',N)
     if use is not None:ax,ay=xyof(use)
     elif txt is not None:ax=float(txt.get('x'));ay=float(txt.get('y'))
@@ -247,9 +250,9 @@ def prepare_assets(source, cache_dir, scale=2, artwork_only=False):
   text(d,(55,52),C['work'],bold(43),'#f1f5fa')
   for p,(top,bottom) in enumerate(PART_BOUNDS):
    if p:line(d,(55,top,1862,top),'#1b2b36',.65)
-  for y in SCY:
+  for slot,y in enumerate(SCY):
    # Instrument names are drawn live beside the portraits using their activity.
-   for j in range(-2,3):line(d,(278,y+j*18*K,RIGHT,y+j*18*K),'#304652',.75)
+   for j in (range(-2,3) if staff_lines[slot]==5 else [0]):line(d,(278,y+j*18*K,RIGHT,y+j*18*K),'#304652',.75)
   line(d,(NOW,TOP+7,NOW,BOTTOM-6),'#466c80',1)
   letters(d,(NOW-12,TOP-32),'NOW',bold(9),'#b1eafa',1.5)
   text(d,(55,1025),C['performer'],sans(14),'#94a4ab')

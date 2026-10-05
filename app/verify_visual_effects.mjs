@@ -22,12 +22,19 @@ function context() {
   }) };
 }
 
-for (const slug of fs.readdirSync(path.join(app, 'pieces')).sort()) {
-  const page = path.join(app, 'pieces', slug, 'index.html');
-  if (!fs.existsSync(page)) continue;
-  const html = fs.readFileSync(page, 'utf8');
-  const assets = path.resolve(path.dirname(page), html.match(/data-assets="([^"]+)"/)?.[1] ?? 'assets');
-  const data = JSON.parse(fs.readFileSync(path.join(assets, 'score.json')));
+// A prepared preview can exercise the same checks before joining the library.
+const targets = process.argv[2] ? [{ score: path.resolve(process.argv[2]) }] :
+  fs.readdirSync(path.join(app, 'pieces')).sort().flatMap(slug => {
+    const page = path.join(app, 'pieces', slug, 'index.html');
+    if (!fs.existsSync(page)) return [];
+    const html = fs.readFileSync(page, 'utf8');
+    return [{ slug, page, score: path.join(path.resolve(path.dirname(page), html.match(/data-assets="([^"]+)"/)?.[1] ?? 'assets'), 'score.json') }];
+  });
+for (const target of targets) {
+  const filename = target.score;
+  const assets = path.dirname(filename);
+  const slug = target.slug ?? path.basename(path.dirname(assets));
+  const data = JSON.parse(fs.readFileSync(filename));
   const source = JSON.stringify(data);
   const parts = data.piece.parts.map(p => ({ ...p,
     rgb: p.color.slice(1).match(/../g).map(c => parseInt(c, 16)),
@@ -75,7 +82,8 @@ for (const slug of fs.readdirSync(path.join(app, 'pieces')).sort()) {
   }
   assert.equal(JSON.stringify(data), source, 'prepared music remains unchanged');
   assert.equal(JSON.stringify(patterns), cues, 'visuals do not alter musical cues');
-  assert(!/visual-study|instrument-materials|charged-stillness|ending-imprint/.test(html));
+  const page = target.page ?? path.join(path.dirname(assets), 'index.html');
+  if (fs.existsSync(page)) assert(!/visual-study|instrument-materials|charged-stillness|ending-imprint/.test(fs.readFileSync(page,'utf8')));
   results.push({ slug, parts: parts.length, frames: times.length,
     sharedArrivals: sculpture.events.length, peakWakes, peakStrands });
 }

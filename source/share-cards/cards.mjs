@@ -47,7 +47,8 @@ async function paint(c) {
   for (let staff=lo;staff<=hi;staff++) {
     const part=L.STAVES ? L.STAVES[staff][0] : staff;
     ctx.strokeStyle=data.piece.parts[part].color+'25';
-    for (let i=-2;i<=2;i++) {ctx.beginPath();ctx.moveTo(x0,y(centres[staff])+i*18*L.K*scale);ctx.lineTo(1200,y(centres[staff])+i*18*L.K*scale);ctx.stroke();}
+    const lines=data.piece.parts[part].clef==='percussion' ? [0] : [-2,-1,0,1,2];
+    for (const i of lines) {ctx.beginPath();ctx.moveTo(x0,y(centres[staff])+i*18*L.K*scale);ctx.lineTo(1200,y(centres[staff])+i*18*L.K*scale);ctx.stroke();}
   }
   // Keep the real beams, accidentals, rests, and spacing from the engraving.
   ctx.globalAlpha=.46;

@@ -129,7 +129,7 @@ class Preparation(unittest.TestCase):
         (player/'assets').mkdir(parents=True)
         score = player/'assets/score.json'; score.write_text('{"assetRevision":"keep"}')
         recording = player/'assets/performance.m4a'; recording.write_bytes(b'original recording')
-        recipe = self.write('recipe.json', {'piece': {'title':'Review piece'}, 'about':'about.html'})
+        recipe = self.write('recipe.json', {'piece': {'title':'Review piece', 'default_background':'amber-auditorium'}, 'about':'about.html'})
         (self.root/'about.html').write_text('<p>Correct performance credits</p>')
         (output/'review.json').write_text(json.dumps({'recipe':'recipe.json','status':'ready-for-review'}))
         with patch('prepare_piece.ROOT', self.root), contextlib.redirect_stdout(io.StringIO()):
@@ -138,6 +138,7 @@ class Preparation(unittest.TestCase):
             with self.assertRaises(ValueError): refresh_preview(self.root/'wrong.json', output)
             with self.assertRaises(ValueError): refresh_preview(recipe, self.root/'app')
         self.assertEqual(score.read_text(), '{"assetRevision":"keep"}')
+        self.assertIn('data-default-background="amber-auditorium"', (player/'index.html').read_text())
         self.assertEqual(recording.read_bytes(), b'original recording')
         self.assertIn('Correct performance credits', (player/'index.html').read_text())
         self.assertEqual((player/'player-sharing.mjs').read_bytes(), (ROOT/'app/player-sharing.mjs').read_bytes())

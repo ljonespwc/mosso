@@ -358,6 +358,28 @@
         4
       ],
       "assetRevision": "f9b9f6bf0779d3e8"
+    },
+    {
+      "id": "dvorak",
+      "label": "Dvořák · From the New World",
+      "page": "pieces/dvorak-symphony-9/index.html",
+      "route": "/pieces/dvorak-symphony-9/",
+      "title": "Dvořák — Symphony No. 9 “From the New World”: Finale",
+      "description": "Brass calls, racing strings, and a whole orchestra answering back. Follow the drama through the complete finale of Dvořák’s New World Symphony. Watch and listen on Mosso.",
+      "composer": "Dvořák",
+      "heading": "From the New World",
+      "movement": "IV. Allegro con fuoco",
+      "image": "dvorak-symphony-9-v1.png",
+      "alt": "Mosso — Dvořák, From the New World, IV. Allegro con fuoco. Colourful brass, percussion, and string notation from the complete finale.",
+      "assets": "pieces/dvorak-symphony-9/assets",
+      "start": 647,
+      "scale": 1.6,
+      "staffRange": [
+        14,
+        23
+      ],
+      "assetRevision": "d12b35fe0d0218f6",
+      "notationBrightness": 1.28
     }
   ]
 }

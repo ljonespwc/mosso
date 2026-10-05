@@ -38,8 +38,11 @@ For another string piece, vary the crop or detail instead of adding more instrum
 | Beethoven Symphony No. 5, I | [French horn](masters/beethoven-symphony-5.png) | `beethoven-symphony-5-art.webp` | `80% 50%` |
 | Mozart Piano Concerto No. 21, II | [Grand piano](masters/mozart-piano-concerto-21.png) | `mozart-piano-concerto-21-art.webp` | `80% 50%` |
 | Vivaldi Summer, III | [Violin scroll](masters/vivaldi-summer.png) | `vivaldi-summer-art.webp` | `80% 50%` |
+| Dvořák Symphony No. 9, IV (local review) | [Trombone](masters/dvorak-symphony-9.png) | `dvorak-symphony-9-art.webp` | `80% 50%` |
 
 Vivaldi extends the selected style with a carved violin scroll and pegbox. Its generation used the approved Octet master as a style reference, keeping the same restrained light while choosing a distinct violin detail.
+
+Dvořák adds a trombone bell and straight slide, using the approved Beethoven master for style and the revised trombone portrait for instrument identity. The 1,860 × 846 original and exact prompt are preserved; its 91 KB WebP is included in Lance’s 5 October release approval.
 
 The web copies preserve the approved composition and colour at original dimensions, exported as WebP at quality 91, method 6. Trimming is reversible: `object-fit: cover` and a per-subject `object-position` fill the card's artwork panel. Desktop artwork follows the text panel's height; mobile artwork uses a 16:9 frame. Keep the focus on the bridge, bell rim, or keys when choosing a new crop.
 

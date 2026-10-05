@@ -82,7 +82,7 @@ Two optional piece fields describe irregular measures and performance order: `ba
 
 The new edition sets `preserve_beams` to retain its MusicXML beams. Viewing notation uses each part's initial clef consistently; later source clef changes are re-engraved without changing written pitches. Fermata events permit longer alignment intervals; explicit acoustic anchors constrain difficult passages. The pitch-analysis range now includes MIDI 24–100 and uses a new cache key, covering Beethoven's low D (26).
 
-This remains a bounded importer, not arbitrary MusicXML support. One or two staves per instrument are supported when the recipe declares `staff_clefs`; unpitched percussion and meter changes still stop import. Explicitly measured chords expand as simultaneous pitch groups. Ties attach only to their first/last subdivisions, preserving the continuation without another attack. Free rolls and trills stay written; their individual attacks are not guessed. Dotted expression extensions have source/engraver warnings. See the piece README before promoting the preview.
+This remains a bounded importer, not arbitrary MusicXML support. One or two staves per instrument are supported when the recipe declares `staff_clefs`; changing-meter MusicXML still needs explicit support. Dvořák's finale adds checked unpitched percussion support, described below. Explicitly measured chords expand as simultaneous pitch groups. Ties attach only to their first/last subdivisions, preserving the continuation without another attack. Free rolls and trills stay written; their individual attacks are not guessed. Dotted expression extensions have source/engraver warnings. See the piece README before promoting the preview.
 
 Run `.venv/bin/python app/tools/test_musicxml.py` alongside the existing checks. The current tests cover the real edition's 18 parts, repeat equivalence, sounding/written pitches, complete event coverage, the extended cadenza, and source preservation.
 
@@ -118,6 +118,8 @@ Measured triplet repetitions require an explicit MusicXML ratio. Engraved tuplet
 
 For concurrent previews, pass `--port 8055` (or another available local port) to the preparation command. It changes the generated instructions, not running servers. Existing projects and homepage listings remain separate from preparation.
 
+An approved scene can be recorded as optional `piece.default_background` in the recipe, using a background slug already available in the picker. Preparation and `--refresh-player` emit that player's `data-default-background`; recipes without a selection stay on No background. This does not persist a visitor choice or change the shared image-strength preference. See [the approved Dvořák/Vivaldi assignments](background-recommendations.md).
+
 ## Vivaldi: checked source corrections
 
 The [Summer finale](../source/vivaldi-summer/README.md) uses the same five-part preparation path with an explicit edition correction map. Original MusicXML remains unchanged. A derived score corrects verified pitches, restores solo double-stops to their actual player, and preserves missing tie chains. Moved notes retain the original part/bar/note address through `data-source-part` and `data-source-note`. Regression coverage verifies every pitched event against that original address, including the exact set of repaired pitches.
@@ -135,3 +137,13 @@ This path covers the actual editions' pickups, changing meters, explicitly delim
 These converted sources do not contain prebuilt beams: their recipes must use `preserve_beams: false`. Shared engraving groups notes by the notated beat and measure, preserves tuplet numbers, and prints required accidentals explicitly. As with fixed clefs, later key changes are re-engraved under the fixed opening signature without changing pitches; original key changes remain in source MusicXML. Changing meters appear beside the moving score rather than leaving a misleading fixed opening meter.
 
 Run `app/tools/test_notation.py` for meter, rest-led beaming, tuplets, accidental state, ties, and actual rendered accidental glyph coverage, plus each concerto's source tests. A valid pitch event alone does not prove that the printed notation is correct. Browser review must inspect the actual glyphs as well as playback, seeking, focus, and score coverage.
+
+## Dvořák: independent brass and unpitched percussion
+
+The [New World finale](../source/dvorak-symphony-9/README.md) exercises 24 independent parts, including four horns, three trombones, timpani, and one cymbal part. Its pinned S3 edition is preserved unchanged. Explicit corrections in the edition adapter repair verified timpani octaves and the two flute parts at bar 91; see the printed-reference locations and import report. One-stroke eighth-note shorthand expands to sixteenths in this checked edition. Timpani rolls remain written, with no fabricated subdivisions.
+
+Unpitched MusicXML notes retain `unpitched: true`, `pitch: null`, and their source `display_step`/`display_octave`. They participate in timed activity and attack effects, but do not enter harmonic pitch matching, pitched sustained halos, or melodic direction detection. A cymbal tied across bars 64–66 therefore has one attack. Never assign a fictional MIDI pitch to get percussion through validation. The fixed staff furniture now uses the engraved one- or five-line staff geometry, including the percussion clef. Rehearsal marks remain visible with the retimed notation.
+
+Run `app/tools/test_dvorak.py` for source preservation, all 348 bars and 24 part identities, correction fixtures, full repetition coverage, and the unpitched tie/alignment contract. A successful local preview does not approve the recording for public distribution; this source folder records Lance’s 5 October permission confirmation separately from musical preparation.
+
+Prepared players also run `node app/verify_visual_effects.mjs <player/assets/score.json>` before joining the library. With no argument, that command checks all packaged movements. It verifies the accepted effects' deterministic seeks, bounded geometry, focus, reduced motion, and clean endings against the actual prepared score.

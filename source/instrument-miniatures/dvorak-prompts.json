@@ -1,0 +1,43 @@
+{
+  "generator": "Built-in image_gen",
+  "date": "2026-10-05",
+  "assets": [
+    {
+      "file": "imagegen/trombone.png",
+      "original": "/Users/lancejones/.codex/generated_images/01a0fd42-5c69-7a23-a13a-0fca97d60127/exec-7e816104-d63c-4183-93f3-bd77fcde913b.png",
+      "reference": "/Users/lancejones/.codex/generated_images/01a0fd42-5c69-7a23-a13a-0fca97d60127/exec-c6e86c1f-348d-4cb9-bc81-109c0995ce76.png",
+      "prompt": "Use case: precise-object-edit. Edit the attached rejected Mosso trombone portrait, correcting ONLY the instrument's anatomy and proportions while retaining the warm golden brass, softly sculpted premium 3D rendering, cool restrained rim highlight and genuine transparent background. It currently looks like a stretched trumpet: replace that anatomy with a physically credible simple straight TENOR TROMBONE with NO valves, NO trigger attachment and NO extra loops. Show the entire slender instrument in a clear nearly side-on view with only a slight three-quarter perspective, diagonally from lower left slide tip to upper right rear bow. The slide must consist of exactly two long straight parallel tubes of equal length, joined at their distal lower-left end by one smooth narrow U bend; the slide tubes are connected by two short perpendicular braces. The slide length is approximately two thirds of the entire instrument length. The mouthpiece is small and silver, at the upper end of the slide receiver near the rear of the bell section. A separate long tapered bell branch lies alongside the upper slide tube, with a natural modestly sized flare opening towards the lower-left/front, in the same forward direction as the slide extends. The far rear curved tuning bow joins the bell branch to its receiver near the mouthpiece. Correct real trombone topology is more important than similarity to the rejected silhouette. NO gigantic trumpet bell pointing the opposite way, NO valve block, NO merged or crossing tube junctions. Keep everything fully inside a square canvas with 10 percent clear margins. Realistic instrument proportions, not chibi. No text, hands, scenery, floor, extra object, glow or cast shadow. Transparent alpha.",
+      "priorRejectedPrompt": "Use case: stylized-concept. Create one NEW transparent instrument portrait for the Mosso classical-score player. The attached approved trumpet is a STYLE AND MATERIAL REFERENCE ONLY, not the subject to repeat. Match its premium sculpted miniature look, warm tactile golden brass, rounded modeled forms, broad highlights, restrained cool rim light, clear midtones, subtle surface detail, compact proportions for tiny 32-pixel player portraits, and modest three-quarter perspective. Square canvas, whole subject centered with clear margins, no clipping. Genuine transparent alpha background. No text, labels, logos, people, hands, scenery, floor, pedestal, external shadow, aura, glow, or extra props. Subject: one orchestral TENOR TROMBONE, complete. Clearly show the characteristic long paired parallel slide tubes and rounded U-shaped slide end, two simple cross braces, a flared golden bell above and behind the slide, and a small silver mouthpiece at the rear. Compact gently diagonal composition with the slide extending toward lower left and bell opening toward upper right. Shorten slide proportion slightly for miniature readability but retain unmistakable trombone anatomy. NO trumpet piston valves. One trombone only.",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        49,
+        52,
+        1238,
+        1212
+      ],
+      "sha256": "26b809c1777ca416722ef299d7f1b802436b65120f71d9ad8703d14bc4e6b87a"
+    },
+    {
+      "file": "imagegen/cymbals.png",
+      "original": "/Users/lancejones/.codex/generated_images/01a0fd42-5c69-7a23-a13a-0fca97d60127/exec-2ee33c07-ee34-43e5-aa94-63ceab539c35.png",
+      "reference": "source/instrument-miniatures/imagegen/trumpet.png",
+      "prompt": "Use case: stylized-concept. Create one NEW transparent instrument portrait for the Mosso classical-score player. The attached approved trumpet is a STYLE AND MATERIAL REFERENCE ONLY, not the subject to repeat. Match its premium sculpted miniature look, warm tactile golden brass, rounded modeled forms, broad highlights, restrained cool rim light, clear midtones, subtle surface detail, compact proportions for tiny 32-pixel player portraits, and modest three-quarter perspective. Square canvas, whole subject centered with clear margins, no clipping. Genuine transparent alpha background. No text, labels, logos, people, hands, scenery, floor, pedestal, external shadow, aura, glow, or extra props. Subject: one PAIR of orchestral HAND CRASH CYMBALS, two warm bronze discs held apart in a compact three-quarter arrangement, one face-on and the second angled behind. Show shallow raised central bells, restrained concentric lathed rings, rich bronze material and small dark leather hand straps at their centers. Broad readable silhouettes; tasteful sculpted detail matching reference. This pair is one percussion instrument portrait. No drum kit, mounting stands, sticks, hands or additional objects.",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        103,
+        1222,
+        1183
+      ],
+      "sha256": "55ed6478d1a822b544692160f7f6387b96502ea2c45d444cf0a0e5a7d2681728"
+    }
+  ]
+}

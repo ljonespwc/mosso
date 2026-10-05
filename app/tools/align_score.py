@@ -62,7 +62,7 @@ def score_features(events, end_beat, pitches, step=.5):
     for event in events:
         assert np.isfinite(event['beat']) and np.isfinite(event['duration'])
         assert event['beat']>=0 and event['duration']>=0 and event['beat']+event['duration']<=end_beat
-        if event.get('grace') or event['duration'] <= 0:
+        if event.get('grace') or event.get('unpitched') or event['duration'] <= 0:
             continue
         assert pitches[0] <= event['pitch'] <= pitches[-1], event
         # Sample inside each interval, avoiding notation-boundary ambiguity.

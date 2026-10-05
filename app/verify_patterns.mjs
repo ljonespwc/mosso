@@ -42,6 +42,11 @@ const tied = [
   note("after", 0, 8, 62, 1),
 ];
 const ties = detectPatterns(tied, 2);
+const cymbal = tied.map(n => ({...n, pitch:null, unpitched:true}));
+const cymbalPatterns = detectPatterns(cymbal, 2);
+assert.equal(cymbalPatterns.directionRuns.length,0,"unpitched events have no invented melodic direction");
+assert.equal(cymbalPatterns.sustains.length,0,"cymbal ties do not create a pitched sustained halo");
+assert(!cymbalPatterns.byNote.has("tie"),"cymbal continuation does not attack again");
 assert(!ties.byNote.has("tie"));
 assert(!ties.byNote.has("after"));
 assert.equal(ties.events.filter((e) => e.kind === "entrance").length, 1);

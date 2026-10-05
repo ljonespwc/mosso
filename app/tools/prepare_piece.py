@@ -26,6 +26,7 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[2]
 APP = ROOT/'app'
 ADAPTERS = {'mendelssohn-octet-finale': ('source/mendelssohn-octet', 'adapter_finale'),
+            'dvorak-symphony-9-finale': ('source/dvorak-symphony-9', 'adapter_dvorak'),
             'beethoven-symphony-5-first': ('source/beethoven-symphony-5', 'adapter_beethoven'),
             'mozart-piano-concerto-21-andante': ('source/mozart-piano-concerto-21', 'adapter_mozart'),
             'vivaldi-summer-presto': ('source/vivaldi-summer', 'adapter_vivaldi'),
@@ -99,9 +100,9 @@ def load_recipe(path):
     for index, part in enumerate(parts):
         require(isinstance(part, dict) and isinstance(part.get('name'), str) and part['name'].strip(),
                 f'Part {index+1} needs a name')
-        require(part.get('clef') in ('G', 'C', 'F'), f'Unsupported clef in part {index+1}')
+        require(part.get('clef') in ('G', 'C', 'F', 'percussion'), f'Unsupported clef in part {index+1}')
         clefs = part.get('staff_clefs', [part['clef']])
-        require(isinstance(clefs,list) and 1 <= len(clefs) <= 2 and all(c in ('G','C','F') for c in clefs),
+        require(isinstance(clefs,list) and 1 <= len(clefs) <= 2 and all(c in ('G','C','F','percussion') for c in clefs),
                 f'Invalid staff clefs in part {index+1}')
         require(isinstance(part.get('color'), str) and re.fullmatch(r'#[0-9a-fA-F]{6}', part['color']),
                 f'Part {index+1} needs a six-digit colour')
@@ -187,6 +188,14 @@ def validate_source(assets, piece):
                         value = (int(pitch.findtext('octave'))+1)*12 + {'C':0,'D':2,'E':4,'F':5,'G':7,'A':9,'B':11}[pitch.findtext('step')] + int(pitch.findtext('alter', '0'))
                         require(value+transpose == event['pitch'], f'MusicXML/event sounding pitch mismatch: {event["id"]}')
                         require(value == event.get('written_pitch',value), f'MusicXML/event written pitch mismatch: {event["id"]}')
+                        require(not event.get('unpitched'), f'Pitched note marked unpitched: {event["id"]}')
+                    elif node.find('unpitched') is not None:
+                        require(event.get('unpitched') is True and event.get('pitch') is None
+                                and event.get('written_pitch') is None,
+                                f'Unpitched note has a fabricated pitch: {event["id"]}')
+                        require(node.findtext('unpitched/display-step') == event.get('display_step')
+                                and int(node.findtext('unpitched/display-octave')) == event.get('display_octave'),
+                                f'Unpitched staff position mismatch: {event["id"]}')
                     kinds = ['grace'] if node.find('grace') is not None else []
                     kinds += [n.tag for n in node.findall('notations/ornaments/*')
                               if n.tag in ('trill-mark', 'turn', 'delayed-turn')]
@@ -209,6 +218,12 @@ def build_preview(player, piece, about):
     page = page.replace(' data-assets="../../assets/"', '')
     # A new piece must not inherit the Octet's chosen atmosphere.
     page = re.sub(r' data-default-background="[^"]*"', '', page)
+    background = piece.get('default_background')
+    if background:
+        require(isinstance(background, str) and re.fullmatch(r'[a-z0-9-]+', background)
+                and (APP/'backgrounds'/f'{background}.webp').is_file()
+                and f'data-background="{background}"' in page, 'Unsupported default background')
+        page = page.replace('id="player"', f'id="player" data-default-background="{background}"', 1)
     page = re.sub(r'((?:href|src)=")\.\./\.\./', r'\1', page)
     # Unpublished imports must not inherit the Octet's production URL or share card.
     page = re.sub(r'  <!-- social-preview:start -->.*?  <!-- social-preview:end -->\n', '', page, flags=re.S)
@@ -359,7 +374,7 @@ def prepare(recipe_path, output, cache, port=8054):
         stage('Recording dynamics', lambda: energy(player))
         def verify():
             report['checks'] = {}
-            for name in ('patterns', 'runtime', 'dynamics'):
+            for name in ('patterns', 'runtime', 'dynamics', 'visual_effects'):
                 target = player/'assets' if name == 'dynamics' else player/'assets/score.json'
                 result = subprocess.check_output(['node', str(APP/f'verify_{name}.mjs'), str(target)], text=True)
                 report['checks'][name] = json.loads(result)

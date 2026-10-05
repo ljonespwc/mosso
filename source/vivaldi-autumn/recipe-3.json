@@ -9,6 +9,7 @@
   "reviewed_anchors": "timing-3.json",
   "about": "about-3.html",
   "piece": {
+    "default_background": "lake-at-first-light",
     "title": "The Four Seasons: Autumn",
     "composer": "ANTONIO VIVALDI",
     "work": "The Four Seasons: Autumn, RV 293",
