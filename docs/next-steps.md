@@ -1,6 +1,6 @@
 # Next conversation
 
-Updated 4 October 2026 for the authorized Four Seasons collection release.
+Updated 5 October 2026 for the accepted visual effects and Lance's subsequent request to commit, push, and verify their production deployment.
 
 Hosting update, 3 October 2026: Lance subsequently authorized and completed private GitHub/Vercel setup at playmosso.com. See `hosting.md`. This supersedes the older no-deployment statements below for that setup; future publication still follows the current request. All four existing players are now committed under `app/` and served from one origin.
 
@@ -33,6 +33,6 @@ The accepted 46-second player remains preserved in Git baseline `a67f5a7`. The f
 
 ## Accepted visual direction
 
-V9's five note effects plus dynamics. Ensemble texture, theme handoffs, and phrase arcs were reviewed and rejected; their experiment remains archived. Keep the human recording, readable scrolling notation, fixed portraits, volume, fullscreen, one timeline/bar counter, and the complete source/recording disclosure inside About the piece. No new visual effects were introduced for the complete finale.
+V9 plus dynamics, with the filaments, weave, and ensemble treatment selected by Lance on 5 October. The three renderers now run together in the shared player across all fifteen movements. Weave replaces repeat charges/releases; rare shared sculptures replace selected ensemble accents, and filaments follow real attacks. See [the accepted visual effects](visual-effects.md). Materials, Stillness, and Imprint were rejected; the earlier ensemble texture, theme handoffs, and phrase arcs also remain retired. Keep the human recording, readable scrolling notation, fixed portraits, volume, fullscreen, one timeline/bar counter, and the complete source/recording disclosure inside About the piece. Release is authorized; verify production against the exact pushed commit.
 
-The 12/15-part benchmarks remain synthetic; use the concrete prepared scores and their review evidence for current coverage. The latest 4 October request authorizes the complete Four Seasons collection release. No scheduled continuation or additional repertoire import is authorized.
+The 12/15-part benchmarks remain synthetic; use the concrete prepared scores and their review evidence for current coverage. The 4 October release request covered the complete Four Seasons collection. The 5 October requests authorize integrating and releasing the three selected effects and retiring the experimental copy. No scheduled continuation or additional repertoire import is authorized.

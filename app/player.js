@@ -13,6 +13,9 @@ import { setupBackground } from "./background.mjs?v=piece-defaults-1";
 import { readPlayerPreferences, savePlayerPreferences } from "./player-preferences.mjs";
 import { setupPlayerSharing } from "./player-sharing.mjs";
 import { setupPlayCelebration } from "./play-celebration.mjs";
+import { LuminousWakes } from "./luminous-wakes.mjs";
+import { WovenRepeats } from "./woven-repeats.mjs";
+import { EnsembleSculptures } from "./ensemble-sculptures.mjs";
 (() => {
   setupInformationPanel();
   setupPlayerSharing();
@@ -48,7 +51,7 @@ import { setupPlayCelebration } from "./play-celebration.mjs";
     cancelPosition = null;
   const instrumentLabelFont = '700 19px Arial, sans-serif';
   let active, hits, instrumentActivity, portraitFrames, labelColors, labelOffsets;
-  let dynamics, background;
+  let dynamics, background, wakes, weave, sculpture;
   const recent = [];
   const scoreCanvas = document.createElement("canvas"),
     effectCanvas = document.createElement("canvas");
@@ -229,6 +232,12 @@ import { setupPlayCelebration } from "./play-celebration.mjs";
     ctx.globalAlpha = 1;
     if (!background?.draw(ctx)) ctx.drawImage(back, 0, 0, L.W, L.H);
     dynamics.draw(ctx, time, focusedPart, reducedMotion.matches);
+    ctx.save();
+    ctx.translate(L.LEFT, L.SCORETOP);
+    wakes.draw(ctx, t, focusedPart, reducedMotion.matches);
+    weave.draw(ctx, t, focusedPart, reducedMotion.matches);
+    sculpture.draw(ctx, t, focusedPart, reducedMotion.matches);
+    ctx.restore();
     instrumentActivity.at(t, active);
     hits.fill(0);
     timeline.at(t, recent);
@@ -278,7 +287,8 @@ import { setupPlayCelebration } from "./play-celebration.mjs";
       sc.drawImage(im, i * L.TW - scroll, 0, L.TW, L.CH);
     }
     mask(sc, readMask);
-    patternRenderer.draw(fx, t, focusedPart, reducedMotion.matches);
+    patternRenderer.draw(fx, t, focusedPart, reducedMotion.matches, true,
+      focusedPart === null ? sculpture.replacementIds : null);
     for (const n of recent) {
       if (focusedPart !== null && n.part !== focusedPart) continue;
       const age = t - n.start;
@@ -643,6 +653,9 @@ import { setupPlayCelebration } from "./play-celebration.mjs";
     timeline = new NoteTimeline(data.notes);
     instrumentActivity = new InstrumentActivity(data.notes, data.piece.parts.length);
     patternRenderer = new PatternRenderer(patterns, L, data.piece.parts);
+    wakes = new LuminousWakes(data.notes, L, data.piece.parts);
+    weave = new WovenRepeats(patterns, data.notes, L, data.piece.parts);
+    sculpture = new EnsembleSculptures(patterns, L, data.piece.parts, data.piece.beats_per_bar);
     // Missing or invalid optional energy data leaves V9 playback intact.
     let energy = null;
     try {
@@ -704,6 +717,9 @@ import { setupPlayCelebration } from "./play-celebration.mjs";
     // checks; absent from the normal player URL.
     if (new URLSearchParams(location.search).has("inspect"))
       window.__playerInspect = { data, dynamics, draw, seekTo, instrumentActivity, portraitFrames, labelColors, labelOffsets,
+        visualEffects: () => ({ wakesDrawn: wakes.lastDrawn, weavesDrawn: weave.lastDrawn,
+          strandsDrawn: weave.lastStrands, sculpturesDrawn: sculpture.lastDrawn,
+          sculptureParts: [...sculpture.lastParts] }),
         prepare: time => tileCache.ensure(time),
         caches: () => ({ tiles: tileCache.images.size, pending: tileCache.pending.size,
           particles: patternRenderer.particleCache.size, glows: 2 }) };

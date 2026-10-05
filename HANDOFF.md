@@ -1,5 +1,15 @@
 # Start here: Mosso handoff
 
+## Accepted visual effects, production release approval, 5 October 2026
+
+Lance selected **Filaments, Weave, and Ensemble**, rejected **Materials, Stillness, and Imprint**, and requested that the selected three apply everywhere in the main code with the experimental setup removed. The three accepted renderers now run together in `app/player.js` across all fifteen movements. Weave replaces repeat charges/releases; rare shared sculptures replace selected ensemble accents. The remaining V9 effects, dynamics, human recording, timing, readable notation, and visual-only focus are preserved. No study controls or rejected renderer modules are in the active app.
+
+The main preview is http://127.0.0.1:8057/. The study server on 8071 is stopped, and the managed `visual-art-lab` worktree is archived with a recoverable snapshot attached to this chat. Continue in this main checkout. [Accepted effects and verification](docs/visual-effects.md) records the implementation; [The score as visual art](docs/visual-art-direction.md) preserves the original six ideas and the final decision.
+
+All fifteen movements passed pattern, runtime, dynamics, and library effect checks. Six reference frames across Octet, Mozart, and Beethoven matched the accepted three-effect study pixel for pixel. Browser checks covered all players, seeking, focus, reduced motion, playback, and a natural ending. Build, preferences, and share-metadata checks pass. Music/source assets are unchanged. Evidence is in ignored `scratch/visual-art-promotion/`.
+
+Lance subsequently requested a clean commit, GitHub push, and verification of the resulting Vercel production deployment. This authorizes release of the selected effects, their regression tests, and the discussion/implementation notes. Use the native Git integration and verify the exact commit, READY status, public modules and players, and audio byte ranges; do not infer deployment success from this note. Production verification evidence belongs in ignored `scratch/visual-art-release/`.
+
 ## Four Seasons collection, production release approval, 4 October 2026
 
 Lance explicitly requested committing, pushing, deploying, and verifying the collection on Vercel. This supersedes the local-only release boundaries in the historical entries below. Release scope: the collection page and homepage Vivaldi card, eleven complete prepared players, all twelve public movement links, and canonical/social metadata with distinct cards for the new routes. Summer III keeps `/pieces/vivaldi-summer/`. Recordings, score timing, source recipes, shared player controls, and the existing homepage hero/logo are preserved.

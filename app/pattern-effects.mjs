@@ -194,7 +194,7 @@ export class PatternRenderer {
     return values;
   }
 
-  draw(ctx, t, focusedPart, reducedMotion) {
+  draw(ctx, t, focusedPart, reducedMotion, wovenRepeats = false, sharedArrivals = null) {
     const { patterns, layout: L, parts, bounds } = this;
     if (reducedMotion) return;
     const size = clamp((L.LANE ?? (L.BOTTOM - L.TOP) / parts.length) / 101, 0.48, 1.25);
@@ -202,6 +202,7 @@ export class PatternRenderer {
       heldHalo(ctx, e, t, L, parts, size, bounds);
     if (focusedPart === null)
       for (const arrival of eventsAt(patterns.arrivals, t, MAX_EFFECT_LIFE)) {
+        if (sharedArrivals?.has(arrival.id)) continue;
         const age = t - arrival.start,
           life = effectLife(arrival);
         if (age < 0 || age >= life) continue;
@@ -224,6 +225,8 @@ export class PatternRenderer {
       }
     for (const e of eventsAt(patterns.events, t, MAX_EFFECT_LIFE)) {
       if (focusedPart !== null && e.part !== focusedPart) continue;
+      if (wovenRepeats && e.kind === 'repeat') continue;
+      if (focusedPart === null && e.kind === 'ensemble' && sharedArrivals?.has(e.ensembleId)) continue;
       const charge = e.kind === "repeat" && !e.release;
       const life = focusedPart !== null && e.kind === "ensemble" ? ordinaryEffectLife(e) : effectLife(e),
         age = t - e.start;

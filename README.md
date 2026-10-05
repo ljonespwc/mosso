@@ -1,8 +1,8 @@
 # Mosso
 
-A browser-based music visualization built around a real performance and its score. Instrument lanes scroll continuously, notes illuminate as they sound, and five score-derived effects reveal patterns in the music. Selecting an instrument focuses its visuals while the full ensemble recording continues.
+A browser-based music visualization built around a real performance and its score. Instrument lanes scroll continuously, notes illuminate as they sound, and score-derived effects reveal patterns in the music. Luminous filaments follow attacks, repeated figures weave and unfurl, and rare ensemble arrivals form shared sculptures. Selecting an instrument focuses its visuals while the full ensemble recording continues.
 
-The original baseline piece is the complete finale of Mendelssohn's Octet: **429 bars and 6:17 of the human performance**. It retains the accepted **V9 plus dynamics** presentation: five note effects with a broad glow following the recording's overall energy. Lance requested the full finale before further visual work, with reusable preparation for a future library of 20 pieces. **Start with [HANDOFF.md](HANDOFF.md)** when opening a new Codex chat.
+The original baseline piece is the complete finale of Mendelssohn's Octet: **429 bars and 6:17 of the human performance**. The shared player now includes the **filaments, weave, and ensemble** treatment selected by Lance on 5 October, alongside the retained V9 effects and recording-energy glow. The same rendering applies to all fifteen pieces; see [the accepted visual effects](docs/visual-effects.md). **Start with [HANDOFF.md](HANDOFF.md)** when opening a new Codex chat.
 
 The player has eleven optional backgrounds: use the picture button beside fullscreen to choose a sky, lake, theatre, or abstract light scene, then adjust **Image strength**. Scenery sits behind the notation and clefs, fading out before the instrument names. **No background** restores the accepted dark view. Until a visitor chooses a background, each piece uses its own default: Wispy blue sky for Mendelssohn, Moonlit night for Beethoven, Blue-hour lake for Mozart, and Gathering storm for the original Vivaldi Summer finale. The eleven newly added Vivaldi movements start with No background; visitors can select any scene. Eleven canonical 4K background masters and their provenance are in [source/backgrounds](source/backgrounds/README.md).
 
@@ -41,6 +41,10 @@ With Node.js and Python available:
     node app/verify_patterns.mjs
     node app/verify_runtime.mjs
     node app/verify_dynamics.mjs
+    node app/verify_wakes.mjs
+    node app/verify_weave.mjs
+    node app/verify_sculptures.mjs
+    node app/verify_visual_effects.mjs
     node app/verify_preferences.mjs
     node scripts/share-metadata.mjs --check
     node --test tests/feedback-api.test.cjs
@@ -57,7 +61,7 @@ The saved measurements are evidence from the original local Chrome checks, not a
 
 | Folder | Purpose |
 | --- | --- |
-| `app/` | Mosso homepage and active V9 player with dynamics, prepared assets, verification scripts, and local server. |
+| `app/` | Mosso homepage and shared player with dynamics, filaments, weave, and ensemble sculptures; prepared assets, verification scripts, and local server. |
 | `app/tools/` | Offline browser asset preparation and export. |
 | `source/mendelssohn-octet/` | Original LilyPond and MusicXML, timed events and alignment, human recording, engraving assets, Blender source and portraits, and original production scripts. |
 | `source/mendelssohn-octet/finale/` | Complete-finale MusicXML, engraving, timed events, alignment and review evidence. The original excerpt assets remain separate regression fixtures. |
@@ -87,7 +91,7 @@ See [the hosting runbook](docs/hosting.md) for Vercel setup and verification. Th
 
 Start with [the movement completion plan](docs/movement-completion-plan.md): Lance's current priority is to finish the existing Octet, Beethoven Fifth, Mozart K.467, and Four Seasons before adding new compositions. It lists every missing movement and distinguishes complete musical coverage from development review.
 
-Read [the next-conversation notes](docs/next-steps.md), [preparation workflow](docs/adding-a-piece.md), and [dynamics documentation](docs/dynamics.md) for the supporting workflow. Dynamics remains the only retained scene addition.
+Read [the next-conversation notes](docs/next-steps.md), [preparation workflow](docs/adding-a-piece.md), and [dynamics documentation](docs/dynamics.md) for the supporting workflow. Dynamics supplies the recording-energy glow; [the accepted visual effects](docs/visual-effects.md) describe the current score-driven artwork.
 
 Dynamics preparation is offline and leaves the score and recording unchanged:
 

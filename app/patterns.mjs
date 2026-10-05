@@ -79,6 +79,7 @@ export function detectPatterns(notes, partCount, beatsPerBar = 4) {
     const flush = (confirmedEnd = true) => {
       if (run.length >= 4) {
         runs.push({
+          confirmedEnd,
           part: run[0].part,
           beat: run[0].beat,
           length: run.length,
