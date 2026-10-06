@@ -13,7 +13,7 @@ export function setupBackground({ canvas, layout: L, originalBackdrop, loadForeg
   let selected = '', pendingForeground, artwork, foreground, dirty = true, selection = 0;
   const preferences = readPlayerPreferences();
   const piecePath = location.pathname;
-  strength.value = preferences.imageStrength ?? strength.value;
+  strength.value = preferences.imageStrength ?? 30;
 
   function updateStrength() {
     $('background-value').textContent = `${strength.value}%`;

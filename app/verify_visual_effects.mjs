@@ -1,13 +1,12 @@
 // Exercise the accepted effects against every packaged movement, including
-// sparse scores, grand staves, and the full eighteen-part orchestra.
+// sparse scores, grand staves, and larger orchestras.
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { detectPatterns } from './patterns.mjs';
 import { LuminousWakes, MAX_WAKES_PER_PART } from './luminous-wakes.mjs';
-import { WovenRepeats, MAX_WEAVE_STRANDS, MAX_WEAVES_PER_PART } from './woven-repeats.mjs';
-import { EnsembleSculptures, THREADS_PER_PART } from './ensemble-sculptures.mjs';
+import { EnsembleBurst, MAX_BURST_RAYS } from './ensemble-burst.mjs';
 
 const app = path.dirname(fileURLToPath(import.meta.url));
 const results = [];
@@ -17,8 +16,11 @@ function context() {
     if (typeof value === 'number') assert(Number.isFinite(value), 'finite canvas geometry');
   });
   return { operations, ctx: new Proxy({}, {
-    get: (_, name) => (...args) => { check(args); operations.push([name, ...args]); },
-    set: (_, name, value) => { check([value]); operations.push([name, value]); return true; },
+    get: (_, name) => (...args) => {
+      check(args); operations.push([name, ...args]);
+      if (name === 'createRadialGradient') return { addColorStop(...stop) { check(stop); operations.push(['stop', ...stop]); } };
+    },
+    set: (_, name, value) => { check([value]); operations.push([name, typeof value === 'object' ? 'gradient' : value]); return true; },
   }) };
 }
 
@@ -42,20 +44,18 @@ for (const target of targets) {
   const patterns = detectPatterns(data.notes, parts.length, data.piece.beats_per_bar);
   const cues = JSON.stringify(patterns);
   const wakes = new LuminousWakes(data.notes, data.layout, parts);
-  const weave = new WovenRepeats(patterns, data.notes, data.layout, parts);
-  const sculpture = new EnsembleSculptures(patterns, data.layout, parts, data.piece.beats_per_bar);
+  const burst = new EnsembleBurst(patterns, data.layout, parts, data.piece.beats_per_bar);
   const end = data.layout.DURATION - data.layout.LEAD;
   const times = [...new Set([
     ...Array.from({ length: 21 }, (_, i) => end * i / 20),
-    ...sculpture.events.map(e => Math.min(end, e.start + 0.5)),
-    ...weave.lanes.flat().slice(0, 8).map(e => Math.min(end, e.release + 0.3)),
+    ...burst.events.flatMap(e => [0.035, 0.14, 0.45, 0.86].map(age => Math.min(end, e.start + age))),
   ])];
-  let peakWakes = 0, peakStrands = 0;
+  let peakWakes = 0, peakRays = 0;
   for (const t of times) {
-    for (const renderer of [wakes, weave, sculpture]) {
+    for (const renderer of [wakes, burst]) {
       const full = context(); renderer.draw(full.ctx, t, null, false);
       const focused = context(); renderer.draw(focused.ctx, t, parts.length - 1, false);
-      if (renderer === sculpture) assert.deepEqual(focused.operations, [], 'no cross-row art during focus');
+      if (renderer === burst) assert.deepEqual(focused.operations, [], 'no cross-row art during focus');
       else {
         const [top, bottom] = renderer.bounds.at(-1);
         assert(focused.operations.filter(o => o[0] === 'rect').every(o =>
@@ -66,15 +66,13 @@ for (const target of targets) {
       assert.deepEqual(replay.operations, full.operations, `${slug}: deterministic seek at ${t}`);
     }
     assert(wakes.lastDrawn <= parts.length * MAX_WAKES_PER_PART);
-    assert(weave.lastDrawn <= parts.length * MAX_WEAVES_PER_PART);
-    assert(weave.lastStrands <= parts.length * MAX_WEAVES_PER_PART * MAX_WEAVE_STRANDS);
-    assert(sculpture.lastDrawn <= 1);
-    const shared = context(); sculpture.draw(shared.ctx, t, null, false);
-    assert(shared.operations.filter(o => o[0] === 'stroke').length <= parts.length * THREADS_PER_PART * 2);
+    assert(burst.lastDrawn <= 1 && burst.lastRays <= MAX_BURST_RAYS);
+    const shared = context(); burst.draw(shared.ctx, t, null, false);
+    assert(shared.operations.filter(o => o[0] === 'stroke').length <= MAX_BURST_RAYS * 2);
     peakWakes = Math.max(peakWakes, wakes.lastDrawn);
-    peakStrands = Math.max(peakStrands, weave.lastStrands);
+    peakRays = Math.max(peakRays, burst.lastRays);
   }
-  for (const renderer of [wakes, weave, sculpture]) {
+  for (const renderer of [wakes, burst]) {
     for (const [time, reduced] of [[end / 2, true], [end, false], [end + 10, false]]) {
       const c = context(); renderer.draw(c.ctx, time, null, reduced);
       assert.deepEqual(c.operations, [], `${slug}: no residual or reduced-motion decoration`);
@@ -83,11 +81,14 @@ for (const target of targets) {
   assert.equal(JSON.stringify(data), source, 'prepared music remains unchanged');
   assert.equal(JSON.stringify(patterns), cues, 'visuals do not alter musical cues');
   const page = target.page ?? path.join(path.dirname(assets), 'index.html');
-  if (fs.existsSync(page)) assert(!/visual-study|instrument-materials|charged-stillness|ending-imprint/.test(fs.readFileSync(page,'utf8')));
+  if (fs.existsSync(page)) assert(!/visual-study|burst-review|instrument-materials|charged-stillness|ending-imprint/.test(fs.readFileSync(page,'utf8')));
   results.push({ slug, parts: parts.length, frames: times.length,
-    sharedArrivals: sculpture.events.length, peakWakes, peakStrands });
+    sharedArrivals: burst.events.length, peakWakes, peakRays });
 }
 assert(results.length > 0, 'the packaged library was exercised');
+const player = fs.readFileSync(path.join(app, 'player.js'), 'utf8');
+assert(player.includes('ensemble-burst.mjs') && player.includes('luminous-wakes.mjs'));
+assert(!/woven-repeats|ensemble-sculptures|burst-review|setupBurstReview/.test(player), 'only accepted renderers, without study controls');
 console.log(JSON.stringify({ passed: true, library: results, sourceAndCuesUnchanged: true,
   deterministicReplay: true, boundedGeometry: true, focusAndReducedMotion: true,
   cleanEndings: true, noStudyControls: true }, null, 2));

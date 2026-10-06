@@ -1,48 +1,45 @@
 # Accepted visual effects
 
-Selected by Lance on 5 October 2026: **Filaments, Weave, and Ensemble**, together as the default throughout Mosso. Materials, Stillness, and Imprint were rejected. The original six ideas remain in [the discussion record](visual-art-direction.md).
+Selected by Lance on 5 October 2026: **Filaments and the new Ensemble burst**, together as the default throughout Mosso. Weave is removed, and the burst replaces the earlier Ensemble sculpture. Materials, Stillness, and Imprint remain rejected. The original six ideas remain in [the discussion record](visual-art-direction.md).
 
-The main shared player includes the three selected renderers. All fifteen current piece pages use that player, and the preparation workflow copies the modules into new or refreshed previews. There are no study buttons, Combine menu, study query parameters, or rejected renderers in the active app. No music, timing, portraits, piece pages, or recording assets changed.
+The shared player applies this treatment to all **17 packaged pieces**, including Jurassic Park. New previews inherit the same modules and defaults. Musical assets and interpretation are unchanged.
 
-Lance authorized committing, pushing, and verifying the production release on 5 October. Follow [the hosting runbook](hosting.md) and verify the deployed commit independently. Run `node scripts/serve.mjs --port 8057` from the project root for a local preview at http://127.0.0.1:8057/.
+**Lance authorized committing, pushing, and verifying this revision on 5 October 2026.** Unfinished film-piece preparation is explicitly excluded. Verify production against the exact pushed commit; this checkpoint does not assert deployment success. Review the main app at http://127.0.0.1:8057/ using `node scripts/serve.mjs --port 8057`.
 
 ## Behavior
 
 | Effect | Musical source and presentation | Bound per frame |
 | --- | --- | --- |
-| Filaments | Real attacks leave short curved afterimages. Ties do not create fresh attacks; chords and dense activity share brightness. | Up to 32 wakes per part over a 2.4-second look-back. |
-| Weave | Each repeated-note attack adds a thread. A confirmed final attack unfurls the form; an unconfirmed excerpt boundary only settles. Replaces the old repeat charges/releases. | Two forms per part, up to 20 threads each; 1.05-second release. |
-| Ensemble | Rare strong arrivals gather participating colors into one shared form. Selected from the existing ensemble cues, requiring at least 87.5% of parts and at least three parts. Replaces only those selected ensemble accents. | One form at a time, 2.4-second lifetime, at least 12 seconds and 16 bars between selections. |
+| Filaments | Real attacks leave short curved afterimages. Ties do not create fresh attacks; chords and dense activity share brightness. Existing rendering is unchanged. | Up to 32 wakes per part over a 2.4-second look-back. |
+| Ensemble burst | Existing strong ensemble arrivals trigger an open firework with a short central glow and thin colored rays. At least 80% of parts, and at least three parts, participate. Each color waits for its actual attack. | One burst, at most 96 rays, 0.85-second lifetime. Selected cues remain at least 12 seconds and 16 bars apart. |
 
-The Octet has 11 shared arrivals, Mozart 4, and Beethoven 14. Vivaldi movements have zero to five; sparse music does not manufacture an ensemble event to satisfy a visual quota. Counts are properties of the current prepared scores, not hard-coded triggers.
+The burst may cross the score, including future notes, **behind the notation**. This is Lance's accepted exception to the earlier restriction to already-played notation and prohibition on starbursts. Portraits and controls remain outside its clip. Focus suppresses it and restores lane-local ensemble accents; the selected row keeps its filaments. Reduced motion suppresses both decorative renderers. Score time determines every frame, so seeking reproduces the same art and endings leave no residual burst.
 
-`app/player.js` composes `luminous-wakes.mjs`, `woven-repeats.mjs`, and `ensemble-sculptures.mjs` behind the notation using the actual recording position. The accepted study geometry is preserved. Pattern detection exposes its existing `confirmedEnd` decision to the weave; musical interpretation is unchanged. V9 entrances, directional runs, held-note halos, unselected ensemble accents, and dynamics remain.
+Weave and the old repeat charge/release fans are absent. V9 entrances, directional runs, held-note halos, unselected ensemble accents, dynamics, and ordinary note attacks remain. No wall-clock randomness, accumulated particle state, or canvas feedback is used.
 
-Filaments and weave stay inside their lanes and behind played notation. Shared forms may cross rows in that same played region; names and future notes remain clear. Focus shows the selected lane's filaments and weave, suppresses shared forms, and restores lane-local ensemble accents. The full recording continues. Reduced motion suppresses the new decoration. Seeking reconstructs the same image; ending fades leave no frozen artwork.
+`app/player.js` composes `luminous-wakes.mjs` and `ensemble-burst.mjs`. The accepted burst geometry is unchanged from the isolated study. The old weave/sculpture modules and obsolete tests are removed from the active app and package. Temporary burst toggles, replay/next controls, and local-study sharing changes were not promoted. The isolated 8071 study remains a comparison snapshot; **8057 is the main local app**.
+
+Jurassic Park has three selected bursts, at **1:35.90**, **4:04.92**, and **5:22.20**. The Octet has 11, Beethoven 18, and Dvořák 8. Vivaldi movements have zero to five. These are properties of the prepared scores, not hard-coded trigger times; sparse music does not manufacture a burst to meet a visual quota.
+
+## Background brightness
+
+Image strength defaults to **30%**, in the shared controller and every packaged page/template. An existing valid saved value always wins. Changing the slider saves the new value across pieces on that origin; displaying the default does not save or overwrite a preference. Background choices remain per piece, and volume/mute behavior is unchanged.
 
 ## Verification
 
-Run the focused regression scripts:
-
 ```sh
+node app/verify_burst.mjs
 node app/verify_wakes.mjs
-node app/verify_weave.mjs
-node app/verify_sculptures.mjs
 node app/verify_visual_effects.mjs
+node app/verify_preferences.mjs
+node app/verify_patterns.mjs
+node app/verify_runtime.mjs
+node scripts/build-site.mjs
+node scripts/share-metadata.mjs --check
 ```
 
-The library script discovers all packaged piece pages and checks actual scores for deterministic replay, finite and bounded geometry, focus clipping, reduced motion, unchanged score/cue data, and clean endings. The individual scripts also cover ties, chords, unconfirmed repeat boundaries, delayed ensemble onsets, and synthetic dense workloads.
+The burst and library checks cover real scores, deterministic seeks/reloads, actual participant onsets, source/cue preservation, selective ensemble replacement, bounded finite geometry, focus, reduced motion, and clean endings. Synthetic larger part counts test rendering bounds only, not arbitrary-score ingestion.
 
-Integration checks completed on 5 October:
+All 17 packaged players pass pattern, runtime, and dynamics checks. Their prepared musical assets are unchanged. All 17 packaged pieces initialize in the browser with the accepted burst/filament renderer, no review controls, and a 30% unsaved default. A slider brightness change persists when moving to another piece; testing restores the original browser preference. Static packaging and all 19 share targets pass checks.
 
-- All 15 movements passed pattern, runtime, and dynamics checks (45 runs); all four visual-effect scripts passed.
-- Six 960 × 540 canvas frames across Octet, Mozart, and Beethoven matched the accepted three-effect study pixel for pixel, with background settings matched.
-- Every player initialized in the browser and passed five seek/render checks, including the ending and a backward seek to the beginning. Instrument counts matched focus controls, no study controls appeared, and no browser errors were reported.
-- Octet playback, pause, restart, focus, and reduced motion worked. Vivaldi Summer reached its natural recording end with Replay available and no residual decoration.
-- The production package built successfully and included only the three accepted modules. Preference and all 17 share-metadata checks passed. Prepared music and source files have no changes.
-
-Evidence is local and ignored under `scratch/visual-art-promotion/`: `library-effects.json`, `library-regressions.json`, `browser-verification.json`, and `main-octet.png`. These are technical checks and selected visual comparisons, not a new complete listening review.
-
-## Experiment retirement
-
-The study server on 8071 is stopped. The managed `visual-art-lab` worktree is archived through Codex, with a recoverable snapshot of its source and study notes attached to the original chat. Its rejected renderers and review UI are absent from the main app and static package. The discussion record remains available without keeping an experimental application running.
+Evidence is local and ignored under `scratch/burst-promotion/`: `burst-checks.json`, `library-effects.json`, `library-regressions.json`, browser evidence, and screenshots. This is technical verification, not a new complete musical listening review.

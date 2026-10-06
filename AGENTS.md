@@ -21,9 +21,9 @@ Read `docs/visualization-principles.md` before changing interpretation or animat
 - Drive visible notes and attack effects from the same event and the actual recording's playback position.
 - Keep the actual human performance, attribution, and licenses. No synthesized replacement audio.
 - Keep continuous right-to-left score motion, aligned lanes, readable notation, and compact fixed instrument portraits.
-- The accepted presentation combines V9 with dynamics and the filaments, weave, and ensemble treatment selected on 5 October 2026. Filaments follow real attacks; woven repetitions replace repeat charges/releases; rare shared sculptures replace selected ensemble arrivals. Entrances, directional runs, held-note halos, and other ensemble accents remain. See `docs/visual-effects.md`.
-- Shared sculptures may cross rows only behind already-played notation; focus suppresses them and restores lane-local ensemble accents.
-- Materials, Stillness, and Imprint were rejected. The earlier texture, theme-handoff, and phrase-arc experiment is also archived. Do not resume these experiments without a new request.
+- The accepted presentation combines V9 with dynamics, filaments, and the ensemble burst selected on 5 October 2026. Filaments follow real attacks; weave and the older repeat charges/releases are removed; rare broad bursts replace selected ensemble arrivals. Entrances, directional runs, held-note halos, and other ensemble accents remain. See `docs/visual-effects.md`.
+- The accepted burst may cross the score behind its notation, clears within 0.85 seconds, and stays outside instrument portraits. Focus suppresses it and restores lane-local ensemble accents.
+- Weave, the earlier Ensemble sculpture, Materials, Stillness, and Imprint were rejected or superseded. The earlier texture, theme-handoff, and phrase-arc experiment is also archived. Do not resume these experiments without a new request.
 - Effects must remain deterministic when seeking, honor focus and reduced motion, and avoid invented releases at an unconfirmed excerpt boundary.
 - Focus is visual only: the selected row stays bright, other rows dim and stop emitting effects, and full-ensemble audio continues. Do not resume separation or a proposed multitrack piece without a new request.
 

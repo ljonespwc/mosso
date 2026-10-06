@@ -1,5 +1,13 @@
 # Start here: Mosso handoff
 
+## Ensemble burst and 30% backgrounds: release approval, 5 October 2026
+
+Lance accepted the broad, brief Ensemble burst, retained Filaments, removed Weave, and requested a 30% default background strength that preserves saved visitor settings. He then explicitly authorized committing and pushing only these changes and verifying their production deployment. The shared player applies them across all 17 packaged pieces, including the already-committed Jurassic Park player. Temporary study controls, the older weave/sculpture modules, and their obsolete tests are absent from the release.
+
+Exclude all unfinished film-piece source, artwork, preparation-tool changes, and local movie notes from this commit. Those remain in the working copy for the other agent. Notes, timing, recordings, portraits, volume/mute, and existing sharing behavior are unchanged. See [the accepted visual effects](docs/visual-effects.md).
+
+Local burst, filament, library, preference, pattern/runtime/dynamics, browser, static-build, and share-metadata checks passed. The browser confirmed the 30% unsaved default on every packaged player, saved-brightness persistence across navigation, focus/reduced motion, and deterministic seeking. Release evidence is in ignored `scratch/burst-release/`, with implementation evidence in `scratch/burst-promotion/`. After pushing, verify the exact Git SHA against Vercel READY and the public player; this authorization checkpoint does not itself assert deployment success.
+
 ## Dvořák and background defaults: production release approval, 5 October 2026
 
 Lance confirmed permission to publish the DuPage recording and authorized committing, pushing, and deploying Dvořák, its homepage card/shared player, and all selected background defaults on 5 October 2026. This supersedes the historical local-only boundaries below. Release scope includes the checked unpitched-percussion/import support, source/recording provenance, trombone/cymbal portraits, complete 348-bar/24-part finale, homepage card, dedicated canonical/social preview, Amber auditorium, and all twelve Vivaldi defaults.

@@ -2,15 +2,15 @@
 
 The library now includes [Dvořák’s complete New World finale](https://playmosso.com/pieces/dvorak-symphony-9/): 11:14, 24 separate parts, composer/listening panel, dedicated share card, and Amber auditorium default. Lance authorized this release and the selected Vivaldi backgrounds on 5 October 2026, after confirming recording permission. See [source and preparation notes](source/dvorak-symphony-9/README.md).
 
-A browser-based music visualization built around a real performance and its score. Instrument lanes scroll continuously, notes illuminate as they sound, and score-derived effects reveal patterns in the music. Luminous filaments follow attacks, repeated figures weave and unfurl, and rare ensemble arrivals form shared sculptures. Selecting an instrument focuses its visuals while the full ensemble recording continues.
+A browser-based music visualization built around a real performance and its score. Instrument lanes scroll continuously, notes illuminate as they sound, and score-derived effects reveal patterns in the music. Luminous filaments follow attacks, and rare strong ensemble arrivals trigger a broad, brief starburst behind the notation. Selecting an instrument focuses its visuals while the full ensemble recording continues.
 
-The original baseline piece is the complete finale of Mendelssohn's Octet: **429 bars and 6:17 of the human performance**. The shared player now includes the **filaments, weave, and ensemble** treatment selected by Lance on 5 October, alongside the retained V9 effects and recording-energy glow. The same rendering applies to all sixteen pieces; see [the accepted visual effects](docs/visual-effects.md). **Start with [HANDOFF.md](HANDOFF.md)** when opening a new Codex chat.
+The original baseline piece is the complete finale of Mendelssohn's Octet: **429 bars and 6:17 of the human performance**. The shared player now includes the **filaments and ensemble bursts** treatment selected by Lance on 5 October, alongside the retained V9 effects and recording-energy glow. The same rendering applies to all seventeen pieces; see [the accepted visual effects](docs/visual-effects.md). **Start with [HANDOFF.md](HANDOFF.md)** when opening a new Codex chat.
 
 The player has eleven optional backgrounds: use the picture button beside fullscreen to choose a sky, lake, theatre, or abstract light scene, then adjust **Image strength**. Scenery sits behind the notation and clefs, fading out before the instrument names. **No background** restores the accepted dark view. Until a visitor chooses a background, each piece uses its own default: Wispy blue sky for Mendelssohn, Moonlit night for Beethoven, Blue-hour lake for Mozart, and Gathering storm for the original Vivaldi Summer finale. On 5 October Lance approved local defaults for all eleven remaining Vivaldi movements and Amber auditorium for the Dvořák finale; see [the selected defaults](docs/background-recommendations.md). Visitors can still select any scene. Eleven canonical 4K background masters and their provenance are in [source/backgrounds](source/backgrounds/README.md).
 
-The browser remembers each piece’s background choice separately across reloads and later visits. An explicit choice, including No background, overrides only that piece’s default; pieces without a saved choice keep their own defaults. The previous shared background choice is ignored because it cannot be assigned to a particular piece. Volume (including mute and the level to restore on unmute) and Image strength remain shared across pieces. Displaying a default does not save it as a preference; Image strength starts at 38% unless the visitor has saved another level. New pieces start paused at the beginning with no instrument focused. These preferences stay in browser storage; blocked storage or invalid saved values leave the normal controls and defaults usable.
+The browser remembers each piece’s background choice separately across reloads and later visits. An explicit choice, including No background, overrides only that piece’s default; pieces without a saved choice keep their own defaults. The previous shared background choice is ignored because it cannot be assigned to a particular piece. Volume (including mute and the level to restore on unmute) and Image strength remain shared across pieces. Displaying a default does not save it as a preference; Image strength starts at 30% unless the visitor has saved another level. New pieces start paused at the beginning with no instrument focused. These preferences stay in browser storage; blocked storage or invalid saved values leave the normal controls and defaults usable.
 
-The approved sculpted instrument portraits are wired into all sixteen players. Atmospheric background studies and the email signup plan are indexed alongside them in [design continuation](docs/design-continuation.md).
+The approved sculpted instrument portraits are wired into all seventeen players. Atmospheric background studies and the email signup plan are indexed alongside them in [design continuation](docs/design-continuation.md).
 
 Four additional complete movements have their own hosted player paths and durable source recipes:
 
@@ -45,8 +45,7 @@ With Node.js and Python available:
     node app/verify_runtime.mjs
     node app/verify_dynamics.mjs
     node app/verify_wakes.mjs
-    node app/verify_weave.mjs
-    node app/verify_sculptures.mjs
+    node app/verify_burst.mjs
     node app/verify_visual_effects.mjs
     node app/verify_preferences.mjs
     node scripts/share-metadata.mjs --check
@@ -64,7 +63,7 @@ The saved measurements are evidence from the original local Chrome checks, not a
 
 | Folder | Purpose |
 | --- | --- |
-| `app/` | Mosso homepage and shared player with dynamics, filaments, weave, and ensemble sculptures; prepared assets, verification scripts, and local server. |
+| `app/` | Mosso homepage and shared player with dynamics, filaments, and ensemble bursts; prepared assets, verification scripts, and local server. |
 | `app/tools/` | Offline browser asset preparation and export. |
 | `source/mendelssohn-octet/` | Original LilyPond and MusicXML, timed events and alignment, human recording, engraving assets, Blender source and portraits, and original production scripts. |
 | `source/mendelssohn-octet/finale/` | Complete-finale MusicXML, engraving, timed events, alignment and review evidence. The original excerpt assets remain separate regression fixtures. |
