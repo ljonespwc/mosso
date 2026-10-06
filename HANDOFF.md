@@ -1,5 +1,23 @@
 # Start here: Mosso handoff
 
+## Four film players: combined release approval
+
+Lance approved Jurassic Park's height-driven layout and proportional instrument names/portraits, requested the same treatment for Superman, E.T., and Test Drive, then explicitly authorized one combined commit, push, and production deployment. Include the three completed film players, their homepage cards and selected artwork/share images, supporting preparation code and source packages, and Jurassic Park's page markup plus the shared `score-view.mjs`, player, CSS, and background implementation. Preserve unrelated local studies and Jurassic Park's separate acquisition workspace.
+
+All four film players opt in with `data-score-fit="height"` and a `score-attribution` element. On desktop they use the available height while retaining every instrument, proportionate notation, complete transport, About, and sharing; smaller viewports retain the existing fitted fallback. The three film recipes use `piece.score_fit: "height"`, retained by generation and `--refresh-player`. Musical assets and synchronization are unchanged by this presentation update.
+
+Lance also requested **15% default image strength for every piece**. The shared background module applies this only when no brightness has been saved; visitor choices remain intact. Artwork remains Superman C1/B2, E.T. C2/B1, and Test Drive C3/B1, with image-only social cards.
+
+Local verification includes 83 preparation tests, four-player height/seek coverage, pattern/runtime/dynamics checks, all-library effects, preferences, metadata, and actual in-app resize/focus/playback/About checks. Release evidence is in ignored `scratch/film-height-review/`. Verify the pushed Git SHA against Vercel READY and all four production routes, including resizing, playback, focus, About, and copy-link sharing. This pre-push checkpoint records authorization and local results, not completed production verification. Earlier local-only notes below are historical. Full listening feedback, complete note-for-note proofreading, and Test Drive's disclosed orchestration gaps remain distinct from UI verification.
+
+## Three film artwork selections integrated locally, 5 October 2026
+
+Lance selected **Superman C1/B2**, **E.T. C2/B1**, and **Test Drive C3/B1**, and requested local wiring using the current image-only share-card pattern. The main homepage at **http://127.0.0.1:8057/** now links to `app/pieces/superman-march/`, `app/pieces/et-flying-theme/`, and `app/pieces/test-drive/`. Each player has its selected background, current shared controls/effects, existing composer/listening panel, and dedicated canonical/social metadata. Share images have no baked-in text; platforms render the metadata details. The artwork gallery at 8062 reflects the selected options and links into these pages.
+
+Recipes preserve the scenes. Preparation supports a validated background slug and optional `default_background_label`, adding a piece-specific option without changing other pickers. The shared unsaved strength default and visitor preferences remain intact. Original PNGs and generation provenance are preserved in `source/film-artwork-study/`; `selected-exports.json` records the native WebP exports.
+
+All 49 Superman, 38 E.T., and 27 Test Drive musical assets match their final scratch builds byte for byte. Existing scores/audio are untouched. Preparation tests, pattern/runtime/dynamics checks for all three, the 20-player effects check, preferences, static build, and all 22 metadata targets pass. Integration evidence is in `scratch/film-artwork-integration/`. Listening acceptance, full source proofreading, and Test Drive's disclosed orchestration limits remain open. This request authorizes **local integration only**, with no commit, push, or deployment.
+
 ## Ensemble burst and 30% backgrounds: release approval, 5 October 2026
 
 Lance accepted the broad, brief Ensemble burst, retained Filaments, removed Weave, and requested a 30% default background strength that preserves saved visitor settings. He then explicitly authorized committing and pushing only these changes and verifying their production deployment. The shared player applies them across all 17 packaged pieces, including the already-committed Jurassic Park player. Temporary study controls, the older weave/sculpture modules, and their obsolete tests are absent from the release.
@@ -7,6 +25,103 @@ Lance accepted the broad, brief Ensemble burst, retained Filaments, removed Weav
 Exclude all unfinished film-piece source, artwork, preparation-tool changes, and local movie notes from this commit. Those remain in the working copy for the other agent. Notes, timing, recordings, portraits, volume/mute, and existing sharing behavior are unchanged. See [the accepted visual effects](docs/visual-effects.md).
 
 Local burst, filament, library, preference, pattern/runtime/dynamics, browser, static-build, and share-metadata checks passed. The browser confirmed the 30% unsaved default on every packaged player, saved-brightness persistence across navigation, focus/reduced motion, and deterministic seeking. Release evidence is in ignored `scratch/burst-release/`, with implementation evidence in `scratch/burst-promotion/`. After pushing, verify the exact Git SHA against Vercel READY and the public player; this authorization checkpoint does not itself assert deployment success.
+
+## Jurassic Park finished local presentation, 5 October 2026
+
+Lance selected P1 (scarlet fossil) and B2 (golden lakeshore), then explicitly
+requested the complete local homepage/player experience, with all preview
+messaging removed and About this piece finished. The real homepage now has the
+Jurassic Park card, linked to **http://127.0.0.1:8057/pieces/jurassic-park-theme/**.
+Start the existing app server with `node scripts/serve.mjs --port 8057`.
+
+The player has its selected default background, complete listening/film notes
+and attribution, all 26 portraits, and a dedicated sharing image and metadata.
+The English horn is newly generated in the accepted miniature style; bass
+clarinet uses the other chat's completed film artwork. Source notes remain in
+the source folder, outside the listening interface. The older 8063 entry pages
+forward to the main local app. No commit, push, or deployment was requested.
+
+All note/timing/layout data, all 42 score tiles, the audio, and energy envelope
+match the checked v5 build. Portrait sprites and fixed credit artwork changed;
+current asset revision is `874e507bacfd2f31`. Pattern, runtime, dynamics, visual
+effects, preferences, four source tests, and sharing metadata checks pass.
+Browser checks cover the actual homepage link/return path, default background,
+About panel, desktop/mobile layout, playback, seeking, focus, and the natural
+5:37 ending. Evidence: `scratch/jurassic-artwork-approved/`. Lance's listening
+review remains the next step. Other film preparations were not changed.
+
+## Jurassic Park local synchronization, 5 October 2026
+
+Lance requested score/recording sourcing for a Jurassic Park visualization for
+Aiden and purchased both recommended downloads. The [preserved sources and
+intake evidence](source/jurassic-park-theme/README.md) include the complete
+96-bar, 26-part MusicXML and the 337-second Berliner Philharmoniker recording
+from *John Williams: The Berlin Concert*. Both match the supplied Desktop
+files byte for byte; the FLAC passes a complete audio decode. Desktop originals
+remain in place.
+
+Lance then authorized this chat to prepare and synchronize Jurassic Park in
+parallel with the main build chat's other three films. The local listening
+study is **http://127.0.0.1:8063/**, served from
+`scratch/jurassic-preview-v5/player/`. Its checked source adapter, recipe, and
+36 acoustic timing constraints live under `source/jurassic-park-theme/`.
+Shared tools, the other films, and production are untouched by this preparation.
+
+All 96 bars, 26 encoded parts, and 28 staves are retained. The derived score
+normalizes 84 rounded septuplets, expands 75 measured repetition groups,
+rebeams within beats, and substitutes standard text for two piano pedal-line
+endpoints. All nine preparation stages, four edition-specific integrity tests,
+and browser playback/seek/focus/natural-ending checks passed. The final attack
+is anchored around 5:30; the full 5:37 recording continues through its decay.
+Fullscreen was unavailable in the automated browser window.
+
+Combined player assignments, printed-reference fidelity, unresolved engraving
+lines/slurs, and human listening acceptance remain open. The final triplet has
+about 70–140 ms residual timing error at its inner notes. This is a separate
+local source-staff study, not an accepted independent-player library edition.
+See the source README and preview verification notes. Nothing was committed,
+pushed, or published.
+
+## Film listening studies, local checkpoint, 5 October 2026
+
+### Post-reboot refresh (supersedes the v4 checkpoint below)
+
+Current complete-recording builds are **E.T. `scratch/et-local-v11/player/`** (238s, 89 bars, 36 instrument rows / 39 staves) and **Test Drive `scratch/test-drive-preview-v6/player/`** (155.853333s, performed source bars 2–71, 36 rows / 38 staves). Both pass all nine preparation stages. The existing hub at **http://127.0.0.1:8062/** points to these final builds. E.T.'s 20 source tests cover conductor-score-based player assignments, printed a2 passages, solos, crossings, and doubling. Test Drive's ten source tests cover source accountability and printed-reference tremolo/trill repairs. Test Drive still retains eight grouped parts and omits some original orchestral colours; its panel discloses those limits. Listening acceptance remains open. The fit-all layout is unchanged.
+
+Nineteen transparent instrument portraits are preserved under `source/instrument-miniatures/film/`, with exact generation provenance in `film-prompts.json`. Appropriate portraits are wired into both complete players; the hub links an active/resting gallery. Composer and listening panels are updated. Browser evidence and screenshots are in `scratch/film-listening-review/verification.md`.
+
+**Superman is now a complete-recording player at `scratch/superman-local-v4/player/`, linked from the same hub.** All 124 bars, 35 instrument rows / 37 staves, and the full 294s recording are present. All nine preparation stages pass; revision `2baa3b8d44878058` contains 24,636 timed runtime notes, 37 score tiles, and seven atlases. All 24,764 viewing-event IDs (including grace notation) have engraved noteheads, with zero engraving warnings. Eighteen source/missing-bar tests, ten pulse-adapter tests, and 18 independent pilot comparisons pass. The source conversion and printed corrections are reproducible under `source/superman-march/`. The previous nine-bar proof is historical evidence only.
+
+Six reviewed recording anchors correct the opening phrase and final accent. Checked opening attacks are within about 21ms of their acoustic peaks; named interior landmarks remain stable. The final accent is at 286.02s, followed by the full recording's natural decay. Printed bar 123 retains tied sustains and fermatas without false repeat attacks. Browser checks verify playback, seeking, piano/harp focus, panel scrolling/disclosures, no horizontal overflow, and natural completion at 294s with Replay and bar 124/124. This is bounded source/acoustic and browser validation, not complete note-for-note proofreading or human listening acceptance. See its `timing-review.md` and the browser evidence below.
+
+Shared offline preparation now supports adapter-specific source validation and notation preparation, with per-part geometry warps only for explicitly tagged mixed-meter events. Exact hairpin endpoints preserve staff-local meters; laissez-vibrer marks retain their shape without invented releases. Flagged measured shorthand is opt-in after source review. All 62 shared regression tests pass, and the 14 notation checks were rerun after the final annotation export change. E.T.'s 38 final rendered/audio assets match v10 byte for byte after the geometry refactor. Production runtime, homepage, and existing musical assets are unchanged. No commit, push, deployment, outreach, or additional purchase is authorized. Preserve the separate Jurassic Park agent's work.
+
+### Earlier pre-reboot checkpoint
+
+**Review hub: http://127.0.0.1:8062/** (`scratch/film-listening-review/`). E.T. and Test Drive now have complete-recording local players: `scratch/et-diagnostic-v4/player/` (238s, 89 bars) and `scratch/test-drive-preview-v4/player/` (155.853333s, original source bars 2–71). Both passed all nine preparation stages, runtime/effect checks, and browser playback/seek/focus/ending checks. Test Drive removes six unperformed, silent opening quarter beats from the viewing score only; every supplied note and the full recording remain. These are source-staff diagnostics with disclosed combined parts, missing artwork, and unresolved reference work, not accepted independent-player library editions. The dense fit-all layout remains unchanged.
+
+Superman's `scratch/superman-audio-proof/` links nine manually checked bars for Flute I/Horn I to a candidate passage in the real recording. Full-part and conductor-page OMR failed bar-count and rhythm checks; raw results were not promoted. The complete editable 124-bar/33-player score remains the main blocker. See its source `OMR.md`, `omr-audit.json`, and README for evidence and continuation. Do not describe the proof as a complete Superman player.
+
+Shared offline fixes preserve supported retimed annotations, include high pitched instruments through MIDI 108 in alignment, explicitly allow missing diagnostic portraits, and export audio without FLAC cover-art video. Existing production runtime, player pages, homepage, and musical assets are unchanged. Final verification and screenshots are in `scratch/film-listening-review/verification.md`; source rebuild commands and listening priorities are in each source README and timing review. Current status supersedes the older source-only checkpoint below.
+
+### Preserved recordings and scope
+
+Lance purchased and downloaded all three recordings, then authorized proceeding locally on all three. Original FLACs are preserved unchanged as `recording.flac` in each film source folder, with hashes, metadata, store URLs, and complete decode verification in adjacent `recording-provenance.json` files. All are stereo 16-bit/44.1 kHz: E.T. 238.000s, Superman 294.000s, and Test Drive 155.853333s. The extensionless Presto download is confirmed as the original Test Drive [3m20] cue. On 5 October, after Lance authorized Desktop cleanup, all three Desktop duplicates were moved to the Mac’s Trash after byte-for-byte SHA-256 comparison; the regular-file project masters were rechecked unchanged afterward. These source files remain local and uncommitted.
+
+Continue listening review of the three complete-recording local players above. E.T.'s wind/brass assignments now have conductor-score evidence; Test Drive retains eight grouped parts and source orchestration gaps. Superman's complete conversion has targeted checks and still needs an independent full-note audit. Do not invent parts or attacks. No outreach, subscription, public integration, commit, push, or deployment is authorized by this local preparation request. The source-only checkpoint below predates audio acquisition. See [film preparation status](docs/film-music-readiness.md).
+
+## Film repertoire source preparation, 5 October 2026
+
+Lance selected Superman March, The Imperial March, E.T.'s Flying Theme, Back to the Future End Credits, and Test Drive (original 2010 How to Train Your Dragon) for deeper source/recording research using agents. He then explicitly rejected sending inquiries: find actual MusicXML, native notation files, or complete printed scores online. **Do not contact anyone.** The earlier inquiry drafts are withdrawn, not an active next step.
+
+Lance supplied the actual Desktop E.T. and Test Drive `.mxl` downloads and authorized continued agent-assisted local source work alongside Superman. See [current preparation and acquisition status](docs/film-music-readiness.md).
+
+- **E.T.:** the [preserved original and checked adapter](source/et-flying-theme/README.md) now import all 89 bars, 30 encoded parts, 33 staves, 8,437 notes, and 2,540 rests. The adapter normalizes 83 explicitly notated tuplets at ten pinned part/bar locations. Shared MusicXML support for changing meter is opt-in, checks every part against explicit bar boundaries, and still rejects simultaneous local/staff meters. The full source-only engraving is `scratch/et-source-proof-v1/`. Combined player identities, measured shorthand, orchestration fidelity, and engraving warnings still need review. Only the printed opening and complete Violin II reference are available; later full-score pages are gated.
+- **Test Drive:** the [preserved original and source preparer](source/test-drive/README.md) retain all 71 bars, 36 encoded parts, 38 staves, and 9,813 original note/rest records, with four generated notation excerpts. Eight grouped staves cannot yet be assigned to independent players; guitar is omitted; flute/piccolo ornament encoding remains unresolved. The exact-title reference PDF candidate is gated by CAPTCHA and a quota limit and was not acquired. No notes or player splits were invented.
+
+Superman's complete 143-page conductor-score/parts PDF is preserved under `source/superman-march/reference/` and matches the Desktop copy byte for byte: 124 bars and 33 instrumental identities. The [checked manual pilot](source/superman-march/README.md) covers Flute I/Horn I bars 41–49 and the actual Horn I change to 4/4 at bar 43 while flute retains 12/8. All 117 source-addressed notes/rests map to exact shared pulses, preserving local notation, tuplets, ties, and horn transposition. Corrected engravings are in `scratch/film-repertoire-readiness/superman-pilot/build-v3/`. The original intake's bar-35 horn-change assumption was incorrect. This is not a complete editable score or production polymeter importer. All three actual human recordings were subsequently acquired and verified as recorded above; source/recording correspondence and synchronization remain preparation work.
+
+Current verified checks: 69 tests passed across E.T., Test Drive, Superman, Beethoven MusicXML, Mozart, Dvořák, alignment, notation, and preparation. Generated notation crops and the corrected Superman proofs were visually inspected. The shared offline importer changed, but existing player code, pages, and musical assets did not. Imperial March and Back to the Future remain source-acquisition follow-ups. No agent purchases, subscriptions, outreach, synthesized audio, commits, pushes, or deployments occurred. The source helpers are not registered as ready performance recipes; synchronized previews require checked notation and the acquired recordings.
 
 ## Dvořák and background defaults: production release approval, 5 October 2026
 

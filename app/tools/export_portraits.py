@@ -17,7 +17,12 @@ def prepare_portraits(parts, directory, bounds, scale=2):
     for part,(top,bottom) in zip(parts,bounds):
         im=Image.open(Path(directory)/(part['portrait']+'.png')).convert('RGBA')
         box=im.getchannel('A').point(lambda alpha: 255 if alpha>16 else 0).getbbox()
-        if box is None:raise ValueError(f"Empty portrait: {part['portrait']}")
+        if box is None:
+            if part.get('portrait_missing') is not True:
+                raise ValueError(f"Empty portrait: {part['portrait']}")
+            # Source-review builds can explicitly leave unknown artwork blank.
+            portraits.append([Image.new('RGBA',(1,1)) for _ in range(17)])
+            continue
         im=im.crop(box)
         width=76 if len(part.get('staff_clefs',[part['clef']]))>1 else 58
         im.thumbnail((round(width*scale),round((bottom-top)*.89*scale)),Image.Resampling.LANCZOS)
@@ -63,7 +68,7 @@ def export_portraits(recipe_path, player):
 
     def add(image):
         nonlocal sheet,sheet_index,x,y,row
-        box=image.getbbox();image=image.crop(box)
+        box=image.getbbox() or (0,0,image.width,image.height);image=image.crop(box)
         digest=hashlib.sha256(image.tobytes()+str(image.size).encode()).hexdigest()
         if digest in lookup:return lookup[digest]
         if image.width+2>sheet.width or image.height+2>sheet.height:

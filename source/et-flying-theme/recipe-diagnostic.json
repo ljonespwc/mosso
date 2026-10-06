@@ -1,0 +1,346 @@
+{
+  "id": "et-flying-theme-diagnostic",
+  "source": {
+    "adapter": "et-flying-theme-diagnostic",
+    "directory": "."
+  },
+  "recording": "recording.flac",
+  "portraits": "portraits",
+  "reviewed_anchors": "timing-corrections.json",
+  "about": "about-diagnostic.html",
+  "piece": {
+    "title": "Flying Theme \u2014 source-staff listening study",
+    "composer": "JOHN WILLIAMS",
+    "bars": 89,
+    "beats_per_bar": 4,
+    "bar_beats": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28,
+      32,
+      38,
+      44,
+      50,
+      56,
+      62,
+      68,
+      74,
+      80,
+      86,
+      92,
+      98,
+      104,
+      110,
+      116,
+      122,
+      128,
+      134,
+      140,
+      146,
+      152,
+      158,
+      164,
+      170,
+      176,
+      182,
+      188,
+      194,
+      200,
+      206,
+      212,
+      218,
+      224,
+      230,
+      236,
+      242,
+      248,
+      254,
+      260,
+      266,
+      272,
+      278,
+      284,
+      290,
+      296,
+      302,
+      308,
+      314,
+      320,
+      326,
+      332,
+      338,
+      344,
+      350,
+      356,
+      362,
+      368,
+      374,
+      380,
+      386,
+      392,
+      398,
+      404,
+      410,
+      416,
+      422,
+      428,
+      434,
+      440,
+      446,
+      452,
+      456,
+      460,
+      464,
+      468,
+      474,
+      480,
+      486,
+      492,
+      498,
+      504,
+      510
+    ],
+    "musicxml_variable_meter": true,
+    "preserve_beams": true,
+    "parts": [
+      {
+        "source_part": "P1",
+        "name": "Flute I",
+        "clef": "G",
+        "portrait": "flute",
+        "color": "#79dccc"
+      },
+      {
+        "source_part": "P2",
+        "name": "Flute II",
+        "clef": "G",
+        "portrait": "flute",
+        "color": "#79dccc"
+      },
+      {
+        "source_part": "P3",
+        "name": "Piccolo",
+        "clef": "G",
+        "portrait": "flute",
+        "color": "#79dccc"
+      },
+      {
+        "source_part": "P4",
+        "name": "Oboe I",
+        "clef": "G",
+        "portrait": "oboe",
+        "color": "#92c7ed"
+      },
+      {
+        "source_part": "P5",
+        "name": "Oboe II",
+        "clef": "G",
+        "portrait": "oboe",
+        "color": "#92c7ed"
+      },
+      {
+        "source_part": "P6",
+        "name": "Clarinet I",
+        "clef": "G",
+        "portrait": "clarinet",
+        "color": "#b9a2f0"
+      },
+      {
+        "source_part": "P7",
+        "name": "Clarinet II",
+        "clef": "G",
+        "portrait": "clarinet",
+        "color": "#b9a2f0"
+      },
+      {
+        "source_part": "P8",
+        "name": "Bassoons \u00b7 A",
+        "clef": "F",
+        "portrait": "bassoon",
+        "color": "#dba7c8"
+      },
+      {
+        "source_part": "P9",
+        "name": "Bassoons \u00b7 B",
+        "clef": "F",
+        "portrait": "bassoon",
+        "color": "#dba7c8"
+      },
+      {
+        "source_part": "P10",
+        "name": "Horns \u00b7 A",
+        "clef": "G",
+        "portrait": "horn",
+        "color": "#e8c778"
+      },
+      {
+        "source_part": "P11",
+        "name": "Horns \u00b7 B",
+        "clef": "G",
+        "portrait": "horn",
+        "color": "#e8c778"
+      },
+      {
+        "source_part": "P12",
+        "name": "Trumpets \u00b7 A",
+        "clef": "G",
+        "portrait": "trumpet",
+        "color": "#f0a56d"
+      },
+      {
+        "source_part": "P13",
+        "name": "Trumpet \u00b7 B",
+        "clef": "G",
+        "portrait": "trumpet",
+        "color": "#f0a56d"
+      },
+      {
+        "source_part": "P14",
+        "name": "Trombones",
+        "clef": "F",
+        "portrait": "trombone",
+        "color": "#e78f83"
+      },
+      {
+        "source_part": "P15",
+        "name": "Bass trombone",
+        "clef": "F",
+        "portrait": "trombone",
+        "color": "#e78f83"
+      },
+      {
+        "source_part": "P16",
+        "name": "Tuba",
+        "clef": "F",
+        "portrait": "blank",
+        "color": "#e78f83",
+        "portrait_missing": true
+      },
+      {
+        "source_part": "P17",
+        "name": "Timpani",
+        "clef": "F",
+        "portrait": "timpani",
+        "color": "#e5cb9a"
+      },
+      {
+        "source_part": "P18",
+        "name": "Glockenspiel",
+        "clef": "G",
+        "portrait": "blank",
+        "color": "#e5cb9a",
+        "portrait_missing": true
+      },
+      {
+        "source_part": "P19",
+        "name": "Chimes",
+        "clef": "G",
+        "portrait": "blank",
+        "color": "#e5cb9a",
+        "portrait_missing": true
+      },
+      {
+        "source_part": "P20",
+        "name": "Triangle",
+        "clef": "percussion",
+        "portrait": "blank",
+        "color": "#e5cb9a",
+        "portrait_missing": true
+      },
+      {
+        "source_part": "P21",
+        "name": "Susp. cymbal",
+        "clef": "percussion",
+        "portrait": "cymbals",
+        "color": "#e5cb9a"
+      },
+      {
+        "source_part": "P22",
+        "name": "Crash cymbal",
+        "clef": "percussion",
+        "portrait": "cymbals",
+        "color": "#e5cb9a"
+      },
+      {
+        "source_part": "P23",
+        "name": "Piano",
+        "clef": "G",
+        "staff_clefs": [
+          "G",
+          "F"
+        ],
+        "portrait": "piano",
+        "color": "#f0d7a2"
+      },
+      {
+        "source_part": "P24",
+        "name": "Celesta",
+        "clef": "G",
+        "staff_clefs": [
+          "G",
+          "F"
+        ],
+        "portrait": "blank",
+        "color": "#b3d7e8",
+        "portrait_missing": true
+      },
+      {
+        "source_part": "P25",
+        "name": "Harp",
+        "clef": "G",
+        "staff_clefs": [
+          "G",
+          "F"
+        ],
+        "portrait": "blank",
+        "color": "#e6b7d6",
+        "portrait_missing": true
+      },
+      {
+        "source_part": "P26",
+        "name": "Violin I",
+        "clef": "G",
+        "portrait": "violin",
+        "color": "#ffd477"
+      },
+      {
+        "source_part": "P27",
+        "name": "Violin II",
+        "clef": "G",
+        "portrait": "violin",
+        "color": "#ffad65"
+      },
+      {
+        "source_part": "P28",
+        "name": "Viola",
+        "clef": "C",
+        "portrait": "viola",
+        "color": "#afa0ff"
+      },
+      {
+        "source_part": "P29",
+        "name": "Cello",
+        "clef": "C",
+        "portrait": "cello",
+        "color": "#66eadb"
+      },
+      {
+        "source_part": "P30",
+        "name": "Double bass",
+        "clef": "F",
+        "portrait": "double-bass",
+        "color": "#b7e484"
+      }
+    ],
+    "work": "Flying Theme from E.T.",
+    "movement": "FLYING THEME",
+    "performer": "Berliner Philharmoniker \u00b7 John Williams",
+    "credit_line": "Local listening study \u00b7 Source staves retained \u00b7 Player assignments under review",
+    "diagnostic_source_staves": true
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "id": "test-drive-2010-3m20",
+  "status": "local-listening-diagnostic-ready-for-review",
+  "source": "test-drive-original.mxl",
+  "sourceSha256": "8e6a2dea5e5526b554c575340b10a25d62e2d90f6843f634815840e9dc44ffa7",
+  "sourceUrl": "https://musescore.com/user/31852428/scores/10468993",
+  "transcriber": "lukepan881",
+  "acquisition": "Lance supplied the purchased MusicXML export on 5 October 2026",
+  "recordingAcquired": true,
+  "sourceCorrections": [
+    {
+      "id": "remove-spurious-violin-ii-strokes",
+      "sourcePart": "P33",
+      "sourceMeasure": 17,
+      "sourceNotes": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "reference": "reference/manuscript-page-04.jpg",
+      "evidence": "Ordinary beamed sixteenth notes in printed Violin II; no stem tremolo stroke.",
+      "alteredPitches": false,
+      "alteredDurations": false,
+      "inventedAttacks": 0
+    },
+    {
+      "id": "remove-spurious-violin-ii-strokes",
+      "sourcePart": "P33",
+      "sourceMeasure": 18,
+      "sourceNotes": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "reference": "reference/manuscript-page-04.jpg",
+      "evidence": "Ordinary beamed sixteenth notes in printed Violin II; no stem tremolo stroke.",
+      "alteredPitches": false,
+      "alteredDurations": false,
+      "inventedAttacks": 0
+    },
+    {
+      "id": "remove-spurious-violin-ii-strokes",
+      "sourcePart": "P33",
+      "sourceMeasure": 19,
+      "sourceNotes": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "reference": "reference/manuscript-page-04.jpg",
+      "evidence": "Ordinary beamed sixteenth notes in printed Violin II; no stem tremolo stroke.",
+      "alteredPitches": false,
+      "alteredDurations": false,
+      "inventedAttacks": 0
+    },
+    {
+      "id": "remove-spurious-violin-ii-strokes",
+      "sourcePart": "P33",
+      "sourceMeasure": 20,
+      "sourceNotes": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "reference": "reference/manuscript-page-04.jpg",
+      "evidence": "Ordinary beamed sixteenth notes in printed Violin II; no stem tremolo stroke.",
+      "alteredPitches": false,
+      "alteredDurations": false,
+      "inventedAttacks": 0
+    },
+    {
+      "id": "restore-written-wind-trill",
+      "sourcePart": "P1",
+      "sourceMeasure": 40,
+      "sourceNotes": [
+        1,
+        2
+      ],
+      "reference": "reference/manuscript-page-09.jpg",
+      "evidence": "D principal note with flat-auxiliary trill, tied across bars40\u201341.",
+      "principalWrittenPitch": 86,
+      "auxiliaryWrittenPitch": 87,
+      "removedSimultaneousAuxiliary": 1,
+      "inventedAttacks": 0
+    },
+    {
+      "id": "restore-written-wind-trill",
+      "sourcePart": "P1",
+      "sourceMeasure": 41,
+      "sourceNotes": [
+        1,
+        2
+      ],
+      "reference": "reference/manuscript-page-09.jpg",
+      "evidence": "D principal note with flat-auxiliary trill, tied across bars40\u201341.",
+      "principalWrittenPitch": 86,
+      "auxiliaryWrittenPitch": 87,
+      "removedSimultaneousAuxiliary": 1,
+      "inventedAttacks": 0
+    },
+    {
+      "id": "restore-written-wind-trill",
+      "sourcePart": "P2",
+      "sourceMeasure": 40,
+      "sourceNotes": [
+        1,
+        2
+      ],
+      "reference": "reference/manuscript-page-09.jpg",
+      "evidence": "D principal note with flat-auxiliary trill, tied across bars40\u201341.",
+      "principalWrittenPitch": 86,
+      "auxiliaryWrittenPitch": 87,
+      "removedSimultaneousAuxiliary": 1,
+      "inventedAttacks": 0
+    },
+    {
+      "id": "restore-written-wind-trill",
+      "sourcePart": "P2",
+      "sourceMeasure": 41,
+      "sourceNotes": [
+        1,
+        2
+      ],
+      "reference": "reference/manuscript-page-09.jpg",
+      "evidence": "D principal note with flat-auxiliary trill, tied across bars40\u201341.",
+      "principalWrittenPitch": 86,
+      "auxiliaryWrittenPitch": 87,
+      "removedSimultaneousAuxiliary": 1,
+      "inventedAttacks": 0
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "independent-player-assignment",
+      "parts": [
+        "P6",
+        "P14",
+        "P15",
+        "P16",
+        "P17",
+        "P18",
+        "P19",
+        "P31"
+      ],
+      "reason": "Grouped players use unisons/chords without sufficient individual voice identities; Harp 1 & 2 is one combined grand staff.",
+      "requiredEvidence": "Verified cue 3m20 conductor/individual-part reference with player assignments. Do not split by pitch order or duplicate notes."
+    },
+    {
+      "id": "original-orchestration-gaps",
+      "reason": "The MusicXML omits electric guitar and differs from the published original percussion/dulcimer roster. A fresh source download is byte-identical. Five-bar Omni sample cannot complete missing full-cue parts.",
+      "requiredEvidence": "Complete readable original parts and note-level verification, or explicit acceptance of this transcription as an arrangement. No fabricated player splits or generic-percussion relabels."
+    },
+    {
+      "id": "woodwind-ornament-encoding",
+      "parts": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "bars": [
+        40,
+        41,
+        43,
+        44,
+        52,
+        53,
+        54
+      ],
+      "reason": "Piccolo and Flute I bars40\u201341 are repaired from printed trills. Flute II accidental, later two-pitch free tremolos, and free string glissando pitches still need clearer authoritative comparison.",
+      "requiredEvidence": "Printed-reference comparison with unambiguous pitch and notation. No invented ornament attack timing."
+    },
+    {
+      "id": "listening-acceptance",
+      "reason": "Complete cue aligned with five anchors; all70bars fine-grid audited, targeted offsets small and inconclusive; 167 ensemble flux correspondences median30.2ms/p9089.84ms. Human full-cue listening acceptance remains open.",
+      "requiredEvidence": "Listen through all recorded musical material, especially source bar30 and48\u201355, and final percussion release."
+    },
+    {
+      "id": "unmeasured-ornaments",
+      "reason": "154 free or unsupported tremolo marks remain after verified removal of28 erroneous ViolinII strokes and restoration of4wind trill records. Retained free rolls do not specify attacks.",
+      "requiredEvidence": "Readable complete printed-reference comparisons; do not expand free rolls or glissandi."
+    }
+  ],
+  "recording": "recording.flac",
+  "recordingSha256": "e2d6012e8d8782f99d16ffe38111bfd2d7d521e2212267e61cd29e6b4cb6572c",
+  "listeningPreviewClassification": "source-staff-diagnostic-not-accepted-independent-orchestra",
+  "derivedPerformanceRange": {
+    "writtenBars": 71,
+    "sourceMeasures": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71
+    ],
+    "performedBars": 70,
+    "performedQuarterBeats": 278,
+    "excludedEmptyOpeningQuarterBeats": 6,
+    "timingReview": "timing-review.md",
+    "originalNoteRecordsAccountedFor": 7811,
+    "derivedNoteRecords": 7807,
+    "auxiliaryChordRecordsRepresentedByTrill": 4
+  },
+  "preview": "scratch/test-drive-preview-v6/player",
+  "verification": {
+    "sourceTests": 10,
+    "preparation": "all nine stages passed",
+    "runtimeNotes": 7806,
+    "engravedNoteRecords": 7807,
+    "gracesWithoutInventedTiming": 1,
+    "audioSeconds": 155.853333,
+    "alignedScoreEndSeconds": 148.28,
+    "browserReview": "delegated to root film-review hub",
+    "listeningAcceptance": "pending",
+    "portraits": "All 36 source rows have artwork; no missing flags",
+    "timingAudit": "scratch/test-drive-finish-analysis/v6-audit/timing-audit.json",
+    "assetRevision": "824c11715e86a90c",
+    "javascriptChecks": "patterns, runtime, dynamics, visual effects passed on identical v5 musical assets; v6 only updated the credit line"
+  },
+  "referenceReview": "reference/README.md"
+}

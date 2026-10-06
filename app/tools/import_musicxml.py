@@ -1,4 +1,4 @@
-"""Checked, constant-meter MusicXML import with explicit performance order.
+"""Checked MusicXML import with explicit performance order and measure bounds.
 
 Preserve the archive as the source of truth. The derived score has unique IDs
 for each performance pass; pitches for alignment are sounding MIDI pitches,
@@ -35,11 +35,23 @@ def import_score(path, order, destination, piece):
     removed = Counter()
     events, rests, deferred = [], [], []
     boundaries = piece.get('bar_beats', [i*piece['beats_per_bar'] for i in range(len(order)+1)])
+    variable_meter = piece.get('musicxml_variable_meter', False)
+    if not isinstance(variable_meter, bool):
+        raise ValueError('musicxml_variable_meter must be a boolean')
+    flagged_tremolos = piece.get('musicxml_flagged_tremolos', False)
+    if not isinstance(flagged_tremolos, bool):
+        raise ValueError('musicxml_flagged_tremolos must be a boolean')
+    if variable_meter:
+        if ('bar_beats' not in piece or len(boundaries) != len(order)+1
+                or boundaries[0] != 0 or any(b <= a for a,b in zip(boundaries,boundaries[1:]))):
+            raise ValueError('Variable MusicXML meter requires explicit increasing measure boundaries')
     for pi, source_part in enumerate(parts):
         source_measures = source_part.findall('measure')
         states, divisions, transpose, attributes = [], None, 0, {}
         for source_measure in source_measures:
             for attr in source_measure.findall('attributes/*'):
+                if attr.tag == 'time' and attr.get('number') is not None:
+                    raise ValueError('Staff-specific MusicXML meters require a separate checked adapter')
                 key = attr.tag if not attr.get('number') else (attr.tag, attr.get('number'))
                 attributes[key] = copy.deepcopy(attr)
             if 'divisions' in attributes: divisions = int(attributes['divisions'].text)
@@ -47,7 +59,7 @@ def import_score(path, order, destination, piece):
                 tr = attributes['transpose']
                 transpose = int(tr.findtext('chromatic', '0')) + 12*int(tr.findtext('octave-change', '0'))
             time = attributes.get('time')
-            if time is None or Fraction(time.findtext('beats'))*4/int(time.findtext('beat-type')) != piece['beats_per_bar']:
+            if time is None or (not variable_meter and Fraction(time.findtext('beats'))*4/int(time.findtext('beat-type')) != piece['beats_per_bar']):
                 raise ValueError(f'Unsupported meter in part {pi+1}, bar {source_measure.get("number")}')
             staff_count = int(attributes.get('staves', E.Element('staves')).text or '1')
             if staff_count != len(piece['parts'][pi].get('staff_clefs', [piece['parts'][pi]['clef']])):
@@ -62,6 +74,12 @@ def import_score(path, order, destination, piece):
             measure.attrib.pop('width', None)
             divisions, transpose, state = states[source_index]
             if not divisions: raise ValueError('Missing divisions')
+            if variable_meter:
+                time = state['time']
+                meter_beats = Fraction(time.findtext('beats'))*4/int(time.findtext('beat-type'))
+                expected_beats = Fraction(str(boundaries[mi+1]))-Fraction(str(boundaries[mi]))
+                if meter_beats != expected_beats:
+                    raise ValueError(f'Meter differs from measure boundary in part {pi+1}, bar {source_bar}')
             if mi == 0 or source_index != order[mi-1]+1:
                 for attr in measure.findall('attributes'): measure.remove(attr)
                 attr = E.Element('attributes')
@@ -116,14 +134,20 @@ def import_score(path, order, destination, piece):
                                          display_octave=int(unpitched.findtext('display-octave')))
                         if node.find('grace') is not None: event['grace'] = True
                         if tremolo is not None:
-                            # One/two explicit strokes on these unflagged notes
-                            # specify eighths/sixteenths. Chords expand together;
-                            # ties attach only to the first/last subdivision.
+                            # MusicXML tremolo strokes exclude the note's existing
+                            # flag/beam. Superman's printed Violin I 119–120 uses
+                            # one extra slash on eighths: measured sixteenths.
+                            # Chords expand together; ties keep their boundaries.
                             strokes = int(tremolo.text)
-                            if tremolo.get('type','single') == 'single' and strokes in (1,2) and node.findtext('type') in ('whole','half','quarter'):
+                            note_type = node.findtext('type')
+                            # Flagged shorthand is opt-in after printed-source
+                            # review, preserving existing editions on rebuild.
+                            measured = (strokes in (1,2) and note_type in ('whole','half','quarter')) or (flagged_tremolos and strokes == 1 and note_type == 'eighth')
+                            if tremolo.get('type','single') == 'single' and measured:
                                 ratio = Fraction(int(node.findtext('time-modification/normal-notes','1')),
                                                  int(node.findtext('time-modification/actual-notes','1')))
-                                unit = Fraction(1,2**strokes)*ratio
+                                flags = 1 if note_type == 'eighth' else 0
+                                unit = Fraction(1,2**(strokes+flags))*ratio
                                 event['repeat_unit_beats'] = float(unit) if ratio == 1 else str(unit)
                             else:
                                 deferred.append(dict(id=nid, part=pi, sourceMeasure=int(source_bar),

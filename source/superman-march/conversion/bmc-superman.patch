@@ -1,0 +1,239 @@
+diff --git a/include/bmc/braille/semantic_analysis.hpp b/include/bmc/braille/semantic_analysis.hpp
+index 4f5957c..d302834 100644
+--- a/include/bmc/braille/semantic_analysis.hpp
++++ b/include/bmc/braille/semantic_analysis.hpp
+@@ -59,18 +59,16 @@ public:
+   {
+     if (!duration(target)) {
+       if (prev_unfolded_measure) {
+-        if (voice_count == 1) {
+-          prev_unfolded_measure->count += simile.count - 1;
+-          return sign_conversion_result::full_measure_simile;
+-        }
++        if(simile.count!=1)throw std::runtime_error("Unsupported counted full-measure repeat");
+         target.insert( target.end()
+                      , prev_unfolded_measure->voices[voice_index][partial_measure_index][partial_voice_index].begin()
+                      , prev_unfolded_measure->voices[voice_index][partial_measure_index][partial_voice_index].end());
+       }
+     } else {
+-      ast::unfolded::partial_voice repeated {
+-        std::next(target.begin(), simile_start), target.end()
+-      };
++      rational wanted = simile.duration / rational::int_type(simile.count), accumulated=0;
++      auto begin=target.end();
++      while(begin!=target.begin() && accumulated<wanted){--begin; accumulated+=ast::duration(*begin);}
++      ast::unfolded::partial_voice repeated { begin, target.end() };
+       if (duration(repeated) == (simile.duration / rational::int_type(simile.count))) {
+         for (unsigned i = 0; i < simile.count; ++i)
+           target.insert(target.end(), repeated.begin(), repeated.end());
+@@ -80,6 +78,14 @@ public:
+     return sign_conversion_result::ok;
+   }
+ 
++  result_type operator()(ast::tie const &tie) const {
++    for(auto i=target.rbegin();i!=target.rend();++i){
++      if(auto n=boost::get<ast::note>(&*i)){n->tie=tie;break;}
++      if(auto c=boost::get<ast::chord>(&*i)){c->base.tie=tie;for(auto &n:c->intervals)n.tie=tie;break;}
++    }
++    return sign_conversion_result::ok;
++  }
++
+   template<typename T>
+   result_type operator() (T const &t) const
+   {
+diff --git a/include/bmc/braille/semantic_analysis/doubling_decoder.hpp b/include/bmc/braille/semantic_analysis/doubling_decoder.hpp
+index 6700491..db70ee3 100644
+--- a/include/bmc/braille/semantic_analysis/doubling_decoder.hpp
++++ b/include/bmc/braille/semantic_analysis/doubling_decoder.hpp
+@@ -126,10 +126,8 @@ public:
+       return false;
+     }
+     if (std::count(note.articulations.begin(), note.articulations.end(), articulation::staccato) == 2) {
+-      if (current->staccato != info::none) {
+-        report_error(note.id, L"Starting double staccato while already active");
+-        return false;
+-      }
++      // A decoded beat repeat may carry its original doubled start again.
++      // It continues the same staccato series rather than starting a new one.
+       note.articulations.erase(std::find( note.articulations.begin()
+                                         , note.articulations.end()
+                                         , articulation::staccato));
+@@ -150,6 +148,7 @@ public:
+     }
+     return true;
+   }
++  result_type operator()(ast::chord &chord) { return (*this)(chord.base); }
+   template<typename T>
+   result_type operator()(T &) { return true; }
+ };
+diff --git a/include/bmc/braille/semantic_analysis/octave_calculator.hpp b/include/bmc/braille/semantic_analysis/octave_calculator.hpp
+index 2e539af..dc1ce79 100644
+--- a/include/bmc/braille/semantic_analysis/octave_calculator.hpp
++++ b/include/bmc/braille/semantic_analysis/octave_calculator.hpp
+@@ -90,9 +90,12 @@ public:
+   bool traverse_chord(ast::chord& chord) {
+     if (traverse_note(chord.base)) {
+       BOOST_ASSERT(!chord.intervals.empty());
+-      int step = chord.base.step;
+-      unsigned octave = chord.base.octave;
++      int previous_pitch = int(chord.base.octave)*7 + int(chord.base.step);
+       for (auto& interval: chord.intervals) {
++        // Every interval is measured from the written note, not cumulatively
++        // from the previous interval (BANA Music Braille Code 2015, 9.1).
++        int step = chord.base.step;
++        unsigned octave = chord.base.octave;
+         if (interval_direction == braille::interval_direction::down) {
+           step -= interval.steps;
+         } else {
+@@ -101,8 +104,14 @@ public:
+         while (step > B) { octave++; step -= steps_per_octave; }
+         while (step < 0) { octave--; step += steps_per_octave; }
+         if (interval.octave_spec) octave = *interval.octave_spec;
++        else if (interval_direction == braille::interval_direction::down) {
++          while (int(octave)*7+step >= previous_pitch) --octave;
++        } else {
++          while (int(octave)*7+step <= previous_pitch) ++octave;
++        }
+         interval.octave = octave;
+         interval.step = static_cast<diatonic_step>(step);
++        previous_pitch = int(octave)*7+step;
+       }
+       return true;
+     }
+diff --git a/lib/partial_voice_sign_def.hpp b/lib/partial_voice_sign_def.hpp
+index 4fab125..af0b51d 100644
+--- a/lib/partial_voice_sign_def.hpp
++++ b/lib/partial_voice_sign_def.hpp
+@@ -6,6 +6,7 @@
+ 
+ #ifndef BMC_PARTIAL_VOICE_SIGN_DEF_HPP
+ #define BMC_PARTIAL_VOICE_SIGN_DEF_HPP
++#include <boost/spirit/include/qi_omit.hpp>
+ 
+ #include <bmc/braille/parsing/grammar/partial_voice_sign.hpp>
+ #include <bmc/braille/ast/fusion_adapt.hpp>
+@@ -74,10 +75,13 @@ partial_voice_sign_grammar<Iterator>::partial_voice_sign_grammar(error_handler<I
+   stem = stem_sign >> dots >> -tie;
+ 
+   added_by_transcriber = matches[brl(6)];
+-  rest = added_by_transcriber >> rest_sign >> dots >> -(brl(5) >> brl(14));
++  rest = added_by_transcriber >> rest_sign >> dots >> -(brl(5) >> brl(14)) >> boost::spirit::qi::omit[*slur];
+ 
+   chord_tied_sign = brl(46) >> brl(14);
+-  chord = note >> +interval >> (chord_tied_sign >> attr(true) | attr(false));
++  chord = note[at_c<0>(_val) = _1]
++       >> (+interval)[at_c<1>(_val) = _1]
++       >> (repeat(0,2)[slur])[insert(at_c<6>(at_c<0>(_val)),end(at_c<6>(at_c<0>(_val))),begin(_1),end(_1))]
++       >> (chord_tied_sign >> attr(true) | attr(false))[at_c<2>(_val) = _1];
+   moving_note = note >> moving_intervals;
+   moving_intervals = +(interval >> brl(6)) >> interval;
+   interval = -accidental_sign
+@@ -107,7 +111,9 @@ partial_voice_sign_grammar<Iterator>::partial_voice_sign_grammar(error_handler<I
+   | brl(13)  >> attr(5)
+   ;
+   finger_change = finger_sign >> brl(14) >> finger_sign;
+-  fingering = *(finger_change | finger_sign);
++  // The orchestral source has slurs following intervals and no fingering.
++  // In this bounded decoder, avoid consuming a slur as finger three.
++  fingering = attr(fingering_list{});
+ 
+   boost::spirit::eol_type eol;
+   boost::spirit::eps_type eps;
+diff --git a/lib/value_disambiguation.cpp b/lib/value_disambiguation.cpp
+index 9cb82c7..cb497cd 100644
+--- a/lib/value_disambiguation.cpp
++++ b/lib/value_disambiguation.cpp
+@@ -355,11 +355,11 @@ std::map<unsigned, std::vector<rational>> tuplet_number_factors =
+ {{2, {{3, 2}}}
+ ,{3, {{2, 3}}}
+ ,{4, {{3, 4}}}
+-,{5, {{2, 5}
+-     ,{4, 5}}}
++,{5, {{6, 5}}}
+ ,{6, {{4, 6}}}
+-,{7, {{4, 7}
+-     ,{8, 7}}}
++,{8, {{6, 8}}}
++,{9, {{6, 9}}}
++,{7, {{6, 7}}} // Superman source: checked compound-beat seven-note runs.
+ };
+ 
+ unsigned
+@@ -389,7 +389,7 @@ class partial_voice_interpreter
+   global_state &state;
+   rational const start_position;
+   Function yield;
+-  unsigned int const max_threads = 4;
++  unsigned int const max_threads = 0; // Local trial: avoid upstream dangling async captures.
+ 
+   /** \brief Try the common large and small variations.
+    */
+@@ -480,6 +480,10 @@ public:
+           t.back().number = tuplet_number;
+           t.back().first_tuplet = true;
+           unsigned ttl = count_rhythmic(tail, tuplet_end(tail, end, tuplet_number, simple_triplet));
++          // The source's 2/5/7/8/9/14 groups explicitly enumerate that many
++          // notes; only triplets here have mixed eighth/sixteenth values.
++          bool const exact_count = tuplet_number != 3;
++          if(exact_count)ttl=std::min(ttl,tuplet_number);
+           // A nested tuplet can not be longer then the tuplet it is contained in.
+           if (parent_ttl && parent_ttl < ttl) ttl = parent_ttl;
+           // Try all possible note counts and ratios.
+@@ -491,7 +495,7 @@ public:
+               recurse( tail, end, stack_begin, stack_end, max_duration, position, t);
+             }
+           } else {
+-            for (t.back().ttl = ttl; t.back().ttl; --t.back().ttl) {
++            for (t.back().ttl = ttl; t.back().ttl; t.back().ttl=exact_count?0:t.back().ttl-1) {
+               for (rational const &factor: tuplet_number_factors.at(tuplet_number)) {
+                 t.back().factor = factor;
+                 recurse( tail, end, stack_begin, stack_end, max_duration, position
+@@ -646,20 +650,22 @@ public:
+                            , tuplet_ref
+                            );
+       }
+-    } else { // partial measure simile
+-      if (is_dyadic(position)) {
+-        rational const repeated_duration {
+-          std::accumulate
+-          ( stack_begin, proxy, zero
+-          , [](rational const &lhs, value_proxy const &rhs)
+-            {
+-              // Reset to zero if we found a (partial measure) simile.
+-              if (refers_to<ast::simile>(rhs)) return rational{};
+-
+-              return lhs + static_cast<rational>(rhs);
+-            }
+-          )
+-        };
++    } else { // partial measure simile: suffix beats, subdivisions, or half-measure.
++      // BANA 2015 18.3: a repeat can mean the immediately preceding beat,
++      // natural subdivision, chord, or half-measure; not all earlier notes.
++      rational compound_beat = state.time_signature.numerator() % 3 == 0 && state.time_signature.numerator() > 3
++        ? rational(3,state.time_signature.denominator()) : rational(1,state.time_signature.denominator());
++      std::vector<rational> choices;
++      rational suffix=0;
++      for(auto q=proxy;q!=stack_begin;){
++        --q; suffix += static_cast<rational>(*q);
++        bool acceptable = (suffix==state.time_signature/2 && position==suffix);
++        for(int divisor=1; divisor<=8;divisor*=2)
++          if(suffix==compound_beat/divisor && no_remainder(position,suffix))acceptable=true;
++        if(acceptable && suffix>0 && std::find(choices.begin(),choices.end(),suffix)==choices.end())choices.push_back(suffix);
++        if(suffix>state.time_signature/2)break;
++      }
++      for(rational const& repeated_duration:choices){
+         if (fast_leq(*new(proxy)value_proxy(simile, repeated_duration), max_duration)) {
+           tuplet_info tuplet{tuplet_ref};
+           if (!tuplet.empty() && tuplet.back().doubled) {
+@@ -667,10 +673,7 @@ public:
+             tuplet.back().first_tuplet = true;
+             tuplet.back().ttl = count_rhythmic(rest, tuplet_end(rest, end, tuplet.back().number, true));
+           }
+-          interpreter.recurse( rest, end, stack_begin, proxy + 1
+-			       , max_duration - rational(*proxy), position + rational(*proxy)
+-                             , tuplet
+-                             );
++          interpreter.recurse(rest,end,stack_begin,proxy+1,max_duration-rational(*proxy),position+rational(*proxy),tuplet);
+         }
+       }
+     }

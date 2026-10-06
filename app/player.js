@@ -6,6 +6,7 @@ import { PatternRenderer } from "./pattern-effects.mjs?v=grand-staff-1";
 import { NoteTimeline, InstrumentActivity, validateScore, measureAtBeat } from "./timeline.mjs?v=measure-map-1";
 import { preparePortraitFrames, prepareLabelColors } from "./portraits.mjs?v=active-labels-1";
 import { preparePartBounds } from "./score-layout.mjs";
+import { heightScoreView, drawScoreFurniture } from "./score-view.mjs";
 import { ScoreTiles } from "./score-tiles.mjs";
 import { DynamicsRenderer } from "./dynamics.mjs";
 import { setupInformationPanel } from "./information-panel.mjs";
@@ -32,6 +33,9 @@ import { EnsembleBurst } from "./ensemble-burst.mjs";
     message = $("message");
   const clamp = (n, lo, hi) => Math.max(lo, Math.min(hi, n));
   const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+  const heightLayout = $("player").dataset.scoreFit === "height";
+  const desktopScore = matchMedia("(min-width: 1101px) and (min-height: 600px)");
+  let view = null;
   let data,
     L,
     atlases,
@@ -48,8 +52,8 @@ import { EnsembleBurst } from "./ensemble-burst.mjs";
     patternRenderer,
     timeline,
     cancelPosition = null;
-  const instrumentLabelFont = '700 19px Arial, sans-serif';
-  let active, hits, instrumentActivity, portraitFrames, labelColors, labelOffsets;
+  let instrumentLabelFont = '700 19px Arial, sans-serif';
+  let active, hits, instrumentActivity, portraitFrames, portraitScales, labelColors, labelOffsets;
   let dynamics, background, wakes, burst;
   const recent = [];
   const scoreCanvas = document.createElement("canvas"),
@@ -135,17 +139,27 @@ import { EnsembleBurst } from "./ensemble-burst.mjs";
     c.fillRect(0, 0, target.width, target.height);
   }
   function resize() {
-    if (!ready) return;
+    if (!ready || canvas.clientWidth <= 0 || canvas.clientHeight <= 0) return;
+    const previousView = view;
+    view = heightLayout && desktopScore.matches
+      ? heightScoreView(data.layout, canvas.clientWidth, canvas.clientHeight) : null;
+    Object.assign(L, {
+      W: view?.width ?? data.layout.W,
+      RIGHT: view?.right ?? data.layout.RIGHT,
+      NOW: view?.now ?? data.layout.NOW,
+    });
+    L.CW = L.RIGHT - L.LEFT;
     ratio = Math.min(
       2,
       Math.max(
         0.35,
-        (canvas.clientWidth / L.W) * (window.devicePixelRatio || 1),
+        (view?.scale ?? canvas.clientWidth / L.W) * (window.devicePixelRatio || 1),
       ),
     );
     const width = Math.round(L.W * ratio),
-      height = Math.round(L.H * ratio);
-    if (canvas.width === width && canvas.height === height && sc) return;
+      height = Math.round((view?.height ?? L.H) * ratio);
+    if (canvas.width === width && canvas.height === height && sc &&
+      previousView?.width === view?.width && previousView?.top === view?.top) return;
     canvas.width = width;
     canvas.height = height;
     for (const layer of [scoreCanvas, effectCanvas]) {
@@ -156,6 +170,10 @@ import { EnsembleBurst } from "./ensemble-burst.mjs";
     fx = effectCanvas.getContext("2d");
     makeMask(readMask, true);
     makeMask(edgeMask, false);
+    positionInstrumentRows();
+    tileCache.prefetch(audio.currentTime)?.then(loaded => {
+      if (loaded) draw(audio.currentTime);
+    }).catch(fail);
     draw(audio.currentTime);
   }
   function resetLayer(context, layer) {
@@ -194,7 +212,6 @@ import { EnsembleBurst } from "./ensemble-burst.mjs";
     rows.replaceChildren();
     const count = data.piece.parts.length;
     data.piece.parts.forEach((part, index) => {
-      const [top, bottom] = L.PART_BOUNDS[index], height = bottom - top;
       const button = document.createElement("button");
       button.type = "button";
       button.className = "instrument-row";
@@ -203,7 +220,7 @@ import { EnsembleBurst } from "./ensemble-burst.mjs";
       button.setAttribute("aria-pressed", "false");
       button.setAttribute("aria-describedby", "focus-help");
       button.title = `Focus ${part.name}; click again to restore all instruments`;
-      button.style.cssText = `left:${(55 / L.W) * 100}%;width:${((L.RIGHT - 55) / L.W) * 100}%;top:${(top / L.H) * 100}%;height:${(height / L.H) * 100}%;--part-color:${part.color}`;
+      button.style.setProperty("--part-color", part.color);
       const label = document.createElement("span");
       label.className = "focus-tag";
       label.textContent = "FOCUS";
@@ -212,10 +229,25 @@ import { EnsembleBurst } from "./ensemble-burst.mjs";
       button.addEventListener("click", () => setFocus(index));
       rows.append(button);
     });
+    positionInstrumentRows();
     canvas.setAttribute(
       "aria-label",
       `Scrolling score for ${count} instrument parts: ${data.piece.parts.map((p) => p.name).join(", ")}. Select a row to focus its notation and effects.`,
     );
+  }
+  function positionInstrumentRows() {
+    const height = view?.height ?? L.H, offset = view?.top ?? 0;
+    for (const button of $("instrument-rows").children) {
+      const [top, bottom] = L.PART_BOUNDS[Number(button.dataset.part)];
+      Object.assign(button.style, {
+        left: `${55 / L.W * 100}%`, width: `${(L.RIGHT - 55) / L.W * 100}%`,
+        top: `${(top - offset) / height * 100}%`, height: `${(bottom - top) / height * 100}%`,
+      });
+    }
+  }
+  function drawBackdrop(context, image) {
+    if (view) drawScoreFurniture(context, image, data.layout, L);
+    else context.drawImage(image, 0, 0, L.W, L.H);
   }
   function draw(time) {
     if (!ready || !tileCache.has(time)) return;
@@ -227,9 +259,9 @@ import { EnsembleBurst } from "./ensemble-burst.mjs";
     ctx.clearRect(0, 0, canvas.width, 1);
     ctx.clearRect(canvas.width - 1, 0, 1, canvas.height);
     ctx.clearRect(0, canvas.height - 1, canvas.width, 1);
-    ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+    ctx.setTransform(ratio, 0, 0, ratio, 0, -(view?.top ?? 0) * ratio);
     ctx.globalAlpha = 1;
-    if (!background?.draw(ctx)) ctx.drawImage(back, 0, 0, L.W, L.H);
+    if (!background?.draw(ctx)) drawBackdrop(ctx, back);
     dynamics.draw(ctx, time, focusedPart, reducedMotion.matches);
     ctx.save();
     ctx.translate(L.LEFT, L.SCORETOP);
@@ -250,12 +282,13 @@ import { EnsembleBurst } from "./ensemble-burst.mjs";
       const visible = focusedPart === null || p === focusedPart;
       const frames = portraitFrames[p],
         step = Math.round(active[p] * (frames.length - 1)),
-        frame = frames[step];
+        frame = frames[step],
+        scale = portraitScales[p];
       ctx.drawImage(
         frame.image,
-        82 - frame.width / 2 + frame.dx,
-        L.CY[p] - frame.height / 2,
-        frame.width, frame.height,
+        82 + (frame.dx - frame.width / 2) * scale,
+        L.CY[p] - frame.height * scale / 2,
+        frame.width * scale, frame.height * scale,
       );
       ctx.fillStyle = labelColors[p][step];
       ctx.fillText(part.name, 134, L.CY[p] + labelOffsets[p], 132);
@@ -631,6 +664,9 @@ import { EnsembleBurst } from "./ensemble-burst.mjs";
     L = { ...data.layout };
     $("piece-title").textContent = data.piece.work || data.piece.title;
     $("piece-composer").textContent = data.piece.composer;
+    if (heightLayout) $("score-attribution").textContent =
+      [...new Set([data.piece.performer, data.piece.credit_line].filter(Boolean)
+        .flatMap(text => text.split(" · ")))].join(" · ");
     // The original bitmap header is replaced by responsive HTML. Crop only
     // that header; canvas coordinates and instrument hit areas stay together.
     $("player").style.setProperty("--header-crop", `${(Math.max(0, L.SCORETOP - 11) / L.W) * 100}%`);
@@ -691,6 +727,18 @@ import { EnsembleBurst } from "./ensemble-burst.mjs";
       loadAudio(),
     ]);
     portraitFrames = preparePortraitFrames(data, atlases);
+    // The height-driven view sizes its rail from one staff, even for grand
+    // staves. The camera then scales everything together as room changes.
+    // Prepare once; no text measurement or image processing during playback.
+    if (heightLayout)
+      instrumentLabelFont = `400 ${Math.min(19, L.LANE * .48)}px Arial, sans-serif`;
+    portraitScales = portraitFrames.map((frames, p) => {
+      if (!heightLayout) return 1;
+      const [top, bottom] = L.PART_BOUNDS[p];
+      const height = Math.min((bottom - top) * .66, L.LANE * 1.05);
+      const width = Math.min(58, L.LANE * 1.25);
+      return Math.min(1, height / frames[0].height, width / frames[0].width);
+    });
     labelColors = prepareLabelColors(data);
     // Centre the visible lettering, including descenders, on the row midpoint.
     ctx.font = instrumentLabelFont;
@@ -703,6 +751,7 @@ import { EnsembleBurst } from "./ensemble-burst.mjs";
     $("duration").textContent = timeText(Math.ceil(L.DURATION));
     ready = true;
     background = setupBackground({ canvas, layout: L, originalBackdrop: back,
+      drawBackdrop,
       loadForeground: () => image("foreground.webp"),
       redraw: () => draw(audio.currentTime) });
     loading.hidden = true;

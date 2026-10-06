@@ -1,0 +1,17 @@
+{
+  "acquired": "2026-10-05",
+  "source": "https://www.halleonard.com/viewcloserlook.action?itemId=04490420&name=flying-theme-from-et-the-extra-terrestrial",
+  "scope": "Official publisher preview used as local reference",
+  "pages": [
+    {
+      "file": "publisher-sample-1.jpg",
+      "url": "https://s3.amazonaws.com/halleonard-closerlook/04490420/04490420_CloserLook1z.jpg",
+      "sha256": "e8d7d9a6555956c4a342fab4686371a65362831887affab05335ec265f7283fa"
+    },
+    {
+      "file": "publisher-sample-2.jpg",
+      "url": "https://s3.amazonaws.com/halleonard-closerlook/04490420/04490420_CloserLook2z.jpg",
+      "sha256": "e2d4709e32711b44acccef9c49de923fbabfcaead15250afbef93dab3ea1369a"
+    }
+  ]
+}

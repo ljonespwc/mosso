@@ -1,0 +1,417 @@
+{
+  "date": "2026-10-05",
+  "method": "built-in image_gen",
+  "transparent_background": true,
+  "assets": [
+    {
+      "id": "tuba",
+      "prompt": "Use case: stylized-concept. Create one new transparent PNG instrument portrait for the Mosso classical music player. References are style only: match their warm sculpted 3D miniature finish, broad readable silhouette, crisp soft studio highlights, polished natural materials, tiny-size legibility. Subject: ONE orchestral tuba, upright, accurate compact looping brass tubing and four piston valves, large upward facing flared bell, front three-quarter view. Entire instrument including bottom bow within frame, centered with margin. Gold brass, warm reflections. Not a French horn or euphonium; distinct large tuba proportions. No player, no hands, no text, no plinth, no surrounding glow, no ground shadow. Genuinely transparent background. Output one square image, no collage.",
+      "generation_path": "/Users/lancejones/.codex/generated_images/01a0fd42-5c69-7a23-a13a-0fca97d60127/exec-c6535ab3-dcba-4708-a99e-3bcad3109e6f.png",
+      "style_references": [
+        "source/instrument-miniatures/imagegen/horn.png",
+        "source/instrument-miniatures/imagegen/cello.png"
+      ],
+      "file": "film/tuba.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "alpha_bbox": [
+        205,
+        27,
+        1124,
+        1226
+      ],
+      "sha256": "33761b600c6067edbb7d72c887da8120d5ee6da7d5af41116ff740c10968a386"
+    },
+    {
+      "id": "harp",
+      "prompt": "Use case: stylized-concept. One new instrument portrait for Mosso. Attached images are style references only: match warm sculpted 3D miniature finish, natural polished materials, broad readable silhouette and crisp studio highlights. Entire instrument centered with generous clear margin, three-quarter product view, physically recognizable simplified fittings, legible at tiny UI sizes. No humans, hands, words, logos, decorative symbols, scene, plinth, glow or shadow outside the object. True transparent background, one square PNG, single instrument only. Subject: a concert pedal harp, warm honey maple and gold detailing. Elegant curved neck, straight strong pillar, angled soundboard, visibly separate parallel strings, red and blue occasional strings, discreet pedal base. Full tall triangular silhouette, not a lyre.",
+      "generation_path": "/Users/lancejones/.codex/generated_images/01a0fd42-5c69-7a23-a13a-0fca97d60127/exec-3781d5ff-9386-4a5a-846e-55021106f119.png",
+      "style_references": [
+        "source/instrument-miniatures/imagegen/horn.png",
+        "source/instrument-miniatures/imagegen/cello.png"
+      ],
+      "file": "film/harp.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "alpha_bbox": [
+        340,
+        12,
+        963,
+        1224
+      ],
+      "sha256": "f47104cbda8af4878e0dd2d5d412a57aa217f1d99cb9d95be277c5097f05e490"
+    },
+    {
+      "id": "celesta",
+      "prompt": "Use case: stylized-concept. One new instrument portrait for Mosso. Attached images are style references only: match warm sculpted 3D miniature finish, natural polished materials, broad readable silhouette and crisp studio highlights. Entire instrument centered with generous clear margin, three-quarter product view, physically recognizable simplified fittings, legible at tiny UI sizes. No humans, hands, words, logos, decorative symbols, scene, plinth, glow or shadow outside the object. True transparent background, one square PNG, single instrument only. Subject: an orchestral celesta, small upright keyboard instrument in polished walnut with an open lid exposing compact silver metal tone bars above the keyboard. Short ivory and black keyboard, boxy upright cabinet, compact legs and a sustain pedal. Distinct from a grand piano.",
+      "generation_path": "/Users/lancejones/.codex/generated_images/01a0fd42-5c69-7a23-a13a-0fca97d60127/exec-ba895cdf-23e4-47e2-a455-1c255293d7d8.png",
+      "style_references": [
+        "source/instrument-miniatures/imagegen/horn.png",
+        "source/instrument-miniatures/imagegen/cello.png"
+      ],
+      "file": "film/celesta.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "alpha_bbox": [
+        162,
+        49,
+        1127,
+        1210
+      ],
+      "sha256": "d934246d2a0ebd5702593927b8a1532672e515cf9ad86eaeee1699ada838562c"
+    },
+    {
+      "id": "glockenspiel",
+      "prompt": "Use case: stylized-concept. One new instrument portrait for Mosso. Attached images are style references only: match warm sculpted 3D miniature finish, natural polished materials, broad readable silhouette and crisp studio highlights. Entire instrument centered with generous clear margin, three-quarter product view, physically recognizable simplified fittings, legible at tiny UI sizes. No humans, hands, words, logos, decorative symbols, scene, plinth, glow or shadow outside the object. True transparent background, one square PNG, single instrument only. Subject: an orchestral glockenspiel: two chromatic rows of silver steel bars, arranged piano-key style in a dark warm wooden tabletop frame; shorter high bars at one end and long bass bars at the other, open top, no giant resonator tubes, no mallets. Seen slightly from above so both rows are clear.",
+      "generation_path": "/Users/lancejones/.codex/generated_images/01a0fd42-5c69-7a23-a13a-0fca97d60127/exec-a5e95404-5fb1-4832-86b3-1a020248c920.png",
+      "style_references": [
+        "source/instrument-miniatures/imagegen/horn.png",
+        "source/instrument-miniatures/imagegen/cello.png"
+      ],
+      "file": "film/glockenspiel.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "alpha_bbox": [
+        17,
+        297,
+        1245,
+        1075
+      ],
+      "sha256": "323a3921793474d7f7d4a0305cf35e6d1aa06d259fe74413d998cb44025784af"
+    },
+    {
+      "id": "chimes",
+      "prompt": "Use case: stylized-concept. One new instrument portrait for Mosso. Attached images are style references only: match warm sculpted 3D miniature finish, natural polished materials, broad readable silhouette and crisp studio highlights. Entire instrument centered with generous clear margin, three-quarter product view, physically recognizable simplified fittings, legible at tiny UI sizes. No humans, hands, words, logos, decorative symbols, scene, plinth, glow or shadow outside the object. True transparent background, one square PNG, single instrument only. Subject: orchestral tubular bells (chimes): a tidy chromatic row of long polished gold vertical hollow tubes hanging at their tops in a dark compact wheeled orchestral rack, some staggered tube lengths, tubular openings discernible. Full rack included, not a pipe organ, no keyboard.",
+      "generation_path": "/Users/lancejones/.codex/generated_images/01a0fd42-5c69-7a23-a13a-0fca97d60127/exec-68d16b8c-8fc5-4ddc-a5b0-f1a19ceefbe5.png",
+      "style_references": [
+        "source/instrument-miniatures/imagegen/horn.png",
+        "source/instrument-miniatures/imagegen/cello.png"
+      ],
+      "file": "film/chimes.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "alpha_bbox": [
+        211,
+        18,
+        1094,
+        1231
+      ],
+      "sha256": "5ac380047dd3c1db429bab1c08db53c9ff73cd19ada4ccb47c1ce070832ef9b1"
+    },
+    {
+      "id": "triangle",
+      "prompt": "Use case: stylized-concept. One new instrument portrait for Mosso. Attached images are style references only: match warm sculpted 3D miniature finish, natural polished materials, broad readable silhouette and crisp studio highlights. Entire instrument centered with generous clear margin, three-quarter product view, physically recognizable simplified fittings, legible at tiny UI sizes. No humans, hands, words, logos, decorative symbols, scene, plinth, glow or shadow outside the object. True transparent background, one square PNG, single instrument only. Subject: a single silver steel orchestral triangle with its lower-right corner open, suspended by a short discreet black cord at top, with a short separate straight silver beater alongside. The three equal sides are straight, the corners subtly rounded. One triangle only; no stand. Broad enough metal rods to be recognizable at miniature size.",
+      "generation_path": "/Users/lancejones/.codex/generated_images/01a0fd42-5c69-7a23-a13a-0fca97d60127/exec-5131776c-2bce-4089-acc8-697b7170aa5a.png",
+      "style_references": [
+        "source/instrument-miniatures/imagegen/horn.png",
+        "source/instrument-miniatures/imagegen/cello.png",
+        "source/instrument-miniatures/imagegen/timpani.png"
+      ],
+      "file": "film/triangle.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "alpha_bbox": [
+        112,
+        19,
+        1186,
+        1166
+      ],
+      "sha256": "87ef377679e25c3d2b0c11fc6036a224a624cd461de2cf8114ef570e2d1445e4"
+    },
+    {
+      "id": "suspended-cymbal",
+      "prompt": "Use case: stylized-concept. One new instrument portrait for Mosso. Attached images are style references only: match warm sculpted 3D miniature finish, natural polished materials, broad readable silhouette and crisp studio highlights. Entire instrument centered with generous clear margin, three-quarter product view, physically recognizable simplified fittings, legible at tiny UI sizes. No humans, hands, words, logos, decorative symbols, scene, plinth, glow or shadow outside the object. True transparent background, one square PNG, single instrument only. Subject: ONE suspended orchestral crash cymbal on a compact dark-metal tripod stand: warm hammered bronze disk viewed from above at a slight angle, domed bell at center with small felt washer and wingnut, a slender chrome support and short tripod legs. Single disk, not a pair of hand cymbals or drum kit; full stand visible.",
+      "generation_path": "/Users/lancejones/.codex/generated_images/01a0fd42-5c69-7a23-a13a-0fca97d60127/exec-c3bb2813-7a95-4e2d-a5b9-5c059224bf7f.png",
+      "style_references": [
+        "source/instrument-miniatures/imagegen/horn.png",
+        "source/instrument-miniatures/imagegen/cello.png",
+        "source/instrument-miniatures/imagegen/timpani.png"
+      ],
+      "file": "film/suspended-cymbal.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "alpha_bbox": [
+        192,
+        81,
+        1086,
+        1186
+      ],
+      "sha256": "f695ddc6b937026e9f8cde16bc1199d1ca63b683794d89adf0dca7296e09a416"
+    },
+    {
+      "id": "tam-tam",
+      "prompt": "Use case: stylized-concept. One new instrument portrait for Mosso. Attached images are style references only: match warm sculpted 3D miniature finish, natural polished materials, broad readable silhouette and crisp studio highlights. Entire instrument centered with generous clear margin, three-quarter product view, physically recognizable simplified fittings, legible at tiny UI sizes. No humans, hands, words, logos, decorative symbols, scene, plinth, glow or shadow outside the object. True transparent background, one square PNG, single instrument only. Subject: a single large round bronze orchestral tam-tam with hammered dark-brown central disk and golden rim, hanging by two black cords in a compact dark rectangular rack. Broad FLAT center, no raised knob, no embossed pattern, no Asian text. Full freestanding frame, no mallet or person.",
+      "generation_path": "/Users/lancejones/.codex/generated_images/01a0fd42-5c69-7a23-a13a-0fca97d60127/exec-c709c308-ad87-4078-bc87-cca5f8375bf0.png",
+      "style_references": [
+        "source/instrument-miniatures/imagegen/horn.png",
+        "source/instrument-miniatures/imagegen/cello.png",
+        "source/instrument-miniatures/imagegen/timpani.png"
+      ],
+      "file": "film/tam-tam.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "alpha_bbox": [
+        70,
+        11,
+        1193,
+        1228
+      ],
+      "sha256": "c8ab22ec11f3e91b331d34601245ee75b757efe3a359367355218f88de02729c"
+    },
+    {
+      "id": "snare-drum",
+      "prompt": "Use case: stylized-concept. One new instrument portrait for Mosso. Attached images are style references only: match warm sculpted 3D miniature finish, natural polished materials, broad readable silhouette and crisp studio highlights. Entire instrument centered with generous clear margin, three-quarter product view, physically recognizable simplified fittings, legible at tiny UI sizes. No humans, hands, words, logos, decorative symbols, scene, plinth, glow or shadow outside the object. True transparent background, one square PNG, single instrument only. Subject: one concert snare drum in a compact three-quarter view, warm maple shallow cylindrical shell, ivory white drumhead, silver metal hoops and tension rods, visible fine snare wire strands underneath. No sticks, no marching harness, no stand. One drum only, full object, crisp contrast.",
+      "generation_path": "/Users/lancejones/.codex/generated_images/01a0fd42-5c69-7a23-a13a-0fca97d60127/exec-c1d69ff5-224f-4817-b1ce-bbc318946b66.png",
+      "style_references": [
+        "source/instrument-miniatures/imagegen/horn.png",
+        "source/instrument-miniatures/imagegen/cello.png",
+        "source/instrument-miniatures/imagegen/timpani.png"
+      ],
+      "file": "film/snare-drum.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "alpha_bbox": [
+        90,
+        259,
+        1211,
+        1032
+      ],
+      "sha256": "088d200a6d44486ed8130de8e63495bbdd4c4414e11e9b07c1f9200792225d65"
+    },
+    {
+      "id": "bass-drum",
+      "prompt": "Use case: stylized-concept. One new instrument portrait for Mosso. Attached images are style references only: match warm sculpted 3D miniature finish, natural polished materials, broad readable silhouette and crisp studio highlights. Entire instrument centered with generous clear margin, three-quarter product view, physically recognizable simplified fittings, legible at tiny UI sizes. No humans, hands, words, logos, decorative symbols, scene, plinth, glow or shadow outside the object. True transparent background, one square PNG, single instrument only. Subject: one orchestral concert bass drum, large deep cylindrical warm mahogany shell on a compact tilting dark-metal cradle, ivory white circular head facing almost toward camera, silver tension lugs along the shell, three-quarter perspective showing depth. Full drum and small cradle visible. No drum-kit hardware or foot pedal or beater.",
+      "generation_path": "/Users/lancejones/.codex/generated_images/01a0fd42-5c69-7a23-a13a-0fca97d60127/exec-0ff4081f-4ce3-49ed-abe0-95ba13702758.png",
+      "style_references": [
+        "source/instrument-miniatures/imagegen/horn.png",
+        "source/instrument-miniatures/imagegen/cello.png",
+        "source/instrument-miniatures/imagegen/timpani.png"
+      ],
+      "file": "film/bass-drum.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "alpha_bbox": [
+        165,
+        34,
+        1140,
+        1216
+      ],
+      "sha256": "8db598738943ea30aca286d8afb8eec61351e5fd5d3c09d558d7dfbb1d9b0252"
+    },
+    {
+      "id": "taiko",
+      "prompt": "Use case: stylized-concept. One new instrument portrait for Mosso. Attached images are style references only: match warm sculpted 3D miniature finish, natural polished materials, broad readable silhouette and crisp studio highlights. Entire instrument centered with generous clear margin, three-quarter product view, physically recognizable simplified fittings, legible at tiny UI sizes. No humans, hands, words, logos, decorative symbols, scene, plinth, glow or shadow outside the object. True transparent background, one square PNG, single instrument only. Subject: one Japanese nagado-daiko taiko drum in a compact dark wooden X cradle, barrel-shaped warm reddish-brown solid wood body, cream skin heads at both ends secured with black studs along rims, front head slightly angled upward toward viewer. Strong barrel silhouette. No rope lacing, no ornamentation, no sticks or person.",
+      "generation_path": "/Users/lancejones/.codex/generated_images/01a0fd42-5c69-7a23-a13a-0fca97d60127/exec-0ebbb6a2-39ab-45e4-9371-ed11606a107b.png",
+      "style_references": [
+        "source/instrument-miniatures/imagegen/horn.png",
+        "source/instrument-miniatures/imagegen/cello.png",
+        "source/instrument-miniatures/imagegen/timpani.png"
+      ],
+      "file": "film/taiko.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "alpha_bbox": [
+        182,
+        77,
+        1122,
+        1177
+      ],
+      "sha256": "04f46c51cd54fb13b3d56214e3c625a4dc5cee29baecf019034a09f9d2154cba"
+    },
+    {
+      "id": "tambourine",
+      "prompt": "Use case: stylized-concept. One new instrument portrait for Mosso. Attached images are style references only: match warm sculpted 3D miniature finish, natural polished materials, broad readable silhouette and crisp studio highlights. Entire instrument centered with generous clear margin, three-quarter product view, physically recognizable simplified fittings, legible at tiny UI sizes. No humans, hands, words, logos, decorative symbols, scene, plinth, glow or shadow outside the object. True transparent background, one square PNG, single instrument only. Subject: one orchestral tambourine, circular warm maple frame with an ivory skin head, paired silver jingle disks clearly visible in slots around the rim. Tilt it toward viewer to show both skin and frame depth. No handle, no extra instruments, no hand.",
+      "generation_path": "/Users/lancejones/.codex/generated_images/01a0fd42-5c69-7a23-a13a-0fca97d60127/exec-5e537dfd-6e5c-4e99-aa65-b64532f47ea9.png",
+      "style_references": [
+        "source/instrument-miniatures/imagegen/horn.png",
+        "source/instrument-miniatures/imagegen/cello.png",
+        "source/instrument-miniatures/imagegen/timpani.png"
+      ],
+      "file": "film/tambourine.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "alpha_bbox": [
+        103,
+        130,
+        1199,
+        1083
+      ],
+      "sha256": "6366d31a0530a304f056852f9a399ee38effe2120a4bf698f40c6a57113dbfc7"
+    },
+    {
+      "id": "bagpipes",
+      "prompt": "Use case: stylized-concept. One new instrument portrait for Mosso. Attached images are style references only: match warm sculpted 3D miniature finish, natural polished materials, broad readable silhouette and crisp studio highlights. Entire instrument centered with generous clear margin, three-quarter product view, physically recognizable simplified fittings, legible at tiny UI sizes. No humans, hands, words, logos, decorative symbols, scene, plinth, glow or shadow outside the object. True transparent background, one square PNG, single instrument only. Subject: one set of Scottish Highland bagpipes, three tall dark ebony drone pipes rising from a rich forest-green fabric-covered airbag, short blowpipe and descending chanter, ivory ferrules and restrained gold trim. Clear compact silhouette, recognizable separate drones and bag; no human, tartan background, tassels or crest.",
+      "generation_path": "/Users/lancejones/.codex/generated_images/01a0fd42-5c69-7a23-a13a-0fca97d60127/exec-c62b1541-c3d7-40fc-b5b3-665a5e1c22ca.png",
+      "style_references": [
+        "source/instrument-miniatures/imagegen/horn.png",
+        "source/instrument-miniatures/imagegen/cello.png",
+        "source/instrument-miniatures/imagegen/timpani.png"
+      ],
+      "file": "film/bagpipes.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "alpha_bbox": [
+        107,
+        6,
+        1159,
+        1220
+      ],
+      "sha256": "33d91a0458cc76626dfe891a15d919a984358f2ddc097108c1aa72a8d2967bd6"
+    },
+    {
+      "id": "piccolo",
+      "prompt": "Use case: stylized-concept. One new instrument portrait for Mosso. Attached images are style references only: match warm sculpted 3D miniature finish, natural polished materials, broad readable silhouette and crisp studio highlights. Entire instrument centered with generous clear margin, three-quarter product view, physically recognizable simplified fittings, legible at tiny UI sizes. No humans, hands, words, logos, decorative symbols, scene, plinth, glow or shadow outside the object. True transparent background, one square PNG, single instrument only. Subject: one orchestral piccolo, short black grenadilla wooden body, silver headjoint with lateral oval embouchure hole and lip plate, silver keys. Hold instrument diagonally from upper left to lower right to reveal its transverse flute shape. Stubby compact proportions distinct from a full flute or recorder, no bell flare, no reed.",
+      "generation_path": "/Users/lancejones/.codex/generated_images/01a0fd42-5c69-7a23-a13a-0fca97d60127/exec-ceccce7c-07e8-4938-9723-4b01bc738db9.png",
+      "style_references": [
+        "source/instrument-miniatures/imagegen/clarinet.png",
+        "source/instrument-miniatures/imagegen/bassoon.png",
+        "source/instrument-miniatures/imagegen/horn.png"
+      ],
+      "file": "film/piccolo.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "alpha_bbox": [
+        52,
+        62,
+        1192,
+        1199
+      ],
+      "sha256": "d851b5282fe07b406611ab60a5a36211683fdfe4c0aacc9e1d9a1f2b2b84ff77"
+    },
+    {
+      "id": "sopilka",
+      "prompt": "Use case: stylized-concept. One new instrument portrait for Mosso. Attached images are style references only: match warm sculpted 3D miniature finish, natural polished materials, broad readable silhouette and crisp studio highlights. Entire instrument centered with generous clear margin, three-quarter product view, physically recognizable simplified fittings, legible at tiny UI sizes. No humans, hands, words, logos, decorative symbols, scene, plinth, glow or shadow outside the object. True transparent background, one square PNG, single instrument only. Subject: one Ukrainian chromatic sopilka, a simple light honey-brown wooden end-blown folk flute, straight narrow cylindrical body with ten dark finger holes around its length, a small whistle window below the top end and a subtle bevel at mouthpiece. No metal keys, no flared bell, no reed, no side flute mouthplate. Upright with a slight angle; warmly sculpted wood, restrained turned rings.",
+      "generation_path": "/Users/lancejones/.codex/generated_images/01a0fd42-5c69-7a23-a13a-0fca97d60127/exec-1d270866-f179-48c4-8497-28b02d765245.png",
+      "style_references": [
+        "source/instrument-miniatures/imagegen/clarinet.png",
+        "source/instrument-miniatures/imagegen/bassoon.png",
+        "source/instrument-miniatures/imagegen/horn.png"
+      ],
+      "file": "film/sopilka.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "alpha_bbox": [
+        506,
+        32,
+        760,
+        1221
+      ],
+      "sha256": "2f396c5de163f9bd896942e7abd29dbe43e22464951a4c20c26b2041afdeedbf"
+    },
+    {
+      "id": "contrabass-clarinet",
+      "prompt": "Use case: stylized-concept. One new instrument portrait for Mosso. Attached images are style references only: match warm sculpted 3D miniature finish, natural polished materials, broad readable silhouette and crisp studio highlights. Entire instrument centered with generous clear margin, three-quarter product view, physically recognizable simplified fittings, legible at tiny UI sizes. No humans, hands, words, logos, decorative symbols, scene, plinth, glow or shadow outside the object. True transparent background, one square PNG, single instrument only. Subject: one orchestral B-flat contrabass clarinet of the rosewood folded kind: very long reddish dark wooden body with dense large silver keys, thick silver tube curves into a U at top and a broad silver upturned bell at bottom, short black reed mouthpiece on curved silver neck near top. Compact upright folded silhouette, recognizable huge clarinet, not saxophone or bassoon. Entire instrument, no stand or human.",
+      "generation_path": "/Users/lancejones/.codex/generated_images/01a0fd42-5c69-7a23-a13a-0fca97d60127/exec-37460739-24c1-48e6-8111-6bb880cf6039.png",
+      "style_references": [
+        "source/instrument-miniatures/imagegen/clarinet.png",
+        "source/instrument-miniatures/imagegen/bassoon.png",
+        "source/instrument-miniatures/imagegen/horn.png"
+      ],
+      "file": "film/contrabass-clarinet.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "alpha_bbox": [
+        327,
+        7,
+        1003,
+        1229
+      ],
+      "sha256": "96b99eafe4df30a0b5c6b1d0f56009aa862f975d19af4f4014a9844a635f516e"
+    },
+    {
+      "id": "contrabassoon",
+      "prompt": "Use case: stylized-concept. One new instrument portrait for Mosso. Attached images are style references only: match warm sculpted 3D miniature finish, natural polished materials, broad readable silhouette and crisp studio highlights. Entire instrument centered with generous clear margin, three-quarter product view, physically recognizable simplified fittings, legible at tiny UI sizes. No humans, hands, words, logos, decorative symbols, scene, plinth, glow or shadow outside the object. True transparent background, one square PNG, single instrument only. Subject: one orchestral contrabassoon, three long parallel reddish maple bore sections folded back by two conspicuous shiny silver U-bends, round silver key pads, short crooked silver bocal with tiny exposed tan double reed, downturned silver bell near top. Heavy compact upright folded silhouette distinct from a straight bassoon, anatomically recognizable, full instrument including support spike.",
+      "generation_path": "/Users/lancejones/.codex/generated_images/01a0fd42-5c69-7a23-a13a-0fca97d60127/exec-3566e761-8a96-42f5-b69c-cbeaba16534f.png",
+      "style_references": [
+        "source/instrument-miniatures/imagegen/clarinet.png",
+        "source/instrument-miniatures/imagegen/bassoon.png",
+        "source/instrument-miniatures/imagegen/horn.png"
+      ],
+      "file": "film/contrabassoon.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "alpha_bbox": [
+        243,
+        5,
+        1012,
+        1247
+      ],
+      "sha256": "4f42a017bb462b3ab40820c2a88c4583687805edc07e49a3a24a2392d406abc7"
+    },
+    {
+      "id": "vibraphone",
+      "prompt": "Use case: stylized-concept. Create one new transparent PNG instrument portrait for the Mosso classical music player. Attached references are style only: match warm sculpted 3D miniature finish, natural polished materials, readable silhouette and crisp studio highlights. Subject: ONE accurate orchestral vibraphone, complete instrument including its compact wheeled dark-metal frame. Two chromatic rows of satin silver aluminum bars arranged as a keyboard, gold vertical resonator tubes below them, a visible central sustain pedal and simple crossbars, subtle motor housing at one end. Seen in a slightly elevated front three-quarter view so bars and resonators are clear. This is a full-size vibraphone, not the small tabletop glockenspiel in the reference. Simplified believable structure, distinguishable at miniature UI scale. Centered with generous margin. No humans, hands, text, logo, scene, plinth, mallets, external glow, or ground shadow. True transparent background. One square PNG, single instrument only.",
+      "generation_path": "/Users/lancejones/.codex/generated_images/01a0fd42-5c69-7a23-a13a-0fca97d60127/exec-edd63aa0-b372-40be-aa41-7abf5bbb72d5.png",
+      "style_references": [
+        "source/instrument-miniatures/film/glockenspiel.png",
+        "source/instrument-miniatures/imagegen/horn.png"
+      ],
+      "file": "film/vibraphone.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "alpha_bbox": [
+        0,
+        180,
+        1240,
+        1214
+      ],
+      "sha256": "85de04479248584a6f7c767657d5b57433da88a9d5b903f7ffae76437054cccd"
+    },
+    {
+      "id": "bass-clarinet",
+      "prompt": "Use case: stylized-concept. Create one new transparent PNG instrument portrait for the Mosso classical music player. Attached clarinet image is STYLE only: warm sculpted 3D miniature finish, black polished wood, silver keywork, readable simplified silhouette, crisp studio highlights. Subject: ONE orchestral B-flat BASS CLARINET. Its body is a long straight vertical black wooden cylinder with silver keys, a curved silver gooseneck at top leading to a black mouthpiece, and a gently upward-curving silver bell at bottom. Include a discreet short support peg. Full tall upright instrument, front three-quarter view, all parts within frame with generous margin. Distinct from soprano clarinet and contrabass clarinet: no giant folded metal body, no saxophone body. Simplified believable fittings, recognizable tiny UI portrait. No humans, hands, text, logos, mallets, backdrop, plinth, external glow or ground shadow. True transparent background, square PNG, one instrument only.",
+      "generation_path": "/Users/lancejones/.codex/generated_images/01a0fd42-5c69-7a23-a13a-0fca97d60127/exec-43a5833c-d91d-430d-8033-df57504ba68d.png",
+      "style_references": [
+        "source/instrument-miniatures/imagegen/clarinet.png"
+      ],
+      "file": "film/bass-clarinet.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "alpha_bbox": [
+        91,
+        11,
+        1210,
+        1222
+      ],
+      "sha256": "7d92b4c1c3f1261e7fee95d048df7265ed450708ce22f876e4892fe5428cdeb6"
+    }
+  ]
+}

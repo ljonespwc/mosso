@@ -18,11 +18,13 @@ from scipy import signal, ndimage
 RATE = 22050
 HOP = 441
 STEP = HOP / RATE
+PITCH_MIN = 24
+PITCH_MAX = 108  # Includes the E.T. glockenspiel's sounding pitches above MIDI 100.
 
 
 def acoustic_features(audio, cache):
     digest = hashlib.sha256(audio.read_bytes()).hexdigest()
-    path = cache / f'acoustic-v2-{digest[:16]}.npz'
+    path = cache / f'acoustic-v3-{digest[:16]}.npz'
     if path.exists():
         saved = np.load(path)
         return saved['features'], saved['times'], saved['pitches'], digest
@@ -33,7 +35,7 @@ def acoustic_features(audio, cache):
                                       noverlap=4096-HOP, boundary='zeros')
     magnitude = np.abs(spectrum).astype(np.float32)
     del spectrum
-    pitches = np.arange(24, 101)
+    pitches = np.arange(PITCH_MIN, PITCH_MAX + 1)
     templates = np.zeros((len(freq), len(pitches)), np.float32)
     for index, fundamental in enumerate(440*2**((pitches-69)/12)):
         for harmonic in range(1, 9):

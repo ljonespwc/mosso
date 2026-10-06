@@ -1,0 +1,220 @@
+{
+  "date": "2026-10-05",
+  "mode": "built-in image_gen",
+  "status": "Local options, not selected or published",
+  "assets": [
+    {
+      "id": "superman-c1",
+      "piece": "superman",
+      "type": "card",
+      "title": "Scarlet and sky",
+      "prompt": "Use case: stylized-concept. Asset: a finished square 1:1 homepage music-card illustration for Mosso, one image only. Premium cinematic 3D/VFX realism and carefully composed cover art; strong, immediately readable subject at thumbnail size, rich luminous color against deep near-black edges, refined tactile materials, restrained atmosphere. Original composition, not a recreation of an existing movie poster. Full image with generous breathing room around the subject. No page layout, title, captions, credits, UI, watermarks, borders, or typography (except an explicitly requested in-world emblem). Highest available native resolution. An elegant sculptural sweep of rich scarlet cape fabric floating in wind against deep midnight-blue woven fabric. No person, symbol, shield or emblem. Red fabric arches upward like a wing in one simple beautiful gesture, with subtle golden sunlight lighting its edge. The red and blue of heroic flight, tactile silk and wool, an iconic simple premium still life, deep black corners. Entire sweep fits within frame."
+    },
+    {
+      "id": "et-c1",
+      "piece": "et",
+      "type": "card",
+      "title": "Across the moon",
+      "prompt": "Use case: stylized-concept. Asset: a finished square 1:1 homepage music-card illustration for Mosso, one image only. Premium cinematic 3D/VFX realism and carefully composed cover art; strong, immediately readable subject at thumbnail size, rich luminous color against deep near-black edges, refined tactile materials, restrained atmosphere. Original composition, not a recreation of an existing movie poster. Full image with generous breathing room around the subject. No page layout, title, captions, credits, UI, watermarks, borders, or typography (except an explicitly requested in-world emblem). Highest available native resolution. E.T. the Extra-Terrestrial: a child on a BMX bicycle with E.T. sitting inside a front basket, both flying through the night. A crisp recognizable dark bicycle-and-riders silhouette placed slightly right of center in front of an enormous detailed luminous ivory full moon. Bicycle and both wheels fully inside frame. Midnight indigo sky, delicate blue haze, tiny dark pine treetops far below. Wonder, lift and gentle magic. Original camera angle, three-quarter side view rather than an exact poster recreation."
+    },
+    {
+      "id": "dragon-c1",
+      "piece": "dragon",
+      "type": "card",
+      "title": "The sapphire dragon",
+      "prompt": "Use case: stylized-concept. Asset: a finished square 1:1 homepage music-card illustration for Mosso, one image only. Premium cinematic 3D/VFX realism and carefully composed cover art; strong, immediately readable subject at thumbnail size, rich luminous color against deep near-black edges, refined tactile materials, restrained atmosphere. Original composition, not a recreation of an existing movie poster. Full image with generous breathing room around the subject. No page layout, title, captions, credits, UI, watermarks, borders, or typography (except an explicitly requested in-world emblem). Highest available native resolution. An original majestic sapphire-blue dragon head-and-shoulders portrait with golden amber eyes, long elegant face, slender warm copper swept-back horns and intricate fine mineral-blue scales. Design a distinct original fantasy creature, not Toothless or a Night Fury and not an existing film character. Calm intelligence and adventurous spirit, blue-green mist and amber dawn rim lighting, deep near-black sea-blue background. Recognizable dragon anatomy, graceful and inviting."
+    },
+    {
+      "id": "superman-c2",
+      "piece": "superman",
+      "type": "card",
+      "title": "Ice and light",
+      "prompt": "Use case: stylized-concept. Asset: a finished square 1:1 homepage music-card illustration for Mosso, one image only. Premium cinematic 3D/VFX realism and carefully composed cover art; strong, immediately readable subject at thumbnail size, rich luminous color against deep near-black edges, refined tactile materials, restrained atmosphere. Original composition, not a recreation of an existing movie poster. Full image with generous breathing room around the subject. No page layout, title, captions, credits, UI, watermarks, borders, or typography (except an explicitly requested in-world emblem). Highest available native resolution. A magnificent original sculptural cluster of long translucent icy quartz crystals rising from dark blue glacial water, luminous pale-cyan facets and a warm tiny sunrise reflection. Camera low and close so the central crystal structure reads like an elegant iconic object. Near-black navy background, extraordinary realistic refraction, clean sharp geometry, no superhero, no person, no emblem. Serene Arctic grandeur, original fantasy crystal architecture."
+    },
+    {
+      "id": "et-c2",
+      "piece": "et",
+      "type": "card",
+      "title": "A little light",
+      "prompt": "Use case: stylized-concept. Asset: a finished square 1:1 homepage music-card illustration for Mosso, one image only. Premium cinematic 3D/VFX realism and carefully composed cover art; strong, immediately readable subject at thumbnail size, rich luminous color against deep near-black edges, refined tactile materials, restrained atmosphere. Original composition, not a recreation of an existing movie poster. Full image with generous breathing room around the subject. No page layout, title, captions, credits, UI, watermarks, borders, or typography (except an explicitly requested in-world emblem). Highest available native resolution. An intimate magical close-up of E.T.'s distinctive long brown wrinkled alien hand, index fingertip glowing warm amber, reaching toward a child's small human fingertip. The two fingertips are nearly touching at the central bright focal point. Anatomically coherent hands, soft tactile skin, five human fingers, alien hand partially framed naturally. Amber light softly illuminates the fingertips, surrounded by deep midnight blue and a faint field of stars. Tender, luminous, beautifully simple and unmistakably E.T. No faces."
+    },
+    {
+      "id": "dragon-c2",
+      "piece": "dragon",
+      "type": "card",
+      "title": "The first flight",
+      "prompt": "Use case: stylized-concept. Asset: a finished square 1:1 homepage music-card illustration for Mosso, one image only. Premium cinematic 3D/VFX realism and carefully composed cover art; strong, immediately readable subject at thumbnail size, rich luminous color against deep near-black edges, refined tactile materials, restrained atmosphere. Original composition, not a recreation of an existing movie poster. Full image with generous breathing room around the subject. No page layout, title, captions, credits, UI, watermarks, borders, or typography (except an explicitly requested in-world emblem). Highest available native resolution. An original sapphire-blue dragon with slender copper swept-back horns, a long elegant face and fine scales, carrying a tiny adult female explorer in a simple leather saddle, soaring in a gentle banking turn above northern sea cliffs. Entire dragon fits inside square with safe margins, two batlike wings, four legs tucked under body and one long plain tapered tail. No red prosthetic tail fin. Not Toothless, not a Night Fury, no existing characters. Golden sun through blue wing membranes, one strong graceful diagonal silhouette, exhilarating original fantasy flight."
+    },
+    {
+      "id": "superman-c3",
+      "piece": "superman",
+      "type": "card",
+      "title": "The city globe",
+      "prompt": "Use case: stylized-concept. Asset: a finished square 1:1 homepage music-card illustration for Mosso, one image only. Premium cinematic 3D/VFX realism and carefully composed cover art; strong, immediately readable subject at thumbnail size, rich luminous color against deep near-black edges, refined tactile materials, restrained atmosphere. Original composition, not a recreation of an existing movie poster. Full image with generous breathing room around the subject. No page layout, title, captions, credits, UI, watermarks, borders, or typography (except an explicitly requested in-world emblem). Highest available native resolution. A large exquisite warm-gold armillary globe sculpture crowning an original Art Deco skyscraper, seen close up from above at blue hour. No lettering or signage anywhere. Sculptural longitude and latitude rings and golden continents clearly legible, deep sapphire city and warm window lights far below. Original building and composition, no superhero, no character, no logo. A heroic gleaming city monument, strong circular shape against dark blue atmosphere."
+    },
+    {
+      "id": "et-c3",
+      "piece": "et",
+      "type": "card",
+      "title": "Home, and a flower",
+      "prompt": "Use case: stylized-concept. Asset: a finished square 1:1 homepage music-card illustration for Mosso, one image only. Premium cinematic 3D/VFX realism and carefully composed cover art; strong, immediately readable subject at thumbnail size, rich luminous color against deep near-black edges, refined tactile materials, restrained atmosphere. Original composition, not a recreation of an existing movie poster. Full image with generous breathing room around the subject. No page layout, title, captions, credits, UI, watermarks, borders, or typography (except an explicitly requested in-world emblem). Highest available native resolution. E.T. the Extra-Terrestrial shown in a tender three-quarter chest-up portrait, recognizable warm brown textured skin, long neck, broad gentle face, large soulful blue eyes. He is beside a small terracotta pot of delicate white flowers, softly lit from within the scene. A gentle amber heart glow and blue moonlight give shape, no hard horror shadows. Near-black midnight blue woodland background softly out of focus. Warm, curious, inviting, detailed cinematic creature realism. No actor likeness or film title."
+    },
+    {
+      "id": "dragon-c3",
+      "piece": "dragon",
+      "type": "card",
+      "title": "Trust",
+      "prompt": "Use case: stylized-concept. Asset: a finished square 1:1 homepage music-card illustration for Mosso, one image only. Premium cinematic 3D/VFX realism and carefully composed cover art; strong, immediately readable subject at thumbnail size, rich luminous color against deep near-black edges, refined tactile materials, restrained atmosphere. Original composition, not a recreation of an existing movie poster. Full image with generous breathing room around the subject. No page layout, title, captions, credits, UI, watermarks, borders, or typography (except an explicitly requested in-world emblem). Highest available native resolution. An original sapphire-blue dragon with long elegant snout, one golden amber eye and slender copper swept-back horns in close three-quarter profile, calmly accepting a human hand on its nose. Only the adult's hand and a little sleeve visible, no face. Fine blue mineral-like scales and warm rim lighting, deep charcoal backdrop. Quiet trust, gentle intelligence, premium cinematic creature portrait. A distinct original creature, not Toothless, not a Night Fury or an existing movie character."
+    },
+    {
+      "id": "superman-b1",
+      "piece": "superman",
+      "type": "background",
+      "title": "The city at first light",
+      "prompt": "Use case: stylized-concept. Asset: one finished ultra-wide 16:9 landscape still for a music player's background, maximum available native detail. Photoreal feature-film VFX environmental art, beautiful coherent landscape, atmospheric depth, realistic lighting and material detail, sophisticated rich color. The scene must be recognizable even under a dark translucent player overlay: broad simple masses, luminous focal areas, calmer middle sky/water and minimal fine clutter. Keep the whole image naturally lit; do NOT bake in a black UI overlay. Original composition, no title, writing, logo, credits, watermark, interface, notation, or frame. An original spectacular hopeful Art Deco city seen from very high above a broad river at golden sunrise. Elegant towers and stepped skyscrapers, varied heights, one tall needle-topped tower on the right. Low sweeping clouds and broad blue-gold river open the central view. No superhero, no characters, no emblems, no lettering, no real branded landmarks. Utopian scale and warm sunlight. Horizon slightly below middle; sky and river have calm expanses, architecture crisp but not noisy."
+    },
+    {
+      "id": "superman-b2",
+      "piece": "superman",
+      "type": "background",
+      "title": "The crystal sanctuary",
+      "prompt": "Use case: stylized-concept. Asset: one finished ultra-wide 16:9 landscape still for a music player's background, maximum available native detail. Photoreal feature-film VFX environmental art, beautiful coherent landscape, atmospheric depth, realistic lighting and material detail, sophisticated rich color. The scene must be recognizable even under a dark translucent player overlay: broad simple masses, luminous focal areas, calmer middle sky/water and minimal fine clutter. Keep the whole image naturally lit; do NOT bake in a black UI overlay. Original composition, no title, writing, logo, credits, watermark, interface, notation, or frame. An original immense Arctic fantasy landscape at blue twilight: beautiful towering translucent pale-blue quartz formations rise like natural crystalline cathedrals on the right, reflected in still dark icy water and enclosed by pristine snowfields. Broad calm foreground water and open midnight-blue sky, distant snowy mountains, subtle green aurora and a pale warm horizon. No person, no superhero, no logos, no existing film location. Majestic serene natural crystal wonder, credible refraction without distracting neon."
+    },
+    {
+      "id": "et-b1",
+      "piece": "et",
+      "type": "background",
+      "title": "The forest clearing",
+      "prompt": "Use case: stylized-concept. Asset: one finished ultra-wide 16:9 landscape still for a music player's background, maximum available native detail. Photoreal feature-film VFX environmental art, beautiful coherent landscape, atmospheric depth, realistic lighting and material detail, sophisticated rich color. The scene must be recognizable even under a dark translucent player overlay: broad simple masses, luminous focal areas, calmer middle sky/water and minimal fine clutter. Keep the whole image naturally lit; do NOT bake in a black UI overlay. Original composition, no title, writing, logo, credits, watermark, interface, notation, or frame. E.T.'s magical redwood forest at night. Tall ancient Californian redwood trees frame a broad quiet clearing, graceful rounded spaceship with warm golden doorway and several small warm lights rests toward the right in the middle distance. A very small recognizable E.T. silhouette stands in the light nearby. Blue moonbeams, delicate ground fog, ferns near frame edges, amber light pooling on woodland earth. Wonder and welcome, not horror or a military landing. Quiet broad fog and shaded clearing through the center, cinematic realistic trees and spacecraft materials."
+    },
+    {
+      "id": "et-b2",
+      "piece": "et",
+      "type": "background",
+      "title": "One last ride home",
+      "prompt": "Use case: stylized-concept. Asset: one finished ultra-wide 16:9 landscape still for a music player's background, maximum available native detail. Photoreal feature-film VFX environmental art, beautiful coherent landscape, atmospheric depth, realistic lighting and material detail, sophisticated rich color. The scene must be recognizable even under a dark translucent player overlay: broad simple masses, luminous focal areas, calmer middle sky/water and minimal fine clutter. Keep the whole image naturally lit; do NOT bake in a black UI overlay. Original composition, no title, writing, logo, credits, watermark, interface, notation, or frame. E.T.'s California suburb seen from a high hillside at dusk becoming night: softly glowing suburban lights in a broad valley, dark pine ridges along the lower edge, immense blue-indigo sky and a large luminous full moon in upper-right third. A tiny yet crisply recognizable bicycle carrying a child and E.T. in its front basket flies across the moon; complete silhouette, side view, no close-up faces. Original panoramic composition with moon off center and generous tranquil twilight gradients across left and middle. Tender, expansive, magical, tiny warm house lights and cool lavender atmosphere."
+    },
+    {
+      "id": "dragon-b1",
+      "piece": "dragon",
+      "type": "background",
+      "title": "The island kingdom",
+      "prompt": "Use case: stylized-concept. Asset: one finished ultra-wide 16:9 landscape still for a music player's background, maximum available native detail. Photoreal feature-film VFX environmental art, beautiful coherent landscape, atmospheric depth, realistic lighting and material detail, sophisticated rich color. The scene must be recognizable even under a dark translucent player overlay: broad simple masses, luminous focal areas, calmer middle sky/water and minimal fine clutter. Keep the whole image naturally lit; do NOT bake in a black UI overlay. Original composition, no title, writing, logo, credits, watermark, interface, notation, or frame. A spectacular original northern fantasy island archipelago with steep emerald sea cliffs, waterfalls, sea stacks and a small timber and turf-roof seafaring village on the far right promontory. Golden morning sun crosses a broad calm turquoise inlet through the center. A sapphire-blue dragon with slender copper horns and a tiny adult female saddle rider glides in the right middle distance, wings open, plain tapered tail, no red tail fin. Original creature and landscape, no existing film characters or locations. Huge scale, atmospheric believable world, architectural details restrained."
+    },
+    {
+      "id": "dragon-b2",
+      "piece": "dragon",
+      "type": "background",
+      "title": "Above the clouds",
+      "prompt": "Use case: stylized-concept. Asset: one finished ultra-wide 16:9 landscape still for a music player's background, maximum available native detail. Photoreal feature-film VFX environmental art, beautiful coherent landscape, atmospheric depth, realistic lighting and material detail, sophisticated rich color. The scene must be recognizable even under a dark translucent player overlay: broad simple masses, luminous focal areas, calmer middle sky/water and minimal fine clutter. Keep the whole image naturally lit; do NOT bake in a black UI overlay. Original composition, no title, writing, logo, credits, watermark, interface, notation, or frame. An exhilarating original fantasy aerial view across emerald sea stacks and sheer northern islands emerging from a low soft cloud sea. Golden cloud edges, blue distant mountains, magnificent sense of height. On the right third an original sapphire-blue dragon with copper swept-back horns carries a tiny adult female explorer, banking gently with two wings, four legs tucked, long tapered tail. Not Toothless or a Night Fury, no prosthetic red tail fin. Dragon is medium-small so the landscape dominates. Broad calm cloud and sky areas through center-left. Freedom, wonder, sea-blue and gold."
+    }
+  ],
+  "initialPrompts": [
+    {
+      "id": "superman-c1",
+      "piece": "superman",
+      "type": "card",
+      "title": "The shield",
+      "prompt": "Use case: stylized-concept. Asset: a finished square 1:1 homepage music-card illustration for Mosso, one image only. Premium cinematic 3D/VFX realism and carefully composed cover art; strong, immediately readable subject at thumbnail size, rich luminous color against deep near-black edges, refined tactile materials, restrained atmosphere. Original composition, not a recreation of an existing movie poster. Full image with generous breathing room around the subject. No page layout, title, captions, credits, UI, watermarks, borders, or typography (except an explicitly requested in-world emblem). Highest available native resolution. A large classic Superman S shield, the instantly recognizable red S within a golden yellow pentagonal shield, centered and facing almost straight toward the viewer. Beautiful raised red enamel and subtly brushed warm gold, substantial but not a chunky toy. Deep midnight-blue woven cape-like fabric behind it, a little red cape fabric gathering along the lower edge. Warm cinematic edge light, immaculate silhouette, elegant emblem fills about 60 percent of frame. The only graphic is the Superman S shield itself."
+    },
+    {
+      "id": "et-c1",
+      "piece": "et",
+      "type": "card",
+      "title": "Across the moon",
+      "prompt": "Use case: stylized-concept. Asset: a finished square 1:1 homepage music-card illustration for Mosso, one image only. Premium cinematic 3D/VFX realism and carefully composed cover art; strong, immediately readable subject at thumbnail size, rich luminous color against deep near-black edges, refined tactile materials, restrained atmosphere. Original composition, not a recreation of an existing movie poster. Full image with generous breathing room around the subject. No page layout, title, captions, credits, UI, watermarks, borders, or typography (except an explicitly requested in-world emblem). Highest available native resolution. E.T. the Extra-Terrestrial: a child on a BMX bicycle with E.T. sitting inside a front basket, both flying through the night. A crisp recognizable dark bicycle-and-riders silhouette placed slightly right of center in front of an enormous detailed luminous ivory full moon. Bicycle and both wheels fully inside frame. Midnight indigo sky, delicate blue haze, tiny dark pine treetops far below. Wonder, lift and gentle magic. Original camera angle, three-quarter side view rather than an exact poster recreation."
+    },
+    {
+      "id": "dragon-c1",
+      "piece": "dragon",
+      "type": "card",
+      "title": "A dragon you know",
+      "prompt": "Use case: stylized-concept. Asset: a finished square 1:1 homepage music-card illustration for Mosso, one image only. Premium cinematic 3D/VFX realism and carefully composed cover art; strong, immediately readable subject at thumbnail size, rich luminous color against deep near-black edges, refined tactile materials, restrained atmosphere. Original composition, not a recreation of an existing movie poster. Full image with generous breathing room around the subject. No page layout, title, captions, credits, UI, watermarks, borders, or typography (except an explicitly requested in-world emblem). Highest available native resolution. Toothless, the black Night Fury dragon from How to Train Your Dragon, a beautifully expressive head-and-shoulders portrait. Wide-set luminous green catlike eyes, broad smooth rounded snout, small head fins, fine black scales; friendly intelligent curiosity rather than snarling. Rich teal rim lighting on one side and a warm dawn reflection on the other. Near-black sea-green background, subtle ocean mist. Detailed feature-film-quality creature rendering, strong recognizable face, charming not a generic spiky dragon."
+    },
+    {
+      "id": "superman-c2",
+      "piece": "superman",
+      "type": "card",
+      "title": "Up into the light",
+      "prompt": "Use case: stylized-concept. Asset: a finished square 1:1 homepage music-card illustration for Mosso, one image only. Premium cinematic 3D/VFX realism and carefully composed cover art; strong, immediately readable subject at thumbnail size, rich luminous color against deep near-black edges, refined tactile materials, restrained atmosphere. Original composition, not a recreation of an existing movie poster. Full image with generous breathing room around the subject. No page layout, title, captions, credits, UI, watermarks, borders, or typography (except an explicitly requested in-world emblem). Highest available native resolution. Superman seen from behind, blue suit and a long rich scarlet cape spread in the rushing air, rising above a vast bank of sunlit clouds. Small but clearly recognizable heroic figure occupies the central half of the image; no visible actor likeness. Red cape is the dramatic sculptural focal point and contrasts against luminous deep blue sky. Gold dawn light at the lower horizon and deep blue-dark corners. Hopeful, soaring, elegant, no battle or debris."
+    },
+    {
+      "id": "et-c2",
+      "piece": "et",
+      "type": "card",
+      "title": "A little light",
+      "prompt": "Use case: stylized-concept. Asset: a finished square 1:1 homepage music-card illustration for Mosso, one image only. Premium cinematic 3D/VFX realism and carefully composed cover art; strong, immediately readable subject at thumbnail size, rich luminous color against deep near-black edges, refined tactile materials, restrained atmosphere. Original composition, not a recreation of an existing movie poster. Full image with generous breathing room around the subject. No page layout, title, captions, credits, UI, watermarks, borders, or typography (except an explicitly requested in-world emblem). Highest available native resolution. An intimate magical close-up of E.T.'s distinctive long brown wrinkled alien hand, index fingertip glowing warm amber, reaching toward a child's small human fingertip. The two fingertips are nearly touching at the central bright focal point. Anatomically coherent hands, soft tactile skin, five human fingers, alien hand partially framed naturally. Amber light softly illuminates the fingertips, surrounded by deep midnight blue and a faint field of stars. Tender, luminous, beautifully simple and unmistakably E.T. No faces."
+    },
+    {
+      "id": "dragon-c2",
+      "piece": "dragon",
+      "type": "card",
+      "title": "The first flight",
+      "prompt": "Use case: stylized-concept. Asset: a finished square 1:1 homepage music-card illustration for Mosso, one image only. Premium cinematic 3D/VFX realism and carefully composed cover art; strong, immediately readable subject at thumbnail size, rich luminous color against deep near-black edges, refined tactile materials, restrained atmosphere. Original composition, not a recreation of an existing movie poster. Full image with generous breathing room around the subject. No page layout, title, captions, credits, UI, watermarks, borders, or typography (except an explicitly requested in-world emblem). Highest available native resolution. Toothless, the sleek black Night Fury from How to Train Your Dragon, carrying a small seated Viking teenage rider in saddle, soaring in a dynamic gentle banking turn above blue-green northern sea cliffs. Entire dragon silhouette fits inside square with safe margins: two great batlike wings, four legs tucked under body, long tail with distinctive small red prosthetic tail fin. Sun glows through the wing membrane edges. Cinematic feature-animation creature realism, richly textured dark scales, a strong graceful diagonal silhouette. Exhilarating flight without visual clutter. Rider too small for detailed human face."
+    },
+    {
+      "id": "superman-c3",
+      "piece": "superman",
+      "type": "card",
+      "title": "Above Metropolis",
+      "prompt": "Use case: stylized-concept. Asset: a finished square 1:1 homepage music-card illustration for Mosso, one image only. Premium cinematic 3D/VFX realism and carefully composed cover art; strong, immediately readable subject at thumbnail size, rich luminous color against deep near-black edges, refined tactile materials, restrained atmosphere. Original composition, not a recreation of an existing movie poster. Full image with generous breathing room around the subject. No page layout, title, captions, credits, UI, watermarks, borders, or typography (except an explicitly requested in-world emblem). Highest available native resolution. Superman's world expressed as an exquisite city landmark: the large warm-gold metal ringed globe atop the Daily Planet building, without any lettering, seen high above a vast Art Deco Metropolis skyline at blue hour. A small unmistakable blue-suited superhero with a flowing bright red cape flies past the globe, lit by a shaft of golden evening light. Globe is the large sculptural central subject, deep sapphire city and warm windows below. Sophisticated architectural VFX realism, no busy advertisements or signage."
+    },
+    {
+      "id": "et-c3",
+      "piece": "et",
+      "type": "card",
+      "title": "Home, and a flower",
+      "prompt": "Use case: stylized-concept. Asset: a finished square 1:1 homepage music-card illustration for Mosso, one image only. Premium cinematic 3D/VFX realism and carefully composed cover art; strong, immediately readable subject at thumbnail size, rich luminous color against deep near-black edges, refined tactile materials, restrained atmosphere. Original composition, not a recreation of an existing movie poster. Full image with generous breathing room around the subject. No page layout, title, captions, credits, UI, watermarks, borders, or typography (except an explicitly requested in-world emblem). Highest available native resolution. E.T. the Extra-Terrestrial shown in a tender three-quarter chest-up portrait, recognizable warm brown textured skin, long neck, broad gentle face, large soulful blue eyes. He is beside a small terracotta pot of delicate white flowers, softly lit from within the scene. A gentle amber heart glow and blue moonlight give shape, no hard horror shadows. Near-black midnight blue woodland background softly out of focus. Warm, curious, inviting, detailed cinematic creature realism. No actor likeness or film title."
+    },
+    {
+      "id": "dragon-c3",
+      "piece": "dragon",
+      "type": "card",
+      "title": "Trust",
+      "prompt": "Use case: stylized-concept. Asset: a finished square 1:1 homepage music-card illustration for Mosso, one image only. Premium cinematic 3D/VFX realism and carefully composed cover art; strong, immediately readable subject at thumbnail size, rich luminous color against deep near-black edges, refined tactile materials, restrained atmosphere. Original composition, not a recreation of an existing movie poster. Full image with generous breathing room around the subject. No page layout, title, captions, credits, UI, watermarks, borders, or typography (except an explicitly requested in-world emblem). Highest available native resolution. A touching close-up from How to Train Your Dragon: Toothless's sleek black rounded dragon face in three-quarter profile, one luminous green eye softly watching, eyes gently relaxed, as a small human hand rests on the bridge of his snout. Only the hand and a little leather sleeve visible, not a human face. Dragon skin beautifully detailed with small smooth scales and soft raised head fins, no aggressive spikes or teeth. Moss-green and warm amber rim light, deep charcoal background. Quiet trust and friendship, premium film creature portrait with plenty of breathing room."
+    },
+    {
+      "id": "superman-b1",
+      "piece": "superman",
+      "type": "background",
+      "title": "Metropolis at first light",
+      "prompt": "Use case: stylized-concept. Asset: one finished ultra-wide 16:9 landscape still for a music player's background, maximum available native detail. Photoreal feature-film VFX environmental art, beautiful coherent landscape, atmospheric depth, realistic lighting and material detail, sophisticated rich color. The scene must be recognizable even under a dark translucent player overlay: broad simple masses, luminous focal areas, calmer middle sky/water and minimal fine clutter. Keep the whole image naturally lit; do NOT bake in a black UI overlay. Original composition, no title, writing, logo, credits, watermark, interface, notation, or frame. Superman's Metropolis: a spectacular 1930s-inspired Art Deco city seen from very high above a river at golden sunrise, varied elegant skyscrapers and a distinctive ringed globe on a building in the right middle-distance, no lettering. Low sweeping clouds and broad blue-gold river open the central view. A small but recognizable flying blue-suited Superman with bright red cape arcs across the upper right sky, tiny against the city; no visible actor face. Hopeful scale and warm sunlight. Horizon slightly below middle, sky and river have calm expanses, architecture crisp but not noisy."
+    },
+    {
+      "id": "superman-b2",
+      "piece": "superman",
+      "type": "background",
+      "title": "The crystal sanctuary",
+      "prompt": "Use case: stylized-concept. Asset: one finished ultra-wide 16:9 landscape still for a music player's background, maximum available native detail. Photoreal feature-film VFX environmental art, beautiful coherent landscape, atmospheric depth, realistic lighting and material detail, sophisticated rich color. The scene must be recognizable even under a dark translucent player overlay: broad simple masses, luminous focal areas, calmer middle sky/water and minimal fine clutter. Keep the whole image naturally lit; do NOT bake in a black UI overlay. Original composition, no title, writing, logo, credits, watermark, interface, notation, or frame. Superman's Fortress of Solitude in an immense Arctic landscape at blue twilight. Towering translucent pale-blue crystalline spires form a beautiful angular sanctuary in the right middle distance, reflected in still dark icy water and enclosed by pristine snowfields. Soft distant mountains, subtle green aurora and pale warm light along the horizon. A small blue-suited figure with an unmistakable scarlet cape stands on an ice ridge near the structure, seen from behind. Majestic and serene, broad calm foreground water and open dark blue sky, credible crystalline refraction without distracting neon."
+    },
+    {
+      "id": "et-b1",
+      "piece": "et",
+      "type": "background",
+      "title": "The forest clearing",
+      "prompt": "Use case: stylized-concept. Asset: one finished ultra-wide 16:9 landscape still for a music player's background, maximum available native detail. Photoreal feature-film VFX environmental art, beautiful coherent landscape, atmospheric depth, realistic lighting and material detail, sophisticated rich color. The scene must be recognizable even under a dark translucent player overlay: broad simple masses, luminous focal areas, calmer middle sky/water and minimal fine clutter. Keep the whole image naturally lit; do NOT bake in a black UI overlay. Original composition, no title, writing, logo, credits, watermark, interface, notation, or frame. E.T.'s magical redwood forest at night. Tall ancient Californian redwood trees frame a broad quiet clearing, graceful rounded spaceship with warm golden doorway and several small warm lights rests toward the right in the middle distance. A very small recognizable E.T. silhouette stands in the light nearby. Blue moonbeams, delicate ground fog, ferns near frame edges, amber light pooling on woodland earth. Wonder and welcome, not horror or a military landing. Quiet broad fog and shaded clearing through the center, cinematic realistic trees and spacecraft materials."
+    },
+    {
+      "id": "et-b2",
+      "piece": "et",
+      "type": "background",
+      "title": "One last ride home",
+      "prompt": "Use case: stylized-concept. Asset: one finished ultra-wide 16:9 landscape still for a music player's background, maximum available native detail. Photoreal feature-film VFX environmental art, beautiful coherent landscape, atmospheric depth, realistic lighting and material detail, sophisticated rich color. The scene must be recognizable even under a dark translucent player overlay: broad simple masses, luminous focal areas, calmer middle sky/water and minimal fine clutter. Keep the whole image naturally lit; do NOT bake in a black UI overlay. Original composition, no title, writing, logo, credits, watermark, interface, notation, or frame. E.T.'s California suburb seen from a high hillside at dusk becoming night: softly glowing suburban lights in a broad valley, dark pine ridges along the lower edge, immense blue-indigo sky and a large luminous full moon in upper-right third. A tiny yet crisply recognizable bicycle carrying a child and E.T. in its front basket flies across the moon; complete silhouette, side view, no close-up faces. Original panoramic composition with moon off center and generous tranquil twilight gradients across left and middle. Tender, expansive, magical, tiny warm house lights and cool lavender atmosphere."
+    },
+    {
+      "id": "dragon-b1",
+      "piece": "dragon",
+      "type": "background",
+      "title": "The coast of Berk",
+      "prompt": "Use case: stylized-concept. Asset: one finished ultra-wide 16:9 landscape still for a music player's background, maximum available native detail. Photoreal feature-film VFX environmental art, beautiful coherent landscape, atmospheric depth, realistic lighting and material detail, sophisticated rich color. The scene must be recognizable even under a dark translucent player overlay: broad simple masses, luminous focal areas, calmer middle sky/water and minimal fine clutter. Keep the whole image naturally lit; do NOT bake in a black UI overlay. Original composition, no title, writing, logo, credits, watermark, interface, notation, or frame. How to Train Your Dragon: a spectacular lush North Atlantic island archipelago with steep green sea cliffs, waterfalls, sea stacks and a small traditional Viking village of timber and turf-roof houses on the far right promontory. Golden morning sun crosses a broad calm turquoise inlet through the center. In the upper right middle distance, a recognizable sleek black Night Fury dragon with wide wings and a tiny saddle rider glides toward the islands, a small red prosthetic tail fin visible. Vast inviting adventurous landscape, naturally grouped rocky islands, high-end believable cinematic world rendering."
+    },
+    {
+      "id": "dragon-b2",
+      "piece": "dragon",
+      "type": "background",
+      "title": "Above the clouds",
+      "prompt": "Use case: stylized-concept. Asset: one finished ultra-wide 16:9 landscape still for a music player's background, maximum available native detail. Photoreal feature-film VFX environmental art, beautiful coherent landscape, atmospheric depth, realistic lighting and material detail, sophisticated rich color. The scene must be recognizable even under a dark translucent player overlay: broad simple masses, luminous focal areas, calmer middle sky/water and minimal fine clutter. Keep the whole image naturally lit; do NOT bake in a black UI overlay. Original composition, no title, writing, logo, credits, watermark, interface, notation, or frame. How to Train Your Dragon's exhilarating Test Drive: a sweeping aerial view across emerald sea stacks and sheer northern islands emerging from a low soft cloud sea. Sunlit golden cloud edges, blue distant mountains and a magnificent sense of height. On the right third, Toothless the sleek black Night Fury banks gently with a tiny Viking rider, entire two wings and long tail visible, distinctive small red prosthetic tail fin; anatomically coherent two wings four legs. Dragon is medium-small so the landscape dominates. Large calm luminous cloud and sky areas through the center and left. Wonder, freedom, sea-blue and warm gold."
+    }
+  ],
+  "generationNotes": "Direct Superman character/emblem concepts and a direct Toothless portrait were rejected by the generator (output moderation, category other). Superman alternatives use original cape, crystal and city imagery. Test Drive alternatives use a distinct original sapphire dragon."
+}

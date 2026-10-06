@@ -26,6 +26,9 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[2]
 APP = ROOT/'app'
 ADAPTERS = {'mendelssohn-octet-finale': ('source/mendelssohn-octet', 'adapter_finale'),
+            'et-flying-theme-diagnostic': ('source/et-flying-theme', 'adapter_et'),
+            'test-drive-2010-3m20': ('source/test-drive', 'adapter_test_drive'),
+            'superman-march-local': ('source/superman-march', 'adapter_superman'),
             'dvorak-symphony-9-finale': ('source/dvorak-symphony-9', 'adapter_dvorak'),
             'beethoven-symphony-5-first': ('source/beethoven-symphony-5', 'adapter_beethoven'),
             'mozart-piano-concerto-21-andante': ('source/mozart-piano-concerto-21', 'adapter_mozart'),
@@ -108,6 +111,8 @@ def load_recipe(path):
                 f'Part {index+1} needs a six-digit colour')
         require(isinstance(part.get('portrait'), str) and re.fullmatch(r'[\w-]+', part['portrait']),
                 f'Part {index+1} needs a portrait filename stem')
+        require('portrait_missing' not in part or isinstance(part['portrait_missing'], bool),
+                f'Part {index+1} portrait_missing must be boolean')
     paths = {}
     for key, value in [('directory', source['directory'])] + [(k, recipe[k]) for k in
                       ('recording', 'portraits', 'reviewed_anchors', 'about')]:
@@ -216,13 +221,26 @@ def build_preview(player, piece, about):
     page = (APP/'pieces/mendelssohn-octet/index.html').read_text()
     # The hosted Octet uses shared root assets; independent previews own assets/.
     page = page.replace(' data-assets="../../assets/"', '')
+    # Keep the approved layout choice through both generation and UI-only refresh.
+    score_fit = piece.get('score_fit')
+    require(score_fit in (None, 'height'), 'Unsupported score fit')
+    if score_fit == 'height':
+        page = page.replace('id="player"', 'id="player" data-score-fit="height"', 1)
+        score_end = '    </div>\n      </div>\n    <div class="transport">'
+        require(page.count(score_end) == 1, 'Score attribution insertion point is missing')
+        page = page.replace(score_end, '    </div>\n      <p class="score-attribution" id="score-attribution"></p>\n      </div>\n    <div class="transport">', 1)
     # A new piece must not inherit the Octet's chosen atmosphere.
     page = re.sub(r' data-default-background="[^"]*"', '', page)
     background = piece.get('default_background')
     if background:
         require(isinstance(background, str) and re.fullmatch(r'[a-z0-9-]+', background)
-                and (APP/'backgrounds'/f'{background}.webp').is_file()
-                and f'data-background="{background}"' in page, 'Unsupported default background')
+                and (APP/'backgrounds'/f'{background}.webp').is_file(), 'Unsupported default background')
+        # A piece's selected scene need not be added to every other player's picker.
+        if f'data-background="{background}"' not in page:
+            original = '<button id="background-original" type="button" data-background="" aria-pressed="true">No background</button>'
+            require(original in page, 'Background picker insertion point is missing')
+            label = html.escape(piece.get('default_background_label', background.replace('-', ' ').capitalize()))
+            page = page.replace(original, original + f'\n          <button type="button" data-background="{background}" aria-pressed="false">{label}</button>', 1)
         page = page.replace('id="player"', f'id="player" data-default-background="{background}"', 1)
     page = re.sub(r'((?:href|src)=")\.\./\.\./', r'\1', page)
     # Unpublished imports must not inherit the Octet's production URL or share card.
@@ -354,11 +372,11 @@ def prepare(recipe_path, output, cache, port=8054):
                           audio=os.path.relpath(paths['recording'], assets),
                           portrait_directory=os.path.relpath(paths['portraits'], assets), audio_duration=duration)
             write(assets/'piece.json', config)
-            report['source'] = validate_source(assets, config)
+            report['source'] = getattr(adapter, 'validate_source', validate_source)(assets, config)
             report['import'] = read(assets/'import-report.json') if (assets/'import-report.json').exists() else {}
         stage('Source import and completeness', import_score)
         from prepare_notation import prepare as notation
-        stage('Viewing score and engraving', lambda: notation(assets))
+        stage('Viewing score and engraving', lambda: getattr(adapter, 'prepare_notation', notation)(assets))
         from align_score import prepare as align
         stage('Recording alignment', lambda: align(assets/'score-events.json', paths['recording'], assets,
             bar_beats(recipe['piece'])[-1], cache/'audio', paths['reviewed_anchors'],

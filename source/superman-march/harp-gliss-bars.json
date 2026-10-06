@@ -1,0 +1,2798 @@
+{
+  "title": "Superman March \u2014 complete printed harp glissando endpoint audit",
+  "source_file": "reference/superman-march-score-and-parts.pdf",
+  "source_sha256": "aa18a134a84b3b63b5fa2a129a1b7aa0472452593c6b8360360f2d872e48d052",
+  "source_pages": [
+    120,
+    121,
+    122,
+    123
+  ],
+  "scope": "All21 printed unmeasured glissandi across30 affected bars of the complete harp part, plus two real measured-run reference bars. Other harp notation is outside this replacement set.",
+  "notation_legend": "Written pitches in tokens; event-specific octave_shift_semitones applies only to listed events and must be applied once. All addresses and event ordinals one-based. Every replacement staff independently totals6 local quarter units =4 common pulses in12/8. implicit_rest_events are alignment spacers for cross-staff notation, not newly observed printed rest glyphs. Illustrative scale arrays are source reference only, never duration-bearing attacks.",
+  "parts": [
+    {
+      "id": "hp",
+      "name": "Harp",
+      "transpose_chromatic": 0,
+      "measures": [
+        {
+          "bar": 14,
+          "braille_bar": 12,
+          "pdf_page": 120,
+          "system": 1,
+          "measure_column": 4,
+          "meter": [
+            12,
+            8
+          ],
+          "fifths": 0,
+          "operation": "replace_measure",
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "G3:q.",
+                "Ab6:q.",
+                "R:h."
+              ],
+              "articulations": [
+                [
+                  2,
+                  "accent"
+                ]
+              ],
+              "laissez_vibrer": [
+                2
+              ],
+              "dynamics": [
+                [
+                  2,
+                  "f"
+                ]
+              ],
+              "wedges": [
+                [
+                  1,
+                  "crescendo",
+                  1
+                ],
+                [
+                  2,
+                  "stop",
+                  1
+                ]
+              ],
+              "glissandi": [
+                [
+                  1,
+                  "start",
+                  1
+                ],
+                [
+                  2,
+                  "stop",
+                  1
+                ]
+              ],
+              "slurs": [
+                [
+                  1,
+                  "start",
+                  1
+                ],
+                [
+                  2,
+                  "stop",
+                  1
+                ]
+              ]
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "F",
+                "line": 4
+              },
+              "notes": [
+                "R:w."
+              ],
+              "whole_measure_rest": true
+            }
+          ]
+        },
+        {
+          "bar": 15,
+          "braille_bar": 13,
+          "pdf_page": 120,
+          "system": 2,
+          "measure_column": 1,
+          "meter": [
+            12,
+            8
+          ],
+          "fifths": 0,
+          "operation": "replace_measure",
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "R:w."
+              ],
+              "whole_measure_rest": true
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "F",
+                "line": 4
+              },
+              "notes": [
+                "R:h.",
+                "R:q.",
+                "F3:q."
+              ],
+              "wedges": [
+                [
+                  3,
+                  "crescendo",
+                  1
+                ],
+                [
+                  3,
+                  "stop_after",
+                  1
+                ]
+              ],
+              "glissandi": [
+                [
+                  3,
+                  "start",
+                  2
+                ]
+              ],
+              "slurs": [
+                [
+                  3,
+                  "start",
+                  2
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "bar": 16,
+          "braille_bar": 14,
+          "pdf_page": 120,
+          "system": 2,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "fifths": 0,
+          "operation": "replace_measure",
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "G6:q",
+                "R:e",
+                "R:q.",
+                "R:q.",
+                "R:q."
+              ],
+              "implicit_rest_events": [
+                5
+              ],
+              "dynamics": [
+                [
+                  1,
+                  "ff"
+                ]
+              ],
+              "glissandi": [
+                [
+                  1,
+                  "stop",
+                  2
+                ]
+              ],
+              "slurs": [
+                [
+                  1,
+                  "stop",
+                  2
+                ]
+              ]
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "F",
+                "line": 4
+              },
+              "notes": [
+                "R:h.",
+                "R:q.",
+                "G3:q."
+              ],
+              "wedges": [
+                [
+                  3,
+                  "crescendo",
+                  1
+                ],
+                [
+                  3,
+                  "stop_after",
+                  1
+                ]
+              ],
+              "glissandi": [
+                [
+                  3,
+                  "start",
+                  3
+                ]
+              ],
+              "slurs": [
+                [
+                  3,
+                  "start",
+                  3
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "bar": 17,
+          "braille_bar": null,
+          "pdf_page": 120,
+          "system": 2,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "fifths": 0,
+          "operation": "replace_measure",
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "G6:q",
+                "R:e",
+                "R:q.",
+                "R:h."
+              ],
+              "articulations": [
+                [
+                  1,
+                  "strong-accent"
+                ]
+              ],
+              "laissez_vibrer": [
+                1
+              ],
+              "dynamics": [
+                [
+                  1,
+                  "ff"
+                ]
+              ],
+              "glissandi": [
+                [
+                  1,
+                  "stop",
+                  3
+                ]
+              ],
+              "slurs": [
+                [
+                  1,
+                  "stop",
+                  3
+                ]
+              ]
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "F",
+                "line": 4
+              },
+              "notes": [
+                "R:w."
+              ],
+              "whole_measure_rest": true
+            }
+          ]
+        },
+        {
+          "bar": 18,
+          "braille_bar": 15,
+          "pdf_page": 120,
+          "system": 3,
+          "measure_column": 1,
+          "meter": [
+            12,
+            8
+          ],
+          "fifths": 0,
+          "operation": "replace_measure",
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "R:h.",
+                "R:q.",
+                "G3:q."
+              ],
+              "wedges": [
+                [
+                  3,
+                  "crescendo",
+                  1
+                ],
+                [
+                  3,
+                  "stop_after",
+                  1
+                ]
+              ],
+              "glissandi": [
+                [
+                  3,
+                  "start",
+                  4
+                ]
+              ],
+              "slurs": [
+                [
+                  3,
+                  "start",
+                  4
+                ]
+              ]
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "F",
+                "line": 4
+              },
+              "notes": [
+                "R:w."
+              ],
+              "whole_measure_rest": true
+            }
+          ]
+        },
+        {
+          "bar": 19,
+          "braille_bar": 16,
+          "pdf_page": 120,
+          "system": 3,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "fifths": 0,
+          "operation": "replace_measure",
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "C6:e",
+                "R:e",
+                "R:e",
+                "R:q.",
+                "R:h."
+              ],
+              "octave_shift_semitones": [
+                [
+                  1,
+                  12
+                ]
+              ],
+              "dynamics": [
+                [
+                  1,
+                  "ff"
+                ]
+              ],
+              "glissandi": [
+                [
+                  1,
+                  "stop",
+                  4
+                ]
+              ],
+              "slurs": [
+                [
+                  1,
+                  "stop",
+                  4
+                ]
+              ]
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "F",
+                "line": 4
+              },
+              "notes": [
+                "R:w."
+              ],
+              "whole_measure_rest": true
+            }
+          ]
+        },
+        {
+          "bar": 34,
+          "braille_bar": 31,
+          "pdf_page": 121,
+          "system": 2,
+          "measure_column": 1,
+          "meter": [
+            12,
+            8
+          ],
+          "fifths": 0,
+          "operation": "replace_measure",
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "R:h.",
+                "C6:e",
+                "R:e",
+                "R:e",
+                "R:q."
+              ],
+              "octave_shift_semitones": [
+                [
+                  2,
+                  12
+                ]
+              ],
+              "implicit_rest_events": [
+                1
+              ],
+              "glissandi": [
+                [
+                  2,
+                  "stop",
+                  5
+                ]
+              ],
+              "slurs": [
+                [
+                  2,
+                  "stop",
+                  5
+                ]
+              ]
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "F",
+                "line": 4
+              },
+              "notes": [
+                "C3:h.",
+                "R:h."
+              ],
+              "implicit_rest_events": [
+                2
+              ],
+              "glissandi": [
+                [
+                  1,
+                  "start",
+                  5
+                ]
+              ],
+              "slurs": [
+                [
+                  1,
+                  "start",
+                  5
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "bar": 42,
+          "braille_bar": 39,
+          "pdf_page": 121,
+          "system": 3,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "fifths": 0,
+          "operation": "replace_measure",
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "R:w."
+              ],
+              "whole_measure_rest": true
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "F",
+                "line": 4
+              },
+              "notes": [
+                "R:h.",
+                "R:q.",
+                "C3:q."
+              ],
+              "dynamics": [
+                [
+                  3,
+                  "mf"
+                ]
+              ],
+              "wedges": [
+                [
+                  3,
+                  "crescendo",
+                  1
+                ],
+                [
+                  3,
+                  "stop_after",
+                  1
+                ]
+              ],
+              "glissandi": [
+                [
+                  3,
+                  "start",
+                  6
+                ]
+              ],
+              "slurs": [
+                [
+                  3,
+                  "start",
+                  6
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "bar": 43,
+          "braille_bar": 40,
+          "pdf_page": 121,
+          "system": 3,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "fifths": 0,
+          "operation": "replace_measure",
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "C6:e",
+                "R:e",
+                "R:e",
+                "R:q.",
+                "R:h."
+              ],
+              "dynamics": [
+                [
+                  1,
+                  "f"
+                ]
+              ],
+              "glissandi": [
+                [
+                  1,
+                  "stop",
+                  6
+                ]
+              ],
+              "slurs": [
+                [
+                  1,
+                  "stop",
+                  6
+                ]
+              ]
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "F",
+                "line": 4
+              },
+              "notes": [
+                "R:w."
+              ],
+              "whole_measure_rest": true
+            }
+          ]
+        },
+        {
+          "bar": 48,
+          "braille_bar": 45,
+          "pdf_page": 121,
+          "system": 4,
+          "measure_column": 1,
+          "meter": [
+            12,
+            8
+          ],
+          "fifths": 0,
+          "operation": "replace_measure",
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "R:q.",
+                "C4:q.",
+                "C6:q.",
+                "C4:q."
+              ],
+              "octave_shift_semitones": [
+                [
+                  3,
+                  12
+                ]
+              ],
+              "dynamics": [
+                [
+                  2,
+                  "f"
+                ]
+              ],
+              "glissandi": [
+                [
+                  2,
+                  "start",
+                  7
+                ],
+                [
+                  3,
+                  "stop",
+                  7
+                ],
+                [
+                  3,
+                  "start",
+                  8
+                ],
+                [
+                  4,
+                  "stop",
+                  8
+                ],
+                [
+                  4,
+                  "start",
+                  9
+                ]
+              ],
+              "slurs": [
+                [
+                  2,
+                  "start",
+                  7
+                ],
+                [
+                  3,
+                  "stop",
+                  7
+                ]
+              ]
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "F",
+                "line": 4
+              },
+              "notes": [
+                "R:w."
+              ],
+              "whole_measure_rest": true
+            }
+          ]
+        },
+        {
+          "bar": 49,
+          "braille_bar": 46,
+          "pdf_page": 121,
+          "system": 4,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "fifths": 0,
+          "operation": "replace_measure",
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "C6:e",
+                "R:e",
+                "R:e",
+                "R:q.",
+                "R:h."
+              ],
+              "octave_shift_semitones": [
+                [
+                  1,
+                  12
+                ]
+              ],
+              "laissez_vibrer": [
+                1
+              ],
+              "glissandi": [
+                [
+                  1,
+                  "stop",
+                  9
+                ]
+              ]
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "F",
+                "line": 4
+              },
+              "notes": [
+                "R:w."
+              ],
+              "whole_measure_rest": true
+            }
+          ]
+        },
+        {
+          "bar": 58,
+          "braille_bar": 55,
+          "pdf_page": 122,
+          "system": 1,
+          "measure_column": 1,
+          "meter": [
+            12,
+            8
+          ],
+          "fifths": 0,
+          "operation": "replace_measure",
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "R:w."
+              ],
+              "whole_measure_rest": true
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "F",
+                "line": 4
+              },
+              "notes": [
+                "R:h.",
+                "R:q.",
+                "G3:q."
+              ],
+              "wedges": [
+                [
+                  3,
+                  "crescendo",
+                  1
+                ],
+                [
+                  3,
+                  "stop_after",
+                  1
+                ]
+              ],
+              "glissandi": [
+                [
+                  3,
+                  "start",
+                  10
+                ]
+              ],
+              "slurs": [
+                [
+                  3,
+                  "start",
+                  10
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "bar": 59,
+          "braille_bar": 56,
+          "pdf_page": 122,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "fifths": 0,
+          "operation": "replace_measure",
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "G5:e",
+                "R:e",
+                "R:e",
+                "R:q.",
+                "R:h."
+              ],
+              "octave_shift_semitones": [
+                [
+                  1,
+                  12
+                ]
+              ],
+              "dynamics": [
+                [
+                  1,
+                  "f"
+                ]
+              ],
+              "glissandi": [
+                [
+                  1,
+                  "stop",
+                  10
+                ]
+              ],
+              "slurs": [
+                [
+                  1,
+                  "stop",
+                  10
+                ]
+              ]
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "F",
+                "line": 4
+              },
+              "notes": [
+                "R:w."
+              ],
+              "whole_measure_rest": true
+            }
+          ]
+        },
+        {
+          "bar": 61,
+          "braille_bar": 58,
+          "pdf_page": 122,
+          "system": 1,
+          "measure_column": 4,
+          "meter": [
+            12,
+            8
+          ],
+          "fifths": 0,
+          "operation": "replace_measure",
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "R:h.",
+                "R:q.",
+                "C4:q."
+              ],
+              "wedges": [
+                [
+                  3,
+                  "crescendo",
+                  1
+                ],
+                [
+                  3,
+                  "stop_after",
+                  1
+                ]
+              ],
+              "glissandi": [
+                [
+                  3,
+                  "start",
+                  11
+                ]
+              ],
+              "slurs": [
+                [
+                  3,
+                  "start",
+                  11
+                ]
+              ]
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "F",
+                "line": 4
+              },
+              "notes": [
+                "R:w."
+              ],
+              "whole_measure_rest": true
+            }
+          ]
+        },
+        {
+          "bar": 62,
+          "braille_bar": 59,
+          "pdf_page": 122,
+          "system": 1,
+          "measure_column": 5,
+          "meter": [
+            12,
+            8
+          ],
+          "fifths": 0,
+          "operation": "replace_measure",
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "E6:e",
+                "R:e",
+                "R:e",
+                "R:q.",
+                "R:h."
+              ],
+              "dynamics": [
+                [
+                  1,
+                  "ff"
+                ]
+              ],
+              "glissandi": [
+                [
+                  1,
+                  "stop",
+                  11
+                ]
+              ],
+              "slurs": [
+                [
+                  1,
+                  "stop",
+                  11
+                ]
+              ]
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "F",
+                "line": 4
+              },
+              "notes": [
+                "R:w."
+              ],
+              "whole_measure_rest": true
+            }
+          ]
+        },
+        {
+          "bar": 66,
+          "braille_bar": 63,
+          "pdf_page": 122,
+          "system": 2,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "fifths": 0,
+          "operation": "replace_measure",
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "R:w."
+              ],
+              "whole_measure_rest": true
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "F",
+                "line": 4
+              },
+              "notes": [
+                "R:h.",
+                "C3:h."
+              ],
+              "wedges": [
+                [
+                  2,
+                  "crescendo",
+                  1
+                ],
+                [
+                  2,
+                  "stop_after",
+                  1
+                ]
+              ],
+              "glissandi": [
+                [
+                  2,
+                  "start",
+                  12
+                ]
+              ],
+              "slurs": [
+                [
+                  2,
+                  "start",
+                  12
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "bar": 67,
+          "braille_bar": 64,
+          "pdf_page": 122,
+          "system": 2,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "fifths": 0,
+          "operation": "replace_measure",
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "F6:q.",
+                "R:q.",
+                "R:h."
+              ],
+              "dynamics": [
+                [
+                  1,
+                  "f"
+                ]
+              ],
+              "glissandi": [
+                [
+                  1,
+                  "stop",
+                  12
+                ]
+              ],
+              "slurs": [
+                [
+                  1,
+                  "stop",
+                  12
+                ]
+              ]
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "F",
+                "line": 4
+              },
+              "notes": [
+                "R:w."
+              ],
+              "whole_measure_rest": true
+            }
+          ]
+        },
+        {
+          "bar": 70,
+          "braille_bar": 67,
+          "pdf_page": 122,
+          "system": 3,
+          "measure_column": 1,
+          "meter": [
+            12,
+            8
+          ],
+          "fifths": 0,
+          "operation": "replace_measure",
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "R:w."
+              ],
+              "whole_measure_rest": true
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "F",
+                "line": 4
+              },
+              "notes": [
+                "R:h.",
+                "R:q.",
+                "C3:q."
+              ],
+              "dynamics": [
+                [
+                  3,
+                  "ff"
+                ]
+              ],
+              "glissandi": [
+                [
+                  3,
+                  "start",
+                  13
+                ]
+              ],
+              "slurs": [
+                [
+                  3,
+                  "start",
+                  13
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "bar": 71,
+          "braille_bar": 68,
+          "pdf_page": 122,
+          "system": 3,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "fifths": 0,
+          "operation": "replace_measure",
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "C6:q.",
+                "C5:q.",
+                "R:h."
+              ],
+              "octave_shift_semitones": [
+                [
+                  1,
+                  12
+                ]
+              ],
+              "glissandi": [
+                [
+                  1,
+                  "stop",
+                  13
+                ],
+                [
+                  1,
+                  "start",
+                  14
+                ],
+                [
+                  2,
+                  "stop",
+                  14
+                ]
+              ],
+              "slurs": [
+                [
+                  1,
+                  "stop",
+                  13
+                ]
+              ]
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "F",
+                "line": 4
+              },
+              "notes": [
+                "R:h.",
+                "C3:e",
+                "R:e",
+                "R:e",
+                "R:q."
+              ]
+            }
+          ]
+        },
+        {
+          "bar": 76,
+          "braille_bar": 73,
+          "pdf_page": 122,
+          "system": 4,
+          "measure_column": 1,
+          "meter": [
+            12,
+            8
+          ],
+          "fifths": 0,
+          "operation": "replace_measure",
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "R:h.",
+                "C6:q.",
+                "C4:q."
+              ],
+              "wedges": [
+                [
+                  3,
+                  "crescendo",
+                  1
+                ],
+                [
+                  3,
+                  "stop_after",
+                  1
+                ]
+              ],
+              "glissandi": [
+                [
+                  2,
+                  "start",
+                  15
+                ],
+                [
+                  3,
+                  "stop",
+                  15
+                ],
+                [
+                  3,
+                  "start",
+                  16
+                ]
+              ],
+              "slurs": [
+                [
+                  2,
+                  "start",
+                  15
+                ],
+                [
+                  3,
+                  "stop",
+                  15
+                ]
+              ]
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "R:w."
+              ],
+              "whole_measure_rest": true
+            }
+          ]
+        },
+        {
+          "bar": 77,
+          "braille_bar": 74,
+          "pdf_page": 122,
+          "system": 4,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "fifths": 0,
+          "operation": "replace_measure",
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "Bb5:e",
+                "R:e",
+                "R:e",
+                "R:q.",
+                "R:q.",
+                "G4:e",
+                "Eb4:e",
+                "Bb3:e"
+              ],
+              "octave_shift_semitones": [
+                [
+                  1,
+                  12
+                ]
+              ],
+              "beams": [
+                [
+                  6,
+                  8
+                ]
+              ],
+              "slurs": [
+                [
+                  6,
+                  "start",
+                  30
+                ],
+                [
+                  8,
+                  "stop",
+                  30
+                ]
+              ],
+              "dynamics": [
+                [
+                  6,
+                  "mf"
+                ]
+              ],
+              "words": [
+                [
+                  6,
+                  "bring out"
+                ]
+              ],
+              "glissandi": [
+                [
+                  1,
+                  "stop",
+                  16
+                ]
+              ]
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "R:w."
+              ],
+              "whole_measure_rest": true
+            }
+          ]
+        },
+        {
+          "bar": 84,
+          "braille_bar": 81,
+          "pdf_page": 123,
+          "system": 1,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "fifths": 0,
+          "operation": "replace_measure",
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "R:w."
+              ],
+              "whole_measure_rest": true
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "F",
+                "line": 4
+              },
+              "notes": [
+                "R:h.",
+                "Eb3:h."
+              ],
+              "glissandi": [
+                [
+                  2,
+                  "start",
+                  17
+                ]
+              ],
+              "slurs": [
+                [
+                  2,
+                  "start",
+                  17
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "bar": 85,
+          "braille_bar": 82,
+          "pdf_page": 123,
+          "system": 1,
+          "measure_column": 4,
+          "meter": [
+            12,
+            8
+          ],
+          "fifths": 0,
+          "operation": "replace_measure",
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "Bb5:e",
+                "R:e",
+                "R:e",
+                "R:q.",
+                "R:h."
+              ],
+              "octave_shift_semitones": [
+                [
+                  1,
+                  12
+                ]
+              ],
+              "glissandi": [
+                [
+                  1,
+                  "stop",
+                  17
+                ]
+              ],
+              "slurs": [
+                [
+                  1,
+                  "stop",
+                  17
+                ]
+              ]
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "F",
+                "line": 4
+              },
+              "notes": [
+                "R:w."
+              ],
+              "whole_measure_rest": true
+            }
+          ]
+        },
+        {
+          "bar": 93,
+          "braille_bar": 90,
+          "pdf_page": 123,
+          "system": 2,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "fifths": -2,
+          "operation": "replace_measure",
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "R:h.",
+                "R:q.",
+                "Bb3:q."
+              ],
+              "dynamics": [
+                [
+                  3,
+                  "f"
+                ]
+              ],
+              "wedges": [
+                [
+                  3,
+                  "crescendo",
+                  1
+                ],
+                [
+                  3,
+                  "stop_after",
+                  1
+                ]
+              ],
+              "glissandi": [
+                [
+                  3,
+                  "start",
+                  18
+                ]
+              ],
+              "slurs": [
+                [
+                  3,
+                  "start",
+                  18
+                ]
+              ]
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "F",
+                "line": 4
+              },
+              "notes": [
+                "R:w."
+              ],
+              "whole_measure_rest": true
+            }
+          ]
+        },
+        {
+          "bar": 94,
+          "braille_bar": 91,
+          "pdf_page": 123,
+          "system": 2,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "fifths": -2,
+          "operation": "replace_measure",
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "Bb5:e",
+                "R:e",
+                "R:e",
+                "R:q.",
+                "R:h."
+              ],
+              "octave_shift_semitones": [
+                [
+                  1,
+                  12
+                ]
+              ],
+              "dynamics": [
+                [
+                  1,
+                  "ff"
+                ]
+              ],
+              "glissandi": [
+                [
+                  1,
+                  "stop",
+                  18
+                ]
+              ],
+              "slurs": [
+                [
+                  1,
+                  "stop",
+                  18
+                ]
+              ]
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "F",
+                "line": 4
+              },
+              "notes": [
+                "R:w."
+              ],
+              "whole_measure_rest": true
+            }
+          ]
+        },
+        {
+          "bar": 99,
+          "braille_bar": 96,
+          "pdf_page": 123,
+          "system": 3,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "fifths": -1,
+          "operation": "replace_measure",
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "R:h.",
+                "R:q.",
+                "F4:q."
+              ],
+              "wedges": [
+                [
+                  3,
+                  "crescendo",
+                  1
+                ],
+                [
+                  3,
+                  "stop_after",
+                  1
+                ]
+              ],
+              "glissandi": [
+                [
+                  3,
+                  "start",
+                  19
+                ]
+              ],
+              "slurs": [
+                [
+                  3,
+                  "start",
+                  19
+                ]
+              ]
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "F",
+                "line": 4
+              },
+              "notes": [
+                "R:w."
+              ],
+              "whole_measure_rest": true
+            }
+          ]
+        },
+        {
+          "bar": 100,
+          "braille_bar": 97,
+          "pdf_page": 123,
+          "system": 3,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "fifths": -1,
+          "operation": "replace_measure",
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "F6:e",
+                "R:e",
+                "R:e",
+                "R:q.",
+                "R:h."
+              ],
+              "dynamics": [
+                [
+                  1,
+                  "f"
+                ]
+              ],
+              "glissandi": [
+                [
+                  1,
+                  "stop",
+                  19
+                ]
+              ],
+              "slurs": [
+                [
+                  1,
+                  "stop",
+                  19
+                ]
+              ]
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "F",
+                "line": 4
+              },
+              "notes": [
+                "R:w."
+              ],
+              "whole_measure_rest": true
+            }
+          ]
+        },
+        {
+          "bar": 104,
+          "braille_bar": 101,
+          "pdf_page": 123,
+          "system": 4,
+          "measure_column": 1,
+          "meter": [
+            12,
+            8
+          ],
+          "fifths": -1,
+          "operation": "replace_measure",
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "R:h.",
+                "F6:e",
+                "R:e",
+                "R:e",
+                "R:q."
+              ],
+              "implicit_rest_events": [
+                1
+              ],
+              "articulations": [
+                [
+                  2,
+                  "accent"
+                ]
+              ],
+              "glissandi": [
+                [
+                  2,
+                  "stop",
+                  20
+                ]
+              ],
+              "slurs": [
+                [
+                  2,
+                  "stop",
+                  20
+                ]
+              ]
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "F",
+                "line": 4
+              },
+              "notes": [
+                "F3:h.",
+                "R:h."
+              ],
+              "glissandi": [
+                [
+                  1,
+                  "start",
+                  20
+                ]
+              ],
+              "slurs": [
+                [
+                  1,
+                  "start",
+                  20
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "bar": 115,
+          "braille_bar": 112,
+          "pdf_page": 123,
+          "system": 5,
+          "measure_column": 1,
+          "meter": [
+            12,
+            8
+          ],
+          "fifths": 1,
+          "operation": "replace_measure",
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "R:w."
+              ],
+              "whole_measure_rest": true
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "F",
+                "line": 4
+              },
+              "notes": [
+                "R:h.",
+                "G3:h."
+              ],
+              "dynamics": [
+                [
+                  2,
+                  "mf"
+                ]
+              ],
+              "wedges": [
+                [
+                  2,
+                  "crescendo",
+                  1
+                ],
+                [
+                  2,
+                  "stop_after",
+                  1
+                ]
+              ],
+              "glissandi": [
+                [
+                  2,
+                  "start",
+                  21
+                ]
+              ],
+              "slurs": [
+                [
+                  2,
+                  "start",
+                  21
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "bar": 116,
+          "braille_bar": 113,
+          "pdf_page": 123,
+          "system": 5,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "fifths": 1,
+          "operation": "replace_measure",
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "G6:e",
+                "R:e",
+                "R:e",
+                "R:q.",
+                "R:h."
+              ],
+              "articulations": [
+                [
+                  1,
+                  "strong-accent"
+                ]
+              ],
+              "dynamics": [
+                [
+                  1,
+                  "f"
+                ]
+              ],
+              "glissandi": [
+                [
+                  1,
+                  "stop",
+                  21
+                ]
+              ],
+              "slurs": [
+                [
+                  1,
+                  "stop",
+                  21
+                ]
+              ]
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "F",
+                "line": 4
+              },
+              "notes": [
+                "R:w."
+              ],
+              "whole_measure_rest": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "glissandi": [
+    {
+      "id": 1,
+      "from": {
+        "bar": 14,
+        "staff": 1,
+        "event": 1
+      },
+      "to": {
+        "bar": 14,
+        "staff": 1,
+        "event": 2
+      },
+      "execution": "unmeasured_glissando",
+      "intermediate_attacks": false,
+      "printed_slur": true,
+      "illustrative_scale_pitches": [
+        "G3",
+        "Ab3",
+        "Bb3",
+        "C4",
+        "Db4",
+        "Eb4",
+        "F4"
+      ],
+      "illustrative_scale_is_timed": false
+    },
+    {
+      "id": 2,
+      "from": {
+        "bar": 15,
+        "staff": 2,
+        "event": 3
+      },
+      "to": {
+        "bar": 16,
+        "staff": 1,
+        "event": 1
+      },
+      "execution": "unmeasured_glissando",
+      "intermediate_attacks": false,
+      "printed_slur": true,
+      "illustrative_scale_pitches": [
+        "F3",
+        "G3",
+        "Ab3",
+        "Bb3",
+        "C4",
+        "Db4",
+        "Eb4"
+      ],
+      "illustrative_scale_is_timed": false
+    },
+    {
+      "id": 3,
+      "from": {
+        "bar": 16,
+        "staff": 2,
+        "event": 3
+      },
+      "to": {
+        "bar": 17,
+        "staff": 1,
+        "event": 1
+      },
+      "execution": "unmeasured_glissando",
+      "intermediate_attacks": false,
+      "printed_slur": true,
+      "illustrative_scale_pitches": [
+        "G3",
+        "A3",
+        "B3",
+        "C4",
+        "D4",
+        "E4",
+        "F4"
+      ],
+      "illustrative_scale_is_timed": false
+    },
+    {
+      "id": 4,
+      "from": {
+        "bar": 18,
+        "staff": 1,
+        "event": 3
+      },
+      "to": {
+        "bar": 19,
+        "staff": 1,
+        "event": 1
+      },
+      "execution": "unmeasured_glissando",
+      "intermediate_attacks": false,
+      "printed_slur": true,
+      "illustrative_scale_pitches": [
+        "G3",
+        "A3",
+        "B3",
+        "C4",
+        "D4",
+        "E4",
+        "F4"
+      ],
+      "illustrative_scale_is_timed": false
+    },
+    {
+      "id": 5,
+      "from": {
+        "bar": 34,
+        "staff": 2,
+        "event": 1
+      },
+      "to": {
+        "bar": 34,
+        "staff": 1,
+        "event": 2
+      },
+      "execution": "unmeasured_glissando",
+      "intermediate_attacks": false,
+      "printed_slur": true,
+      "illustrative_scale_pitches": [
+        "C3",
+        "D3",
+        "E3",
+        "F3",
+        "G3",
+        "A3",
+        "B3"
+      ],
+      "illustrative_scale_is_timed": false
+    },
+    {
+      "id": 6,
+      "from": {
+        "bar": 42,
+        "staff": 2,
+        "event": 3
+      },
+      "to": {
+        "bar": 43,
+        "staff": 1,
+        "event": 1
+      },
+      "execution": "unmeasured_glissando",
+      "intermediate_attacks": false,
+      "printed_slur": true,
+      "illustrative_scale_pitches": [
+        "C3",
+        "D3",
+        "E3",
+        "F3",
+        "G3",
+        "A3",
+        "B3"
+      ],
+      "illustrative_scale_is_timed": false
+    },
+    {
+      "id": 7,
+      "from": {
+        "bar": 48,
+        "staff": 1,
+        "event": 2
+      },
+      "to": {
+        "bar": 48,
+        "staff": 1,
+        "event": 3
+      },
+      "execution": "unmeasured_glissando",
+      "intermediate_attacks": false,
+      "printed_slur": true,
+      "illustrative_scale_pitches": [
+        "C4",
+        "D4",
+        "Eb4",
+        "F4",
+        "G4",
+        "Ab4",
+        "Bb4"
+      ],
+      "illustrative_scale_is_timed": false
+    },
+    {
+      "id": 8,
+      "from": {
+        "bar": 48,
+        "staff": 1,
+        "event": 3
+      },
+      "to": {
+        "bar": 48,
+        "staff": 1,
+        "event": 4
+      },
+      "execution": "unmeasured_glissando",
+      "intermediate_attacks": false,
+      "printed_slur": false
+    },
+    {
+      "id": 9,
+      "from": {
+        "bar": 48,
+        "staff": 1,
+        "event": 4
+      },
+      "to": {
+        "bar": 49,
+        "staff": 1,
+        "event": 1
+      },
+      "execution": "unmeasured_glissando",
+      "intermediate_attacks": false,
+      "printed_slur": false
+    },
+    {
+      "id": 10,
+      "from": {
+        "bar": 58,
+        "staff": 2,
+        "event": 3
+      },
+      "to": {
+        "bar": 59,
+        "staff": 1,
+        "event": 1
+      },
+      "execution": "unmeasured_glissando",
+      "intermediate_attacks": false,
+      "printed_slur": true,
+      "illustrative_scale_pitches": [
+        "G3",
+        "A3",
+        "B3",
+        "C4",
+        "D4",
+        "E4",
+        "F4"
+      ],
+      "illustrative_scale_is_timed": false
+    },
+    {
+      "id": 11,
+      "from": {
+        "bar": 61,
+        "staff": 1,
+        "event": 3
+      },
+      "to": {
+        "bar": 62,
+        "staff": 1,
+        "event": 1
+      },
+      "execution": "unmeasured_glissando",
+      "intermediate_attacks": false,
+      "printed_slur": true
+    },
+    {
+      "id": 12,
+      "from": {
+        "bar": 66,
+        "staff": 2,
+        "event": 2
+      },
+      "to": {
+        "bar": 67,
+        "staff": 1,
+        "event": 1
+      },
+      "execution": "unmeasured_glissando",
+      "intermediate_attacks": false,
+      "printed_slur": true,
+      "illustrative_scale_pitches": [
+        "C3",
+        "D3",
+        "E3",
+        "F3",
+        "G3",
+        "A3",
+        "B3"
+      ],
+      "illustrative_scale_is_timed": false
+    },
+    {
+      "id": 13,
+      "from": {
+        "bar": 70,
+        "staff": 2,
+        "event": 3
+      },
+      "to": {
+        "bar": 71,
+        "staff": 1,
+        "event": 1
+      },
+      "execution": "unmeasured_glissando",
+      "intermediate_attacks": false,
+      "printed_slur": true,
+      "illustrative_scale_pitches": [
+        "C3",
+        "D3",
+        "E3",
+        "F3",
+        "G3",
+        "A3",
+        "Bb3"
+      ],
+      "illustrative_scale_is_timed": false
+    },
+    {
+      "id": 14,
+      "from": {
+        "bar": 71,
+        "staff": 1,
+        "event": 1
+      },
+      "to": {
+        "bar": 71,
+        "staff": 1,
+        "event": 2
+      },
+      "execution": "unmeasured_glissando",
+      "intermediate_attacks": false,
+      "printed_slur": false
+    },
+    {
+      "id": 15,
+      "from": {
+        "bar": 76,
+        "staff": 1,
+        "event": 2
+      },
+      "to": {
+        "bar": 76,
+        "staff": 1,
+        "event": 3
+      },
+      "execution": "unmeasured_glissando",
+      "intermediate_attacks": false,
+      "printed_slur": true,
+      "illustrative_scale_pitches": [
+        "C6",
+        "Bb5",
+        "A5",
+        "G5",
+        "F5",
+        "E5",
+        "D5"
+      ],
+      "illustrative_scale_is_timed": false
+    },
+    {
+      "id": 16,
+      "from": {
+        "bar": 76,
+        "staff": 1,
+        "event": 3
+      },
+      "to": {
+        "bar": 77,
+        "staff": 1,
+        "event": 1
+      },
+      "execution": "unmeasured_glissando",
+      "intermediate_attacks": false,
+      "printed_slur": false
+    },
+    {
+      "id": 17,
+      "from": {
+        "bar": 84,
+        "staff": 2,
+        "event": 2
+      },
+      "to": {
+        "bar": 85,
+        "staff": 1,
+        "event": 1
+      },
+      "execution": "unmeasured_glissando",
+      "intermediate_attacks": false,
+      "printed_slur": true,
+      "illustrative_scale_pitches": [
+        "Eb3",
+        "F3",
+        "G3",
+        "A3",
+        "Bb3",
+        "C4",
+        "D4"
+      ],
+      "illustrative_scale_is_timed": false
+    },
+    {
+      "id": 18,
+      "from": {
+        "bar": 93,
+        "staff": 1,
+        "event": 3
+      },
+      "to": {
+        "bar": 94,
+        "staff": 1,
+        "event": 1
+      },
+      "execution": "unmeasured_glissando",
+      "intermediate_attacks": false,
+      "printed_slur": true,
+      "illustrative_scale_pitches": [
+        "Bb3",
+        "C4",
+        "D4",
+        "Eb4",
+        "F4",
+        "G4",
+        "A4"
+      ],
+      "illustrative_scale_is_timed": false
+    },
+    {
+      "id": 19,
+      "from": {
+        "bar": 99,
+        "staff": 1,
+        "event": 3
+      },
+      "to": {
+        "bar": 100,
+        "staff": 1,
+        "event": 1
+      },
+      "execution": "unmeasured_glissando",
+      "intermediate_attacks": false,
+      "printed_slur": true,
+      "illustrative_scale_pitches": [
+        "F4",
+        "G4",
+        "A4",
+        "Bb4",
+        "C5",
+        "D5",
+        "E5"
+      ],
+      "illustrative_scale_is_timed": false
+    },
+    {
+      "id": 20,
+      "from": {
+        "bar": 104,
+        "staff": 2,
+        "event": 1
+      },
+      "to": {
+        "bar": 104,
+        "staff": 1,
+        "event": 2
+      },
+      "execution": "unmeasured_glissando",
+      "intermediate_attacks": false,
+      "printed_slur": true,
+      "illustrative_scale_pitches": [
+        "F3",
+        "G3",
+        "A3",
+        "Bb3",
+        "C4",
+        "D4",
+        "E4"
+      ],
+      "illustrative_scale_is_timed": false
+    },
+    {
+      "id": 21,
+      "from": {
+        "bar": 115,
+        "staff": 2,
+        "event": 2
+      },
+      "to": {
+        "bar": 116,
+        "staff": 1,
+        "event": 1
+      },
+      "execution": "unmeasured_glissando",
+      "intermediate_attacks": false,
+      "printed_slur": true,
+      "illustrative_scale_pitches": [
+        "G3",
+        "Ab3",
+        "Bb3",
+        "C4",
+        "Db4",
+        "Eb4",
+        "F4"
+      ],
+      "illustrative_scale_is_timed": false
+    }
+  ],
+  "measured_run_checks": [
+    {
+      "bar": 50,
+      "pdf_page": 121,
+      "system": 4,
+      "measure_column": 3,
+      "meter": [
+        12,
+        8
+      ],
+      "operation": "retain_measured_run_compare_reference",
+      "source_detail": "Two explicitly numbered seven-note groups, each7:6 sixteenths. These are actual measured runs, not illustrative glissando scale sketches. Both staves have an initial printed dotted-quarter rest; the following voice crosses staves.",
+      "notes": [
+        "R:q.",
+        "G5:s@7:6",
+        "A5:s@7:6",
+        "B5:s@7:6",
+        "C6:s@7:6",
+        "D6:s@7:6",
+        "E6:s@7:6",
+        "F6:s@7:6",
+        "G6:s@7:6",
+        "F6:s@7:6",
+        "E6:s@7:6",
+        "D6:s@7:6",
+        "C6:s@7:6",
+        "B5:s@7:6",
+        "A5:s@7:6",
+        "G5:e",
+        "R:e",
+        "R:e"
+      ],
+      "event_staves": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "mirrored_rest": {
+        "event": 1,
+        "staff": 1
+      },
+      "tuplets": [
+        [
+          2,
+          8
+        ],
+        [
+          9,
+          15
+        ]
+      ],
+      "beams": [
+        [
+          2,
+          8
+        ],
+        [
+          9,
+          15
+        ]
+      ],
+      "slurs": [
+        [
+          2,
+          "start",
+          1
+        ],
+        [
+          16,
+          "stop",
+          1
+        ]
+      ],
+      "wedges": [
+        [
+          2,
+          "crescendo",
+          1
+        ],
+        [
+          8,
+          "stop_after",
+          1
+        ],
+        [
+          9,
+          "diminuendo",
+          1
+        ],
+        [
+          15,
+          "stop_after",
+          1
+        ]
+      ]
+    },
+    {
+      "bar": 52,
+      "pdf_page": 121,
+      "system": 5,
+      "measure_column": 2,
+      "meter": [
+        12,
+        8
+      ],
+      "operation": "retain_measured_run_compare_reference",
+      "source_detail": "Two explicitly numbered seven-note groups, each7:6 sixteenths. These are actual measured runs, not illustrative glissando scale sketches. Both staves have an initial printed dotted-quarter rest; the following voice crosses staves.",
+      "notes": [
+        "R:q.",
+        "G5:s@7:6",
+        "A5:s@7:6",
+        "B5:s@7:6",
+        "C6:s@7:6",
+        "D6:s@7:6",
+        "E6:s@7:6",
+        "F6:s@7:6",
+        "G6:s@7:6",
+        "F6:s@7:6",
+        "E6:s@7:6",
+        "D6:s@7:6",
+        "C6:s@7:6",
+        "B5:s@7:6",
+        "A5:s@7:6",
+        "G5:e",
+        "R:e",
+        "R:e"
+      ],
+      "event_staves": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "mirrored_rest": {
+        "event": 1,
+        "staff": 1
+      },
+      "tuplets": [
+        [
+          2,
+          8
+        ],
+        [
+          9,
+          15
+        ]
+      ],
+      "beams": [
+        [
+          2,
+          8
+        ],
+        [
+          9,
+          15
+        ]
+      ],
+      "slurs": [
+        [
+          2,
+          "start",
+          1
+        ],
+        [
+          16,
+          "stop",
+          1
+        ]
+      ],
+      "wedges": [
+        [
+          2,
+          "crescendo",
+          1
+        ],
+        [
+          8,
+          "stop_after",
+          1
+        ],
+        [
+          9,
+          "diminuendo",
+          1
+        ],
+        [
+          15,
+          "stop_after",
+          1
+        ]
+      ]
+    }
+  ],
+  "source_findings": [
+    "Printed67 endpoint is F6 dottedquarter, corroborated by Braille64 ;]'. It is not G6.",
+    "Printed14 start is G3 and endpoint Ab6. The intervening beamed scale depicts pitch collection and is not a measured7:6 run.",
+    "Printed48 is R:q.,C4:q.,writtenC6:q.under8va,C4:q.; it fills12/8 without inserting scale attacks.",
+    "Printed71 has two duration-bearing RH endpoints (writtenC6 under8va thenC5), plus the independent LH C3 eighth in its second half.",
+    "Printed50 and52 each contain two genuine numbered7:6 runs; retain all14 measured sixteenths and their finalG5 eighth."
+  ]
+}

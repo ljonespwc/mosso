@@ -219,6 +219,39 @@
       "image": "jurassic-park-theme-art-v1.png",
       "alt": "A Tyrannosaurus rex fossil skeleton against a scarlet and black background.",
       "artwork": "images/jurassic-park-theme-art.webp"
+    },
+    {
+      "id": "superman-march",
+      "label": "John Williams · Superman March",
+      "page": "pieces/superman-march/index.html",
+      "route": "/pieces/superman-march/",
+      "title": "John Williams — Superman March",
+      "description": "Brass calls, a restless pulse, and a melody that lifts the whole orchestra. Follow Superman’s complete concert march, with John Williams conducting the Berliner Philharmoniker.",
+      "image": "superman-march-art-v1.png",
+      "alt": "Scarlet cape fabric sweeping through golden light against a deep blue background.",
+      "artwork": "images/superman-march-art.webp"
+    },
+    {
+      "id": "et-flying-theme",
+      "label": "John Williams · Flying Theme from E.T.",
+      "page": "pieces/et-flying-theme/index.html",
+      "route": "/pieces/et-flying-theme/",
+      "title": "John Williams — Flying Theme from E.T.",
+      "description": "Quick strings, gathering brass, and a melody that takes flight. Watch the complete Flying Theme from E.T., with John Williams conducting the Berliner Philharmoniker.",
+      "image": "et-flying-theme-art-v1.png",
+      "alt": "A glowing alien fingertip reaching toward a child’s hand against a dark, star-filled sky.",
+      "artwork": "images/et-flying-theme-art.webp"
+    },
+    {
+      "id": "test-drive",
+      "label": "John Powell · Test Drive",
+      "page": "pieces/test-drive/index.html",
+      "route": "/pieces/test-drive/",
+      "title": "John Powell — Test Drive",
+      "description": "A first flight, a leap of trust, and an orchestra in full sail. Follow John Powell’s complete Test Drive cue from How to Train Your Dragon. Watch and listen on Mosso.",
+      "image": "test-drive-art-v1.png",
+      "alt": "A hand resting gently on an original sapphire-blue dragon’s snout, with warm light across its scales.",
+      "artwork": "images/test-drive-art.webp"
     }
   ]
 }

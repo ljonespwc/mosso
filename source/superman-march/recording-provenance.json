@@ -1,0 +1,53 @@
+{
+  "file": "recording.flac",
+  "sha256": "56f58ce4f0c2840397db965aab3b0eae345d9527e1bd6514aa407ad26ddf3f50",
+  "original_download_name": "01-08 Superman March.flac",
+  "source_store": "Qobuz Canada",
+  "source_url": "https://www.qobuz.com/ca-en/album/john-williams-the-berlin-concert-berliner-philharmoniker-john-williams/vg8kw9uusr2ka",
+  "acquired_by": "Lance Jones",
+  "acquired_date": "2026-10-05",
+  "scope": "Purchased source master for local preparation; no public distribution approval recorded for this file.",
+  "verification": {
+    "full_audio_decode": "passed without errors",
+    "verified_date": "2026-10-05"
+  },
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "flac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "bits_per_raw_sample": "16"
+      },
+      {
+        "codec_name": "mjpeg",
+        "codec_type": "video",
+        "bits_per_raw_sample": "8"
+      }
+    ],
+    "format": {
+      "format_name": "flac",
+      "duration": "294.000000",
+      "size": "29192393",
+      "tags": {
+        "ALBUM": "John Williams: The Berlin Concert",
+        "album_artist": "Berliner Philharmoniker",
+        "TITLE": "Superman March",
+        "ARTIST": "Berliner Philharmoniker",
+        "COMPOSER": "John Williams",
+        "track": "8/18",
+        "disc": "1/1",
+        "DATE": "2022",
+        "COPYRIGHT": "℗ 2021 Deutsche Grammophon GmbH, Berlin",
+        "GENRE": "Classical",
+        "LABEL": "Deutsche Grammophon (DG)",
+        "ISRC": "DEN962136108",
+        "UPC": "0028948617067",
+        "QBZ:TID": "145567141"
+      }
+    }
+  }
+}

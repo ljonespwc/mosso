@@ -1,0 +1,1103 @@
+{
+  "status": "rejected-as-production-source",
+  "sourceSha256": "aa18a134a84b3b63b5fa2a129a1b7aa0472452593c6b8360360f2d872e48d052",
+  "date": "2026-10-05",
+  "trials": [
+    {
+      "part": "horn1",
+      "artifact": "scratch/superman-omr/horn-headless/superman-march-score-and-parts.mxl",
+      "sourcePages": [
+        71,
+        73
+      ],
+      "measureElements": 88,
+      "lastGeneratedMeasure": "95",
+      "expectedLastSourceBar": 124,
+      "recognizedMeters": [
+        {
+          "measure": "1",
+          "meter": "4/4"
+        },
+        {
+          "measure": "21",
+          "meter": "4/4"
+        }
+      ],
+      "tupletNotes": 15,
+      "notesAndRests": 499,
+      "manualPassageComparisons": [
+        {
+          "sourceBar": 43,
+          "generatedMeasure": 21,
+          "exactPitchDurationRestSequence": true,
+          "expectedCount": 6,
+          "actualCount": 6,
+          "expected": [
+            [
+              69,
+              "3/2"
+            ],
+            [
+              69,
+              "1/2"
+            ],
+            [
+              69,
+              "1/2"
+            ],
+            [
+              72,
+              "1/2"
+            ],
+            [
+              71,
+              "1/2"
+            ],
+            [
+              69,
+              "1/2"
+            ]
+          ],
+          "actual": [
+            [
+              69,
+              "3/2"
+            ],
+            [
+              69,
+              "1/2"
+            ],
+            [
+              69,
+              "1/2"
+            ],
+            [
+              72,
+              "1/2"
+            ],
+            [
+              71,
+              "1/2"
+            ],
+            [
+              69,
+              "1/2"
+            ]
+          ]
+        },
+        {
+          "sourceBar": 44,
+          "generatedMeasure": 22,
+          "exactPitchDurationRestSequence": false,
+          "expectedCount": 7,
+          "actualCount": 4,
+          "expected": [
+            [
+              76,
+              "1/3"
+            ],
+            [
+              null,
+              "1/3"
+            ],
+            [
+              74,
+              "1/3"
+            ],
+            [
+              74,
+              "2"
+            ],
+            [
+              67,
+              "1/3"
+            ],
+            [
+              null,
+              "1/3"
+            ],
+            [
+              67,
+              "1/3"
+            ]
+          ],
+          "actual": [
+            [
+              76,
+              "1"
+            ],
+            [
+              null,
+              "1/2"
+            ],
+            [
+              74,
+              "1"
+            ],
+            [
+              74,
+              "2"
+            ]
+          ]
+        },
+        {
+          "sourceBar": 45,
+          "generatedMeasure": 23,
+          "exactPitchDurationRestSequence": false,
+          "expectedCount": 7,
+          "actualCount": 7,
+          "expected": [
+            [
+              69,
+              "3/2"
+            ],
+            [
+              69,
+              "1/2"
+            ],
+            [
+              69,
+              "1/2"
+            ],
+            [
+              79,
+              "1/2"
+            ],
+            [
+              79,
+              "1/3"
+            ],
+            [
+              78,
+              "1/3"
+            ],
+            [
+              74,
+              "1/3"
+            ]
+          ],
+          "actual": [
+            [
+              69,
+              "3/2"
+            ],
+            [
+              69,
+              "1/2"
+            ],
+            [
+              69,
+              "1/2"
+            ],
+            [
+              79,
+              "1/2"
+            ],
+            [
+              79,
+              "1/2"
+            ],
+            [
+              78,
+              "1/2"
+            ],
+            [
+              74,
+              "1/2"
+            ]
+          ]
+        },
+        {
+          "sourceBar": 46,
+          "generatedMeasure": 24,
+          "exactPitchDurationRestSequence": false,
+          "expectedCount": 10,
+          "actualCount": 10,
+          "expected": [
+            [
+              76,
+              "1/3"
+            ],
+            [
+              null,
+              "1/6"
+            ],
+            [
+              72,
+              "1/6"
+            ],
+            [
+              69,
+              "1/3"
+            ],
+            [
+              74,
+              "1"
+            ],
+            [
+              74,
+              "1/2"
+            ],
+            [
+              null,
+              "1/2"
+            ],
+            [
+              67,
+              "1/3"
+            ],
+            [
+              67,
+              "1/3"
+            ],
+            [
+              67,
+              "1/3"
+            ]
+          ],
+          "actual": [
+            [
+              76,
+              "1/2"
+            ],
+            [
+              null,
+              "1/4"
+            ],
+            [
+              72,
+              "1/4"
+            ],
+            [
+              69,
+              "1/2"
+            ],
+            [
+              74,
+              "1"
+            ],
+            [
+              74,
+              "1/2"
+            ],
+            [
+              null,
+              "1/2"
+            ],
+            [
+              67,
+              "1/3"
+            ],
+            [
+              67,
+              "1/3"
+            ],
+            [
+              67,
+              "1/3"
+            ]
+          ]
+        },
+        {
+          "sourceBar": 47,
+          "generatedMeasure": 25,
+          "exactPitchDurationRestSequence": true,
+          "expectedCount": 6,
+          "actualCount": 6,
+          "expected": [
+            [
+              69,
+              "3/2"
+            ],
+            [
+              69,
+              "1/2"
+            ],
+            [
+              69,
+              "1/2"
+            ],
+            [
+              72,
+              "1/2"
+            ],
+            [
+              71,
+              "1/2"
+            ],
+            [
+              69,
+              "1/2"
+            ]
+          ],
+          "actual": [
+            [
+              69,
+              "3/2"
+            ],
+            [
+              69,
+              "1/2"
+            ],
+            [
+              69,
+              "1/2"
+            ],
+            [
+              72,
+              "1/2"
+            ],
+            [
+              71,
+              "1/2"
+            ],
+            [
+              69,
+              "1/2"
+            ]
+          ]
+        },
+        {
+          "sourceBar": 48,
+          "generatedMeasure": 26,
+          "exactPitchDurationRestSequence": true,
+          "expectedCount": 6,
+          "actualCount": 6,
+          "expected": [
+            [
+              78,
+              "1/3"
+            ],
+            [
+              76,
+              "1/3"
+            ],
+            [
+              78,
+              "1/3"
+            ],
+            [
+              79,
+              "2"
+            ],
+            [
+              79,
+              "1/2"
+            ],
+            [
+              null,
+              "1/2"
+            ]
+          ],
+          "actual": [
+            [
+              78,
+              "1/3"
+            ],
+            [
+              76,
+              "1/3"
+            ],
+            [
+              78,
+              "1/3"
+            ],
+            [
+              79,
+              "2"
+            ],
+            [
+              79,
+              "1/2"
+            ],
+            [
+              null,
+              "1/2"
+            ]
+          ]
+        },
+        {
+          "sourceBar": 49,
+          "generatedMeasure": 27,
+          "exactPitchDurationRestSequence": false,
+          "expectedCount": 1,
+          "actualCount": 3,
+          "expected": [
+            [
+              null,
+              "6"
+            ]
+          ],
+          "actual": [
+            [
+              null,
+              "2"
+            ],
+            [
+              69,
+              "2"
+            ],
+            [
+              72,
+              "2"
+            ]
+          ]
+        }
+      ],
+      "unmappedPilotBars": [
+        41,
+        42
+      ],
+      "passed": false,
+      "artifactSha256": "415f10cc27a9e30f3698b6e3308165ce2362c42105ed086e6f6d6180c6d6887d",
+      "consoleLog": "scratch/superman-omr/horn-headless/console.log"
+    },
+    {
+      "part": "flute1",
+      "artifact": "scratch/superman-omr/flute-trial/superman-march-score-and-parts.mxl",
+      "sourcePages": [
+        36,
+        39
+      ],
+      "measureElements": 104,
+      "lastGeneratedMeasure": "108",
+      "expectedLastSourceBar": 124,
+      "recognizedMeters": [
+        {
+          "measure": "1",
+          "meter": "4/4"
+        }
+      ],
+      "tupletNotes": 0,
+      "notesAndRests": 734,
+      "manualPassageComparisons": [
+        {
+          "sourceBar": 41,
+          "generatedMeasure": 29,
+          "exactPitchDurationRestSequence": false,
+          "expectedCount": 4,
+          "actualCount": 3,
+          "expected": [
+            [
+              72,
+              "3/2"
+            ],
+            [
+              74,
+              "3/2"
+            ],
+            [
+              86,
+              "3/2"
+            ],
+            [
+              74,
+              "3/2"
+            ]
+          ],
+          "actual": [
+            [
+              72,
+              "3/2"
+            ],
+            [
+              74,
+              "3/2"
+            ],
+            [
+              86,
+              "3/2"
+            ]
+          ]
+        },
+        {
+          "sourceBar": 42,
+          "generatedMeasure": 30,
+          "exactPitchDurationRestSequence": false,
+          "expectedCount": 10,
+          "actualCount": 7,
+          "expected": [
+            [
+              68,
+              "1/2"
+            ],
+            [
+              null,
+              "1/2"
+            ],
+            [
+              null,
+              "1/2"
+            ],
+            [
+              91,
+              "1/2"
+            ],
+            [
+              84,
+              "1/2"
+            ],
+            [
+              91,
+              "1/2"
+            ],
+            [
+              91,
+              "3/2"
+            ],
+            [
+              91,
+              "1/2"
+            ],
+            [
+              null,
+              "1/2"
+            ],
+            [
+              null,
+              "1/2"
+            ]
+          ],
+          "actual": [
+            [
+              68,
+              "1/2"
+            ],
+            [
+              null,
+              "1/2"
+            ],
+            [
+              null,
+              "1/2"
+            ],
+            [
+              91,
+              "1/2"
+            ],
+            [
+              84,
+              "1/2"
+            ],
+            [
+              91,
+              "1/2"
+            ],
+            [
+              91,
+              "3/2"
+            ]
+          ]
+        },
+        {
+          "sourceBar": 43,
+          "generatedMeasure": 31,
+          "exactPitchDurationRestSequence": false,
+          "expectedCount": 1,
+          "actualCount": 1,
+          "expected": [
+            [
+              null,
+              "6"
+            ]
+          ],
+          "actual": [
+            [
+              null,
+              "4"
+            ]
+          ]
+        },
+        {
+          "sourceBar": 44,
+          "generatedMeasure": 32,
+          "exactPitchDurationRestSequence": false,
+          "expectedCount": 12,
+          "actualCount": 9,
+          "expected": [
+            [
+              null,
+              "3/2"
+            ],
+            [
+              84,
+              "1/2"
+            ],
+            [
+              null,
+              "1/4"
+            ],
+            [
+              84,
+              "1/4"
+            ],
+            [
+              84,
+              "1/2"
+            ],
+            [
+              84,
+              "1/2"
+            ],
+            [
+              null,
+              "1/4"
+            ],
+            [
+              84,
+              "1/4"
+            ],
+            [
+              84,
+              "1/2"
+            ],
+            [
+              84,
+              "1/2"
+            ],
+            [
+              84,
+              "1/2"
+            ],
+            [
+              84,
+              "1/2"
+            ]
+          ],
+          "actual": [
+            [
+              null,
+              "3/2"
+            ],
+            [
+              84,
+              "1/2"
+            ],
+            [
+              null,
+              "1/4"
+            ],
+            [
+              84,
+              "1/4"
+            ],
+            [
+              84,
+              "1/2"
+            ],
+            [
+              84,
+              "1/2"
+            ],
+            [
+              null,
+              "1/4"
+            ],
+            [
+              84,
+              "1/4"
+            ],
+            [
+              84,
+              "1/2"
+            ]
+          ]
+        },
+        {
+          "sourceBar": 45,
+          "generatedMeasure": 33,
+          "exactPitchDurationRestSequence": true,
+          "expectedCount": 1,
+          "actualCount": 1,
+          "expected": [
+            [
+              84,
+              "6"
+            ]
+          ],
+          "actual": [
+            [
+              84,
+              "6"
+            ]
+          ]
+        },
+        {
+          "sourceBar": 46,
+          "generatedMeasure": 34,
+          "exactPitchDurationRestSequence": false,
+          "expectedCount": 14,
+          "actualCount": 11,
+          "expected": [
+            [
+              84,
+              "1/2"
+            ],
+            [
+              null,
+              "1/2"
+            ],
+            [
+              null,
+              "1/2"
+            ],
+            [
+              84,
+              "1/2"
+            ],
+            [
+              null,
+              "1/4"
+            ],
+            [
+              84,
+              "1/4"
+            ],
+            [
+              84,
+              "1/2"
+            ],
+            [
+              84,
+              "1/2"
+            ],
+            [
+              null,
+              "1/4"
+            ],
+            [
+              84,
+              "1/4"
+            ],
+            [
+              84,
+              "1/2"
+            ],
+            [
+              84,
+              "1/2"
+            ],
+            [
+              84,
+              "1/2"
+            ],
+            [
+              84,
+              "1/2"
+            ]
+          ],
+          "actual": [
+            [
+              84,
+              "1/2"
+            ],
+            [
+              null,
+              "1/2"
+            ],
+            [
+              null,
+              "1/2"
+            ],
+            [
+              84,
+              "1/2"
+            ],
+            [
+              null,
+              "1/4"
+            ],
+            [
+              84,
+              "1/4"
+            ],
+            [
+              84,
+              "1/2"
+            ],
+            [
+              84,
+              "1/2"
+            ],
+            [
+              null,
+              "1/4"
+            ],
+            [
+              84,
+              "1/4"
+            ],
+            [
+              84,
+              "1/2"
+            ]
+          ]
+        },
+        {
+          "sourceBar": 47,
+          "generatedMeasure": 35,
+          "exactPitchDurationRestSequence": true,
+          "expectedCount": 1,
+          "actualCount": 1,
+          "expected": [
+            [
+              84,
+              "6"
+            ]
+          ],
+          "actual": [
+            [
+              84,
+              "6"
+            ]
+          ]
+        },
+        {
+          "sourceBar": 48,
+          "generatedMeasure": 36,
+          "exactPitchDurationRestSequence": false,
+          "expectedCount": 20,
+          "actualCount": 17,
+          "expected": [
+            [
+              84,
+              "1/2"
+            ],
+            [
+              null,
+              "1/2"
+            ],
+            [
+              null,
+              "1/2"
+            ],
+            [
+              72,
+              "3/14"
+            ],
+            [
+              74,
+              "3/14"
+            ],
+            [
+              75,
+              "3/14"
+            ],
+            [
+              77,
+              "3/14"
+            ],
+            [
+              79,
+              "3/14"
+            ],
+            [
+              80,
+              "3/14"
+            ],
+            [
+              82,
+              "3/14"
+            ],
+            [
+              84,
+              "3/14"
+            ],
+            [
+              82,
+              "3/14"
+            ],
+            [
+              80,
+              "3/14"
+            ],
+            [
+              79,
+              "3/14"
+            ],
+            [
+              77,
+              "3/14"
+            ],
+            [
+              75,
+              "3/14"
+            ],
+            [
+              74,
+              "3/14"
+            ],
+            [
+              72,
+              "1/2"
+            ],
+            [
+              77,
+              "1/2"
+            ],
+            [
+              80,
+              "1/2"
+            ]
+          ],
+          "actual": [
+            [
+              84,
+              "1/2"
+            ],
+            [
+              null,
+              "1/2"
+            ],
+            [
+              null,
+              "1/2"
+            ],
+            [
+              72,
+              "1/4"
+            ],
+            [
+              74,
+              "1/4"
+            ],
+            [
+              75,
+              "1/4"
+            ],
+            [
+              77,
+              "1/4"
+            ],
+            [
+              79,
+              "1/4"
+            ],
+            [
+              80,
+              "1/4"
+            ],
+            [
+              82,
+              "1/4"
+            ],
+            [
+              84,
+              "1/4"
+            ],
+            [
+              82,
+              "1/4"
+            ],
+            [
+              80,
+              "1/4"
+            ],
+            [
+              79,
+              "1/4"
+            ],
+            [
+              77,
+              "1/4"
+            ],
+            [
+              75,
+              "1/4"
+            ],
+            [
+              74,
+              "1/4"
+            ]
+          ]
+        },
+        {
+          "sourceBar": 49,
+          "generatedMeasure": 37,
+          "exactPitchDurationRestSequence": true,
+          "expectedCount": 5,
+          "actualCount": 5,
+          "expected": [
+            [
+              84,
+              "1/2"
+            ],
+            [
+              null,
+              "1/2"
+            ],
+            [
+              null,
+              "1/2"
+            ],
+            [
+              91,
+              "3/2"
+            ],
+            [
+              91,
+              "3"
+            ]
+          ],
+          "actual": [
+            [
+              84,
+              "1/2"
+            ],
+            [
+              null,
+              "1/2"
+            ],
+            [
+              null,
+              "1/2"
+            ],
+            [
+              91,
+              "3/2"
+            ],
+            [
+              91,
+              "3"
+            ]
+          ]
+        }
+      ],
+      "unmappedPilotBars": [],
+      "passed": false,
+      "artifactSha256": "9adf926ceb02627952e0a69855ec75bca77267f217224114206920ec50df4e88",
+      "consoleLog": "scratch/superman-omr/flute-trial/console.log"
+    }
+  ],
+  "conductorTrials": [
+    {
+      "page": 13,
+      "dpi": 300,
+      "exitCode": 1,
+      "error": "Too low interline value of 10 pixels; sheet removed",
+      "consoleLog": "scratch/superman-omr/conductor-trial/console.log",
+      "consoleLogSha256": "4569ad61e96e1c5d87e7eb09a6b27bfbb30ced7ec6e58d44938a91ce41df3f90"
+    },
+    {
+      "page": 13,
+      "dpi": 600,
+      "exitCode": 1,
+      "error": "Too large image: 28,064,000 pixels (vs 20,000,000 max)",
+      "consoleLog": "scratch/superman-omr/conductor-600/console.log",
+      "consoleLogSha256": "0c98a2d89531ba3548dc362520208852b1324a40a4838d90891dde3c3a80702a"
+    },
+    {
+      "page": 13,
+      "dpi": 450,
+      "exitCode": 1,
+      "error": "LINKS: java.lang.IndexOutOfBoundsException: Index 8 out of bounds for length 3; MeasureStack.removeInter / ClefInter.remove",
+      "consoleLog": "scratch/superman-omr/conductor-450/console.log",
+      "consoleLogSha256": "bfaec6537c7a06dd4b7119439215cb373f24fa2c7dae61a7ad4b10f252e3587a"
+    }
+  ],
+  "notes": [
+    "Generated bar numbers are not source bar addresses. Mappings above were identified from the known written passage and page/system order.",
+    "Exact comparison here checks pitch/duration/rest sequences only. Passing one sequence does not accept its articulations, ties, source identity, or surrounding score.",
+    "No raw OMR event was imported into the diagnostic or app."
+  ]
+}

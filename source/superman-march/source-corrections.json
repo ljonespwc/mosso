@@ -1,0 +1,317 @@
+{
+  "title": "Superman March \u2014 independently checked missing final beat of printed bar 22",
+  "source_file": "reference/superman-march-score-and-parts.pdf",
+  "source_sha256": "aa18a134a84b3b63b5fa2a129a1b7aa0472452593c6b8360360f2d872e48d052",
+  "scope": "Only the final dotted-quarter pulse of printed bar22, corresponding to Braille bar19. This is an append patch, not a complete measure replacement.",
+  "notation_legend": "Written pitches, source addresses and local event ordinals one-based. Each notes array here is a partial suffix of the measure, starting at 9/2 local quarter units or common pulse3. Each suffix lasts3/2 local quarter units or one common pulse. The preceding alternating tremolo spans three quarter units despite using two dotted-half noteheads.",
+  "parts": [
+    {
+      "id": "picc",
+      "transpose_chromatic": 12,
+      "measures": [
+        {
+          "bar": 22,
+          "braille_bar": 19,
+          "pdf_page": 32,
+          "system": 4,
+          "measure_column": 1,
+          "meter": [
+            12,
+            8
+          ],
+          "operation": "append_missing_ending",
+          "onset_local_quarters": "9/2",
+          "notes": [
+            "E5:e",
+            "R:e",
+            "R:e"
+          ],
+          "slurs": [
+            [
+              1,
+              "stop",
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fl1",
+      "transpose_chromatic": 0,
+      "measures": [
+        {
+          "bar": 22,
+          "braille_bar": 19,
+          "pdf_page": 36,
+          "system": 4,
+          "measure_column": 1,
+          "meter": [
+            12,
+            8
+          ],
+          "operation": "append_missing_ending",
+          "onset_local_quarters": "9/2",
+          "notes": [
+            "E6:e",
+            "R:e",
+            "R:e"
+          ],
+          "slurs": [
+            [
+              1,
+              "stop",
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fl2",
+      "transpose_chromatic": 0,
+      "measures": [
+        {
+          "bar": 22,
+          "braille_bar": 19,
+          "pdf_page": 40,
+          "system": 4,
+          "measure_column": 1,
+          "meter": [
+            12,
+            8
+          ],
+          "operation": "append_missing_ending",
+          "onset_local_quarters": "9/2",
+          "notes": [
+            "E5:e",
+            "R:e",
+            "R:e"
+          ],
+          "slurs": [
+            [
+              1,
+              "stop",
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ob1",
+      "transpose_chromatic": 0,
+      "measures": [
+        {
+          "bar": 22,
+          "braille_bar": 19,
+          "pdf_page": 44,
+          "system": 4,
+          "measure_column": 1,
+          "meter": [
+            12,
+            8
+          ],
+          "operation": "append_missing_ending",
+          "onset_local_quarters": "9/2",
+          "notes": [
+            "E5:e",
+            "R:e",
+            "R:e"
+          ],
+          "slurs": [
+            [
+              1,
+              "stop",
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ob2",
+      "transpose_chromatic": 0,
+      "measures": [
+        {
+          "bar": 22,
+          "braille_bar": 19,
+          "pdf_page": 48,
+          "system": 4,
+          "measure_column": 1,
+          "meter": [
+            12,
+            8
+          ],
+          "operation": "append_missing_ending",
+          "onset_local_quarters": "9/2",
+          "notes": [
+            "D5:e",
+            "R:e",
+            "R:e"
+          ],
+          "slurs": [
+            [
+              1,
+              "stop",
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cl1",
+      "transpose_chromatic": -2,
+      "fifths": 2,
+      "measures": [
+        {
+          "bar": 22,
+          "braille_bar": 19,
+          "pdf_page": 52,
+          "system": 4,
+          "measure_column": 1,
+          "meter": [
+            12,
+            8
+          ],
+          "operation": "append_missing_ending",
+          "onset_local_quarters": "9/2",
+          "notes": [
+            "F#5:e",
+            "R:e",
+            "R:e"
+          ],
+          "slurs": [
+            [
+              1,
+              "stop",
+              1
+            ]
+          ],
+          "source_detail": "F-sharp follows the two-sharp key signature; no natural sign appears in this bar."
+        }
+      ]
+    },
+    {
+      "id": "cl2",
+      "transpose_chromatic": -2,
+      "fifths": 2,
+      "measures": [
+        {
+          "bar": 22,
+          "braille_bar": 19,
+          "pdf_page": 56,
+          "system": 4,
+          "measure_column": 1,
+          "meter": [
+            12,
+            8
+          ],
+          "operation": "append_missing_ending",
+          "onset_local_quarters": "9/2",
+          "notes": [
+            "E5:e",
+            "R:e",
+            "R:e"
+          ],
+          "slurs": [
+            [
+              1,
+              "stop",
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cym",
+      "unpitched": true,
+      "measures": [
+        {
+          "bar": 22,
+          "braille_bar": 19,
+          "pdf_page": 112,
+          "system": 3,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "instrument": "Triangle",
+          "source_voice": "lower percussion staff voice; upper cymbal voice rests",
+          "operation": "append_missing_ending",
+          "onset_local_quarters": "9/2",
+          "notes": [
+            "U:e",
+            "R:e",
+            "R:e"
+          ],
+          "ties": [
+            [
+              1,
+              "stop"
+            ]
+          ],
+          "source_detail": "The ending eighth is tied from the preceding dotted-half triangle roll. Preserve it as a continuation, not a new attack. Do not synthesize separate attacks for the tremolo roll."
+        }
+      ]
+    },
+    {
+      "id": "pno",
+      "transpose_chromatic": 0,
+      "measures": [
+        {
+          "bar": 22,
+          "braille_bar": 19,
+          "pdf_page": 116,
+          "system": 3,
+          "measure_column": 4,
+          "meter": [
+            12,
+            8
+          ],
+          "operation": "append_missing_ending",
+          "onset_local_quarters": "9/2",
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "active_octave_shift_semitones": 12,
+              "notes": [
+                "E5:e",
+                "R:e",
+                "R:e"
+              ],
+              "slurs": [
+                [
+                  1,
+                  "stop",
+                  1
+                ]
+              ],
+              "source_detail": "Written E5 under the continuing 8va bracket sounds E6. Bracket ends after this note; do not double-apply the octave shift."
+            }
+          ],
+          "verified_unchanged_lower_staff": {
+            "notes": [
+              "D5:e",
+              "R:e",
+              "R:e"
+            ],
+            "onset_local_quarters": "9/2",
+            "preceding_tremolo_pitches": [
+              "D5",
+              "C5"
+            ],
+            "action": "Do not append: the Braille lower-staff voice already contains this complete ending. Earlier independent E5 reading corrected after enlarged visual review."
+          }
+        }
+      ]
+    }
+  ]
+}

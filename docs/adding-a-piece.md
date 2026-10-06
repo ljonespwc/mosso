@@ -82,7 +82,7 @@ Two optional piece fields describe irregular measures and performance order: `ba
 
 The new edition sets `preserve_beams` to retain its MusicXML beams. Viewing notation uses each part's initial clef consistently; later source clef changes are re-engraved without changing written pitches. Fermata events permit longer alignment intervals; explicit acoustic anchors constrain difficult passages. The pitch-analysis range now includes MIDI 24–100 and uses a new cache key, covering Beethoven's low D (26).
 
-This remains a bounded importer, not arbitrary MusicXML support. One or two staves per instrument are supported when the recipe declares `staff_clefs`; changing-meter MusicXML still needs explicit support. Dvořák's finale adds checked unpitched percussion support, described below. Explicitly measured chords expand as simultaneous pitch groups. Ties attach only to their first/last subdivisions, preserving the continuation without another attack. Free rolls and trills stay written; their individual attacks are not guessed. Dotted expression extensions have source/engraver warnings. See the piece README before promoting the preview.
+This remains a bounded importer, not arbitrary MusicXML support. One or two staves per instrument are supported when the recipe declares `staff_clefs`. E.T. source preparation now supports explicitly opted-in changing-meter MusicXML against checked measure boundaries, described below. Local polymeter still requires a separate checked adapter. Dvořák's finale adds checked unpitched percussion support, described below. Explicitly measured chords expand as simultaneous pitch groups. Ties attach only to their first/last subdivisions, preserving the continuation without another attack. Free rolls and trills stay written; their individual attacks are not guessed. Dotted expression extensions have source/engraver warnings. See the piece README before promoting the preview.
 
 Run `.venv/bin/python app/tools/test_musicxml.py` alongside the existing checks. The current tests cover the real edition's 18 parts, repeat equivalence, sounding/written pitches, complete event coverage, the extended cadenza, and source preservation.
 
@@ -118,7 +118,9 @@ Measured triplet repetitions require an explicit MusicXML ratio. Engraved tuplet
 
 For concurrent previews, pass `--port 8055` (or another available local port) to the preparation command. It changes the generated instructions, not running servers. Existing projects and homepage listings remain separate from preparation.
 
-An approved scene can be recorded as optional `piece.default_background` in the recipe, using a background slug already available in the picker. Preparation and `--refresh-player` emit that player's `data-default-background`; recipes without a selection stay on No background. This does not persist a visitor choice or change the shared image-strength preference. See [the approved Dvořák/Vivaldi assignments](background-recommendations.md).
+An approved scene can be recorded as optional `piece.default_background` in the recipe. The slug must contain only lowercase letters, digits, and hyphens and have a corresponding `app/backgrounds/<slug>.webp` file. Preparation and `--refresh-player` emit that player's `data-default-background` and add its option to that player's picker if absent from the template. Use optional `piece.default_background_label` for a readable label. Existing players' pickers are unchanged; recipes without a selection stay on No background. This does not persist a visitor choice or change the shared image-strength preference. See [the approved Dvořák/Vivaldi assignments](background-recommendations.md) and [film selections](../source/film-artwork-study/README.md).
+
+For an approved height-driven player, set optional `piece.score_fit` to `"height"` in its recipe. Both generation and `--refresh-player` emit `data-score-fit="height"` and the required `score-attribution` element inside the score window. This uses the shared layout and proportional portrait/name implementation; it does not rebuild or reinterpret musical data during a UI-only refresh. The three film recipes retain this choice. Recipes without it preserve their existing fitted presentation.
 
 ## Vivaldi: checked source corrections
 
@@ -147,3 +149,31 @@ Unpitched MusicXML notes retain `unpitched: true`, `pitch: null`, and their sour
 Run `app/tools/test_dvorak.py` for source preservation, all 348 bars and 24 part identities, correction fixtures, full repetition coverage, and the unpitched tie/alignment contract. A successful local preview does not approve the recording for public distribution; this source folder records Lance’s 5 October permission confirmation separately from musical preparation.
 
 Prepared players also run `node app/verify_visual_effects.mjs <player/assets/score.json>` before joining the library. With no argument, that command checks all packaged movements. It verifies the accepted effects' deterministic seeks, bounded geometry, focus, reduced motion, and clean endings against the actual prepared score.
+
+
+## Film sources: recorded players and checked preparation
+
+Lance supplied E.T. and Test Drive MusicXML and authorized local source preparation alongside Superman digitization on 5 October 2026. Complete-recording local E.T. and Test Drive players are now available, with new portraits and information panels. E.T.'s wind/brass assignments are checked against the conductor score; Test Drive retains disclosed grouped parts and orchestration gaps. Lance later authorized their combined release with Superman and Jurassic Park’s approved shared layout. Preparation checks remain separate from full listening feedback and complete source proofreading. See [film-source readiness](film-music-readiness.md).
+
+E.T.'s [checked source adapter](../source/et-flying-theme/README.md) preserves the acquired original and normalizes only explicitly notated septuplet/nonuplet rounding. Its 89 bars switch among 2/2, 3/2, and 4/4. The shared MusicXML reader accepts this only when `musicxml_variable_meter: true` and explicit `bar_beats` are supplied. Every part's local meter must equal each declared measure span; missing/mismatched boundaries and staff-specific meters fail. Constant-meter behavior remains the default. This does not support Superman's simultaneous 4/4 and 12/8 merely by removing a guard.
+
+Test Drive's [source preparer](../source/test-drive/README.md) preserves all 71 bars and produces original-addressed events, a roster of unresolved combined parts, and optional notation excerpts. A successful parse does not justify splitting twelve horns by pitch order, duplicating unisons into players, or inventing the omitted guitar part. Source corrections require musical evidence.
+
+Superman's [complete preparation](../source/superman-march/README.md) now covers all 124 bars, 35 rows, and the complete 4:54 recording. Its manual Flute I/Horn I pilot remains an independent regression reference. MusicXML retains each part's local notated units; a checked pulse adapter aligns 12/8 and 4/4. Use the complete source recipe rather than feeding mixed-meter notation into the ordinary common-quarter importer.
+
+Run the source checks independently of audio:
+
+```sh
+.venv/bin/python app/tools/test_et.py
+.venv/bin/python source/test-drive/test_source.py
+.venv/bin/python source/superman-march/test_pilot.py \
+  --proof-dir scratch/film-repertoire-readiness/superman-pilot/build-v3
+```
+
+E.T. and Test Drive have registered diagnostic adapters for local source-staff listening review. Registry presence does not establish source fidelity or accepted independent-player presentation. Their source-folder READMEs document reproducible commands and remaining reference, timing, and engraving review work. Do not promote generated raw combined-staff assets to the accepted independent-player presentation.
+
+The film diagnostic builds exercise sounding pitches through MIDI 105. Acoustic analysis now covers MIDI 24–108, using a new `acoustic-v3` cache so older, narrower data cannot be silently reused. The notation exporter preserves harp glissandi, octave lines, chord arpeggios, laissez-vibrer marks, and caesuras. Glissando endpoints follow both retimed notes and changed staff spacing; unresolved open-ended source glissandi move with their source start without an invented end. Laissez-vibrer marks keep their printed shape attached to their starting note; they do not define an exact release. None of these notation signs creates guessed attacks. The notation tests cover preserved rotations, chord references, and cross-staff geometry.
+
+Superman's checked mixed-meter bridge is `source/superman-march/pulse_adapter.py`. It imports each part on its written clock, preserves exact local onset/duration fractions, and maps a complete 4/4 or 12/8 bar to four shared pulses. Optional adapter `validate_source` and `prepare_notation` hooks provide the independent source audit and local-clock engraving; ordinary adapters retain the established shared stages. Only explicitly tagged mixed-meter events use per-part geometry warps. Actual source fixtures test ties, tuplets, local meter signatures, and measured repetition. This is edition-specific support, not arbitrary polymeter ingestion; see `PULSE-ADAPTER.md` and the full-score preparation status before use.
+
+Diagnostic recipes can explicitly mark missing instrument artwork with `portrait_missing: true` and a transparent source PNG. The exporter emits a blank sprite while the exact source label remains visible. Empty unmarked portraits still fail; this is not a substitute for approved artwork in a library entry.

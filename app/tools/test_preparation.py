@@ -7,12 +7,26 @@ import json
 import tempfile
 import unittest
 from unittest.mock import patch
+from PIL import Image
+from export_portraits import prepare_portraits
 
 from prepare_piece import (ROOT, load_recipe, claim_output, validate_anchors,
                            validate_source, build_preview, refresh_preview, prepare)
 
 
 class Preparation(unittest.TestCase):
+    def test_blank_diagnostic_portraits_need_explicit_missing_marker(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            Image.new('RGBA',(8,8)).save(root/'blank.png')
+            part = dict(name='Harp',portrait='blank',clef='G')
+            with self.assertRaisesRegex(ValueError,'Empty portrait'):
+                prepare_portraits([part],root,[(0,50)])
+            part['portrait_missing'] = True
+            frames = prepare_portraits([part],root,[(0,50)])[0]
+            self.assertEqual(len(frames),17)
+            self.assertTrue(all(im.size==(1,1) and im.getbbox() is None for im in frames))
+
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
@@ -102,6 +116,7 @@ class Preparation(unittest.TestCase):
         self.assertNotIn('social-preview:', result)
         self.assertNotIn('data-assets=', result)
         self.assertNotIn('data-default-background=', result)
+        self.assertNotIn('data-score-fit=', result)
         self.assertIn('<body data-local-preview>', result)
         self.assertIn('href="https://playmosso.com/feedback/"', result)
         self.assertNotIn('src="../../', result)
@@ -124,12 +139,28 @@ class Preparation(unittest.TestCase):
         for name, contents in before.items():
             self.assertEqual((ROOT/'app'/name).read_bytes(), contents)
 
+    def test_piece_scene_is_available_without_changing_other_players(self):
+        player = self.root/'player'; player.mkdir()
+        about = self.root/'about.html'; about.write_text('<p>Performance</p>')
+        template = ROOT/'app/pieces/mendelssohn-octet/index.html'
+        before = template.read_bytes()
+        build_preview(player, dict(title='Film', default_background='jurassic-golden-lakeshore',
+                                   default_background_label='Lake & light'), about)
+        result = (player/'index.html').read_text()
+        self.assertIn('data-default-background="jurassic-golden-lakeshore"', result)
+        self.assertEqual(result.count('data-background="jurassic-golden-lakeshore"'), 1)
+        self.assertIn('>Lake &amp; light</button>', result)
+        self.assertEqual(before, template.read_bytes())
+        for invalid in ('../jurassic-golden-lakeshore', 'scene-that-does-not-exist'):
+            with self.assertRaisesRegex(ValueError, 'Unsupported default background'):
+                build_preview(player, dict(title='Film', default_background=invalid), about)
+
     def test_refresh_preserves_assets_and_rejects_the_wrong_recipe(self):
         output = self.root/'scratch/preview'; player = output/'player'
         (player/'assets').mkdir(parents=True)
         score = player/'assets/score.json'; score.write_text('{"assetRevision":"keep"}')
         recording = player/'assets/performance.m4a'; recording.write_bytes(b'original recording')
-        recipe = self.write('recipe.json', {'piece': {'title':'Review piece', 'default_background':'amber-auditorium'}, 'about':'about.html'})
+        recipe = self.write('recipe.json', {'piece': {'title':'Review piece', 'default_background':'amber-auditorium', 'score_fit':'height'}, 'about':'about.html'})
         (self.root/'about.html').write_text('<p>Correct performance credits</p>')
         (output/'review.json').write_text(json.dumps({'recipe':'recipe.json','status':'ready-for-review'}))
         with patch('prepare_piece.ROOT', self.root), contextlib.redirect_stdout(io.StringIO()):
@@ -142,6 +173,13 @@ class Preparation(unittest.TestCase):
         self.assertEqual(recording.read_bytes(), b'original recording')
         self.assertIn('Correct performance credits', (player/'index.html').read_text())
         self.assertEqual((player/'player-sharing.mjs').read_bytes(), (ROOT/'app/player-sharing.mjs').read_bytes())
+        result = (player/'index.html').read_text()
+        self.assertEqual(result.count('data-score-fit="height"'), 1)
+        self.assertEqual(result.count('id="score-attribution"'), 1)
+        self.assertLess(result.index('id="score-attribution"'), result.index('class="transport"'))
+        for required in ('id="play"', 'id="seek"', 'id="volume"', 'id="fullscreen"', 'id="piece-panel"'):
+            self.assertIn(required, result)
+        self.assertEqual((player/'score-view.mjs').read_bytes(), (ROOT/'app/score-view.mjs').read_bytes())
 
 
 if __name__ == '__main__': unittest.main(verbosity=2)

@@ -1,0 +1,35 @@
+{
+  "status": "complete-local-review-candidate",
+  "bars": 124,
+  "instrument_parts": 35,
+  "staff_rows": 37,
+  "source_performer_identities": 33,
+  "source_note_rest_records": 32055,
+  "source_xml_sha256": "24ad7818303271385d9f28df839e11a65effb1f7f3fd9e4cedf42a43471984d9",
+  "structured_source_sha256": "3867afb1a480566c4a44409dd4b3c26642984c43ceeac8f1d381d678fddaa862",
+  "printed_source_sha256": "aa18a134a84b3b63b5fa2a129a1b7aa0472452593c6b8360360f2d872e48d052",
+  "braille_source_sha256": "ea86636c9a6ac8fb24843e5bc77b5a5a1987fb786d496680a1faafe21de3759a",
+  "checks": {
+    "all_part_voice_lengths": "exact rational durations",
+    "ties": "zero unmatched outgoing ties",
+    "manual_pilot": "all18part/bar pitch-onset-duration comparisons pass",
+    "missing_printed_bars": [
+      9,
+      10,
+      17
+    ],
+    "harp_glissandi": 21,
+    "harp_replaced_measures": 30,
+    "engraved_notehead_ids": 24764,
+    "missing_engraved_noteheads": 0,
+    "engraving_warnings": 0,
+    "closing_strings": "printed122\u2013123 sustain and27source fermatas preserved; no spurious repeated attacks",
+    "cello_chord_fixture": "printed118 four independent combined-divisi chord fixtures"
+  },
+  "limits": [
+    "Full independent note-by-note review not completed",
+    "Recording synchronization and listening review pending",
+    "Original printed8va is represented as equivalent ledger pitches; printed pitch and octave-shift metadata retained",
+    "No publication authorization asserted"
+  ]
+}

@@ -5,12 +5,40 @@ import contextlib
 import io
 import json
 import tempfile
+import hashlib
+import wave
 from unittest.mock import patch
 import numpy as np
-from align_score import align_segment, score_features, prepare, find_opening, STEP
+from align_score import align_segment, score_features, prepare, find_opening, acoustic_features, STEP
 
 
 class Alignment(unittest.TestCase):
+    def test_high_glockenspiel_pitch_is_analyzed_and_old_cache_is_not_reused(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            audio = root/'glockenspiel-range.wav'
+            rate = 22050
+            times = np.arange(rate)/rate
+            samples = (.4*np.sin(2*np.pi*(440*2**((103-69)/12))*times)*32767).astype('<i2')
+            with wave.open(str(audio), 'wb') as out:
+                out.setnchannels(1); out.setsampwidth(2); out.setframerate(rate)
+                out.writeframes(samples.tobytes())
+            digest = hashlib.sha256(audio.read_bytes()).hexdigest()
+            # An old cache deliberately excludes the real upper note.
+            np.savez(root/f'acoustic-v2-{digest[:16]}.npz', features=np.zeros((77,1)),
+                     times=np.array([0]), pitches=np.arange(24,101))
+            with contextlib.redirect_stdout(io.StringIO()):
+                features, frame_times, pitches, actual_digest = acoustic_features(audio, root)
+            self.assertEqual(actual_digest, digest)
+            self.assertIn(103, pitches)
+            self.assertEqual(int(pitches[np.argmax(features[:,len(frame_times)//2])]), 103)
+            score, _ = score_features([dict(beat=0,duration=1,pitch=103)],1,pitches)
+            self.assertEqual(score[pitches.tolist().index(103),0], 1)
+            cached, cached_times, cached_pitches, _ = acoustic_features(audio, root)
+            np.testing.assert_array_equal(features,cached)
+            np.testing.assert_array_equal(frame_times,cached_times)
+            np.testing.assert_array_equal(pitches,cached_pitches)
+
     def test_slow_movement_opening_uses_the_recording_tempo_scale(self):
         # A known slow, changing pitch sequence must not be fitted into the
         # old fast-movement search window (maximum .61 seconds per quarter).

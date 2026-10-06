@@ -1,0 +1,285 @@
+{
+  "id": "superman-march-local",
+  "source": {
+    "adapter": "superman-march-local",
+    "directory": "."
+  },
+  "recording": "recording.flac",
+  "portraits": "portraits",
+  "reviewed_anchors": "timing-corrections.json",
+  "about": "about.html",
+  "piece": {
+    "score_fit": "height",
+    "title": "Superman March",
+    "composer": "JOHN WILLIAMS",
+    "bars": 124,
+    "beats_per_bar": 4,
+    "musicxml_flagged_tremolos": true,
+    "parts": [
+      {
+        "source_part": "picc",
+        "name": "Piccolo",
+        "portrait": "piccolo",
+        "clef": "G",
+        "color": "#79dccc"
+      },
+      {
+        "source_part": "fl1",
+        "name": "Flute I",
+        "portrait": "flute",
+        "clef": "G",
+        "color": "#79dccc"
+      },
+      {
+        "source_part": "fl2",
+        "name": "Flute II",
+        "portrait": "flute",
+        "clef": "G",
+        "color": "#79dccc"
+      },
+      {
+        "source_part": "ob1",
+        "name": "Oboe I",
+        "portrait": "oboe",
+        "clef": "G",
+        "color": "#92c7ed"
+      },
+      {
+        "source_part": "ob2",
+        "name": "Oboe II",
+        "portrait": "oboe",
+        "clef": "G",
+        "color": "#92c7ed"
+      },
+      {
+        "source_part": "cl1",
+        "name": "Clarinet I",
+        "portrait": "clarinet",
+        "clef": "G",
+        "color": "#b9a2f0"
+      },
+      {
+        "source_part": "cl2",
+        "name": "Clarinet II",
+        "portrait": "clarinet",
+        "clef": "G",
+        "color": "#b9a2f0"
+      },
+      {
+        "source_part": "bcl",
+        "name": "Bass clarinet",
+        "portrait": "bass-clarinet",
+        "clef": "G",
+        "color": "#b9a2f0"
+      },
+      {
+        "source_part": "bsn1",
+        "name": "Bassoon I",
+        "portrait": "bassoon",
+        "clef": "F",
+        "color": "#dba7c8"
+      },
+      {
+        "source_part": "bsn2",
+        "name": "Bassoon II",
+        "portrait": "bassoon",
+        "clef": "F",
+        "color": "#dba7c8"
+      },
+      {
+        "source_part": "hn1",
+        "name": "Horn I",
+        "portrait": "horn",
+        "clef": "G",
+        "color": "#e8c778"
+      },
+      {
+        "source_part": "hn2",
+        "name": "Horn II",
+        "portrait": "horn",
+        "clef": "G",
+        "color": "#e8c778"
+      },
+      {
+        "source_part": "hn3",
+        "name": "Horn III",
+        "portrait": "horn",
+        "clef": "G",
+        "color": "#e8c778"
+      },
+      {
+        "source_part": "hn4",
+        "name": "Horn IV",
+        "portrait": "horn",
+        "clef": "G",
+        "color": "#e8c778"
+      },
+      {
+        "source_part": "tpt1",
+        "name": "Trumpet I",
+        "portrait": "trumpet",
+        "clef": "G",
+        "color": "#f0a56d"
+      },
+      {
+        "source_part": "tpt2",
+        "name": "Trumpet II",
+        "portrait": "trumpet",
+        "clef": "G",
+        "color": "#f0a56d"
+      },
+      {
+        "source_part": "tpt3",
+        "name": "Trumpet III",
+        "portrait": "trumpet",
+        "clef": "G",
+        "color": "#f0a56d"
+      },
+      {
+        "source_part": "tpt4",
+        "name": "Trumpet IV",
+        "portrait": "trumpet",
+        "clef": "G",
+        "color": "#f0a56d"
+      },
+      {
+        "source_part": "tbn1",
+        "name": "Trombone I",
+        "portrait": "trombone",
+        "clef": "F",
+        "color": "#e78f83"
+      },
+      {
+        "source_part": "tbn2",
+        "name": "Trombone II",
+        "portrait": "trombone",
+        "clef": "F",
+        "color": "#e78f83"
+      },
+      {
+        "source_part": "btbn",
+        "name": "Bass trombone",
+        "portrait": "trombone",
+        "clef": "F",
+        "color": "#e78f83"
+      },
+      {
+        "source_part": "tuba",
+        "name": "Tuba",
+        "portrait": "tuba",
+        "clef": "F",
+        "color": "#e78f83"
+      },
+      {
+        "source_part": "timp",
+        "name": "Timpani",
+        "portrait": "timpani",
+        "clef": "F",
+        "color": "#e5cb9a"
+      },
+      {
+        "source_part": "sdr",
+        "name": "Snare drum",
+        "portrait": "snare-drum",
+        "clef": "percussion",
+        "color": "#e5cb9a",
+        "source_performer": "Percussion I"
+      },
+      {
+        "source_part": "cym",
+        "name": "Cymbal",
+        "portrait": "cymbals",
+        "clef": "percussion",
+        "color": "#e5cb9a",
+        "source_performer": "Percussion II"
+      },
+      {
+        "source_part": "trgl",
+        "name": "Triangle",
+        "portrait": "triangle",
+        "clef": "percussion",
+        "color": "#e5cb9a",
+        "source_performer": "Percussion II"
+      },
+      {
+        "source_part": "glk",
+        "name": "Glockenspiel",
+        "portrait": "glockenspiel",
+        "clef": "G",
+        "color": "#e5cb9a",
+        "source_performer": "Percussion III"
+      },
+      {
+        "source_part": "vib",
+        "name": "Vibraphone",
+        "portrait": "vibraphone",
+        "clef": "G",
+        "color": "#b3d7e8",
+        "source_performer": "Percussion III"
+      },
+      {
+        "source_part": "pno",
+        "name": "Piano",
+        "portrait": "piano",
+        "clef": "G",
+        "color": "#f0d7a2",
+        "staff_clefs": [
+          "G",
+          "F"
+        ]
+      },
+      {
+        "source_part": "hp",
+        "name": "Harp",
+        "portrait": "harp",
+        "clef": "G",
+        "color": "#e6b7d6",
+        "staff_clefs": [
+          "G",
+          "F"
+        ]
+      },
+      {
+        "source_part": "vln1",
+        "name": "Violin I",
+        "portrait": "violin",
+        "clef": "G",
+        "color": "#ffd477"
+      },
+      {
+        "source_part": "vln2",
+        "name": "Violin II",
+        "portrait": "violin",
+        "clef": "G",
+        "color": "#ffad65"
+      },
+      {
+        "source_part": "vla",
+        "name": "Viola",
+        "portrait": "viola",
+        "clef": "C",
+        "color": "#afa0ff"
+      },
+      {
+        "source_part": "vc",
+        "name": "Cello",
+        "portrait": "cello",
+        "clef": "F",
+        "color": "#66eadb"
+      },
+      {
+        "source_part": "db",
+        "name": "Double bass",
+        "portrait": "double-bass",
+        "clef": "F",
+        "color": "#b7e484"
+      }
+    ],
+    "work": "Superman March",
+    "movement": "MARCH",
+    "performer": "Berliner Philharmoniker \u00b7 John Williams",
+    "credit_line": "Berliner Philharmoniker \u00b7 John Williams \u00b7 Complete concert march",
+    "default_background": "superman-crystal-sanctuary",
+    "default_background_label": "Crystal sanctuary"
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "status": "transcription-proof",
+  "source": "Flying_Theme.mxl",
+  "source_url": "https://musescore.com/user/14433131/scores/7068100",
+  "recording": null,
+  "independent_players_verified": false,
+  "purpose": "Complete untimed source proof; not a playback recipe or verified orchestration",
+  "piece": {
+    "title": "Flying Theme from E.T.",
+    "composer": "John Williams",
+    "bars": 89,
+    "beats_per_bar": 4,
+    "bar_beats": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28,
+      32,
+      38,
+      44,
+      50,
+      56,
+      62,
+      68,
+      74,
+      80,
+      86,
+      92,
+      98,
+      104,
+      110,
+      116,
+      122,
+      128,
+      134,
+      140,
+      146,
+      152,
+      158,
+      164,
+      170,
+      176,
+      182,
+      188,
+      194,
+      200,
+      206,
+      212,
+      218,
+      224,
+      230,
+      236,
+      242,
+      248,
+      254,
+      260,
+      266,
+      272,
+      278,
+      284,
+      290,
+      296,
+      302,
+      308,
+      314,
+      320,
+      326,
+      332,
+      338,
+      344,
+      350,
+      356,
+      362,
+      368,
+      374,
+      380,
+      386,
+      392,
+      398,
+      404,
+      410,
+      416,
+      422,
+      428,
+      434,
+      440,
+      446,
+      452,
+      456,
+      460,
+      464,
+      468,
+      474,
+      480,
+      486,
+      492,
+      498,
+      504,
+      510
+    ],
+    "musicxml_variable_meter": true,
+    "preserve_beams": true,
+    "parts": [
+      {
+        "source_part": "P1",
+        "name": "Flute",
+        "clef": "G"
+      },
+      {
+        "source_part": "P2",
+        "name": "Flute",
+        "clef": "G"
+      },
+      {
+        "source_part": "P3",
+        "name": "Piccolo",
+        "clef": "G"
+      },
+      {
+        "source_part": "P4",
+        "name": "Oboe 1",
+        "clef": "G"
+      },
+      {
+        "source_part": "P5",
+        "name": "Oboe 2",
+        "clef": "G"
+      },
+      {
+        "source_part": "P6",
+        "name": "B\u266d Clarinet 1",
+        "clef": "G"
+      },
+      {
+        "source_part": "P7",
+        "name": "B\u266d Clarinet 2",
+        "clef": "G"
+      },
+      {
+        "source_part": "P8",
+        "name": "Bassoon 1",
+        "clef": "F"
+      },
+      {
+        "source_part": "P9",
+        "name": "Bassoon 2",
+        "clef": "F"
+      },
+      {
+        "source_part": "P10",
+        "name": "Horn in F 1",
+        "clef": "G"
+      },
+      {
+        "source_part": "P11",
+        "name": "Horn in F 2",
+        "clef": "G"
+      },
+      {
+        "source_part": "P12",
+        "name": "B\u266d Trumpet 1",
+        "clef": "G"
+      },
+      {
+        "source_part": "P13",
+        "name": "B\u266d Trumpet 2",
+        "clef": "G"
+      },
+      {
+        "source_part": "P14",
+        "name": "Trombone",
+        "clef": "F"
+      },
+      {
+        "source_part": "P15",
+        "name": "Bass Trombone",
+        "clef": "F"
+      },
+      {
+        "source_part": "P16",
+        "name": "Tuba",
+        "clef": "F"
+      },
+      {
+        "source_part": "P17",
+        "name": "Timpani",
+        "clef": "F"
+      },
+      {
+        "source_part": "P18",
+        "name": "Glockenspiel",
+        "clef": "G"
+      },
+      {
+        "source_part": "P19",
+        "name": "Chimes",
+        "clef": "G"
+      },
+      {
+        "source_part": "P20",
+        "name": "Triangle",
+        "clef": "percussion"
+      },
+      {
+        "source_part": "P21",
+        "name": "Cymbal",
+        "clef": "percussion"
+      },
+      {
+        "source_part": "P22",
+        "name": "Crash Cymbal",
+        "clef": "percussion"
+      },
+      {
+        "source_part": "P23",
+        "name": "Piano",
+        "clef": "G",
+        "staff_clefs": [
+          "G",
+          "F"
+        ]
+      },
+      {
+        "source_part": "P24",
+        "name": "Celesta",
+        "clef": "G",
+        "staff_clefs": [
+          "G",
+          "F"
+        ]
+      },
+      {
+        "source_part": "P25",
+        "name": "Harp",
+        "clef": "G",
+        "staff_clefs": [
+          "G",
+          "F"
+        ]
+      },
+      {
+        "source_part": "P26",
+        "name": "Violin 1",
+        "clef": "G"
+      },
+      {
+        "source_part": "P27",
+        "name": "Violin 2",
+        "clef": "G"
+      },
+      {
+        "source_part": "P28",
+        "name": "Viola",
+        "clef": "C"
+      },
+      {
+        "source_part": "P29",
+        "name": "Violoncello",
+        "clef": "C"
+      },
+      {
+        "source_part": "P30",
+        "name": "Contrabass",
+        "clef": "F"
+      }
+    ]
+  }
+}

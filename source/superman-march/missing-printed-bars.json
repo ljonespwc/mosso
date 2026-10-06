@@ -1,0 +1,4148 @@
+{
+  "title": "Superman March \u2014 three omitted printed bars, manually checked against the conductor score",
+  "source_url": "https://www.musicum.net/superman.pdf",
+  "source_file": "reference/superman-march-score-and-parts.pdf",
+  "source_sha256": "aa18a134a84b3b63b5fa2a129a1b7aa0472452593c6b8360360f2d872e48d052",
+  "composer": "John Williams",
+  "edition": "John Williams Signature Edition, 04490228 score / 04490227 parts",
+  "scope": {
+    "printed_bars": [
+      9,
+      10,
+      17
+    ],
+    "parts": 33,
+    "shared_pulses_per_bar": 4,
+    "status": "manually checked source transcription; awaiting integration/engraving review"
+  },
+  "notation_legend": "Written pitches, not concert transposition. Pitch/R/U:duration; w/h/q/e/s means whole/half/quarter/eighth/sixteenth, optional dot. U is unpitched notation, not a dummy MIDI pitch. A list of tokens is one chord event. staves are simultaneous and each has a full bar. Event ordinals are one-based, including rests and treating a chord as one event. Source addresses are one-based PDF page, system, and column. At12/8 each bar is6 local quarter units =4 common dotted-quarter pulses. Repeated-pitch slurs are not ties.",
+  "source_policy": "Conductor pages4 and6 are controlling for these three bars. Separately inspected player pages corroborate pitches; explicit articulation variants are retained as notes rather than silently combined. Dynamics inherited from other bars are not duplicated as new marks. Original PDF unchanged.",
+  "parts": [
+    {
+      "id": "picc",
+      "name": "Piccolo",
+      "fifths": 0,
+      "transpose_chromatic": 12,
+      "measures": [
+        {
+          "bar": 9,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 10,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 17,
+          "pdf_page": 6,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "G6:e.",
+            "G6:s",
+            "G6:e",
+            "G6:e.",
+            "G6:s",
+            "G6:e",
+            "R:e",
+            "G6:e",
+            "G6:e",
+            "G6:e",
+            "G6:e",
+            "G6:e"
+          ],
+          "beams": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "articulations": [
+            [
+              1,
+              "strong-accent"
+            ],
+            [
+              4,
+              "accent"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fl1",
+      "name": "Flute I",
+      "fifths": 0,
+      "transpose_chromatic": 0,
+      "measures": [
+        {
+          "bar": 9,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 10,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 17,
+          "pdf_page": 6,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "G6:e.",
+            "G6:s",
+            "G6:e",
+            "G6:e.",
+            "G6:s",
+            "G6:e",
+            "R:e",
+            "G6:e",
+            "G6:e",
+            "G6:e",
+            "G6:e",
+            "G6:e"
+          ],
+          "beams": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "articulations": [
+            [
+              1,
+              "strong-accent"
+            ],
+            [
+              4,
+              "accent"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fl2",
+      "name": "Flute II",
+      "fifths": 0,
+      "transpose_chromatic": 0,
+      "measures": [
+        {
+          "bar": 9,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 10,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 17,
+          "pdf_page": 6,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "G6:e.",
+            "G6:s",
+            "G6:e",
+            "G6:e.",
+            "G6:s",
+            "G6:e",
+            "R:e",
+            "G6:e",
+            "G6:e",
+            "G6:e",
+            "G6:e",
+            "G6:e"
+          ],
+          "beams": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "articulations": [
+            [
+              1,
+              "strong-accent"
+            ],
+            [
+              4,
+              "accent"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ob1",
+      "name": "Oboe I",
+      "fifths": 0,
+      "transpose_chromatic": 0,
+      "measures": [
+        {
+          "bar": 9,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 10,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 17,
+          "pdf_page": 6,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "D6:e.",
+            "D6:s",
+            "D6:e",
+            "D6:e.",
+            "D6:s",
+            "D6:e",
+            "R:e",
+            "D6:e",
+            "D6:e",
+            "D6:e",
+            "D6:e",
+            "D6:e"
+          ],
+          "beams": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "articulations": [
+            [
+              1,
+              "strong-accent"
+            ],
+            [
+              4,
+              "accent"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ob2",
+      "name": "Oboe II",
+      "fifths": 0,
+      "transpose_chromatic": 0,
+      "measures": [
+        {
+          "bar": 9,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 10,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 17,
+          "pdf_page": 6,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "C6:e.",
+            "C6:s",
+            "C6:e",
+            "C6:e.",
+            "C6:s",
+            "C6:e",
+            "R:e",
+            "C6:e",
+            "C6:e",
+            "C6:e",
+            "C6:e",
+            "C6:e"
+          ],
+          "beams": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "articulations": [
+            [
+              1,
+              "strong-accent"
+            ],
+            [
+              4,
+              "accent"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cl1",
+      "name": "Clarinet I in B-flat",
+      "fifths": 2,
+      "transpose_chromatic": -2,
+      "measures": [
+        {
+          "bar": 9,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 10,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 17,
+          "pdf_page": 6,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "E6:e.",
+            "E6:s",
+            "E6:e",
+            "E6:e.",
+            "E6:s",
+            "E6:e",
+            "R:e",
+            "E6:e",
+            "E6:e",
+            "E6:e",
+            "E6:e",
+            "E6:e"
+          ],
+          "beams": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "articulations": [
+            [
+              1,
+              "strong-accent"
+            ],
+            [
+              4,
+              "accent"
+            ]
+          ],
+          "corroborating_part_address": {
+            "pdf_page": 52,
+            "system": 2,
+            "measure_column": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "cl2",
+      "name": "Clarinet II in B-flat",
+      "fifths": 2,
+      "transpose_chromatic": -2,
+      "measures": [
+        {
+          "bar": 9,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 10,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 17,
+          "pdf_page": 6,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "D6:e.",
+            "D6:s",
+            "D6:e",
+            "D6:e.",
+            "D6:s",
+            "D6:e",
+            "R:e",
+            "D6:e",
+            "D6:e",
+            "D6:e",
+            "D6:e",
+            "D6:e"
+          ],
+          "beams": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "articulations": [
+            [
+              1,
+              "strong-accent"
+            ],
+            [
+              4,
+              "accent"
+            ]
+          ],
+          "corroborating_part_address": {
+            "pdf_page": 56,
+            "system": 2,
+            "measure_column": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "bcl",
+      "name": "Bass clarinet in B-flat",
+      "fifths": 2,
+      "transpose_chromatic": -14,
+      "measures": [
+        {
+          "bar": 9,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "D4:e.",
+            "D4:s",
+            "D4:e",
+            "D4:e.",
+            "D4:s",
+            "D4:e",
+            "R:e",
+            "D4:e",
+            "D4:e",
+            "D4:e",
+            "D4:e",
+            "D4:e"
+          ],
+          "beams": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "slurs": [
+            [
+              1,
+              "start",
+              1
+            ],
+            [
+              2,
+              "stop",
+              1
+            ],
+            [
+              4,
+              "start",
+              2
+            ],
+            [
+              5,
+              "stop",
+              2
+            ]
+          ],
+          "articulations": [
+            [
+              2,
+              "staccato"
+            ],
+            [
+              3,
+              "staccato"
+            ],
+            [
+              5,
+              "staccato"
+            ],
+            [
+              6,
+              "staccato"
+            ]
+          ],
+          "source_variant": "Conductor score controls: slurs1\u20132/4\u20135 and staccato2,3,5,6. Separate parts omit these slurs and have staccato3,6,8\u201312. Pitch and rhythm agree."
+        },
+        {
+          "bar": 10,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "D4:e.",
+            "D4:s",
+            "D4:e",
+            "D4:e.",
+            "D4:s",
+            "D4:e",
+            "R:e",
+            "D4:e",
+            "D4:e",
+            "D4:e",
+            "D4:e",
+            "D4:e"
+          ],
+          "beams": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "slurs": [
+            [
+              1,
+              "start",
+              1
+            ],
+            [
+              2,
+              "stop",
+              1
+            ],
+            [
+              4,
+              "start",
+              2
+            ],
+            [
+              5,
+              "stop",
+              2
+            ]
+          ],
+          "articulations": [
+            [
+              2,
+              "staccato"
+            ],
+            [
+              3,
+              "staccato"
+            ],
+            [
+              5,
+              "staccato"
+            ],
+            [
+              6,
+              "staccato"
+            ]
+          ],
+          "source_variant": "Conductor score controls: slurs1\u20132/4\u20135 and staccato2,3,5,6. Separate parts omit these slurs and have staccato3,6,8\u201312. Pitch and rhythm agree."
+        },
+        {
+          "bar": 17,
+          "pdf_page": 6,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "A3:q.",
+            "A3:q.",
+            "R:e",
+            "A3:e",
+            "A3:e",
+            "A3:e",
+            "A3:e",
+            "A3:e"
+          ],
+          "beams": [
+            [
+              4,
+              5
+            ],
+            [
+              6,
+              8
+            ]
+          ],
+          "articulations": [
+            [
+              1,
+              "accent"
+            ],
+            [
+              1,
+              "tenuto"
+            ],
+            [
+              2,
+              "accent"
+            ],
+            [
+              2,
+              "tenuto"
+            ]
+          ],
+          "corroborating_part_address": {
+            "pdf_page": 60,
+            "system": 4,
+            "measure_column": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "bsn1",
+      "name": "Bassoon I",
+      "fifths": 0,
+      "transpose_chromatic": 0,
+      "measures": [
+        {
+          "bar": 9,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "C3:e.",
+            "C3:s",
+            "C3:e",
+            "C3:e.",
+            "C3:s",
+            "C3:e",
+            "R:e",
+            "C3:e",
+            "C3:e",
+            "C3:e",
+            "C3:e",
+            "C3:e"
+          ],
+          "beams": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "slurs": [
+            [
+              1,
+              "start",
+              1
+            ],
+            [
+              2,
+              "stop",
+              1
+            ],
+            [
+              4,
+              "start",
+              2
+            ],
+            [
+              5,
+              "stop",
+              2
+            ]
+          ],
+          "articulations": [
+            [
+              2,
+              "staccato"
+            ],
+            [
+              3,
+              "staccato"
+            ],
+            [
+              5,
+              "staccato"
+            ],
+            [
+              6,
+              "staccato"
+            ]
+          ],
+          "source_variant": "Conductor score controls: slurs1\u20132/4\u20135 and staccato2,3,5,6. Separate parts omit these slurs and have staccato3,6,8\u201312. Pitch and rhythm agree."
+        },
+        {
+          "bar": 10,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "C3:e.",
+            "C3:s",
+            "C3:e",
+            "C3:e.",
+            "C3:s",
+            "C3:e",
+            "R:e",
+            "C3:e",
+            "C3:e",
+            "C3:e",
+            "C3:e",
+            "C3:e"
+          ],
+          "beams": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "slurs": [
+            [
+              1,
+              "start",
+              1
+            ],
+            [
+              2,
+              "stop",
+              1
+            ],
+            [
+              4,
+              "start",
+              2
+            ],
+            [
+              5,
+              "stop",
+              2
+            ]
+          ],
+          "articulations": [
+            [
+              2,
+              "staccato"
+            ],
+            [
+              3,
+              "staccato"
+            ],
+            [
+              5,
+              "staccato"
+            ],
+            [
+              6,
+              "staccato"
+            ]
+          ],
+          "source_variant": "Conductor score controls: slurs1\u20132/4\u20135 and staccato2,3,5,6. Separate parts omit these slurs and have staccato3,6,8\u201312. Pitch and rhythm agree."
+        },
+        {
+          "bar": 17,
+          "pdf_page": 6,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "G2:q.",
+            "G2:q.",
+            "R:e",
+            "G2:e",
+            "G2:e",
+            "G2:e",
+            "G2:e",
+            "G2:e"
+          ],
+          "beams": [
+            [
+              4,
+              5
+            ],
+            [
+              6,
+              8
+            ]
+          ],
+          "articulations": [
+            [
+              1,
+              "accent"
+            ],
+            [
+              1,
+              "tenuto"
+            ],
+            [
+              2,
+              "accent"
+            ],
+            [
+              2,
+              "tenuto"
+            ]
+          ],
+          "corroborating_part_address": {
+            "pdf_page": 63,
+            "system": 4,
+            "measure_column": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "bsn2",
+      "name": "Bassoon II",
+      "fifths": 0,
+      "transpose_chromatic": 0,
+      "measures": [
+        {
+          "bar": 9,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "C3:e.",
+            "C3:s",
+            "C3:e",
+            "C3:e.",
+            "C3:s",
+            "C3:e",
+            "R:e",
+            "C3:e",
+            "C3:e",
+            "C3:e",
+            "C3:e",
+            "C3:e"
+          ],
+          "beams": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "slurs": [
+            [
+              1,
+              "start",
+              1
+            ],
+            [
+              2,
+              "stop",
+              1
+            ],
+            [
+              4,
+              "start",
+              2
+            ],
+            [
+              5,
+              "stop",
+              2
+            ]
+          ],
+          "articulations": [
+            [
+              2,
+              "staccato"
+            ],
+            [
+              3,
+              "staccato"
+            ],
+            [
+              5,
+              "staccato"
+            ],
+            [
+              6,
+              "staccato"
+            ]
+          ],
+          "source_variant": "Conductor score controls: slurs1\u20132/4\u20135 and staccato2,3,5,6. Separate parts omit these slurs and have staccato3,6,8\u201312. Pitch and rhythm agree."
+        },
+        {
+          "bar": 10,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "C3:e.",
+            "C3:s",
+            "C3:e",
+            "C3:e.",
+            "C3:s",
+            "C3:e",
+            "R:e",
+            "C3:e",
+            "C3:e",
+            "C3:e",
+            "C3:e",
+            "C3:e"
+          ],
+          "beams": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "slurs": [
+            [
+              1,
+              "start",
+              1
+            ],
+            [
+              2,
+              "stop",
+              1
+            ],
+            [
+              4,
+              "start",
+              2
+            ],
+            [
+              5,
+              "stop",
+              2
+            ]
+          ],
+          "articulations": [
+            [
+              2,
+              "staccato"
+            ],
+            [
+              3,
+              "staccato"
+            ],
+            [
+              5,
+              "staccato"
+            ],
+            [
+              6,
+              "staccato"
+            ]
+          ],
+          "source_variant": "Conductor score controls: slurs1\u20132/4\u20135 and staccato2,3,5,6. Separate parts omit these slurs and have staccato3,6,8\u201312. Pitch and rhythm agree."
+        },
+        {
+          "bar": 17,
+          "pdf_page": 6,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "G2:q.",
+            "G2:q.",
+            "R:e",
+            "G2:e",
+            "G2:e",
+            "G2:e",
+            "G2:e",
+            "G2:e"
+          ],
+          "beams": [
+            [
+              4,
+              5
+            ],
+            [
+              6,
+              8
+            ]
+          ],
+          "articulations": [
+            [
+              1,
+              "accent"
+            ],
+            [
+              1,
+              "tenuto"
+            ],
+            [
+              2,
+              "accent"
+            ],
+            [
+              2,
+              "tenuto"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hn1",
+      "name": "Horn I in F",
+      "fifths": 1,
+      "transpose_chromatic": -7,
+      "measures": [
+        {
+          "bar": 9,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 10,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 17,
+          "pdf_page": 6,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "D5:e.",
+            "D5:s",
+            "D5:e",
+            "D5:e.",
+            "D5:s",
+            "D5:e",
+            "R:e",
+            "D5:e",
+            "D5:e",
+            "D5:e",
+            "D5:e",
+            "D5:e"
+          ],
+          "beams": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "articulations": [
+            [
+              1,
+              "strong-accent"
+            ],
+            [
+              4,
+              "accent"
+            ]
+          ],
+          "corroborating_part_address": {
+            "pdf_page": 71,
+            "system": 4,
+            "measure_column": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "hn2",
+      "name": "Horn II in F",
+      "fifths": 1,
+      "transpose_chromatic": -7,
+      "measures": [
+        {
+          "bar": 9,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 10,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 17,
+          "pdf_page": 6,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "G4:e.",
+            "G4:s",
+            "G4:e",
+            "G4:e.",
+            "G4:s",
+            "G4:e",
+            "R:e",
+            "G4:e",
+            "G4:e",
+            "G4:e",
+            "G4:e",
+            "G4:e"
+          ],
+          "beams": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "articulations": [
+            [
+              1,
+              "strong-accent"
+            ],
+            [
+              4,
+              "accent"
+            ]
+          ],
+          "corroborating_part_address": {
+            "pdf_page": 74,
+            "system": 4,
+            "measure_column": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "hn3",
+      "name": "Horn III in F",
+      "fifths": 1,
+      "transpose_chromatic": -7,
+      "measures": [
+        {
+          "bar": 9,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 10,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 17,
+          "pdf_page": 6,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "D5:e.",
+            "D5:s",
+            "D5:e",
+            "D5:e.",
+            "D5:s",
+            "D5:e",
+            "R:e",
+            "D5:e",
+            "D5:e",
+            "D5:e",
+            "D5:e",
+            "D5:e"
+          ],
+          "beams": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "articulations": [
+            [
+              1,
+              "strong-accent"
+            ],
+            [
+              4,
+              "accent"
+            ]
+          ],
+          "corroborating_part_address": {
+            "pdf_page": 77,
+            "system": 4,
+            "measure_column": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "hn4",
+      "name": "Horn IV in F",
+      "fifths": 1,
+      "transpose_chromatic": -7,
+      "measures": [
+        {
+          "bar": 9,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 10,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 17,
+          "pdf_page": 6,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "A4:e.",
+            "A4:s",
+            "A4:e",
+            "A4:e.",
+            "A4:s",
+            "A4:e",
+            "R:e",
+            "A4:e",
+            "A4:e",
+            "A4:e",
+            "A4:e",
+            "A4:e"
+          ],
+          "beams": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "articulations": [
+            [
+              1,
+              "strong-accent"
+            ],
+            [
+              4,
+              "accent"
+            ]
+          ],
+          "corroborating_part_address": {
+            "pdf_page": 80,
+            "system": 4,
+            "measure_column": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "tpt1",
+      "name": "Trumpet I in B-flat",
+      "fifths": 2,
+      "transpose_chromatic": -2,
+      "measures": [
+        {
+          "bar": 9,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 10,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 17,
+          "pdf_page": 6,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        }
+      ]
+    },
+    {
+      "id": "tpt2",
+      "name": "Trumpet II in B-flat",
+      "fifths": 2,
+      "transpose_chromatic": -2,
+      "measures": [
+        {
+          "bar": 9,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 10,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 17,
+          "pdf_page": 6,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        }
+      ]
+    },
+    {
+      "id": "tpt3",
+      "name": "Trumpet III in B-flat",
+      "fifths": 2,
+      "transpose_chromatic": -2,
+      "measures": [
+        {
+          "bar": 9,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 10,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 17,
+          "pdf_page": 6,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "A4:e.",
+            "A4:s",
+            "A4:e",
+            "A4:e.",
+            "A4:s",
+            "A4:e",
+            "R:e",
+            "A4:e",
+            "A4:e",
+            "A4:e",
+            "A4:e",
+            "A4:e"
+          ],
+          "beams": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "articulations": [
+            [
+              1,
+              "strong-accent"
+            ],
+            [
+              4,
+              "accent"
+            ]
+          ],
+          "corroborating_part_address": {
+            "pdf_page": 89,
+            "system": 4,
+            "measure_column": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "tpt4",
+      "name": "Trumpet IV in B-flat",
+      "fifths": 2,
+      "transpose_chromatic": -2,
+      "measures": [
+        {
+          "bar": 9,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 10,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 17,
+          "pdf_page": 6,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "E4:e.",
+            "E4:s",
+            "E4:e",
+            "E4:e.",
+            "E4:s",
+            "E4:e",
+            "R:e",
+            "E4:e",
+            "E4:e",
+            "E4:e",
+            "E4:e",
+            "E4:e"
+          ],
+          "beams": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "articulations": [
+            [
+              1,
+              "strong-accent"
+            ],
+            [
+              4,
+              "accent"
+            ]
+          ],
+          "corroborating_part_address": {
+            "pdf_page": 92,
+            "system": 4,
+            "measure_column": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "tbn1",
+      "name": "Trombone I",
+      "fifths": 0,
+      "transpose_chromatic": 0,
+      "measures": [
+        {
+          "bar": 9,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 10,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 17,
+          "pdf_page": 6,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "D4:e.",
+            "D4:s",
+            "D4:e",
+            "D4:e.",
+            "D4:s",
+            "D4:e",
+            "R:e",
+            "D4:e",
+            "D4:e",
+            "D4:e",
+            "D4:e",
+            "D4:e"
+          ],
+          "beams": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "articulations": [
+            [
+              1,
+              "strong-accent"
+            ],
+            [
+              4,
+              "accent"
+            ]
+          ],
+          "corroborating_part_address": {
+            "pdf_page": 95,
+            "system": 4,
+            "measure_column": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "tbn2",
+      "name": "Trombone II",
+      "fifths": 0,
+      "transpose_chromatic": 0,
+      "measures": [
+        {
+          "bar": 9,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 10,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 17,
+          "pdf_page": 6,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "C4:e.",
+            "C4:s",
+            "C4:e",
+            "C4:e.",
+            "C4:s",
+            "C4:e",
+            "R:e",
+            "C4:e",
+            "C4:e",
+            "C4:e",
+            "C4:e",
+            "C4:e"
+          ],
+          "beams": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "articulations": [
+            [
+              1,
+              "strong-accent"
+            ],
+            [
+              4,
+              "accent"
+            ]
+          ],
+          "corroborating_part_address": {
+            "pdf_page": 98,
+            "system": 4,
+            "measure_column": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "btbn",
+      "name": "Bass trombone",
+      "fifths": 0,
+      "transpose_chromatic": 0,
+      "measures": [
+        {
+          "bar": 9,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "C3:e",
+            "R:e",
+            "R:e",
+            "C3:e",
+            "R:e",
+            "R:e",
+            "R:q.",
+            "C3:e",
+            "C3:e",
+            "C3:e"
+          ],
+          "beams": [
+            [
+              8,
+              10
+            ]
+          ],
+          "articulations": [
+            [
+              8,
+              "staccato"
+            ],
+            [
+              9,
+              "staccato"
+            ],
+            [
+              10,
+              "staccato"
+            ]
+          ],
+          "wedges": [
+            [
+              8,
+              "crescendo",
+              1
+            ],
+            [
+              10,
+              "stop_after",
+              1
+            ]
+          ]
+        },
+        {
+          "bar": 10,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "C3:e",
+            "R:e",
+            "R:e",
+            "C3:e",
+            "R:e",
+            "R:e",
+            "R:q.",
+            "C3:e",
+            "C3:e",
+            "C3:e"
+          ],
+          "beams": [
+            [
+              8,
+              10
+            ]
+          ],
+          "articulations": [
+            [
+              8,
+              "staccato"
+            ],
+            [
+              9,
+              "staccato"
+            ],
+            [
+              10,
+              "staccato"
+            ]
+          ]
+        },
+        {
+          "bar": 17,
+          "pdf_page": 6,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "G3:e.",
+            "G3:s",
+            "G3:e",
+            "G3:e.",
+            "G3:s",
+            "G3:e",
+            "R:e",
+            "G3:e",
+            "G3:e",
+            "G3:e",
+            "G3:e",
+            "G3:e"
+          ],
+          "beams": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "articulations": [
+            [
+              1,
+              "strong-accent"
+            ],
+            [
+              4,
+              "accent"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tuba",
+      "name": "Tuba",
+      "fifths": 0,
+      "transpose_chromatic": 0,
+      "measures": [
+        {
+          "bar": 9,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "C2:e",
+            "R:e",
+            "R:e",
+            "C2:e",
+            "R:e",
+            "R:e",
+            "R:q.",
+            "C2:e",
+            "C2:e",
+            "C2:e"
+          ],
+          "beams": [
+            [
+              8,
+              10
+            ]
+          ],
+          "articulations": [
+            [
+              8,
+              "staccato"
+            ],
+            [
+              9,
+              "staccato"
+            ],
+            [
+              10,
+              "staccato"
+            ]
+          ],
+          "wedges": [
+            [
+              8,
+              "crescendo",
+              1
+            ],
+            [
+              10,
+              "stop_after",
+              1
+            ]
+          ]
+        },
+        {
+          "bar": 10,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "C2:e",
+            "R:e",
+            "R:e",
+            "C2:e",
+            "R:e",
+            "R:e",
+            "R:q.",
+            "C2:e",
+            "C2:e",
+            "C2:e"
+          ],
+          "beams": [
+            [
+              8,
+              10
+            ]
+          ],
+          "articulations": [
+            [
+              8,
+              "staccato"
+            ],
+            [
+              9,
+              "staccato"
+            ],
+            [
+              10,
+              "staccato"
+            ]
+          ]
+        },
+        {
+          "bar": 17,
+          "pdf_page": 6,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "G2:e.",
+            "G2:s",
+            "G2:e",
+            "G2:e.",
+            "G2:s",
+            "G2:e",
+            "R:e",
+            "G2:e",
+            "G2:e",
+            "G2:e",
+            "G2:e",
+            "G2:e"
+          ],
+          "beams": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "articulations": [
+            [
+              1,
+              "strong-accent"
+            ],
+            [
+              4,
+              "accent"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "timp",
+      "name": "Timpani",
+      "fifths": 0,
+      "transpose_chromatic": 0,
+      "measures": [
+        {
+          "bar": 9,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "C3:q.",
+            "C3:q.",
+            "R:q.",
+            "C3:q."
+          ]
+        },
+        {
+          "bar": 10,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "C3:e",
+            "R:e",
+            "R:e",
+            "C3:q.",
+            "R:q.",
+            "C3:q."
+          ]
+        },
+        {
+          "bar": 17,
+          "pdf_page": 6,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "G2:e.",
+            "G2:s",
+            "G2:e",
+            "G2:e.",
+            "G2:s",
+            "G2:e",
+            "R:e",
+            "G2:e",
+            "G2:e",
+            "G2:e",
+            "G2:e",
+            "G2:e"
+          ],
+          "beams": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              10,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sdr",
+      "name": "Percussion I (snare drum here)",
+      "fifths": 0,
+      "transpose_chromatic": 0,
+      "measures": [
+        {
+          "bar": 9,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 10,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 17,
+          "pdf_page": 6,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "U:e.",
+            "U:s",
+            "U:e",
+            "U:e.",
+            "U:s",
+            "U:e",
+            "R:e",
+            "U:e",
+            "U:e",
+            "U:e",
+            "U:e",
+            "U:e"
+          ],
+          "beams": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "unpitched": true,
+          "measure_repeat_from": 16,
+          "repeat_source": {
+            "pdf_page": 6,
+            "system": 1,
+            "measure_column": 1
+          },
+          "source_detail": "Explicit one-measure repeat. Expanded from the snare rhythm in printed bar16, not inferred from a pitched part."
+        }
+      ],
+      "unpitched": true
+    },
+    {
+      "id": "cym",
+      "name": "Percussion II (cymbal here)",
+      "fifths": 0,
+      "transpose_chromatic": 0,
+      "measures": [
+        {
+          "bar": 9,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 10,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 17,
+          "pdf_page": 6,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "U:q.",
+            "R:q.",
+            "R:h."
+          ],
+          "unpitched": true,
+          "articulations": [
+            [
+              1,
+              "accent"
+            ]
+          ],
+          "laissez_vibrer": [
+            1
+          ],
+          "measure_repeat_from": 16,
+          "repeat_source": {
+            "pdf_page": 6,
+            "system": 1,
+            "measure_column": 1
+          },
+          "source_detail": "Explicit one-measure repeat. The cymbal attack and rests copy printed bar16; its open-ended resonance curve is not a tie to an invented note."
+        }
+      ],
+      "unpitched": true
+    },
+    {
+      "id": "glk",
+      "name": "Glockenspiel",
+      "fifths": 0,
+      "transpose_chromatic": 24,
+      "measures": [
+        {
+          "bar": 9,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 10,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 17,
+          "pdf_page": 6,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "G5:e.",
+            "G5:s",
+            "G5:e",
+            "G5:e.",
+            "G5:s",
+            "G5:e",
+            "R:h."
+          ],
+          "beams": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pno",
+      "name": "Piano",
+      "fifths": 0,
+      "transpose_chromatic": 0,
+      "measures": [
+        {
+          "bar": 9,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "R:w."
+              ],
+              "whole_measure_rest": true
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "F",
+                "line": 4
+              },
+              "notes": [
+                "R:w."
+              ],
+              "whole_measure_rest": true
+            }
+          ]
+        },
+        {
+          "bar": 10,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "R:w."
+              ],
+              "whole_measure_rest": true
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "F",
+                "line": 4
+              },
+              "notes": [
+                "R:w."
+              ],
+              "whole_measure_rest": true
+            }
+          ]
+        },
+        {
+          "bar": 17,
+          "pdf_page": 6,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                [
+                  "G5:e.",
+                  "G6:e."
+                ],
+                [
+                  "G5:s",
+                  "G6:s"
+                ],
+                [
+                  "G5:e",
+                  "G6:e"
+                ],
+                [
+                  "G5:e.",
+                  "G6:e."
+                ],
+                [
+                  "G5:s",
+                  "G6:s"
+                ],
+                [
+                  "G5:e",
+                  "G6:e"
+                ],
+                "R:h."
+              ],
+              "beams": [
+                [
+                  1,
+                  3
+                ],
+                [
+                  4,
+                  6
+                ]
+              ],
+              "articulations": [
+                [
+                  1,
+                  "strong-accent"
+                ],
+                [
+                  4,
+                  "accent"
+                ]
+              ]
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "G4:e.",
+                "G4:s",
+                "G4:e",
+                "G4:e.",
+                "G4:s",
+                "G4:e",
+                "R:h."
+              ],
+              "beams": [
+                [
+                  1,
+                  3
+                ],
+                [
+                  4,
+                  6
+                ]
+              ],
+              "articulations": [
+                [
+                  1,
+                  "strong-accent"
+                ],
+                [
+                  4,
+                  "accent"
+                ]
+              ]
+            }
+          ],
+          "source_detail": "Both printed staves are in treble clef at bar17; the lower staff contains G4, not a bass-clef G."
+        }
+      ]
+    },
+    {
+      "id": "hp",
+      "name": "Harp",
+      "fifths": 0,
+      "transpose_chromatic": 0,
+      "measures": [
+        {
+          "bar": 9,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "R:w."
+              ],
+              "whole_measure_rest": true
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "F",
+                "line": 4
+              },
+              "notes": [
+                "R:w."
+              ],
+              "whole_measure_rest": true
+            }
+          ]
+        },
+        {
+          "bar": 10,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "R:w."
+              ],
+              "whole_measure_rest": true
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "F",
+                "line": 4
+              },
+              "notes": [
+                "R:w."
+              ],
+              "whole_measure_rest": true
+            }
+          ]
+        },
+        {
+          "bar": 17,
+          "pdf_page": 6,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "G",
+                "line": 2
+              },
+              "notes": [
+                "G6:q",
+                "R:e",
+                "R:q.",
+                "R:h."
+              ],
+              "articulations": [
+                [
+                  1,
+                  "strong-accent"
+                ]
+              ],
+              "laissez_vibrer": [
+                1
+              ],
+              "glissandi": [
+                [
+                  1,
+                  "stop",
+                  1
+                ]
+              ],
+              "source_detail": "Written upper endpoint of the glissando that begins in bar16. No invented intermediate pitches or attacks."
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "F",
+                "line": 4
+              },
+              "notes": [
+                "R:w."
+              ],
+              "whole_measure_rest": true
+            }
+          ],
+          "dynamics": [
+            [
+              1,
+              "ff"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vln1",
+      "name": "Violin I",
+      "fifths": 0,
+      "transpose_chromatic": 0,
+      "measures": [
+        {
+          "bar": 9,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 10,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 17,
+          "pdf_page": 6,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            [
+              "D6:e.",
+              "G6:e."
+            ],
+            [
+              "D6:s",
+              "G6:s"
+            ],
+            [
+              "D6:e",
+              "G6:e"
+            ],
+            [
+              "D6:e.",
+              "G6:e."
+            ],
+            [
+              "D6:s",
+              "G6:s"
+            ],
+            [
+              "D6:e",
+              "G6:e"
+            ],
+            "R:e",
+            [
+              "D6:e",
+              "G6:e"
+            ],
+            [
+              "D6:e",
+              "G6:e"
+            ],
+            [
+              "D6:e",
+              "G6:e"
+            ],
+            [
+              "D6:e",
+              "G6:e"
+            ],
+            [
+              "D6:e",
+              "G6:e"
+            ]
+          ],
+          "beams": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "articulations": [
+            [
+              1,
+              "strong-accent"
+            ],
+            [
+              4,
+              "accent"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vln2",
+      "name": "Violin II",
+      "fifths": 0,
+      "transpose_chromatic": 0,
+      "measures": [
+        {
+          "bar": 9,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 10,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 17,
+          "pdf_page": 6,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            [
+              "G5:e.",
+              "C6:e."
+            ],
+            [
+              "G5:s",
+              "C6:s"
+            ],
+            [
+              "G5:e",
+              "C6:e"
+            ],
+            [
+              "G5:e.",
+              "C6:e."
+            ],
+            [
+              "G5:s",
+              "C6:s"
+            ],
+            [
+              "G5:e",
+              "C6:e"
+            ],
+            "R:e",
+            [
+              "G5:e",
+              "C6:e"
+            ],
+            [
+              "G5:e",
+              "C6:e"
+            ],
+            [
+              "G5:e",
+              "C6:e"
+            ],
+            [
+              "G5:e",
+              "C6:e"
+            ],
+            [
+              "G5:e",
+              "C6:e"
+            ]
+          ],
+          "beams": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "articulations": [
+            [
+              1,
+              "strong-accent"
+            ],
+            [
+              4,
+              "accent"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vla",
+      "name": "Viola",
+      "fifths": 0,
+      "transpose_chromatic": 0,
+      "measures": [
+        {
+          "bar": 9,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 10,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "R:w."
+          ],
+          "whole_measure_rest": true
+        },
+        {
+          "bar": 17,
+          "pdf_page": 6,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "staves": [
+            {
+              "staff": 1,
+              "clef": {
+                "sign": "C",
+                "line": 3
+              },
+              "notes": [
+                [
+                  "D4:e.",
+                  "G4:e."
+                ],
+                [
+                  "D4:s",
+                  "G4:s"
+                ],
+                [
+                  "D4:e",
+                  "G4:e"
+                ],
+                [
+                  "D4:e.",
+                  "G4:e."
+                ],
+                [
+                  "D4:s",
+                  "G4:s"
+                ],
+                [
+                  "D4:e",
+                  "G4:e"
+                ],
+                "R:e",
+                [
+                  "D4:e",
+                  "G4:e"
+                ],
+                [
+                  "D4:e",
+                  "G4:e"
+                ],
+                [
+                  "D4:e",
+                  "G4:e"
+                ],
+                [
+                  "D4:e",
+                  "G4:e"
+                ],
+                [
+                  "D4:e",
+                  "G4:e"
+                ]
+              ],
+              "beams": [
+                [
+                  1,
+                  3
+                ],
+                [
+                  4,
+                  6
+                ],
+                [
+                  8,
+                  9
+                ],
+                [
+                  10,
+                  12
+                ]
+              ],
+              "articulations": [
+                [
+                  1,
+                  "strong-accent"
+                ],
+                [
+                  4,
+                  "accent"
+                ]
+              ]
+            },
+            {
+              "staff": 2,
+              "clef": {
+                "sign": "C",
+                "line": 3
+              },
+              "notes": [
+                [
+                  "G3:e.",
+                  "C4:e."
+                ],
+                [
+                  "G3:s",
+                  "C4:s"
+                ],
+                [
+                  "G3:e",
+                  "C4:e"
+                ],
+                [
+                  "G3:e.",
+                  "C4:e."
+                ],
+                [
+                  "G3:s",
+                  "C4:s"
+                ],
+                [
+                  "G3:e",
+                  "C4:e"
+                ],
+                "R:e",
+                [
+                  "G3:e",
+                  "C4:e"
+                ],
+                [
+                  "G3:e",
+                  "C4:e"
+                ],
+                [
+                  "G3:e",
+                  "C4:e"
+                ],
+                [
+                  "G3:e",
+                  "C4:e"
+                ],
+                [
+                  "G3:e",
+                  "C4:e"
+                ]
+              ],
+              "beams": [
+                [
+                  1,
+                  3
+                ],
+                [
+                  4,
+                  6
+                ],
+                [
+                  8,
+                  9
+                ],
+                [
+                  10,
+                  12
+                ]
+              ],
+              "articulations": [
+                [
+                  1,
+                  "strong-accent"
+                ],
+                [
+                  4,
+                  "accent"
+                ]
+              ]
+            }
+          ],
+          "source_detail": "Two printed alto-clef divisi staves remain one Viola identity. Both component pitches of each chord are preserved."
+        }
+      ]
+    },
+    {
+      "id": "vc",
+      "name": "Violoncello",
+      "fifths": 0,
+      "transpose_chromatic": 0,
+      "measures": [
+        {
+          "bar": 9,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "C3:e.",
+            "C3:s",
+            "C3:e",
+            "C3:e.",
+            "C3:s",
+            "C3:e",
+            "R:e",
+            "C3:e",
+            "C3:e",
+            "C3:e",
+            "C3:e",
+            "C3:e"
+          ],
+          "beams": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "slurs": [
+            [
+              1,
+              "start",
+              1
+            ],
+            [
+              2,
+              "stop",
+              1
+            ],
+            [
+              4,
+              "start",
+              2
+            ],
+            [
+              5,
+              "stop",
+              2
+            ],
+            [
+              11,
+              "start",
+              3
+            ],
+            [
+              12,
+              "stop",
+              3
+            ]
+          ],
+          "articulations": [
+            [
+              2,
+              "staccato"
+            ],
+            [
+              3,
+              "staccato"
+            ],
+            [
+              5,
+              "staccato"
+            ],
+            [
+              6,
+              "staccato"
+            ],
+            [
+              8,
+              "staccato"
+            ],
+            [
+              9,
+              "staccato"
+            ],
+            [
+              10,
+              "staccato"
+            ],
+            [
+              11,
+              "staccato"
+            ],
+            [
+              12,
+              "staccato"
+            ]
+          ],
+          "wedges": [
+            [
+              8,
+              "crescendo",
+              1
+            ],
+            [
+              12,
+              "stop_after",
+              1
+            ]
+          ]
+        },
+        {
+          "bar": 10,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "C3:e.",
+            "C3:s",
+            "C3:e",
+            "C3:e.",
+            "C3:s",
+            "C3:e",
+            "R:e",
+            "C3:e",
+            "C3:e",
+            "C3:e",
+            "C3:e",
+            "C3:e"
+          ],
+          "beams": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "slurs": [
+            [
+              1,
+              "start",
+              1
+            ],
+            [
+              2,
+              "stop",
+              1
+            ],
+            [
+              4,
+              "start",
+              2
+            ],
+            [
+              5,
+              "stop",
+              2
+            ],
+            [
+              11,
+              "start",
+              3
+            ],
+            [
+              12,
+              "stop",
+              3
+            ]
+          ],
+          "articulations": [
+            [
+              2,
+              "staccato"
+            ],
+            [
+              3,
+              "staccato"
+            ],
+            [
+              5,
+              "staccato"
+            ],
+            [
+              6,
+              "staccato"
+            ],
+            [
+              8,
+              "staccato"
+            ],
+            [
+              9,
+              "staccato"
+            ],
+            [
+              10,
+              "staccato"
+            ],
+            [
+              11,
+              "staccato"
+            ],
+            [
+              12,
+              "staccato"
+            ]
+          ]
+        },
+        {
+          "bar": 17,
+          "pdf_page": 6,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "G2:q.",
+            "G2:q.",
+            "R:e",
+            "G2:e",
+            "G2:e",
+            "G2:e",
+            "G2:e",
+            "G2:e"
+          ],
+          "beams": [
+            [
+              4,
+              5
+            ],
+            [
+              6,
+              8
+            ]
+          ],
+          "articulations": [
+            [
+              1,
+              "accent"
+            ],
+            [
+              1,
+              "tenuto"
+            ],
+            [
+              2,
+              "accent"
+            ],
+            [
+              2,
+              "tenuto"
+            ]
+          ],
+          "corroborating_part_address": {
+            "pdf_page": 136,
+            "system": 4,
+            "measure_column": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "db",
+      "name": "Contrabass",
+      "fifths": 0,
+      "transpose_chromatic": -12,
+      "measures": [
+        {
+          "bar": 9,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "C3:e.",
+            "C3:s",
+            "C3:e",
+            "C3:e.",
+            "C3:s",
+            "C3:e",
+            "R:e",
+            "C3:e",
+            "C3:e",
+            "C3:e",
+            "C3:e",
+            "C3:e"
+          ],
+          "beams": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "slurs": [
+            [
+              1,
+              "start",
+              1
+            ],
+            [
+              2,
+              "stop",
+              1
+            ],
+            [
+              4,
+              "start",
+              2
+            ],
+            [
+              5,
+              "stop",
+              2
+            ],
+            [
+              11,
+              "start",
+              3
+            ],
+            [
+              12,
+              "stop",
+              3
+            ]
+          ],
+          "articulations": [
+            [
+              2,
+              "staccato"
+            ],
+            [
+              3,
+              "staccato"
+            ],
+            [
+              5,
+              "staccato"
+            ],
+            [
+              6,
+              "staccato"
+            ],
+            [
+              8,
+              "staccato"
+            ],
+            [
+              9,
+              "staccato"
+            ],
+            [
+              10,
+              "staccato"
+            ],
+            [
+              11,
+              "staccato"
+            ],
+            [
+              12,
+              "staccato"
+            ]
+          ],
+          "wedges": [
+            [
+              8,
+              "crescendo",
+              1
+            ],
+            [
+              12,
+              "stop_after",
+              1
+            ]
+          ]
+        },
+        {
+          "bar": 10,
+          "pdf_page": 4,
+          "system": 1,
+          "measure_column": 3,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "C3:e.",
+            "C3:s",
+            "C3:e",
+            "C3:e.",
+            "C3:s",
+            "C3:e",
+            "R:e",
+            "C3:e",
+            "C3:e",
+            "C3:e",
+            "C3:e",
+            "C3:e"
+          ],
+          "beams": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "slurs": [
+            [
+              1,
+              "start",
+              1
+            ],
+            [
+              2,
+              "stop",
+              1
+            ],
+            [
+              4,
+              "start",
+              2
+            ],
+            [
+              5,
+              "stop",
+              2
+            ],
+            [
+              11,
+              "start",
+              3
+            ],
+            [
+              12,
+              "stop",
+              3
+            ]
+          ],
+          "articulations": [
+            [
+              2,
+              "staccato"
+            ],
+            [
+              3,
+              "staccato"
+            ],
+            [
+              5,
+              "staccato"
+            ],
+            [
+              6,
+              "staccato"
+            ],
+            [
+              8,
+              "staccato"
+            ],
+            [
+              9,
+              "staccato"
+            ],
+            [
+              10,
+              "staccato"
+            ],
+            [
+              11,
+              "staccato"
+            ],
+            [
+              12,
+              "staccato"
+            ]
+          ]
+        },
+        {
+          "bar": 17,
+          "pdf_page": 6,
+          "system": 1,
+          "measure_column": 2,
+          "meter": [
+            12,
+            8
+          ],
+          "notes": [
+            "G2:q.",
+            "G2:q.",
+            "R:e",
+            "G2:e",
+            "G2:e",
+            "G2:e",
+            "G2:e",
+            "G2:e"
+          ],
+          "beams": [
+            [
+              4,
+              5
+            ],
+            [
+              6,
+              8
+            ]
+          ],
+          "articulations": [
+            [
+              1,
+              "accent"
+            ],
+            [
+              1,
+              "tenuto"
+            ],
+            [
+              2,
+              "accent"
+            ],
+            [
+              2,
+              "tenuto"
+            ]
+          ],
+          "corroborating_part_address": {
+            "pdf_page": 140,
+            "system": 4,
+            "measure_column": 2
+          }
+        }
+      ]
+    }
+  ]
+}

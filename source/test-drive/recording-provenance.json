@@ -1,0 +1,52 @@
+{
+  "file": "recording.flac",
+  "sha256": "e2d6012e8d8782f99d16ffe38111bfd2d7d521e2212267e61cd29e6b4cb6572c",
+  "original_download_name": "ef1b88f8-af2b-421d-ad10-5220003854ea",
+  "source_store": "Presto Music",
+  "source_url": "https://www.prestomusic.com/classical/products/8862577--how-to-train-your-dragon",
+  "acquired_by": "Lance Jones",
+  "acquired_date": "2026-10-05",
+  "scope": "Purchased source master for local preparation; no public distribution approval recorded for this file.",
+  "verification": {
+    "full_audio_decode": "passed without errors",
+    "verified_date": "2026-10-05"
+  },
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "flac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "bits_per_raw_sample": "16"
+      },
+      {
+        "codec_name": "mjpeg",
+        "codec_type": "video",
+        "bits_per_raw_sample": "8"
+      }
+    ],
+    "format": {
+      "format_name": "flac",
+      "duration": "155.853333",
+      "size": "19254919",
+      "tags": {
+        "TITLE": "John Powell: Test Drive [3m20]",
+        "track": "17",
+        "ARTIST": "John Powell",
+        "ALBUM": "How To Train Your Dragon",
+        "album_artist": "John Powell, Jónsi, Metro Voices, Gavin Greenaway",
+        "GENRE": "Soundtrack",
+        "DATE": "2020-12-04",
+        "LABEL": "Varese Sarabande",
+        "COPYRIGHT": "© 2020 DreamWorks Animation L.L.C., under exclusive license to Varese Sarabande Records, LLC, a Concord Company., Distributed by Concord,",
+        "ISRC": "USQ4E2005806",
+        "YEAR": "2020",
+        "disc": "1",
+        "COMPOSER": "John Powell"
+      }
+    }
+  }
+}

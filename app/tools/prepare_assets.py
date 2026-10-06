@@ -13,6 +13,83 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageChops
 import cairosvg
 from export_portraits import prepare_portraits
 
+def engraving_warp(events):
+ """Keep glyph widths while moving their anchors onto the performance clock."""
+ shifts={}
+ for event in events:
+  if not event.get('grace'):shifts.setdefault(event['oldx'],[]).append(event['dx'])
+ if not shifts:raise ValueError('Engraving warp needs at least one timed note')
+ xa=np.array(sorted(shifts));dxa=np.array([np.mean(shifts[x]) for x in xa])
+ knots=[];deltas=[]
+ for i,x in enumerate(xa):
+  gap=min(x-xa[i-1] if i else 1000,xa[i+1]-x if i+1<len(xa) else 1000);pad=min(150,gap*.35)
+  knots.extend([x-pad,x+pad]);deltas.extend([dxa[i],dxa[i]])
+ def warp(x):return float(x+np.interp(x,knots,deltas))
+ def near_shift(x):
+  right=min(len(xa)-1,int(np.searchsorted(xa,x)));left=max(0,right-1)
+  return float(dxa[left if abs(xa[left]-x)<=abs(xa[right]-x) else right])
+ return warp,near_shift
+
+def engraving_warps(events,part_count):
+ """Separate written clocks only for explicitly converted polymetric scores.
+
+ Superman has simultaneous 12/8 and 4/4 parts. Equal engraved x positions can
+ represent different common pulses, so averaging those parts distorts beams.
+ Existing scores retain exactly their established global interpolation.
+ """
+ shared=engraving_warp(events)
+ if not any('pulses_per_local_quarter' in e for e in events):return [shared]*part_count
+ groups=[[] for _ in range(part_count)]
+ for event in events:groups[event['part']].append(event)
+ return [engraving_warp(group) if any(not e.get('grace') for e in group) else shared
+         for group in groups]
+
+def annotation_event(annotation, ids, events):
+ """Find a source event for note- or chord-referenced annotations."""
+ refs=[annotation.get('startid','')]+annotation.get('plist','').split()
+ for reference in refs:
+  identity=reference.lstrip('#')
+  if identity in events:return events[identity]
+  element=ids.get(identity)
+  if element is not None:
+   for note in element.iter():
+    event=events.get(note.get('{http://www.w3.org/XML/1998/namespace}id'))
+    if event is not None:return event
+ return None
+
+def translate_engraving(group, dx):
+ """Move outside an existing rotation, keeping the original glyph intact."""
+ wrapper=E.Element('{http://www.w3.org/2000/svg}g',{'transform':f'translate({dx},0)'})
+ wrapper.append(copy.deepcopy(group))
+ return wrapper
+
+def retime_glissando(group, annotation, events, staff_y=None):
+ """Keep engraved gliss glyphs; place their endpoints with the real notes.
+
+ Apply horizontal geometry outside Verovio's original rotation. An unclosed
+ source gliss moves with its start note without inventing an ending.
+ """
+ start=events.get(annotation.get('startid','').lstrip('#'))
+ end=events.get(annotation.get('endid','').lstrip('#'))
+ if start is None:raise ValueError('Glissando has no known source start')
+ stretch=1.;shear=0.;vertical=0.
+ if annotation.get('endid'):
+  if end is None:raise ValueError('Glissando has no known source end')
+  before=end['oldx']-start['oldx']
+  after=before+end['dx']-start['dx']
+  if before<=0 or after<=0:raise ValueError('Glissando endpoints must advance')
+  stretch=after/before
+  if staff_y is not None:
+   start_shift=staff_y(start)-start['oldy']
+   end_shift=staff_y(end)-end['oldy']
+   shear=(end_shift-start_shift)/before
+   vertical=start_shift-shear*start['oldx']
+ shift=start['oldx']+start['dx']-stretch*start['oldx']
+ wrapper=E.Element('{http://www.w3.org/2000/svg}g',
+                   {'transform':f'matrix({stretch},{shear:g},0,1,{shift},{vertical:g})'})
+ wrapper.append(copy.deepcopy(group))
+ return wrapper
+
 def outline_metronome(tempo):
  """Cairo ignores embedded text fonts; outline a leading metronome symbol."""
  NS='http://www.w3.org/2000/svg'
@@ -79,21 +156,11 @@ def prepare_assets(source, cache_dir, scale=2, artwork_only=False):
  def target(t):return (PAD+t*SPEED)*10/K
  for e in es:
   g=note_groups[e['id']];x,y=xyof(g.find('s:g[@class="notehead"]/s:use',N));e['oldx']=x+113;e['oldy']=y;e['worldx']=target(e['start']);e['dx']=e['worldx']-e['oldx']
- shifts={}
- for e in es:
-  if not e.get('grace'):shifts.setdefault(e['oldx'],[]).append(e['dx'])
- xa=np.array(sorted(shifts));dxa=np.array([np.mean(shifts[x]) for x in xa])
- knots=[];deltas=[]
- for i,x in enumerate(xa):
-  gap=min(x-xa[i-1] if i else 1000,xa[i+1]-x if i+1<len(xa) else 1000);pad=min(150,gap*.35)
-  knots.extend([x-pad,x+pad]);deltas.extend([dxa[i],dxa[i]])
- def warp(x):return float(x+np.interp(x,knots,deltas))
- def near_shift(x):
-  right=min(len(xa)-1,int(np.searchsorted(xa,x)));left=max(0,right-1)
-  return float(dxa[left if abs(xa[left]-x)<=abs(xa[right]-x) else right])
+ part_warps=engraving_warps(es,N_PARTS)
+ warp,near_shift=part_warps[0]
  # Grace notes keep their engraved spacing; there is no fabricated audio attack.
  for e in es:
-  if e.get('grace'):e['dx']=near_shift(e['oldx'])
+  if e.get('grace'):e['dx']=part_warps[e['part']][1](e['oldx'])
  num=r'[-+]?(?:\d*\.\d+|\d+)(?:[eE][-+]?\d+)?'
  def warped_path(s):
   parts=re.findall('[A-Za-z]|'+num,s);count=0;out=[]
@@ -129,6 +196,7 @@ def prepare_assets(source, cache_dir, scale=2, artwork_only=False):
  for e in es:
   g=copy.deepcopy(note_groups[e['id']]);g.set('transform',f'translate({e["dx"]},0)');lanes[staff_index[(e['part'],e.get('staff',1))]].append(g);placed_notes[e['id']]=g
  for p in range(N_STAVES):
+  warp,near_shift=part_warps[STAVES[p][0]]
   for st in root.findall('.//s:g[@class="staff"]',N)[p::N_STAVES]:
    for r in st.findall('.//s:g',N):
     cl=r.get('class','')
@@ -177,14 +245,28 @@ def prepare_assets(source, cache_dir, scale=2, artwork_only=False):
   barx.append(PAD+SPEED*timeof(bar_beats[mi])-18)
   for g in m:
    cl=g.get('class');mid=ids.get(g.get('id'))
-   if cl in ['staff','barLine','mNum autogenerated'] or mid is None:continue
+   if cl in ['staff','barLine'] or 'mNum' in (cl or '').split() or mid is None:continue
    p=int(mid.get('staff','0').split()[0])-1
    if p<0:
-    event=byid.get(mid.get('startid','').lstrip('#'))
+    event=annotation_event(mid,ids,byid)
     if event:p=staff_index[(event['part'],event.get('staff',1))]
    assert p>=0,(cl,g.attrib)
+   warp,near_shift=part_warps[STAVES[p][0]]
    ng=copy.deepcopy(g)
-   if cl in ['slur','tie','hairpin']:ng=transform_geom(ng);ng.set('fill','#a9b5b8');ng.set('color','#a9b5b8')
+   if cl.split()[0]=='gliss':
+    ng=retime_glissando(g,mid,byid,lambda event:(event['y']-(SCY[p]-K*centers[p]))*10/K)
+   elif cl in ['arpeg','lv']:
+    event=annotation_event(mid,ids,byid)
+    if event is None:raise ValueError('Annotation has no known source note/chord: '+cl)
+    # A laissez-vibrer mark belongs to its starting note. Preserve its printed
+    # shape; it does not supply an exact release or a second timed endpoint.
+    ng=translate_engraving(g,event['dx'])
+   elif cl=='octave':
+    ng=transform_geom(ng)
+    for use in ng.findall('.//s:use',N):
+     ax,_=xyof(use)
+     use.set('transform',f'translate({warp(ax)-ax},0) '+use.get('transform'))
+   elif cl in ['slur','tie','hairpin']:ng=transform_geom(ng);ng.set('fill','#a9b5b8');ng.set('color','#a9b5b8')
    elif cl=='dynam':
     u=ng.find('s:use',N);txt=ng.find('.//s:text',N)
     if u is not None:ax,ay=xyof(u)
@@ -193,7 +275,7 @@ def prepare_assets(source, cache_dir, scale=2, artwork_only=False):
     # MEI tstamp uses half-note beats in cut time; infer position from engraving instead.
     tx=warp(ax)
     ng.set('transform',f'translate({tx},{(centers[p]+64)*10}) scale(.62) translate({-ax},{-ay})');ng.set('fill','#899da3');ng.set('color','#899da3')
-   elif cl.split()[0] in ['dir','trill','turn','mordent','fermata','tempo','reh']:
+   elif cl.split()[0] in ['dir','trill','turn','mordent','fermata','tempo','reh','caesura']:
     use=ng.find('.//s:use',N);txt=ng.find('.//s:text',N)
     if use is not None:ax,ay=xyof(use)
     elif txt is not None:ax=float(txt.get('x'));ay=float(txt.get('y'))

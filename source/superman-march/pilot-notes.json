@@ -1,0 +1,40 @@
+{
+  "title": "Superman March — manual notation pilot, bars 41–49",
+  "source_url": "https://www.musicum.net/superman.pdf",
+  "source_file": "reference/superman-march-score-and-parts.pdf",
+  "source_sha256": "aa18a134a84b3b63b5fa2a129a1b7aa0472452593c6b8360360f2d872e48d052",
+  "composer": "John Williams",
+  "edition": "John Williams Signature Edition, 04490228 score / 04490227 parts",
+  "scope": {"first_bar": 41, "last_bar": 49, "shared_pulses_per_bar": 4},
+  "notation_legend": "Pitch or R, then w/h/q/e/s for whole/half/quarter/eighth/16th. Dot follows type. A suffix @3:2 or @7:6 is the printed tuplet ratio. Sounding horn pitches are a perfect fifth below written. All numbers in source addresses are one-based.",
+  "parts": [
+    {
+      "id": "flute1", "name": "Flute I", "fifths": 0, "transpose_chromatic": 0,
+      "measures": [
+        {"bar": 41, "pdf_page": 36, "system": 9, "meter": [12, 8], "notes": ["C5:q.", "D5:q.", "D6:q.", "D5:q."], "slurs": [[1, "start", 1]]},
+        {"bar": 42, "pdf_page": 36, "system": 9, "meter": [12, 8], "notes": ["Ab4:e", "R:e", "R:e", "G6:e", "C6:e", "G6:e", "G6:q.", "G6:e", "R:e", "R:e"], "ties": [[7, "start"], [8, "stop"]], "slurs": [[1, "stop", 1], [4, "start", 2], [5, "stop", 2]], "articulations": [[5, "staccato"], [6, "staccato"], [7, "tenuto"]], "beams": [[4, 6]], "dynamics": [[4, "f"]]},
+        {"bar": 43, "pdf_page": 36, "system": 9, "meter": [12, 8], "notes": ["R:w."], "whole_measure_rest": true, "rehearsal": "43"},
+        {"bar": 44, "pdf_page": 37, "system": 1, "meter": [12, 8], "notes": ["R:q.", "C6:e", "R:s", "C6:s", "C6:e", "C6:e", "R:s", "C6:s", "C6:e", "C6:e", "C6:e", "C6:e"], "articulations": [[2, "accent"], [6, "accent"], [10, "accent"], [11, "accent"], [12, "accent"]], "beams": [[2, 5], [6, 9], [10, 12]]},
+        {"bar": 45, "pdf_page": 37, "system": 1, "meter": [12, 8], "notes": ["C6:w."], "ties": [[1, "start"]], "articulations": [[1, "accent"]], "wedges": [[1, "diminuendo", 1], [1, "stop_after", 1]]},
+        {"bar": 46, "pdf_page": 37, "system": 1, "meter": [12, 8], "notes": ["C6:e", "R:e", "R:e", "C6:e", "R:s", "C6:s", "C6:e", "C6:e", "R:s", "C6:s", "C6:e", "C6:e", "C6:e", "C6:e"], "ties": [[1, "stop"]], "articulations": [[4, "accent"], [8, "accent"], [12, "accent"], [13, "accent"], [14, "accent"]], "beams": [[4, 7], [8, 11], [12, 14]]},
+        {"bar": 47, "pdf_page": 37, "system": 1, "meter": [12, 8], "notes": ["C6:w."], "ties": [[1, "start"]], "articulations": [[1, "accent"]], "wedges": [[1, "diminuendo", 1], [1, "stop_after", 1]]},
+        {"bar": 48, "pdf_page": 37, "system": 2, "meter": [12, 8], "notes": ["C6:e", "R:e", "R:e", "C5:s@7:6", "D5:s@7:6", "Eb5:s@7:6", "F5:s@7:6", "G5:s@7:6", "Ab5:s@7:6", "Bb5:s@7:6", "C6:s@7:6", "Bb5:s@7:6", "Ab5:s@7:6", "G5:s@7:6", "F5:s@7:6", "Eb5:s@7:6", "D5:s@7:6", "C5:e", "F5:e", "Ab5:e"], "ties": [[1, "stop"]], "tuplets": [[4, 10], [11, 17]], "slurs": [[4, "start", 1], [17, "stop", 1]], "articulations": [[18, "staccato"], [19, "staccato"], [20, "staccato"]], "beams": [[4, 10], [11, 17], [18, 20]], "wedges": [[4, "crescendo", 1], [10, "stop_after", 1], [11, "diminuendo", 1], [17, "stop_after", 1]]},
+        {"bar": 49, "pdf_page": 37, "system": 2, "meter": [12, 8], "notes": ["C6:e", "R:e", "R:e", "G6:q.", "G6:h."], "ties": [[4, "start"], [5, "stop"]], "articulations": [[1, "strong-accent"], [4, "accent"]]}
+      ]
+    },
+    {
+      "id": "horn1", "name": "Horn I in F", "fifths": 1, "transpose_chromatic": -7,
+      "measures": [
+        {"bar": 41, "pdf_page": 71, "system": 6, "meter": [12, 8], "notes": ["R:w."], "whole_measure_rest": true, "source_detail": "Last bar of the explicit seven-measure rest covering 35–41."},
+        {"bar": 42, "pdf_page": 71, "system": 7, "meter": [12, 8], "notes": ["R:h.", "R:q.", "G4:e", "R:e", "G4:e"], "beams": [[3, 5]], "dynamics": [[3, "mf"]], "wedges": [[3, "crescendo", 1], [5, "stop_after", 1]]},
+        {"bar": 43, "pdf_page": 71, "system": 7, "meter": [4, 4], "notes": ["A4:q.", "A4:e", "A4:e", "C5:e", "B4:e", "A4:e"], "slurs": [[1, "start", 1], [2, "stop", 1], [3, "start", 2], [6, "stop", 2]], "articulations": [[2, "staccato"]], "beams": [[3, 6]], "dynamics": [[1, "f"]], "rehearsal": "43"},
+        {"bar": 44, "pdf_page": 71, "system": 7, "meter": [4, 4], "notes": ["E5:e@3:2", "R:e@3:2", "D5:e@3:2", "D5:h", "G4:e@3:2", "R:e@3:2", "G4:e@3:2"], "tuplets": [[1, 3], [5, 7]], "articulations": [[1, "staccato"], [3, "staccato"], [5, "staccato"], [7, "staccato"]], "beams": [[1, 3], [5, 7]]},
+        {"bar": 45, "pdf_page": 71, "system": 7, "meter": [4, 4], "notes": ["A4:q.", "A4:e", "A4:e", "G5:e", "G5:e@3:2", "F#5:e@3:2", "D5:e@3:2"], "slurs": [[1, "start", 1], [2, "stop", 1]], "ties": [[4, "start"], [5, "stop"]], "tuplets": [[5, 7]], "articulations": [[2, "staccato"], [4, "accent"], [6, "staccato"], [7, "staccato"]], "beams": [[3, 4], [5, 7]]},
+        {"bar": 46, "pdf_page": 71, "system": 8, "meter": [4, 4], "notes": ["E5:e@3:2", "R:s@3:2", "C5:s@3:2", "A4:e@3:2", "D5:q", "D5:e", "R:e", "G4:e@3:2", "G4:e@3:2", "G4:e@3:2"], "tuplets": [[1, 4], [8, 10]], "ties": [[5, "start"], [6, "stop"]], "articulations": [[1, "accent"], [3, "staccato"], [4, "staccato"], [5, "accent"]], "beams": [[1, 4], [8, 10]]},
+        {"bar": 47, "pdf_page": 71, "system": 8, "meter": [4, 4], "notes": ["A4:q.", "A4:e", "A4:e", "C5:e", "B4:e", "A4:e"], "slurs": [[1, "start", 1], [2, "stop", 1], [3, "start", 2], [6, "stop", 2]], "articulations": [[2, "staccato"]], "beams": [[3, 6]]},
+        {"bar": 48, "pdf_page": 71, "system": 8, "meter": [4, 4], "notes": ["F#5:e@3:2", "E5:e@3:2", "F#5:e@3:2", "G5:h", "G5:e", "R:e"], "tuplets": [[1, 3]], "ties": [[4, "start"], [5, "stop"]], "articulations": [[1, "staccato"], [2, "staccato"], [3, "staccato"], [4, "accent"]], "beams": [[1, 3]], "wedges": [[4, "diminuendo", 1], [5, "stop_after", 1]]},
+        {"bar": 49, "pdf_page": 71, "system": 8, "meter": [12, 8], "notes": ["R:w."], "whole_measure_rest": true}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Film orchestra portraits · Mosso</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#111611;color:#f0f2e9;font:16px/1.55 system-ui,sans-serif}main{max-width:1240px;margin:auto;padding:36px 28px 64px}a{color:#b2d7c9}h1{font-size:clamp(32px,5vw,52px);letter-spacing:-.04em;line-height:1.12;margin:30px 0 18px}header p{color:#b8c3bb;max-width:780px}.control{display:flex;align-items:center;gap:12px;margin:24px 0;font-size:14px}.control input{accent-color:#a5d4c0;width:18px;height:18px}#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:14px}figure{margin:0;padding:22px;background:#1a211c;border:1px solid #37443b;border-radius:12px}.portrait{height:164px;display:flex;align-items:center;justify-content:center}.portrait img{max-width:100%;max-height:100%;object-fit:contain;transition:filter .25s ease,opacity .25s ease}h2{font-size:17px;margin:22px 0 13px;font-weight:600}.samples{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid #344238;padding-top:14px}.sample{display:grid;justify-items:center;gap:8px;color:#a0b3a7;font-size:11px}.sample img{object-fit:contain;width:48px;max-height:100%}.rest img{filter:grayscale(1) brightness(.7);opacity:.6}.note{margin-top:30px;color:#aebbb1;font-size:14px}a:focus-visible,input:focus-visible{outline:2px solid #b2d7c9;outline-offset:4px}@media(prefers-reduced-motion:reduce){.portrait img{transition:none}}
+</style>
+</head>
+<body><main>
+<a href="../">← Back to the film studies</a>
+<header><h1>A bigger orchestra.</h1><p>Nineteen new instrument portraits, made to sit alongside Mosso’s existing sculpted collection. These are the same transparent originals used to prepare the local players.</p></header>
+<label class="control"><input id="rest" type="checkbox"> Show resting appearance</label>
+<div id="grid"></div>
+<p class="note">The smaller samples show silhouette at 18, 26, and 42 pixels high. The player applies its existing activity, grayscale, brightness, focus, and proportional sizing. These miniatures simplify fittings for recognition; they are not technical instrument diagrams.</p>
+</main>
+<script>
+const instruments=[['tuba','Tuba'],['harp','Harp'],['celesta','Celesta'],['glockenspiel','Glockenspiel'],['vibraphone','Vibraphone'],['chimes','Chimes'],['triangle','Triangle'],['suspended-cymbal','Suspended cymbal'],['tam-tam','Tam-tam'],['snare-drum','Snare drum'],['bass-drum','Bass drum'],['taiko','Taiko'],['tambourine','Tambourine'],['bagpipes','Bagpipes'],['piccolo','Piccolo'],['sopilka','Sopilka'],['bass-clarinet','Bass clarinet'],['contrabass-clarinet','Contrabass clarinet'],['contrabassoon','Contrabassoon']];
+document.querySelector('#grid').innerHTML=instruments.map(([id,name])=>`<figure><div class="portrait"><img src="${id}.png" alt="${name}" loading="lazy"></div><h2>${name}</h2><div class="samples">${[18,26,42].map(h=>`<div class="sample"><div style="height:42px;display:flex;align-items:center"><img src="${id}.png" alt="" style="height:${h}px"></div><span>${h}px</span></div>`).join('')}</div></figure>`).join('');
+document.querySelector('#rest').addEventListener('change',event=>document.querySelector('#grid').classList.toggle('rest',event.target.checked));
+</script></body></html>

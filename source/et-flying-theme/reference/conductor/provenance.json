@@ -1,0 +1,140 @@
+{
+  "pageUrl": "https://www.scribd.com/document/818646174/E-T-Flying-Theme-Orchestra",
+  "acquired": "2026-10-05",
+  "method": "Normal reader offered ad-supported unlock of pages 7-22; Skip ad clicked, each page navigated visibly, exported with supported browser downloadMedia on displayed page image. No subscription, upload, restricted-page extraction or bypass.",
+  "status": "Local printed reference only; public redistribution not authorized",
+  "pages": [
+    {
+      "page": 1,
+      "file": "page-01.jpg",
+      "sha256": "97ecd6e0359b99a50d4a8389e1e6ad529746d0e4095a037b319eb0c20edb0b00",
+      "bytes": 186706
+    },
+    {
+      "page": 2,
+      "file": "page-02.jpg",
+      "sha256": "61bd5373de6b6f75dc05c324b054175860055b864e9b456c58f5248058a2d15d",
+      "bytes": 44512
+    },
+    {
+      "page": 3,
+      "file": "page-03.jpg",
+      "sha256": "d7ff9d3b5b6c2dec9bed585f8b2f9ce650b7168c5b43e3d7c6d7dc68cd244533",
+      "bytes": 101398
+    },
+    {
+      "page": 4,
+      "file": "page-04.jpg",
+      "sha256": "2171419c1b926e0ac6066522beec37905e83edf4faca2f21492e16e71202a36b",
+      "bytes": 99496
+    },
+    {
+      "page": 5,
+      "file": "page-05.jpg",
+      "sha256": "9c26d45c469ec1c072189045a7d60af6440109051313d4c6acaf404e8208285b",
+      "bytes": 110538
+    },
+    {
+      "page": 6,
+      "file": "page-06.jpg",
+      "sha256": "5bdc128608d00250d41bbf9a88af6ddd34137206bdfa796bb03f754cbd7c8349",
+      "bytes": 99052
+    },
+    {
+      "page": 7,
+      "file": "page-07.jpg",
+      "sha256": "c61e9862adedbc48ed26fc1145f0e79905f11ada2e5919bdef6ff10dcf7bb62c",
+      "bytes": 104334
+    },
+    {
+      "page": 8,
+      "file": "page-08.jpg",
+      "sha256": "cc03a5c701722d02eec4bb63b40cb4872e6d6ee7788574bb4e3fbae83e701121",
+      "bytes": 95526
+    },
+    {
+      "page": 9,
+      "file": "page-09.jpg",
+      "sha256": "c2e4ecc430e2b3fcbdc68b58ad7ebb4e6cbb9ef591e6c6df2e5edf64950fce6a",
+      "bytes": 107864
+    },
+    {
+      "page": 10,
+      "file": "page-10.jpg",
+      "sha256": "5500cf4552e5e8f61060c8116ae45d5dcb9f4dd771c61c6b76eda0ff35d81520",
+      "bytes": 94122
+    },
+    {
+      "page": 11,
+      "file": "page-11.jpg",
+      "sha256": "e913716cde2dc752f4d61dcda4ffcdae085bc61717d7ebb2875b7a005a8a67a6",
+      "bytes": 111524
+    },
+    {
+      "page": 12,
+      "file": "page-12.jpg",
+      "sha256": "4882458b330c089c966554cba62344a4e3f7170c48ac3ca0d5442dbb9b454341",
+      "bytes": 94488
+    },
+    {
+      "page": 13,
+      "file": "page-13.jpg",
+      "sha256": "6a3522001ce1a151b3deae9d8c5708b3db282c9c317d356e47ac02ea8af97e8c",
+      "bytes": 111656
+    },
+    {
+      "page": 14,
+      "file": "page-14.jpg",
+      "sha256": "497b67e607e9228e693304681eab8c9f0a5952df86b0f82391804bd6836bda33",
+      "bytes": 109030
+    },
+    {
+      "page": 15,
+      "file": "page-15.jpg",
+      "sha256": "462ede1b360582f2d166d7e0795d721506f2ae97047bbfd66cc62ec0d43d9e19",
+      "bytes": 119732
+    },
+    {
+      "page": 16,
+      "file": "page-16.jpg",
+      "sha256": "03b56ab7e7b4679fb9fcc7348b8549cdd9fed5314278b6f564e7b44a58ac8f23",
+      "bytes": 98894
+    },
+    {
+      "page": 17,
+      "file": "page-17.jpg",
+      "sha256": "30c0efbdb8ac471270d1df921b50f432fe4b10ab43bad49582a6382face5186e",
+      "bytes": 119072
+    },
+    {
+      "page": 18,
+      "file": "page-18.jpg",
+      "sha256": "fecf6c08df868736fd37c43cf630693cd4f3155ed4efbd4ad7af0390d1f1f4a0",
+      "bytes": 113770
+    },
+    {
+      "page": 19,
+      "file": "page-19.jpg",
+      "sha256": "0e33950e3df68042b9b1f6dfd687d16d971083a17e4923c603567f6581393dc3",
+      "bytes": 97498
+    },
+    {
+      "page": 20,
+      "file": "page-20.jpg",
+      "sha256": "c8ede4eb550f44d34e36ce8285090e3898ea315a6fdb36bcc020334b8ecc45ad",
+      "bytes": 94924
+    },
+    {
+      "page": 21,
+      "file": "page-21.jpg",
+      "sha256": "54a5309c10a08c713019265f396b1731052b1b78486ee58e125f536dbc152855",
+      "bytes": 96240
+    },
+    {
+      "page": 22,
+      "file": "page-22.jpg",
+      "sha256": "6728212f0b2ab1afb445ab8de979f2f1af18ee89bdfa10bcf4b3908a02330659",
+      "bytes": 96316
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "file": "recording.flac",
+  "sha256": "3da3f61d2cc8dac5f02db38e171f252d044b86b5ae65e8a69db4139d812eefd9",
+  "original_download_name": "01-17 Flying Theme.flac",
+  "source_store": "Qobuz Canada",
+  "source_url": "https://www.qobuz.com/ca-en/album/john-williams-the-berlin-concert-berliner-philharmoniker-john-williams/vg8kw9uusr2ka",
+  "acquired_by": "Lance Jones",
+  "acquired_date": "2026-10-05",
+  "scope": "Purchased source master for local preparation; no public distribution approval recorded for this file.",
+  "verification": {
+    "full_audio_decode": "passed without errors",
+    "verified_date": "2026-10-05"
+  },
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "flac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "bits_per_raw_sample": "16"
+      },
+      {
+        "codec_name": "mjpeg",
+        "codec_type": "video",
+        "bits_per_raw_sample": "8"
+      }
+    ],
+    "format": {
+      "format_name": "flac",
+      "duration": "238.000000",
+      "size": "21424511",
+      "tags": {
+        "ALBUM": "John Williams: The Berlin Concert",
+        "album_artist": "Berliner Philharmoniker",
+        "TITLE": "Flying Theme (From \"E.T. the Extra-Terrestrial\")",
+        "ARTIST": "Berliner Philharmoniker",
+        "COMPOSER": "John Williams",
+        "track": "17/18",
+        "disc": "1/1",
+        "DATE": "2022",
+        "COPYRIGHT": "℗ 2022 Deutsche Grammophon GmbH, Berlin",
+        "GENRE": "Classical",
+        "LABEL": "Deutsche Grammophon (DG)",
+        "ISRC": "DEN962136117",
+        "UPC": "0028948617067",
+        "QBZ:TID": "145567150"
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "selectedBy": "Lance Jones",
+  "date": "2026-10-05",
+  "scope": "Approved homepage, shared players, backgrounds, and image-only share cards; included in the subsequently authorized combined film-player release.",
+  "selections": [
+    {
+      "id": "superman-march",
+      "study": "superman",
+      "card": "superman-c1",
+      "background": "superman-b2",
+      "backgroundSlug": "superman-crystal-sanctuary",
+      "backgroundLabel": "Crystal sanctuary",
+      "recipe": "source/superman-march/recipe-local.json",
+      "prepared": "scratch/superman-local-v4",
+      "title": "Superman March",
+      "composer": "John Williams",
+      "movement": "From Superman (1978)",
+      "duration": "4 min 54 sec",
+      "description": "Brass calls, a restless pulse, and a melody that lifts the whole orchestra. Follow Superman’s complete concert march, with John Williams conducting the Berliner Philharmoniker.",
+      "alt": "Scarlet cape fabric sweeping through golden light against a deep blue background."
+    },
+    {
+      "id": "et-flying-theme",
+      "study": "et",
+      "card": "et-c2",
+      "background": "et-b1",
+      "backgroundSlug": "et-forest-clearing",
+      "backgroundLabel": "Forest clearing",
+      "recipe": "source/et-flying-theme/recipe-local.json",
+      "prepared": "scratch/et-local-v11",
+      "title": "Flying Theme from E.T.",
+      "composer": "John Williams",
+      "movement": "From E.T. the Extra-Terrestrial (1982)",
+      "duration": "3 min 58 sec",
+      "description": "Quick strings, gathering brass, and a melody that takes flight. Watch the complete Flying Theme from E.T., with John Williams conducting the Berliner Philharmoniker.",
+      "alt": "A glowing alien fingertip reaching toward a child’s hand against a dark, star-filled sky."
+    },
+    {
+      "id": "test-drive",
+      "study": "dragon",
+      "card": "dragon-c3",
+      "background": "dragon-b1",
+      "backgroundSlug": "test-drive-island-kingdom",
+      "backgroundLabel": "Island kingdom",
+      "recipe": "source/test-drive/recipe.json",
+      "prepared": "scratch/test-drive-preview-v6",
+      "title": "Test Drive",
+      "composer": "John Powell",
+      "movement": "From How to Train Your Dragon (2010)",
+      "duration": "2 min 36 sec",
+      "description": "A first flight, a leap of trust, and an orchestra in full sail. Follow John Powell’s complete Test Drive cue from How to Train Your Dragon. Watch and listen on Mosso.",
+      "alt": "A hand resting gently on an original sapphire-blue dragon’s snout, with warm light across its scales."
+    }
+  ]
+}

@@ -30,6 +30,7 @@ main { margin: 0 auto; max-width: 1968px; padding: 24px; }
 canvas { display: block; width: 100%; height: 100%; }
 .loading { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: 14px; background: #080e15; color: var(--secondary); font-size: 14px; letter-spacing: .04em; }
 .loading[hidden] { display: none; }
+.score-attribution { display: none; }
 .loading span { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 15px #a5d6c599; }
 .transport { position: relative; min-height: 80px; display: flex; align-items: flex-start; gap: 16px; padding: 15px 22px; border-top: 1px solid var(--line); background: var(--surface); }
 .play-navigation { display: flex; flex-direction: column; gap: 4px; flex-shrink: 0; }
@@ -198,6 +199,17 @@ a { color: var(--accent); text-underline-offset: 3px; }
  .transport .icon-button { width: 32px; }
  .volume-control { gap: 3px; }
  .volume-control input { width: 28px; }
+}
+/* Approved height-driven players. Other players retain their fitted layout. */
+@media (min-width: 1101px) and (min-height: 600px) {
+ main:has([data-score-fit="height"]) { max-width: none; padding: 12px; }
+ .player[data-score-fit="height"] { height: calc(100dvh - 24px); max-width: none; transition-property: grid-template-columns; }
+ .player[data-score-fit="height"] .performance { height: 100%; min-height: 0; align-self: stretch; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
+ .player[data-score-fit="height"] .score-window { min-height: 0; display: grid; grid-template-rows: minmax(0, 1fr) auto; }
+ .player[data-score-fit="height"] .stage-wrap { min-height: 0; height: 100%; aspect-ratio: auto; margin-top: 0; overflow: hidden; }
+ .player[data-score-fit="height"] .score-attribution { display: block; margin: 0; padding: 5px 22px 6px; color: var(--muted); font-size: 11px; line-height: 1.4; background: #080e15; }
+ .player[data-score-fit="height"]:fullscreen { height: 100dvh; align-content: stretch; grid-template-columns: minmax(0, 1fr) 0px; }
+ .player[data-score-fit="height"].panel-open:fullscreen { grid-template-columns: minmax(0, 1fr) var(--panel-width); }
 }
 @media (prefers-reduced-motion: reduce) {
  .player, .information-panel, .panel-reading, .about-toggle svg { transition: none; }

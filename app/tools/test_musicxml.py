@@ -121,4 +121,52 @@ class MusicXML(unittest.TestCase):
                          self.destination/'invalid',bad)
 
 
+class FlaggedMeasuredRepeats(unittest.TestCase):
+    """The printed Superman Violin I bar 120 pattern, without score-specific logic."""
+
+    def import_fixture(self, strokes=1, kind='single', tuplet=False, reviewed=True):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        root = Path(temp.name)
+        count, duration = (18, 4) if tuplet else (12, 6)
+        modification = '<time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes></time-modification>' if tuplet else ''
+        note = f'<note><pitch><step>G</step><octave>4</octave></pitch><duration>{duration}</duration><type>eighth</type>{modification}<notations><ornaments><tremolo type="{kind}">{strokes}</tremolo></ornaments></notations></note>'
+        path = root/'score.musicxml'
+        path.write_text('<score-partwise><part-list><score-part id="P1"><part-name>Violin</part-name></score-part></part-list><part id="P1"><measure number="1"><attributes><divisions>12</divisions><time><beats>12</beats><beat-type>8</beat-type></time><clef><sign>G</sign><line>2</line></clef></attributes>'+note*count+'</measure></part></score-partwise>')
+        events, _ = import_score(path, [0], root, dict(bars=1, beats_per_bar=6, parts=[dict(clef='treble')], musicxml_flagged_tremolos=reviewed))
+        return events, E.parse(root/'assets/source-score.musicxml').getroot(), json.loads((root/'assets/import-report.json').read_text())
+
+    def test_one_slash_on_eighths_expands_to_exact_sixteenths(self):
+        events, xml, report = self.import_fixture()
+        self.assertEqual([n['repeat_unit_beats'] for n in events], [.25]*12)
+        display, played, groups = expand_score(xml, events)
+        self.assertEqual(len(groups), 12)
+        self.assertEqual([n['beat'] for n in played], [i/4 for i in range(24)])
+        self.assertEqual([n['duration'] for n in played], [.25]*24)
+        self.assertEqual({n.findtext('type') for n in display.findall('.//note')}, {'16th'})
+        self.assertFalse(report['retainedTremolosForReview'])
+        self.assertEqual({n['source_id'] for n in played}, {n['id'] for n in events})
+
+    def test_flagged_repeat_rate_honors_explicit_tuplet_ratio(self):
+        events, _, _ = self.import_fixture(tuplet=True)
+        self.assertEqual({n['repeat_unit_beats'] for n in events}, {'1/6'})
+
+    def test_unreviewed_editions_keep_existing_flagged_shorthand(self):
+        events, xml, report = self.import_fixture(reviewed=False)
+        self.assertTrue(all('repeat_unit_beats' not in n for n in events))
+        self.assertEqual(len(report['retainedTremolosForReview']), 12)
+        self.assertFalse(expand_score(xml, events)[2])
+
+    def test_free_and_alternating_tremolos_keep_original_notes(self):
+        for strokes, kind in [(3, 'single'), (1, 'start')]:
+            with self.subTest(strokes=strokes, kind=kind):
+                events, xml, report = self.import_fixture(strokes, kind)
+                self.assertTrue(all('repeat_unit_beats' not in n for n in events))
+                display, played, groups = expand_score(xml, events)
+                self.assertFalse(groups)
+                self.assertEqual(len(played), 12)
+                self.assertEqual(len(display.findall('.//tremolo')), 12)
+                self.assertEqual(len(report['retainedTremolosForReview']), 12)
+
+
 if __name__ == '__main__': unittest.main(verbosity=2)

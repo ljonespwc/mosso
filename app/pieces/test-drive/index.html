@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101211">
+  <title>Test Drive — Mosso</title>
+  <link rel="icon" href="../../brand/mosso-bloom.png" type="image/png">
+  <link rel="stylesheet" href="../../theme.css?v=mosso-1">
+  <link rel="stylesheet" href="../../style.css?v=all-pieces-1">
+  <script src="../../player.js?v=piece-defaults-1" type="module"></script>
+  <link rel="stylesheet" href="../../signup.css?v=1">
+  <link rel="stylesheet" href="../../feedback-invitation.css?v=1">
+  <!-- social-preview:start -->
+  <meta name="description" content="A first flight, a leap of trust, and an orchestra in full sail. Follow John Powell’s complete Test Drive cue from How to Train Your Dragon. Watch and listen on Mosso.">
+  <link rel="canonical" href="https://playmosso.com/pieces/test-drive/">
+  <link rel="apple-touch-icon" href="/brand/mosso-bloom.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mosso">
+  <meta property="og:title" content="John Powell — Test Drive">
+  <meta property="og:description" content="A first flight, a leap of trust, and an orchestra in full sail. Follow John Powell’s complete Test Drive cue from How to Train Your Dragon. Watch and listen on Mosso.">
+  <meta property="og:url" content="https://playmosso.com/pieces/test-drive/">
+  <meta property="og:image" content="https://playmosso.com/images/share/test-drive-art-v1.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A hand resting gently on an original sapphire-blue dragon’s snout, with warm light across its scales.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="John Powell — Test Drive">
+  <meta name="twitter:description" content="A first flight, a leap of trust, and an orchestra in full sail. Follow John Powell’s complete Test Drive cue from How to Train Your Dragon. Watch and listen on Mosso.">
+  <meta name="twitter:image" content="https://playmosso.com/images/share/test-drive-art-v1.png">
+  <meta name="twitter:image:alt" content="A hand resting gently on an original sapphire-blue dragon’s snout, with warm light across its scales.">
+  <!-- social-preview:end -->
+</head>
+<body>
+<main>
+  <section class="player" id="player" data-score-fit="height" data-default-background="test-drive-island-kingdom" aria-label="Mosso music player">
+    <div class="performance">
+      <header class="piece-header">
+        <div class="piece-identity">
+          <a class="piece-home" href="/" aria-label="Mosso home" title="Back to home">
+            <img src="../../brand/mosso-bloom.png" alt="" width="52" height="52">
+          </a>
+          <div class="piece-heading"><p id="piece-composer" class="piece-composer"></p><h1 id="piece-title">Preparing the music</h1></div>
+        </div>
+        <button id="about-toggle" class="about-toggle" type="button" aria-expanded="false" aria-controls="piece-panel">About this piece <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+      </header>
+      <div class="score-window">
+    <div class="stage-wrap">
+      <canvas id="stage" width="1920" height="1080" role="img" aria-label="Scrolling score with live note illumination."></canvas>
+      <div id="instrument-rows" class="instrument-rows" role="group" aria-label="Focus an instrument"></div>
+      <div id="loading" class="loading" role="status">Preparing the score<span></span></div>
+    </div>
+      <p class="score-attribution" id="score-attribution"></p>
+      </div>
+    <div class="transport">
+      <div class="play-navigation">
+        <button id="play" class="play" disabled aria-label="Play" title="Play or pause (Space)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path id="play-icon" d="M8 5v14l11-7z"/></svg><span id="play-label">Play</span>
+        </button>
+        <a class="all-pieces" href="/" aria-label="All pieces">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>All pieces</span>
+        </a>
+      </div>
+      <button id="restart" class="icon-button" disabled aria-label="Restart" title="Restart">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h2v16H5zm4 8 11-8v16z"/></svg>
+      </button>
+      <div class="timeline">
+        <label class="sr-only" for="seek">Playback position</label>
+        <input id="seek" type="range" min="0" max="1" value="0" step="0.01" disabled aria-valuetext="Preparing the recording">
+        <div class="timeline-labels"><span id="elapsed">0:00</span><span id="bar">Preparing score</span><span id="duration">—</span></div>
+      </div>
+      <div class="volume-control">
+        <button id="mute" class="icon-button" aria-label="Mute" title="Mute">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><path id="sound-waves" d="M15 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </button>
+        <label class="sr-only" for="volume">Volume</label><input id="volume" type="range" min="0" max="1" step="0.01" value="1">
+      </div>
+      <button id="background-toggle" class="icon-button" type="button" disabled aria-label="Background" title="Background" aria-expanded="false" aria-controls="background-options">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="9" r="1.5"/><path d="m4 17 5-5 4 4 3-3 5 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+      </button>
+      <div id="background-options" class="background-options" role="group" aria-label="Background settings" hidden>
+        <div class="background-heading"><span>Background</span><button id="background-close" class="icon-button" type="button" aria-label="Close background settings">×</button></div>
+        <div class="background-choices">
+          <button id="background-original" type="button" data-background="" aria-pressed="true">No background</button>
+          <button type="button" data-background="test-drive-island-kingdom" aria-pressed="false">Island kingdom</button>
+          <button type="button" data-background="wispy-blue-sky" aria-pressed="false">Wispy blue sky</button>
+          <button type="button" data-background="soft-cumulus" aria-pressed="false">Soft cumulus</button>
+          <button type="button" data-background="overcast" aria-pressed="false">Overcast</button>
+          <button type="button" data-background="gathering-storm" aria-pressed="false">Gathering storm</button>
+          <button type="button" data-background="moonlit-night" aria-pressed="false">Moonlit night</button>
+          <button type="button" data-background="lake-at-first-light" aria-pressed="false">Lake at first light</button>
+          <button type="button" data-background="blue-hour-lake" aria-pressed="false">Blue-hour lake</button>
+          <button id="background-amber" type="button" data-background="amber-auditorium" aria-pressed="false">Amber auditorium</button>
+          <button type="button" data-background="midnight-theatre" aria-pressed="false">Midnight theatre</button>
+          <button type="button" data-background="velvet-light" aria-pressed="false">Velvet light</button>
+          <button type="button" data-background="northern-light" aria-pressed="false">Northern light</button>
+        </div>
+        <label class="background-label" for="background-strength">Image strength <output id="background-value" for="background-strength">20%</output></label>
+        <input id="background-strength" type="range" min="15" max="65" step="1" value="20" disabled style="--progress:10%">
+        <p id="background-status" role="status"></p>
+      </div>
+      <button id="fullscreen" class="icon-button" aria-label="Enter fullscreen" title="Fullscreen">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+      </button>
+    </div>
+    <audio id="audio" preload="auto"></audio>
+    </div>
+    <aside id="piece-panel" class="information-panel" aria-label="About the piece" aria-hidden="true" inert>
+      <div id="piece-reading" class="panel-reading" role="region" aria-label="Piece information" tabindex="-1">
+        <div class="panel-top"><p>While you listen</p><button id="about-close" class="panel-close" type="button" aria-label="Close information panel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button></div>
+        <!-- piece-information:start -->
+<div class="piece-information">
+  <section aria-labelledby="listening-title">
+    <h2 id="listening-title">The first flight.</h2>
+    <p class="listening-intro">A boy, a dragon, and the moment they learn to fly together. John Powell makes that first rush of freedom feel enormous.</p>
+    <dl class="listening-guide">
+      <div><dt>Watch the orchestra take off</dt><dd>Quick figures in the strings and woodwinds gather speed around the broad brass melody.</dd></div>
+      <div><dt>Hear the change in colour</dt><dd>Whistle, bagpipes, and celesta bring folk and fairy-tale colours into the enormous orchestra.</dd></div>
+      <div><dt>Feel the return</dt><dd>The music tightens into a tense climb before the flying theme opens out again.</dd></div>
+    </dl>
+  </section>
+  <section class="music-background" aria-labelledby="background-title">
+    <h2 id="background-title">John Powell</h2>
+    <p>Powell grew up playing violin, later switching to viola. His father played tuba in the Royal Philharmonic Orchestra. That orchestral grounding meets a love of folk music, driving rhythms, and unusual instrumental colours in How to Train Your Dragon.</p>
+    <p>“Test Drive” was the first sequence he experimented with for the film: Hiccup and Toothless take to the air with a new prosthetic tail, and have to work together to stay there. Powell wanted the music to carry the exhilaration of flight, using a direct melody, big drums, and guitars. The score brought him his first Academy Award nomination.</p>
+  </section>
+  <details class="credits">
+    <summary>Recording, score &amp; sources</summary>
+    <p>John Powell · Test Drive [3m20] · How to Train Your Dragon (2010).</p>
+    <p>Original soundtrack recording, purchased by Lance Jones from <a href="https://www.prestomusic.com/classical/products/8862577--how-to-train-your-dragon" target="_blank" rel="noreferrer">Presto Music</a>. Varese Sarabande, 2020 album edition. ISRC USQ4E2005806. The complete 2:35.85 FLAC is converted for local browser playback; no synthesized audio is used.</p>
+    <p>Score: purchased <a href="https://musescore.com/user/31852428/scores/10468993" target="_blank" rel="noreferrer">lukepan881 MuseScore transcription</a>, supplied by Lance. Original MusicXML archive is preserved, with every displayed event traceable to its source note.</p>
+    <p>This is the complete recorded cue, presented with a transcription that differs from the original orchestration. Its 36 source parts occupy 38 staves. Combined labels such as “Horns 1–6” and “Harps 1 &amp; 2” retain the score's grouping. Electric guitar and some original percussion colours are not separately represented. Fullscreen gives this unusually large score the most space.</p>
+    <p>A printed-reference review corrected 28 stray Violin II tremolo strokes and restored the piccolo and Flute I trills at original bars 40–41. Free ornaments remain unmeasured. Further orchestration and listening review are still open; this is a local study, not an accepted critical edition.</p>
+    <p>The player excludes six silent count-in beats and begins with a two-beat pickup in original bar 2. All musical material through original bar 71 and the recording's natural decay are retained.</p>
+    <p><a href="https://www.wisemusicclassical.com/work/60241/How-to-Train-Your-Dragon-Test-Drive--John-Powell/" target="_blank" rel="noreferrer">Wise Music's original cue catalogue</a> documents the large orchestration. It does not independently verify this transcription's notes or combined-player assignments.</p>
+    <p>Background: <a href="https://craftrecordings.com/blogs/permanent-record/john-powell-how-to-train-your-dragon" target="_blank" rel="noreferrer">Powell's Craft Recordings interview</a> and <a href="https://www.sydneysymphony.com/posts/how-to-train-a-composer" target="_blank" rel="noreferrer">Sydney Symphony interview</a>. Printed comparison: <a href="https://omnimusicpublishing.com/product/john-powells-how-to-train-your-dragon-full-orchestral-score/" target="_blank" rel="noreferrer">Omni's published score sample</a> and the <a href="https://www.scribd.com/document/405469040/325491735-How-to-train-your-dragon-Score-HTTYD-3m20-Test-Drive-pdf" target="_blank" rel="noreferrer">3m20 manuscript scan</a>.</p>
+    <p>Local review only. Purchases do not grant public distribution permission. This study is not sponsored or endorsed by the composer, performers, or publishers.</p>
+    <p class="keyboard-help">Space: play/pause · Left/right arrows: seek five seconds · Home: restart. Selecting a row focuses its visuals while the complete recording continues.</p>
+  </details>
+</div>
+<!-- piece-information:end -->
+      </div>
+      <button id="panel-scroll-cue" class="panel-scroll-cue" type="button" aria-controls="piece-reading" hidden>More <span aria-hidden="true">↓</span></button>
+    </aside>
+  </section>
+  <p id="message" role="status" aria-live="polite"></p>
+  <p id="focus-status" class="sr-only" role="status"></p>
+  <p id="focus-help" class="sr-only">Visual focus keeps the full ensemble playing. Select a row to highlight its notes and effects and dim the others. Select it again to restore all instruments.</p>
+
+  <noscript>This player needs JavaScript to animate the score. Enable JavaScript and reload.</noscript>
+  <div class="stay-in-touch stay-in-touch--player" id="stay-in-touch">
+    <section class="music-signup music-signup--player" aria-labelledby="signup-heading">
+      <h2 id="signup-heading">More music is on the way.</h2>
+      <p class="music-signup-description">Get an email when new pieces are ready to watch and hear.</p>
+      <div class="music-signup-form">
+        <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="7bcd361d-3b12-4b79-bc29-ffe21901ae16"></script>
+      </div>
+    </section>
+    <a class="feedback-invitation" href="/feedback/">
+      <span class="feedback-invitation-prompt">Have a piece or an idea in mind?</span>
+      <span class="feedback-invitation-action">Help shape Mosso
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/></svg>
+      </span>
+    </a>
+  </div>
+</main>
+</body>
+</html>

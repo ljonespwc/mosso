@@ -1,0 +1,30 @@
+{
+  "retrieved": "2026-10-05",
+  "files": [
+    {
+      "file": "manuscript-page-04.jpg",
+      "bytes": 97336,
+      "sha256": "e0c901a387c2cc589e38494d1ade12365e613da4bb3fcae70cf83cd8bedd0b04"
+    },
+    {
+      "file": "manuscript-page-08.jpg",
+      "bytes": 113044,
+      "sha256": "5815bc42a5d5b724738d185aeaead2bc8faebe5b0a2be67e4fb5e74d2a5baad3"
+    },
+    {
+      "file": "manuscript-page-09.jpg",
+      "bytes": 118230,
+      "sha256": "569c9b778763662196be9ec3cb69b46e007cf23e6103e46dd3db5b21bd8bfb4f"
+    },
+    {
+      "file": "manuscript-page-10.jpg",
+      "bytes": 118850,
+      "sha256": "398bf66a6f54f7f8adf5b29dac888aa082fbcdf9a8452eb9f7e542a79cc2fbd6"
+    },
+    {
+      "file": "omni-test-drive-page170.jpg",
+      "bytes": 206881,
+      "sha256": "f7358c10ff56cafaa189096c7e5d3a18a0388685a7476dbe177843199bb0f6d4"
+    }
+  ]
+}

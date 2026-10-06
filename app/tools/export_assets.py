@@ -44,7 +44,7 @@ def save_sheet():
  path=f'atlas-{sheet_index}.webp';sheet.save(A/path,lossless=True,method=4);sheet_paths.append(path)
 def sprite(im,offset=(0,0)):
  global sheet,sheet_index,x,y,row
- box=im.getbbox();im=im.crop(box)
+ box=im.getbbox() or (0,0,im.width,im.height);im=im.crop(box)
  digest=hashlib.sha256(im.tobytes()+str(im.size).encode()).hexdigest()
  if digest not in image_lookup:
   if x+im.width+2>2048:x=0;y+=row+2;row=0
@@ -82,7 +82,7 @@ if prepared:
  shutil.copyfile(prepared,A/'performance.m4a')
 else:
  filters=[] if v['C'].get('complete') else ['-af',f'atrim=0:{v["FINISH"]},asetpts=PTS-STARTPTS,afade=t=out:st={v["FINISH"]-1}:d=1,adelay=800|800,apad=pad_dur=0.7','-t',str(v['DURATION'])]
- subprocess.run(['ffmpeg','-v','error','-y','-i',str(source/'assets'/v['C'].get('audio','performance.ogg')),*filters,'-c:a','aac','-b:a','256k','-ar','48000','-movflags','+faststart',str(A/'performance.m4a')],check=True)
+ subprocess.run(['ffmpeg','-v','error','-y','-i',str(source/'assets'/v['C'].get('audio','performance.ogg')),'-map','0:a:0','-vn',*filters,'-c:a','aac','-b:a','256k','-ar','48000','-movflags','+faststart',str(A/'performance.m4a')],check=True)
 actual_duration=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=nw=1:nk=1',str(A/'performance.m4a')]))
 assert abs(actual_duration-v['DURATION'])<.06,'Recording duration does not match the prepared score'
 assert v['FINISH']+v['LEAD']<=actual_duration,'Recording ends before the score'

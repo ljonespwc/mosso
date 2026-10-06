@@ -1,0 +1,122 @@
+{
+  "title": "Superman March - three independently checked source repairs",
+  "source_file": "reference/superman-march-score-and-parts.pdf",
+  "source_sha256": "aa18a134a84b3b63b5fa2a129a1b7aa0472452593c6b8360360f2d872e48d052",
+  "reviewed": "2026-10-05",
+  "scope": "Contrabass lower divisi printed40, glockenspiel printed67-68, and Trumpet II printed6. Complete replacement measures use written pitches. No guessed grace or roll attacks.",
+  "notation_legend": "Compatible with missing-printed-bars.json: pitch/R:duration; w/h/q/e/s are whole/half/quarter/eighth/sixteenth, dot indicates augmentation. Event ordinals and PDF pages/systems/measure columns are one-based. Each12/8 bar has6 local quarter units and4 common pulses. Source divisi identity db2 is the lower voice of the one Contrabass row, not a new instrument.",
+  "parts": [
+    {
+      "id": "db2",
+      "name": "Contrabass lower divisi",
+      "fifths": 0,
+      "transpose_chromatic": -12,
+      "measures": [
+        {
+          "bar": 40,
+          "braille_bar": 37,
+          "braille_line": 844,
+          "pdf_page": 141,
+          "system": 2,
+          "measure_column": 2,
+          "source_voice": "Lower divisi staff, 1/2 arco",
+          "corroborating_conductor_address": {"pdf_page":11,"system":1,"measure_column":5},
+          "meter": [12,8],
+          "operation": "replace_measure",
+          "notes": ["C3:q","R:e","F2:q","R:e","F2:q","R:e","F2:q","R:e"],
+          "ties": [],
+          "source_detail": "Printed lower staff has a quarter note and eighth rest on each dotted-quarter pulse. C3 is followed by three F2 pulses. No ties/slurs or added articulation occur in this lower voice. Upper divisi retains its own dotted quarters and slurs.",
+          "braille_before": "_?x^]77",
+          "braille_after": "_?x^]x77",
+          "repair": "Restore the missing eighth-rest token after the first F2, before the two exact repeats of that quarter/rest unit."
+        }
+      ]
+    },
+    {
+      "id": "glk",
+      "name": "Glockenspiel",
+      "fifths": 0,
+      "transpose_chromatic": 24,
+      "source_block": {"braille_bar":64,"count":2,"braille_line":1701,"braille_before":".8.(\"(_hxvxu'","braille_after":"m .8.(\"(_hxvxu'"},
+      "measures": [
+        {
+          "bar": 67,
+          "braille_bar": 64,
+          "pdf_page": 115,
+          "system": 3,
+          "measure_column": 2,
+          "corroborating_conductor_address": {"pdf_page":18,"system":1,"measure_column":2},
+          "meter": [12,8],
+          "operation": "replace_measure",
+          "notes": ["R:w."],
+          "whole_measure_rest": true,
+          "source_detail": "This bar is silent in both the conductor score and Percussion3 part. The Braille64 block spans two bars but omits this first bar's rest; it contains only the next bar's descending figure."
+        },
+        {
+          "bar": 68,
+          "braille_bar": 65,
+          "pdf_page": 115,
+          "system": 3,
+          "measure_column": 3,
+          "corroborating_conductor_address": {"pdf_page":18,"system":1,"measure_column":3},
+          "meter": [12,8],
+          "operation": "replace_measure",
+          "notes": ["G5:s","G4:s","G3:e","R:e","R:q.","R:h."],
+          "beams": [[1,2]],
+          "articulations": [[1,"accent"]],
+          "ties": [],
+          "source_detail": "Three ordinary written attacks descend by octaves. The first two have a double beam; the third is a flagged eighth. They are not grace notes. Printed rests are eighth, dotted quarter, and dotted half. Do not place the figure at67 or shift any later blocks."
+        }
+      ]
+    },
+    {
+      "id": "tpt2",
+      "name": "Trumpet II in B-flat",
+      "fifths": 2,
+      "transpose_chromatic": -2,
+      "measures": [
+        {
+          "bar": 6,
+          "braille_bar": 5,
+          "braille_block_measure": 2,
+          "braille_line": 83,
+          "pdf_page": 86,
+          "system": 2,
+          "measure_column": 2,
+          "corroborating_conductor_address": {"pdf_page":3,"system":1,"measure_column":6},
+          "meter": [4,4],
+          "operation": "replace_measure",
+          "notes": ["D5:q","A4:q","D4:h"],
+          "articulations": [[1,"accent"],[2,"accent"],[3,"accent"]],
+          "ties": [],
+          "source_detail": "The last half note is written D4 natural, with an accent and no tie. Neither the part nor conductor score has an accidental or continuation after it. Next bar begins with B-flat4. Remove the orphan trailing Braille backtick (normalized to @ by the trial path); retain all three independently attacked notes.",
+          "braille_before": "%% >mf\"[2ice8is .:\"[.8o`",
+          "braille_after": "%% >mf\"[2ice8is .:\"[.8o"
+        }
+      ]
+    }
+  ],
+  "pitch_only_repairs": [
+    {
+      "part":"vln1", "printed_bars":[14,15], "braille_bar":13,
+      "operation":"correct_lower_divisi_octave_without_changing_ties",
+      "pdf_addresses":[{"pdf_page":124,"system":1,"measure_column":4,"printed_bar":14},{"pdf_page":124,"system":2,"measure_column":1,"printed_bar":15}],
+      "corroborating_conductor_address":{"pdf_page":5,"system":1,"measure_columns":[2,3]},
+      "written_chord":["Ab6","Ab5"],
+      "incorrect_lower_pitch_in_bar15":"Ab4", "correct_lower_pitch_in_bar15":"Ab5",
+      "normalized_braille_before":"<;s'<\"-", "normalized_braille_after":"<;s'<.-",
+      "tie_chain":"Both pitches: dotted quarter in14 to dotted half in14, across barline to dotted half in15, then eighth in15. Preserve tie flags and durations; neither bar15 chord adds an attack."
+    },
+    {
+      "part":"vln2", "printed_bars":[14,15], "braille_bar":13,
+      "operation":"correct_lower_divisi_octave_without_changing_ties",
+      "pdf_addresses":[{"pdf_page":128,"system":1,"measure_column":4,"printed_bar":14},{"pdf_page":128,"system":2,"measure_column":1,"printed_bar":15}],
+      "corroborating_conductor_address":{"pdf_page":5,"system":1,"measure_columns":[2,3]},
+      "written_chord":["Eb6","Db6"],
+      "incorrect_lower_pitch_in_bar15":"Db4", "correct_lower_pitch_in_bar15":"Db6",
+      "normalized_braille_before":"<;p'<\"/", "normalized_braille_after":"<;p'<;/",
+      "tie_chain":"Both pitches: dotted quarter in14 to dotted half in14, across barline to dotted half in15, then eighth in15. Preserve tie flags and durations; neither bar15 chord adds an attack.",
+      "source_detail":"Adjacent flat signs belong separately to E-flat6 and D-flat6, not to a D-double-flat."
+    }
+  ]
+}

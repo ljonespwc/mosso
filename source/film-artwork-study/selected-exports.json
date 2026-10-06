@@ -1,0 +1,62 @@
+[
+  {
+    "piece": "superman-march",
+    "kind": "card",
+    "source": "superman-c1.png",
+    "target": "app/images/superman-march-art.webp",
+    "width": 1254,
+    "height": 1254,
+    "quality": 91,
+    "sha256": "7dd256da10244e602d002767c66c9cf9695ac27d49ff8cf909a66db9ec83fe94"
+  },
+  {
+    "piece": "superman-march",
+    "kind": "background",
+    "source": "superman-b2.png",
+    "target": "app/backgrounds/superman-crystal-sanctuary.webp",
+    "width": 1672,
+    "height": 941,
+    "quality": 88,
+    "sha256": "bd29571e8a400919902cc780d6c97a200205f586a00233a3cc96821dd112df05"
+  },
+  {
+    "piece": "et-flying-theme",
+    "kind": "card",
+    "source": "et-c2.png",
+    "target": "app/images/et-flying-theme-art.webp",
+    "width": 1254,
+    "height": 1254,
+    "quality": 91,
+    "sha256": "20d3d6c89bfb75d9fd1f4670dc9ad2f9a4121b7d4089f703be871d0d30717e92"
+  },
+  {
+    "piece": "et-flying-theme",
+    "kind": "background",
+    "source": "et-b1.png",
+    "target": "app/backgrounds/et-forest-clearing.webp",
+    "width": 1672,
+    "height": 940,
+    "quality": 88,
+    "sha256": "7eafc9ea04b91cfd5cbe44a49681e66e0d62606b89eaa7d3ffa3790415f5a14a"
+  },
+  {
+    "piece": "test-drive",
+    "kind": "card",
+    "source": "dragon-c3.png",
+    "target": "app/images/test-drive-art.webp",
+    "width": 1254,
+    "height": 1254,
+    "quality": 91,
+    "sha256": "bdd9815c6a0d326dee45db8ed39995c58bc474f90e342be96f5e1b5335abd3c7"
+  },
+  {
+    "piece": "test-drive",
+    "kind": "background",
+    "source": "dragon-b1.png",
+    "target": "app/backgrounds/test-drive-island-kingdom.webp",
+    "width": 1672,
+    "height": 941,
+    "quality": 88,
+    "sha256": "3e8157d334cd2152d4816edfa695bd2e0a2306659561a5a37587f6ce7e0c17f4"
+  }
+]

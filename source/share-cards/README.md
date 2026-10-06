@@ -1,12 +1,12 @@
 # Mosso share cards
 
-Piece cards use the existing homepage artwork, as requested on 5 October 2026. The manifest covers seventeen players, the Four Seasons collection, and the homepage. No runtime card rendering or external service is needed.
+Piece cards use the existing homepage artwork, as requested on 5 October 2026. The local manifest covers twenty players, the Four Seasons collection, and the homepage. Superman, E.T., and Test Drive are local additions awaiting release. No runtime card rendering or external service is needed.
 
 `cards.json` is the small source of truth for artwork, routes, preview copy, and alt text. `cards.mjs` / `cards.css` reproduce the artwork in a browser. `scripts/share-metadata.mjs` writes the initial HTML metadata and checks the exported files. Production serves the static images; this authoring gallery stays outside the site build.
 
 ## Current piece artwork
 
-The six `app/images/share/*-art-v1.png` exports are genuine 1200 × 630 PNGs, each under 1 MB. They use a centered cover crop of the corresponding homepage WebP, without text or score overlays. Titles and descriptions remain in each page's metadata. All twelve Vivaldi players and the collection share `vivaldi-four-seasons-art-v1.png`, while retaining their individual preview copy.
+The nine `app/images/share/*-art-v1.png` exports are genuine 1200 × 630 PNGs, each under 1 MB. They use a centered cover crop of the corresponding homepage WebP, without text or score overlays. Titles and descriptions remain in each page's metadata. This explicitly applies to the three new film selections: image-only artwork, with preview details supplied through Open Graph and X metadata. Platforms control where and whether those details appear. All twelve Vivaldi players and the collection share `vivaldi-four-seasons-art-v1.png`, while retaining their individual preview copy.
 
 | Share target | Homepage source in `app/images/` |
 | --- | --- |
@@ -16,8 +16,11 @@ The six `app/images/share/*-art-v1.png` exports are genuine 1200 × 630 PNGs, ea
 | All Vivaldi movements and collection | `vivaldi-summer-art.webp` |
 | Dvořák Symphony No. 9 | `dvorak-symphony-9-art.webp` |
 | Jurassic Park | `jurassic-park-theme-art.webp` |
+| Superman March — C1 | `superman-march-art.webp` |
+| Flying Theme from E.T. — C2 | `et-flying-theme-art.webp` |
+| Test Drive — C3 | `test-drive-art.webp` |
 
-The homepage's own `mosso-home-v2.png` card is unchanged. Previous notation images remain available for cached previews. All six artwork crops were inspected in the browser at 350px wide; Jurassic Park retains the entire skeleton. Static metadata and image checks pass for all nineteen pages in both `app/` and the packaged `dist/`. Verify each release against the deployed revision and image bytes; actual Slack and Messages unfurls remain a user check.
+The homepage's own `mosso-home-v2.png` card is unchanged. Previous notation images remain available for cached previews. The original six artwork crops were inspected in the browser at 350px wide; Jurassic Park retains the entire skeleton. The three film crops were captured from the same browser authoring layout and visually inspected. Static metadata and image checks pass for all twenty-two pages in both `app/` and the packaged `dist/`. Verify each release against the deployed revision and image bytes; actual Slack and Messages unfurls remain a user check.
 
 ## Historical Four Seasons extension, 4 October 2026
 

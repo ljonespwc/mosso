@@ -2,7 +2,8 @@
 // playback reuses one frame and keeps the score and effects on their existing clock.
 import { readPlayerPreferences, savePlayerPreferences, readPieceBackground, savePieceBackground } from './player-preferences.mjs';
 
-export function setupBackground({ canvas, layout: L, originalBackdrop, loadForeground, redraw }) {
+export function setupBackground({ canvas, layout: L, originalBackdrop, loadForeground, redraw,
+  drawBackdrop = (context, image) => context.drawImage(image, 0, 0, L.W, L.H) }) {
   const $ = id => document.getElementById(id);
   const trigger = $('background-toggle');
   const panel = $('background-options');
@@ -13,7 +14,7 @@ export function setupBackground({ canvas, layout: L, originalBackdrop, loadForeg
   let selected = '', pendingForeground, artwork, foreground, dirty = true, selection = 0;
   const preferences = readPlayerPreferences();
   const piecePath = location.pathname;
-  strength.value = preferences.imageStrength ?? 20;
+  strength.value = preferences.imageStrength ?? 15;
 
   function updateStrength() {
     $('background-value').textContent = `${strength.value}%`;
@@ -124,12 +125,13 @@ export function setupBackground({ canvas, layout: L, originalBackdrop, loadForeg
   return {
     draw(context) {
       if (!selected) return false;
-      if (dirty || frame.width !== canvas.width || frame.height !== canvas.height) {
+      const frameHeight = Math.round(canvas.width * L.H / L.W);
+      if (dirty || frame.width !== canvas.width || frame.height !== frameHeight) {
         frame.width = canvas.width;
-        frame.height = canvas.height;
+        frame.height = frameHeight;
         const c = frame.getContext('2d', { alpha: false });
         c.setTransform(frame.width / L.W, 0, 0, frame.height / L.H, 0, 0);
-        c.drawImage(originalBackdrop, 0, 0, L.W, L.H);
+        drawBackdrop(c, originalBackdrop);
         // Scenery stays visible beneath the fixed clefs, then fades quickly
         // leftward into the solid instrument-name rail.
         const top = Math.max(0, L.SCORETOP - 11);
@@ -145,7 +147,10 @@ export function setupBackground({ canvas, layout: L, originalBackdrop, loadForeg
         f.drawImage(artwork, (artwork.width - sw) / 2, (artwork.height - sh) / 2, sw, sh, 0, 0, width, height);
         f.fillStyle = `rgba(4,6,5,${1 - Number(strength.value) / 100})`;
         f.fillRect(0, 0, width, height);
-        f.drawImage(foreground, -left, -top, L.W, L.H);
+        f.save();
+        f.translate(-left, -top);
+        drawBackdrop(f, foreground);
+        f.restore();
         f.globalCompositeOperation = 'destination-in';
         const horizontal = f.createLinearGradient(0, 0, width, 0);
         horizontal.addColorStop(0, '#fff0');
