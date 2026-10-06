@@ -1,5 +1,11 @@
 # Start here: Mosso handoff
 
+## Film timing correction — production release authorized
+
+Lance authorized correcting Superman's opening transition and E.T.'s ending after the investigation. [Findings and local correction](docs/film-timing-investigation.md) supersede any musical-readiness inference from the earlier technical/UI checks. Superman's bar 8 now begins at 22.62 s; E.T.'s broad coda at 207.16 s, bar 85 at 214.24 s, and final accent at 231.04 s. Builds are `scratch/superman-timing-v5/` and `scratch/et-timing-v12/`. Source constraint files reproduce these corrections and preserve all baseline timing outside common beats 24–44 (Superman) and 446–510 (E.T.); preservation points are not new acoustic verification. Original notation, note semantics, and recordings remain unchanged. Lance subsequently authorized committing, pushing, and deploying these two timing corrections on 6 October so he can review them in production. Release only their timing assets, source constraints/evidence, and correction documentation; preserve unrelated work. Verify the deployed Git SHA and live asset bytes before reporting completion.
+
+Local verification passed for alignment/source invariants, pattern/runtime/dynamics/effects checks, and in-app playback, backward seeking, focus/restoration, and E.T. reaching Replay at 3:58. The full affected passages are ready for Lance’s listening review. Evidence and screenshots are in `scratch/film-timing-fix/`.
+
 ## Four film players: combined release approval
 
 Lance approved Jurassic Park's height-driven layout and proportional instrument names/portraits, requested the same treatment for Superman, E.T., and Test Drive, then explicitly authorized one combined commit, push, and production deployment. Include the three completed film players, their homepage cards and selected artwork/share images, supporting preparation code and source packages, and Jurassic Park's page markup plus the shared `score-view.mjs`, player, CSS, and background implementation. Preserve unrelated local studies and Jurassic Park's separate acquisition workspace.

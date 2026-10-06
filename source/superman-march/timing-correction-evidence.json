@@ -1,0 +1,56 @@
+{
+  "status": "local correction for listening review",
+  "baselineCommit": "72f206791599f6e5a235c3f39261043bed3bcc62",
+  "baselineAlignmentSha256": "8229e3ba6569abe92b3a3f11ed941aebd25913adba179e14fc87ec69125c1742",
+  "scope": {
+    "startBeat": 24,
+    "endBeat": 44
+  },
+  "preservationConstraints": {
+    "count": 954,
+    "meaning": "Copied baseline half-beat timestamps outside this correction window; preservation only, not new acoustic verification."
+  },
+  "changedConstraints": [
+    {
+      "beat": 25,
+      "time": 19.26
+    },
+    {
+      "beat": 25.5,
+      "time": 19.72
+    },
+    {
+      "beat": 26,
+      "time": 20.2
+    },
+    {
+      "beat": 27,
+      "time": 21.56
+    },
+    {
+      "beat": 27.5,
+      "time": 22.12
+    },
+    {
+      "beat": 28,
+      "time": 22.62
+    },
+    {
+      "beat": 32,
+      "time": 24.84
+    },
+    {
+      "beat": 36,
+      "time": 27.08
+    },
+    {
+      "beat": 40,
+      "time": 29.3
+    }
+  ],
+  "precision": "20 ms alignment grid; not listener-labelled millisecond ground truth",
+  "evidence": "../../docs/film-timing-investigation.md",
+  "localAssetRevision": "7d0440fef3885bb9",
+  "localScoreSha256": "5a4d6d280280ce2f832945cbdeb8b06b86399e52c58b94420d86325c0bd16637",
+  "packaging": "Existing atlas pixels and glyph/portrait indices are reused by unchanged note ID; only retimed score tiles, note start/end times, anchors, and timing-derived layout bounds change."
+}

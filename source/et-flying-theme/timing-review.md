@@ -1,6 +1,8 @@
 # E.T. local timing review
 
-## Current independent-player preview
+**Local timing correction, 6 October:** `scratch/et-timing-v12/` corrects the bar-78 rallentando and the complete 79–89 closing sequence. The broad coda now starts at 207.16 s, bar 85 at 214.24 s, the six-stroke timpani figure at 221.78 s, and the final accent at 231.04 s. Timing through beat 446 is exactly preserved. See [correction evidence, release timing, and scope](../../docs/film-timing-investigation.md) and `timing-correction-evidence.json`. The nearby-peak statistics below did not establish correct phrase identity. Listening review of the corrected player remains distinct from acoustic/technical checks.
+
+## Historical independent-player preview before correction
 
 The current preview is `scratch/et-local-v11/`: 89 bars, 510 quarter-note beats, and the complete 238-second Berlin recording. Corrected player assignments and the ten piccolo pitches are included. No additional timing anchors were invented to improve audit metrics.
 

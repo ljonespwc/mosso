@@ -1,6 +1,8 @@
 # Superman full-recording timing review
 
-## Current integration: v4 with six reviewed anchors
+**Local timing correction, 6 October:** The opening transition is corrected in `scratch/superman-timing-v5/`. Bar 8 is now at 22.62 s; internal bar-7 attacks and bars 9–11 also follow the recording. The map outside common beats 24–44 is exactly preserved. See [the correction evidence and scope](../../docs/film-timing-investigation.md) and `timing-correction-evidence.json`. The older bounded checks below did not establish acceptance of this transition. Listening review of the corrected player remains distinct from the acoustic/technical checks.
+
+## Historical integration: v4 with six reviewed anchors
 
 The current bounded check is against `scratch/superman-local-v4/prepared/assets`. Root applied all six reviewed anchors in `timing-corrections.json`: `(0, 1.62)`, `(1, 2.42)`, `(2, 3.10)`, `(484, 280.98)`, `(486, 282.12)`, and `(492, 286.02)`.
 

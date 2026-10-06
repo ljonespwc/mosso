@@ -1,5 +1,7 @@
 # E.T. — Flying Theme
 
+**6 October local timing correction:** the bar-78 rallentando and bars 79–89 are corrected in `scratch/et-timing-v12/` and the local `/pieces/et-flying-theme/` player, including the final accent at 231.04 seconds. Timing before this passage is preserved. Use the same `recipe-local.json` and a new output directory to rebuild; `timing-correction-evidence.json` distinguishes corrected landmarks from baseline preservation constraints. See [timing review](timing-review.md). Lance authorized production deployment of this correction on 6 October, with listening review to follow on the live site.
+
 The complete 89-bar concert piece is prepared locally against John Williams conducting the Berliner Philharmoniker, with all 238 seconds of the purchased recording. The complete printed conductor score now resolves the previously combined wind/brass identities. `recipe-local.json` presents **36 instrument rows and 39 staves**, with separated players and new instrument artwork. Full listening acceptance and a complete note-for-note edition audit remain open. This preparation does not publish the music or register it in the public library.
 
 ## Rebuild and review

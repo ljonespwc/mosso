@@ -1,5 +1,7 @@
 # Superman March — complete local source and listening review
 
+**6 October local timing correction:** the bar-7 transition and opening march are corrected in `scratch/superman-timing-v5/` and the local `/pieces/superman-march/` player. The rest of the timing map is preserved. Rebuild with the same `recipe-local.json` and a new output directory; `timing-correction-evidence.json` distinguishes corrected landmarks from baseline preservation constraints. See [timing review](timing-review.md). Lance authorized production deployment of this correction on 6 October, with listening review to follow on the live site.
+
 The complete editable score is now `superman-march.musicxml`: **124 written
 bars, 33 source performer identities, 35 instrument lanes, and 37 staves**.
 The two extra lanes distinguish cymbals/triangle and glockenspiel/vibraphone;
