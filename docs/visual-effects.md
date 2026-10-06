@@ -23,7 +23,7 @@ Jurassic Park has three selected bursts, at **1:35.90**, **4:04.92**, and **5:22
 
 ## Background brightness
 
-Image strength defaults to **30%**, in the shared controller and every packaged page/template. An existing valid saved value always wins. Changing the slider saves the new value across pieces on that origin; displaying the default does not save or overwrite a preference. Background choices remain per piece, and volume/mute behavior is unchanged.
+Image strength defaults to **20%**, in the shared controller and every packaged page/template. An existing valid saved value always wins. Changing the slider saves the new value across pieces on that origin; displaying the default does not save or overwrite a preference. Background choices remain per piece, and volume/mute behavior is unchanged.
 
 ## Verification
 
