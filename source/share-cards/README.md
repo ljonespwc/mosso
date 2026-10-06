@@ -1,18 +1,33 @@
 # Mosso share cards
 
-Approved homepage/Vivaldi design, extended to all four current movements on 3 October 2026. The current files are `app/images/share/*-v2.png`; all are genuine 1200 × 630 PNGs, under 500 KB each. They use the real Mosso mark, existing typography, and prepared score engraving. No runtime card rendering or external service is needed.
+Piece cards use the existing homepage artwork, as requested on 5 October 2026. The manifest covers seventeen players, the Four Seasons collection, and the homepage. No runtime card rendering or external service is needed.
 
 `cards.json` is the small source of truth for artwork, routes, preview copy, and alt text. `cards.mjs` / `cards.css` reproduce the artwork in a browser. `scripts/share-metadata.mjs` writes the initial HTML metadata and checks the exported files. Production serves the static images; this authoring gallery stays outside the site build.
 
-## Four Seasons extension, 4 October 2026
+## Current piece artwork
 
-The manifest now contains seventeen share targets: the five existing pages, eleven new complete Vivaldi movement players, and the Four Seasons collection. The twelve additional `vivaldi-*-v1.png` files reuse the accepted v2 composition and typography; each movement uses an actual passage from its own prepared score. Quiet movements retain their sparse notation rather than inventing notes. All twelve new exports were inspected at 350px wide and remain under 500 KB. Existing v2 exports are unchanged. Exact passages and revisions are recorded in `cards.json`.
+The six `app/images/share/*-art-v1.png` exports are genuine 1200 × 630 PNGs, each under 1 MB. They use a centered cover crop of the corresponding homepage WebP, without text or score overlays. Titles and descriptions remain in each page's metadata. All twelve Vivaldi players and the collection share `vivaldi-four-seasons-art-v1.png`, while retaining their individual preview copy.
+
+| Share target | Homepage source in `app/images/` |
+| --- | --- |
+| Mendelssohn Octet | `mendelssohn-octet-art.webp` |
+| Beethoven Symphony No. 5 | `beethoven-symphony-5-art.webp` |
+| Mozart Piano Concerto No. 21 | `mozart-piano-concerto-21-art.webp` |
+| All Vivaldi movements and collection | `vivaldi-summer-art.webp` |
+| Dvořák Symphony No. 9 | `dvorak-symphony-9-art.webp` |
+| Jurassic Park | `jurassic-park-theme-art.webp` |
+
+The homepage's own `mosso-home-v2.png` card is unchanged. Previous notation images remain available for cached previews. All six artwork crops were inspected in the browser at 350px wide; Jurassic Park retains the entire skeleton. Static metadata and image checks pass for all nineteen pages in both `app/` and the packaged `dist/`. Verify each release against the deployed revision and image bytes; actual Slack and Messages unfurls remain a user check.
+
+## Historical Four Seasons extension, 4 October 2026
+
+The manifest then contained seventeen share targets: the five existing pages, eleven new complete Vivaldi movement players, and the Four Seasons collection. The twelve additional `vivaldi-*-v1.png` files reused the accepted v2 composition and typography; each movement used an actual passage from its own prepared score. Quiet movements retained their sparse notation rather than inventing notes. All twelve exports were inspected at 350px wide and remained under 500 KB. Their passage selections and revisions are preserved in Git history.
 
 For an individual export, use its exact manifest `id`, for example `?card=vivaldi-spring-2` or `?card=vivaldi-four-seasons`. The old preparation manifest remains a historical local-review audit; public routes and sharing are defined here.
 
-## Dvořák extension, 5 October 2026
+## Historical Dvořák extension, 5 October 2026
 
-Eighteen targets now include the complete New World finale. `dvorak-symphony-9-v1.png` uses the real dense final passage at 647 seconds, staves 15–24 (three trombones, timpani, cymbals, and strings). The one-line cymbal staff is retained; colour and sparse rests remain faithful. The image uses the accepted composition with large composer/movement text, and was checked at 350px wide. Its revision and passage are pinned in the manifest.
+The eighteenth target added the complete New World finale. `dvorak-symphony-9-v1.png` uses the real dense final passage at 647 seconds, staves 15–24 (three trombones, timpani, cymbals, and strings). The one-line cymbal staff is retained; colour and sparse rests remain faithful. The image uses the accepted composition with large composer/movement text, and was checked at 350px wide. Its revision and passage are preserved in Git history.
 
 ## Review or update
 
@@ -33,9 +48,9 @@ node scripts/build-site.mjs
 node scripts/share-metadata.mjs --check dist
 ```
 
-The checker verifies unique image URLs, exact static metadata, no duplicated principal tags, real PNG signatures, dimensions, and file sizes in the source or packaged site. For a new movement, add one manifest entry and image before publishing. Independent preparation previews intentionally inherit neither the Octet's hosted URL nor its social metadata.
+The checker verifies matching artwork sources for shared image URLs, exact static metadata, no duplicated principal tags, real PNG signatures, dimensions, and file sizes in the source or packaged site. For a new movement, add one manifest entry and export its homepage artwork (or reuse an existing image for the same artwork) before publishing. Independent preparation previews intentionally inherit neither the Octet's hosted URL nor its social metadata.
 
-## Musical provenance
+## Historical notation-card provenance
 
 | Card | Prepared score | Time | Staves shown (1-based) |
 | --- | --- | --- | --- |
@@ -45,7 +60,7 @@ The checker verifies unique image URLs, exact static metadata, no duplicated pri
 | Mozart | Piano Concerto No. 21 II | 199 s | 8–14: both piano staves and strings |
 | Vivaldi | Summer III | 103 s | All 5 |
 
-The manifest pins each prepared score's asset revision. Renderer output uses original note glyphs, beams, rests, accidentals, timing, and relative geometry, with uniform scaling and vertical cropping. Mozart retains the same lilac across both piano staves. This is a **still-poster colour treatment**: notes retain their instrument colours across a passage, with a few deterministic glows. It does not claim all those notes are sounding simultaneously. Source editions, original authors, recording credits, and licenses remain in each piece's source README and player credits. The score passages and instrument colours retain the approved study artwork. Beethoven uses a modest 1.28× brightness lift on the engraving only.
+The original manifest pinned each prepared score's asset revision; the current homepage entry still does. Notation renderer output uses original note glyphs, beams, rests, accidentals, timing, and relative geometry, with uniform scaling and vertical cropping. Mozart retains the same lilac across both piano staves. This is a **still-poster colour treatment**: notes retain their instrument colours across a passage, with a few deterministic glows. It does not claim all those notes are sounding simultaneously. Source editions, original authors, recording credits, and licenses remain in each piece's source README and player credits. The score passages and instrument colours retain the approved study artwork. Beethoven used a modest 1.28× brightness lift on the engraving only.
 
 ## Small-preview refinement, 3 October 2026
 

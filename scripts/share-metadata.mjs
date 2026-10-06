@@ -11,10 +11,13 @@ const check=process.argv.includes('--check');
 const directory=resolve(root,process.argv.find(a=>a==='dist') || 'app');
 const escape=value=>String(value).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;');
 const marker=/  <!-- social-preview:start -->[\s\S]*?  <!-- social-preview:end -->\n/;
-const images=new Set();
+const images=new Map();
 for(const card of cards){
   const page=resolve(directory,card.page), url=origin+card.route, image=origin+'/images/share/'+card.image;
-  assert(!images.has(image),`${card.id}: cards must have distinct image URLs`); images.add(image);
+  // Several movements may intentionally share the same homepage artwork.
+  if(images.has(image)) assert(card.artwork && images.get(image)===card.artwork,`${card.id}: shared image must use the same artwork`);
+  images.set(image,card.artwork);
+  if(card.artwork) readFileSync(resolve(directory,card.artwork));
   const meta=(name,value,attr='property')=>`  <meta ${attr}="${name}" content="${escape(value)}">`;
   const block=[
     '  <!-- social-preview:start -->',

@@ -9,14 +9,15 @@ for (const c of cards) {
   const section = document.createElement('section');
   section.className = 'study';
   section.innerHTML = `<h2>${escape(c.label)}</h2><div class="frame">${selected ? `
-    <article class="card ${c.id}" aria-label="${escape(c.alt)}">
+    <article class="card ${c.id}${c.artwork ? ' homepage-art' : ''}" aria-label="${escape(c.alt)}">
+      ${c.artwork ? `<img class="artwork" src="../../app/${escape(c.artwork)}" alt="${escape(c.alt)}">` : `
       <canvas width="2400" height="1260" id="${c.id}-score"></canvas>
       <div class="brand"><img src="../../app/brand/mosso-bloom.png" alt=""><p class="brand-name">mosso</p></div>
       <div class="copy">${c.composer ? `<p class="composer">${escape(c.composer)}</p>` : ''}<h2>${escape(c.heading)}</h2>
-      ${c.movement ? `<p class="movement">${escape(c.movement)}</p>` : ''}</div>
+      ${c.movement ? `<p class="movement">${escape(c.movement)}</p>` : ''}</div>`}
     </article>` : `<img class="exported" src="../../app/images/share/${escape(c.image)}" alt="${escape(c.alt)}" width="1200" height="630">`}</div>
     <div class="preview"><small>PLAYMOSSO.COM</small><h3>${escape(c.title)}</h3><p>${escape(c.description)}</p></div>
-    <p class="notes"><a href="../../app/images/share/${escape(c.image)}" target="_blank">Exported image ↗</a> · <a href="?card=${c.id}" target="_blank">Artwork source ↗</a><br>Score passage begins at ${c.start} seconds. Staff ${c.staffRange[0]+1}–${c.staffRange[1]+1} from the prepared score.</p>`;
+    <p class="notes"><a href="../../app/images/share/${escape(c.image)}" target="_blank">Exported image ↗</a> · <a href="?card=${c.id}" target="_blank">Artwork source ↗</a><br>${c.artwork ? `Homepage artwork: ${escape(c.artwork)}.` : `Score passage begins at ${c.start} seconds. Staff ${c.staffRange[0]+1}–${c.staffRange[1]+1} from the prepared score.`}</p>`;
   grid.append(section);
 }
 const loadImage = src => new Promise((resolve,reject) => {
@@ -73,10 +74,10 @@ async function paint(c) {
 }
 try {
   if (!cards.length) throw new Error('Unknown card');
-  if (selected) await paint(cards[0]);
+  if (selected && !cards[0].artwork) await paint(cards[0]);
   await Promise.all([...document.images].map(im=>im.decode()));
   await document.fonts.ready;
-  document.getElementById('status').textContent='Ready · original score engraving · still-image colour treatment · 1200 × 630 PNGs';
+  document.getElementById('status').textContent='Ready · homepage artwork for pieces and the Four Seasons collection · 1200 × 630 PNGs';
   document.body.dataset.ready='true';
 } catch(error) {
   document.getElementById('status').textContent='Could not prepare artwork: '+error.message;
