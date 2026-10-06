@@ -380,6 +380,27 @@
       ],
       "assetRevision": "d12b35fe0d0218f6",
       "notationBrightness": 1.28
+    },
+    {
+      "id": "jurassic-park-theme",
+      "label": "John Williams · Jurassic Park",
+      "page": "pieces/jurassic-park-theme/index.html",
+      "route": "/pieces/jurassic-park-theme/",
+      "title": "John Williams — Theme from Jurassic Park",
+      "description": "A quiet beginning opens into that enormous melody. Watch the orchestra bring Jurassic Park to life, with John Williams conducting the Berliner Philharmoniker.",
+      "composer": "John Williams",
+      "heading": "Jurassic Park",
+      "movement": "Theme",
+      "image": "jurassic-park-theme-v1.png",
+      "alt": "Mosso — John Williams, Theme from Jurassic Park. Colourful orchestral notation from the theme.",
+      "assets": "pieces/jurassic-park-theme/assets",
+      "start": 83.3,
+      "scale": 1.5,
+      "staffRange": [
+        8,
+        15
+      ],
+      "assetRevision": "874e507bacfd2f31"
     }
   ]
 }
